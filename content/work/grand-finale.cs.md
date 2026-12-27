@@ -3,8 +3,8 @@
 title = "Grand Finale"
 description = "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci."
 template = "work.html"
-weight = 2
-updated = "2026-12-26T23:22:10Z"
+weight = 3
+updated = "2026-12-27T03:15:23Z"
 
 [taxonomies]
 tags = ["Bezpečnost a OSINT", "Rust", "JavaScript", "HTML"]
@@ -31,7 +31,7 @@ tone = "night"
 +++
 **Grand Finale** je projekt z kategorie [Bezpečnost a OSINT](@/projects/security.cs.md). Jeho kód je napsaný hlavně v jazyce [Rust](@/glossary/rust.cs.md) (57,9 %), dále [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md) a [Lean](@/glossary/lean.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 17. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 26. prosince 2026. Zní „<span data-verbatim>Merge pull request \#201 from korczis/feature/connector-trials-by-message</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 17. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 27. prosince 2026. Zní „<span data-verbatim>Merge pull request \#202 from korczis/feature/connector-trials-by-signature</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [Rhai](@/glossary/rhai.cs.md), [WebAssembly](@/glossary/webassembly.cs.md) a [Zola](@/glossary/zola.cs.md).
 
@@ -39,7 +39,7 @@ Běží jako živý web: <https://ifever.dev/en/>.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/grand-finale).
 
-Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [masscan surfaces](@/work/masscan.cs.md) (2014–2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026), [Prismatic site](@/work/prismatic-site.cs.md) (2026) a [magic](@/work/magic.cs.md) (2017).
+Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [weapon](@/work/weapon.cs.md) (2026), [masscan surfaces](@/work/masscan.cs.md) (2014–2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026) a [Prismatic site](@/work/prismatic-site.cs.md) (2026).
 
 Jeho zdrojový kód dokládá, na čem staví: [algoglyph](@/work/algoglyph.cs.md) (knihovna).
 

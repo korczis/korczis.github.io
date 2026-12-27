@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-index/v1",
- "generated_at": "2026-12-27T00:02:48Z",
+ "generated_at": "2026-12-27T06:12:54Z",
  "rule": "original = the owner wrote at least half of the listed commits; a fork is listed only when the catalogue names its upstream, judged by the commits it adds; other forks and mirrors are counted, not listed",
  "counts": {
   "github": 460,
@@ -18,7 +18,7 @@
  "dropped": [],
  "supervision": {
   "marker": ".ai/manifest.yaml",
-  "measured_at": "2026-12-27T00:02:48Z",
+  "measured_at": "2026-12-27T06:12:54Z",
   "kept": 0
  },
  "all_repos": [
@@ -60,7 +60,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-26T23:43:46Z",
+   "pushed_at": "2026-12-27T05:53:44Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -1342,7 +1342,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2026-12-26T23:53:38Z",
+   "pushed_at": "2026-12-27T05:27:10Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -1687,7 +1687,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-26T16:28:50Z",
+   "pushed_at": "2026-12-27T00:08:42Z",
    "archived": false,
    "share": 0.87,
    "hosts": {
@@ -3581,7 +3581,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-13T20:59:22Z",
-   "pushed_at": "2026-12-26T23:34:10Z",
+   "pushed_at": "2026-12-27T05:31:05Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -3594,7 +3594,7 @@
   },
   {
    "name": "weapon",
-   "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
+   "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
    "language": "Rust",
    "topics": [
     "ceh",
@@ -3608,7 +3608,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-25T14:14:42Z",
-   "pushed_at": "2026-12-26T23:30:24Z",
+   "pushed_at": "2026-12-27T05:36:11Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -3616,7 +3616,7 @@
    },
    "site": "https://korczis.github.io/weapon/",
    "supervised": true,
-   "category": "tools",
+   "category": "security",
    "curated": false
   },
   {
@@ -4574,12 +4574,12 @@
   }
  ],
  "by_category": {
-  "security": 8,
   "science": 14,
-  "tools": 62,
+  "security": 9,
+  "web": 16,
   "ai": 6,
   "systems": 18,
-  "web": 16,
+  "tools": 61,
   "media": 8,
   "data": 49,
   "knowledge": 6,
@@ -4587,23 +4587,23 @@
   "learning": 21
  },
  "categories": {
-  "security": {
-   "repos": 8,
-   "sites": 4,
-   "top_language": "Rust",
-   "since": "2014"
-  },
   "science": {
    "repos": 14,
    "sites": 5,
    "top_language": "JavaScript",
    "since": "2014"
   },
-  "tools": {
-   "repos": 62,
+  "security": {
+   "repos": 9,
    "sites": 5,
+   "top_language": "Rust",
+   "since": "2014"
+  },
+  "web": {
+   "repos": 16,
+   "sites": 2,
    "top_language": "JavaScript",
-   "since": "2012"
+   "since": "2014"
   },
   "ai": {
    "repos": 6,
@@ -4617,11 +4617,11 @@
    "top_language": "Shell",
    "since": "2013"
   },
-  "web": {
-   "repos": 16,
-   "sites": 2,
+  "tools": {
+   "repos": 61,
+   "sites": 4,
    "top_language": "JavaScript",
-   "since": "2014"
+   "since": "2012"
   },
   "media": {
    "repos": 8,
@@ -4851,8 +4851,8 @@
    "Dockerfile": 1
   },
   "2026": {
-   "Rust": 4,
    "TypeScript": 2,
+   "Rust": 4,
    "JavaScript": 9,
    "HTML": 2,
    "Python": 3,
@@ -4871,12 +4871,12 @@
       "url": "https://github.com/korczis/waveglass"
      },
      {
-      "name": "homenet-public",
-      "url": "https://github.com/korczis/homenet-public"
-     },
-     {
       "name": "korczis.github.io",
       "url": "https://github.com/korczis/korczis.github.io"
+     },
+     {
+      "name": "homenet-public",
+      "url": "https://github.com/korczis/homenet-public"
      }
     ]
    },
@@ -4921,12 +4921,12 @@
     "repos": 14,
     "evidence": [
      {
-      "name": "grand-finale",
-      "url": "https://github.com/korczis/grand-finale"
-     },
-     {
       "name": "weapon",
       "url": "https://github.com/korczis/weapon"
+     },
+     {
+      "name": "grand-finale",
+      "url": "https://github.com/korczis/grand-finale"
      },
      {
       "name": "prismatic-majordomus",
@@ -5593,30 +5593,23 @@
  "recent": {
   "size": 100,
   "from": "2019-02-06T06:42:19Z",
-  "to": "2026-12-26T23:53:38Z",
+  "to": "2026-12-27T05:53:44Z",
   "mix": {
-   "security": {
-    "Rust": 1,
-    "C": 1,
-    "JavaScript": 1,
-    "HTML": 1
-   },
    "science": {
     "TypeScript": 2,
     "JavaScript": 3,
     "Elixir": 1
    },
-   "tools": {
-    "Rust": 1,
-    "Elixir": 8,
-    "Python": 2,
+   "security": {
+    "Rust": 2,
+    "C": 1,
+    "JavaScript": 1,
+    "HTML": 1
+   },
+   "web": {
     "JavaScript": 3,
-    "TypeScript": 2,
-    "Unspecified": 10,
-    "TeX": 1,
-    "Just": 1,
-    "OpenSCAD": 1,
-    "Shell": 1
+    "CSS": 3,
+    "HTML": 2
    },
    "ai": {
     "Rust": 2,
@@ -5630,10 +5623,16 @@
     "Shell": 3,
     "Unspecified": 2
    },
-   "web": {
+   "tools": {
+    "Elixir": 8,
+    "Python": 2,
     "JavaScript": 3,
-    "CSS": 3,
-    "HTML": 2
+    "TypeScript": 2,
+    "Unspecified": 10,
+    "TeX": 1,
+    "Just": 1,
+    "OpenSCAD": 1,
+    "Shell": 1
    },
    "media": {
     "HTML": 1,
@@ -5665,29 +5664,6 @@
  },
  "repos": [
   {
-   "name": "grand-finale",
-   "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-   "language": "Rust",
-   "topics": [
-    "dead-mans-switch",
-    "majordomus",
-    "rust",
-    "zola"
-   ],
-   "stars": 0,
-   "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2026-12-26T23:53:38Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/grand-finale"
-   },
-   "site": "https://ifever.dev/en/",
-   "supervised": true,
-   "category": "security",
-   "curated": true
-  },
-  {
    "name": "algoglyph",
    "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
    "language": "TypeScript",
@@ -5707,7 +5683,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-26T23:43:46Z",
+   "pushed_at": "2026-12-27T05:53:44Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -5717,6 +5693,33 @@
    "supervised": true,
    "category": "science",
    "curated": true
+  },
+  {
+   "name": "weapon",
+   "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+   "language": "Rust",
+   "topics": [
+    "ceh",
+    "ethical-hacking",
+    "mcp",
+    "openapi",
+    "purple-team",
+    "rhai",
+    "rust",
+    "security-tools"
+   ],
+   "stars": 0,
+   "created_at": "2026-12-25T14:14:42Z",
+   "pushed_at": "2026-12-27T05:36:11Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/weapon"
+   },
+   "site": "https://korczis.github.io/weapon/",
+   "supervised": true,
+   "category": "security",
+   "curated": false
   },
   {
    "name": "waveglass",
@@ -5734,7 +5737,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-13T20:59:22Z",
-   "pushed_at": "2026-12-26T23:34:10Z",
+   "pushed_at": "2026-12-27T05:31:05Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -5746,30 +5749,59 @@
    "curated": true
   },
   {
-   "name": "weapon",
-   "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
+   "name": "grand-finale",
+   "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
    "language": "Rust",
    "topics": [
-    "ceh",
-    "ethical-hacking",
-    "mcp",
-    "openapi",
-    "purple-team",
-    "rhai",
+    "dead-mans-switch",
+    "majordomus",
     "rust",
-    "security-tools"
+    "zola"
    ],
    "stars": 0,
-   "created_at": "2026-12-25T14:14:42Z",
-   "pushed_at": "2026-12-26T23:30:24Z",
+   "created_at": "2026-12-17T21:40:03Z",
+   "pushed_at": "2026-12-27T05:27:10Z",
    "archived": false,
    "share": 1,
    "hosts": {
-    "github": "https://github.com/korczis/weapon"
+    "github": "https://github.com/korczis/grand-finale"
    },
-   "site": "https://korczis.github.io/weapon/",
+   "site": "https://ifever.dev/en/",
    "supervised": true,
-   "category": "tools",
+   "category": "security",
+   "curated": true
+  },
+  {
+   "name": "korczis.github.io",
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "language": "JavaScript",
+   "topics": [
+    "accessibility",
+    "ai-agents",
+    "alpinejs",
+    "chartjs",
+    "cytoscape",
+    "echarts",
+    "flowbite",
+    "github-pages",
+    "majordomus",
+    "p5js",
+    "personal-website",
+    "portfolio",
+    "tailwindcss",
+    "zola"
+   ],
+   "stars": 0,
+   "created_at": "2024-12-24T16:48:15Z",
+   "pushed_at": "2026-12-27T00:08:42Z",
+   "archived": false,
+   "share": 0.87,
+   "hosts": {
+    "github": "https://github.com/korczis/korczis.github.io"
+   },
+   "site": null,
+   "supervised": true,
+   "category": "web",
    "curated": false
   },
   {
@@ -5827,39 +5859,6 @@
    "supervised": false,
    "category": "systems",
    "curated": true
-  },
-  {
-   "name": "korczis.github.io",
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "language": "JavaScript",
-   "topics": [
-    "accessibility",
-    "ai-agents",
-    "alpinejs",
-    "chartjs",
-    "cytoscape",
-    "echarts",
-    "flowbite",
-    "github-pages",
-    "majordomus",
-    "p5js",
-    "personal-website",
-    "portfolio",
-    "tailwindcss",
-    "zola"
-   ],
-   "stars": 0,
-   "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-26T16:28:50Z",
-   "archived": false,
-   "share": 0.87,
-   "hosts": {
-    "github": "https://github.com/korczis/korczis.github.io"
-   },
-   "site": null,
-   "supervised": true,
-   "category": "web",
-   "curated": false
   },
   {
    "name": "oscilla",

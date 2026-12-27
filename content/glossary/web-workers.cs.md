@@ -17,7 +17,7 @@ definition = "Vlákna prohlížeče, která spouštějí JavaScript nebo WebAsse
 aliases = ["Web Worker"]
 reference = { title = "MDN Web Docs: Web Workers API", url = "https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API" }
 pages = ["work/oscilla.cs.md", "work/waveglass.cs.md"]
-related = ["alpine-js", "axe-core", "commit", "data-visualisation", "flowbite-pro", "github-actions", "github-pages", "html"]
+related = ["alpine-js", "axe-core", "commit", "css", "data-visualisation", "flowbite-pro", "github-actions", "github-pages"]
 og_title = "Web Workers: slovník"
 og_image = "og/cs-glossary-web-workers.png"
 keywords = ["Web Workers", "Technologie", "Slovník", "Tomáš Korčák"]

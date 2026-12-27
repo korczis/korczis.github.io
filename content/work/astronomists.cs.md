@@ -47,7 +47,7 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/astronomists).
 
-Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [prismatic](@/work/prismatic.cs.md) (2025), [vomaste.cz](@/work/vomaste-cz.cs.md) (2026), [csv2psql](@/work/csv2psql.cs.md) (2014–2026) a [weapon](@/work/weapon.cs.md) (2026).
+Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [prismatic](@/work/prismatic.cs.md) (2025), [vomaste.cz](@/work/vomaste-cz.cs.md) (2026), [csv2psql](@/work/csv2psql.cs.md) (2014–2026) a [kanec](@/work/kanec.cs.md) (2019–2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [korczis.github.io](@/work/korczis-github-io.cs.md), [U Tygra](@/work/u-tygra.cs.md) a [vomaste.cz](@/work/vomaste-cz.cs.md).
 

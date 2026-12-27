@@ -3,11 +3,11 @@
 title = "waveglass"
 description = "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči."
 template = "work.html"
-weight = 4
-updated = "2026-12-26T17:13:43Z"
+weight = 1
+updated = "2026-12-27T05:31:05Z"
 
 [taxonomies]
-tags = ["Věda a vizualizace", "JavaScript", "Rust", "HTML"]
+tags = ["Věda a vizualizace", "JavaScript", "Rust", "Rhai"]
 
 [extra]
 repo = "waveglass"
@@ -16,8 +16,8 @@ og_title = "waveglass: Softwarově definované rádio v prohlížeči: WFM, NFM 
 og_description = "Softwarově definované rádio v prohlížeči: WFM, NFM a AM, které uslyšíte. Živý web. Zdrojový kód: GitHub. Pod dohledem Majordomu."
 og_image = "og/cs-work-waveglass.png"
 schema = "project"
-keywords = ["waveglass", "Věda a vizualizace", "JavaScript", "Rust", "HTML", "echarts", "fm-radio", "hackrf", "mcp", "sdr", "soapysdr", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["javascript", "rust", "html", "lean", "rhai", "shell", "python", "webassembly", "apache-echarts", "flowbite-pro", "numpy", "software-defined-radio", "web-audio", "web-workers", "mcp", "webmcp", "openapi", "tailwind-css", "alpine-js", "playwright", "axe-core", "systemd", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
+keywords = ["waveglass", "Věda a vizualizace", "JavaScript", "Rust", "Rhai", "echarts", "fm-radio", "hackrf", "mcp", "sdr", "soapysdr", "2026", "GitHub", "Tomáš Korčák", "korczis"]
+terms = ["javascript", "rust", "rhai", "lean", "html", "css", "python", "webassembly", "apache-echarts", "flowbite-pro", "numpy", "software-defined-radio", "web-audio", "web-workers", "mcp", "webmcp", "openapi", "tailwind-css", "alpine-js", "playwright", "axe-core", "systemd", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "oscilla", "prismatic-majordomus"]
 
 [[extra.viz]]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**waveglass** je projekt z kategorie [Věda a vizualizace](@/projects/science.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (59,1 %), dále [Rust](@/glossary/rust.cs.md), [HTML](@/glossary/html.cs.md) a [Lean](@/glossary/lean.cs.md).
+**waveglass** je projekt z kategorie [Věda a vizualizace](@/projects/science.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (50 %), dále [Rust](@/glossary/rust.cs.md), [Rhai](@/glossary/rhai.cs.md) a [Lean](@/glossary/lean.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 13. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 26. prosince 2026. Zní „<span data-verbatim>Merge pull request \#111 from korczis/fix/flipper-session</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 13. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 27. prosince 2026. Zní „<span data-verbatim>Merge pull request \#118 from korczis/feature/ci-parallel</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [Python](@/glossary/python.cs.md), [WebAssembly](@/glossary/webassembly.cs.md), [Apache ECharts](@/glossary/apache-echarts.cs.md) a [Flowbite Pro](@/glossary/flowbite-pro.cs.md).
 
@@ -49,7 +49,7 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/waveglass).
 
-Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [algoglyph](@/work/algoglyph.cs.md) (2026), [maze-rs](@/work/maze-rs.cs.md) (2016–2026), [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026) a [Oscilla](@/work/oscilla.cs.md) (2026).
+Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [algoglyph](@/work/algoglyph.cs.md) (2026), [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026), [maze-rs](@/work/maze-rs.cs.md) (2016–2026) a [Oscilla](@/work/oscilla.cs.md) (2026).
 
 Jeho zdrojový kód dokládá, na čem staví: [algoglyph](@/work/algoglyph.cs.md) (knihovna).
 

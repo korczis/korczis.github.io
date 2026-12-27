@@ -47,7 +47,7 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/vomaste.cz).
 
-Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [astronomists](@/work/astronomists.cs.md) (2026), [csv2psql](@/work/csv2psql.cs.md) (2014–2026), [weapon](@/work/weapon.cs.md) (2026) a [prismatic](@/work/prismatic.cs.md) (2025).
+Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [astronomists](@/work/astronomists.cs.md) (2026), [csv2psql](@/work/csv2psql.cs.md) (2014–2026), [prismatic](@/work/prismatic.cs.md) (2025) a [kanec](@/work/kanec.cs.md) (2019–2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Data Atlas](@/work/data-atlas.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md) a [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md).
 

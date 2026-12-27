@@ -164,6 +164,11 @@
       "repos": 7
     },
     {
+      "id": "rhai",
+      "name": "Rhai",
+      "repos": 7
+    },
+    {
       "id": "webassembly",
       "name": "WebAssembly",
       "repos": 7
@@ -186,11 +191,6 @@
     {
       "id": "json",
       "name": "JSON",
-      "repos": 6
-    },
-    {
-      "id": "rhai",
-      "name": "Rhai",
       "repos": 6
     },
     {
@@ -979,7 +979,7 @@
         },
         {
           "key": "tools",
-          "n": 19
+          "n": 18
         },
         {
           "key": "web",
@@ -995,7 +995,7 @@
         },
         {
           "key": "security",
-          "n": 5
+          "n": 6
         },
         {
           "key": "learning",
@@ -1031,7 +1031,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": 11.8,
           "via": [
@@ -1077,7 +1077,7 @@
           "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
           "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
           "created": "2026-12-17",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": 27.5,
           "via": [
@@ -1093,6 +1093,126 @@
             "WebAssembly",
             "Zola",
             "Majordomus"
+          ]
+        },
+        {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "work": true,
+          "slug": "korczis-github-io",
+          "site": null,
+          "category": "web",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2024-12-24",
+          "pushed": "2026-12-27",
+          "primary": true,
+          "share": 70.2,
+          "via": [
+            "primary",
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "GitHub Pages",
+            "Majordomus",
+            "p5.js",
+            "Tailwind CSS",
+            "Zola",
+            "Tera",
+            "D3.js",
+            "Node.js",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions"
+          ]
+        },
+        {
+          "name": "waveglass",
+          "title": "waveglass",
+          "url": "https://github.com/korczis/waveglass",
+          "work": true,
+          "slug": "waveglass",
+          "site": "https://korczis.github.io/waveglass/",
+          "category": "science",
+          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
+          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-27",
+          "primary": true,
+          "share": 50,
+          "via": [
+            "primary",
+            "code",
+            "stack",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Rust",
+            "Rhai",
+            "Lean",
+            "HTML",
+            "Python",
+            "WebAssembly",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "Software-defined radio",
+            "MCP",
+            "NumPy",
+            "Web Audio",
+            "Web Workers",
+            "WebMCP",
+            "OpenAPI",
+            "Tailwind CSS",
+            "Alpine.js",
+            "Playwright",
+            "axe-core",
+            "systemd",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "work": true,
+          "slug": "weapon",
+          "site": "https://korczis.github.io/weapon/",
+          "category": "security",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-12-25",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": 14.7,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Lean",
+            "CSS",
+            "Shell",
+            "MCP",
+            "OpenAPI",
+            "Rhai"
           ]
         },
         {
@@ -1130,47 +1250,6 @@
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "work": true,
-          "slug": "korczis-github-io",
-          "site": null,
-          "category": "web",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-24",
-          "pushed": "2026-12-26",
-          "primary": true,
-          "share": 70.2,
-          "via": [
-            "primary",
-            "code"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "GitHub Pages",
-            "Majordomus",
-            "p5.js",
-            "Tailwind CSS",
-            "Zola",
-            "Tera",
-            "D3.js",
-            "Node.js",
-            "esbuild",
-            "Playwright",
-            "axe-core",
-            "GitHub Actions"
           ]
         },
         {
@@ -1216,84 +1295,6 @@
             "p5.js",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "waveglass",
-          "title": "waveglass",
-          "url": "https://github.com/korczis/waveglass",
-          "work": true,
-          "slug": "waveglass",
-          "site": "https://korczis.github.io/waveglass/",
-          "category": "science",
-          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
-          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-26",
-          "primary": true,
-          "share": 59.1,
-          "via": [
-            "primary",
-            "code",
-            "stack",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Rust",
-            "HTML",
-            "Lean",
-            "Python",
-            "WebAssembly",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "Software-defined radio",
-            "MCP",
-            "NumPy",
-            "Web Audio",
-            "Web Workers",
-            "WebMCP",
-            "OpenAPI",
-            "Tailwind CSS",
-            "Alpine.js",
-            "Playwright",
-            "axe-core",
-            "systemd",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "weapon",
-          "title": "weapon",
-          "url": "https://github.com/korczis/weapon",
-          "work": true,
-          "slug": "weapon",
-          "site": "https://korczis.github.io/weapon/",
-          "category": "tools",
-          "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2026-12-25",
-          "pushed": "2026-12-26",
-          "primary": false,
-          "share": 17.8,
-          "via": [
-            "code"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "Lean",
-            "Shell",
-            "CSS",
-            "MCP",
-            "OpenAPI",
-            "Rhai"
           ]
         },
         {
@@ -4029,7 +4030,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": true,
           "share": 60.7,
           "via": [
@@ -7157,7 +7158,7 @@
       "categories": [
         {
           "key": "tools",
-          "n": 13
+          "n": 12
         },
         {
           "key": "science",
@@ -7168,15 +7169,15 @@
           "n": 4
         },
         {
+          "key": "security",
+          "n": 4
+        },
+        {
           "key": "web",
           "n": 4
         },
         {
           "key": "learning",
-          "n": 3
-        },
-        {
-          "key": "security",
           "n": 3
         },
         {
@@ -7213,7 +7214,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": 15.3,
           "via": [
@@ -7260,7 +7261,7 @@
           "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
           "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
           "created": "2026-12-17",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": true,
           "share": 57.9,
           "via": [
@@ -7279,6 +7280,86 @@
             "WebAssembly",
             "Zola",
             "Majordomus"
+          ]
+        },
+        {
+          "name": "waveglass",
+          "title": "waveglass",
+          "url": "https://github.com/korczis/waveglass",
+          "work": true,
+          "slug": "waveglass",
+          "site": "https://korczis.github.io/waveglass/",
+          "category": "science",
+          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
+          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": 29.2,
+          "via": [
+            "code",
+            "stack",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Rust",
+            "Rhai",
+            "Lean",
+            "HTML",
+            "Python",
+            "WebAssembly",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "Software-defined radio",
+            "MCP",
+            "NumPy",
+            "Web Audio",
+            "Web Workers",
+            "WebMCP",
+            "OpenAPI",
+            "Tailwind CSS",
+            "Alpine.js",
+            "Playwright",
+            "axe-core",
+            "systemd",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "work": true,
+          "slug": "weapon",
+          "site": "https://korczis.github.io/weapon/",
+          "category": "security",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-12-25",
+          "pushed": "2026-12-27",
+          "primary": true,
+          "share": 69.8,
+          "via": [
+            "primary",
+            "code",
+            "topic"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Lean",
+            "CSS",
+            "Shell",
+            "MCP",
+            "OpenAPI",
+            "Rhai"
           ]
         },
         {
@@ -7328,85 +7409,6 @@
             "p5.js",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "waveglass",
-          "title": "waveglass",
-          "url": "https://github.com/korczis/waveglass",
-          "work": true,
-          "slug": "waveglass",
-          "site": "https://korczis.github.io/waveglass/",
-          "category": "science",
-          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
-          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-26",
-          "primary": false,
-          "share": 30.3,
-          "via": [
-            "code",
-            "stack",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Rust",
-            "HTML",
-            "Lean",
-            "Python",
-            "WebAssembly",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "Software-defined radio",
-            "MCP",
-            "NumPy",
-            "Web Audio",
-            "Web Workers",
-            "WebMCP",
-            "OpenAPI",
-            "Tailwind CSS",
-            "Alpine.js",
-            "Playwright",
-            "axe-core",
-            "systemd",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "weapon",
-          "title": "weapon",
-          "url": "https://github.com/korczis/weapon",
-          "work": true,
-          "slug": "weapon",
-          "site": "https://korczis.github.io/weapon/",
-          "category": "tools",
-          "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2026-12-25",
-          "pushed": "2026-12-26",
-          "primary": true,
-          "share": 65.4,
-          "via": [
-            "primary",
-            "code",
-            "topic"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "Lean",
-            "Shell",
-            "CSS",
-            "MCP",
-            "OpenAPI",
-            "Rhai"
           ]
         },
         {
@@ -8616,7 +8618,7 @@
           "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
           "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -8627,8 +8629,9 @@
           "uses": [
             "JavaScript",
             "Rust",
-            "HTML",
+            "Rhai",
             "Lean",
+            "HTML",
             "Python",
             "WebAssembly",
             "Apache ECharts",
@@ -9387,11 +9390,11 @@
       "last": 2026,
       "categories": [
         {
-          "key": "tools",
-          "n": 11
+          "key": "systems",
+          "n": 10
         },
         {
-          "key": "systems",
+          "key": "tools",
           "n": 10
         },
         {
@@ -9408,7 +9411,7 @@
         },
         {
           "key": "security",
-          "n": 3
+          "n": 4
         },
         {
           "key": "ai",
@@ -9432,6 +9435,37 @@
         }
       ],
       "repos": [
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "work": true,
+          "slug": "weapon",
+          "site": "https://korczis.github.io/weapon/",
+          "category": "security",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-12-25",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": 1.4,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Lean",
+            "CSS",
+            "Shell",
+            "MCP",
+            "OpenAPI",
+            "Rhai"
+          ]
+        },
         {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
@@ -9476,37 +9510,6 @@
             "p5.js",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "weapon",
-          "title": "weapon",
-          "url": "https://github.com/korczis/weapon",
-          "work": true,
-          "slug": "weapon",
-          "site": "https://korczis.github.io/weapon/",
-          "category": "tools",
-          "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2026-12-25",
-          "pushed": "2026-12-26",
-          "primary": false,
-          "share": 1.2,
-          "via": [
-            "code"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "Lean",
-            "Shell",
-            "CSS",
-            "MCP",
-            "OpenAPI",
-            "Rhai"
           ]
         },
         {
@@ -10933,7 +10936,7 @@
         },
         {
           "key": "tools",
-          "n": 8
+          "n": 7
         },
         {
           "key": "media",
@@ -10944,11 +10947,11 @@
           "n": 5
         },
         {
-          "key": "ai",
-          "n": 3
+          "key": "security",
+          "n": 4
         },
         {
-          "key": "security",
+          "key": "ai",
           "n": 3
         },
         {
@@ -10973,7 +10976,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": 1.1,
           "via": [
@@ -11019,9 +11022,9 @@
           "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
           "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
           "created": "2026-12-17",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
-          "share": 7.7,
+          "share": 7.6,
           "via": [
             "code"
           ],
@@ -11049,7 +11052,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": 27.7,
           "via": [
@@ -11075,6 +11078,82 @@
             "Playwright",
             "axe-core",
             "GitHub Actions"
+          ]
+        },
+        {
+          "name": "waveglass",
+          "title": "waveglass",
+          "url": "https://github.com/korczis/waveglass",
+          "work": true,
+          "slug": "waveglass",
+          "site": "https://korczis.github.io/waveglass/",
+          "category": "science",
+          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
+          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": 3.8,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Rust",
+            "Rhai",
+            "Lean",
+            "HTML",
+            "Python",
+            "WebAssembly",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "Software-defined radio",
+            "MCP",
+            "NumPy",
+            "Web Audio",
+            "Web Workers",
+            "WebMCP",
+            "OpenAPI",
+            "Tailwind CSS",
+            "Alpine.js",
+            "Playwright",
+            "axe-core",
+            "systemd",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "work": true,
+          "slug": "weapon",
+          "site": "https://korczis.github.io/weapon/",
+          "category": "security",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-12-25",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": 9.4,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Lean",
+            "CSS",
+            "Shell",
+            "MCP",
+            "OpenAPI",
+            "Rhai"
           ]
         },
         {
@@ -11120,81 +11199,6 @@
             "p5.js",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "waveglass",
-          "title": "waveglass",
-          "url": "https://github.com/korczis/waveglass",
-          "work": true,
-          "slug": "waveglass",
-          "site": "https://korczis.github.io/waveglass/",
-          "category": "science",
-          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
-          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-26",
-          "primary": false,
-          "share": 5,
-          "via": [
-            "code"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Rust",
-            "HTML",
-            "Lean",
-            "Python",
-            "WebAssembly",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "Software-defined radio",
-            "MCP",
-            "NumPy",
-            "Web Audio",
-            "Web Workers",
-            "WebMCP",
-            "OpenAPI",
-            "Tailwind CSS",
-            "Alpine.js",
-            "Playwright",
-            "axe-core",
-            "systemd",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "weapon",
-          "title": "weapon",
-          "url": "https://github.com/korczis/weapon",
-          "work": true,
-          "slug": "weapon",
-          "site": "https://korczis.github.io/weapon/",
-          "category": "tools",
-          "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2026-12-25",
-          "pushed": "2026-12-26",
-          "primary": false,
-          "share": 11.4,
-          "via": [
-            "code"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "Lean",
-            "Shell",
-            "CSS",
-            "MCP",
-            "OpenAPI",
-            "Rhai"
           ]
         },
         {
@@ -12582,11 +12586,15 @@
         },
         {
           "key": "tools",
-          "n": 8
+          "n": 7
         },
         {
           "key": "data",
           "n": 5
+        },
+        {
+          "key": "security",
+          "n": 3
         },
         {
           "key": "media",
@@ -12594,10 +12602,6 @@
         },
         {
           "key": "science",
-          "n": 2
-        },
-        {
-          "key": "security",
           "n": 2
         },
         {
@@ -12617,14 +12621,14 @@
           "work": true,
           "slug": "weapon",
           "site": "https://korczis.github.io/weapon/",
-          "category": "tools",
-          "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
+          "category": "security",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
           "summary": null,
           "summary_cs": null,
           "created": "2026-12-25",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
-          "share": 1,
+          "share": 2,
           "via": [
             "code"
           ],
@@ -12634,8 +12638,8 @@
             "JavaScript",
             "HTML",
             "Lean",
-            "Shell",
             "CSS",
+            "Shell",
             "MCP",
             "OpenAPI",
             "Rhai"
@@ -16041,7 +16045,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -16073,6 +16077,93 @@
             "WebAssembly",
             "MCP",
             "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "work": true,
+          "slug": "korczis-github-io",
+          "site": null,
+          "category": "web",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2024-12-24",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "GitHub Pages",
+            "Majordomus",
+            "p5.js",
+            "Tailwind CSS",
+            "Zola",
+            "Tera",
+            "D3.js",
+            "Node.js",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions"
+          ]
+        },
+        {
+          "name": "waveglass",
+          "title": "waveglass",
+          "url": "https://github.com/korczis/waveglass",
+          "work": true,
+          "slug": "waveglass",
+          "site": "https://korczis.github.io/waveglass/",
+          "category": "science",
+          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
+          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Rust",
+            "Rhai",
+            "Lean",
+            "HTML",
+            "Python",
+            "WebAssembly",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "Software-defined radio",
+            "MCP",
+            "NumPy",
+            "Web Audio",
+            "Web Workers",
+            "WebMCP",
+            "OpenAPI",
+            "Tailwind CSS",
+            "Alpine.js",
+            "Playwright",
+            "axe-core",
+            "systemd",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -16111,47 +16202,6 @@
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "work": true,
-          "slug": "korczis-github-io",
-          "site": null,
-          "category": "web",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-24",
-          "pushed": "2026-12-26",
-          "primary": false,
-          "share": null,
-          "via": [
-            "topic",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "GitHub Pages",
-            "Majordomus",
-            "p5.js",
-            "Tailwind CSS",
-            "Zola",
-            "Tera",
-            "D3.js",
-            "Node.js",
-            "esbuild",
-            "Playwright",
-            "axe-core",
-            "GitHub Actions"
           ]
         },
         {
@@ -16195,51 +16245,6 @@
             "Cytoscape.js",
             "Apache ECharts",
             "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "waveglass",
-          "title": "waveglass",
-          "url": "https://github.com/korczis/waveglass",
-          "work": true,
-          "slug": "waveglass",
-          "site": "https://korczis.github.io/waveglass/",
-          "category": "science",
-          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
-          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-26",
-          "primary": false,
-          "share": null,
-          "via": [
-            "stack",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Rust",
-            "HTML",
-            "Lean",
-            "Python",
-            "WebAssembly",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "Software-defined radio",
-            "MCP",
-            "NumPy",
-            "Web Audio",
-            "Web Workers",
-            "WebMCP",
-            "OpenAPI",
-            "Tailwind CSS",
-            "Alpine.js",
-            "Playwright",
-            "axe-core",
-            "systemd",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -16951,7 +16956,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -16982,6 +16987,92 @@
             "WebAssembly",
             "MCP",
             "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "work": true,
+          "slug": "korczis-github-io",
+          "site": null,
+          "category": "web",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2024-12-24",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "GitHub Pages",
+            "Majordomus",
+            "p5.js",
+            "Tailwind CSS",
+            "Zola",
+            "Tera",
+            "D3.js",
+            "Node.js",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions"
+          ]
+        },
+        {
+          "name": "waveglass",
+          "title": "waveglass",
+          "url": "https://github.com/korczis/waveglass",
+          "work": true,
+          "slug": "waveglass",
+          "site": "https://korczis.github.io/waveglass/",
+          "category": "science",
+          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
+          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Rust",
+            "Rhai",
+            "Lean",
+            "HTML",
+            "Python",
+            "WebAssembly",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "Software-defined radio",
+            "MCP",
+            "NumPy",
+            "Web Audio",
+            "Web Workers",
+            "WebMCP",
+            "OpenAPI",
+            "Tailwind CSS",
+            "Alpine.js",
+            "Playwright",
+            "axe-core",
+            "systemd",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -17020,47 +17111,6 @@
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "work": true,
-          "slug": "korczis-github-io",
-          "site": null,
-          "category": "web",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-24",
-          "pushed": "2026-12-26",
-          "primary": false,
-          "share": null,
-          "via": [
-            "topic",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "GitHub Pages",
-            "Majordomus",
-            "p5.js",
-            "Tailwind CSS",
-            "Zola",
-            "Tera",
-            "D3.js",
-            "Node.js",
-            "esbuild",
-            "Playwright",
-            "axe-core",
-            "GitHub Actions"
           ]
         },
         {
@@ -17104,50 +17154,6 @@
             "Cytoscape.js",
             "Apache ECharts",
             "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "waveglass",
-          "title": "waveglass",
-          "url": "https://github.com/korczis/waveglass",
-          "work": true,
-          "slug": "waveglass",
-          "site": "https://korczis.github.io/waveglass/",
-          "category": "science",
-          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
-          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-26",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Rust",
-            "HTML",
-            "Lean",
-            "Python",
-            "WebAssembly",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "Software-defined radio",
-            "MCP",
-            "NumPy",
-            "Web Audio",
-            "Web Workers",
-            "WebMCP",
-            "OpenAPI",
-            "Tailwind CSS",
-            "Alpine.js",
-            "Playwright",
-            "axe-core",
-            "systemd",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -17941,7 +17947,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -17989,7 +17995,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -18016,6 +18022,51 @@
             "Playwright",
             "axe-core",
             "GitHub Actions"
+          ]
+        },
+        {
+          "name": "waveglass",
+          "title": "waveglass",
+          "url": "https://github.com/korczis/waveglass",
+          "work": true,
+          "slug": "waveglass",
+          "site": "https://korczis.github.io/waveglass/",
+          "category": "science",
+          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
+          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Rust",
+            "Rhai",
+            "Lean",
+            "HTML",
+            "Python",
+            "WebAssembly",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "Software-defined radio",
+            "MCP",
+            "NumPy",
+            "Web Audio",
+            "Web Workers",
+            "WebMCP",
+            "OpenAPI",
+            "Tailwind CSS",
+            "Alpine.js",
+            "Playwright",
+            "axe-core",
+            "systemd",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -18059,50 +18110,6 @@
             "Cytoscape.js",
             "Apache ECharts",
             "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "waveglass",
-          "title": "waveglass",
-          "url": "https://github.com/korczis/waveglass",
-          "work": true,
-          "slug": "waveglass",
-          "site": "https://korczis.github.io/waveglass/",
-          "category": "science",
-          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
-          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-26",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Rust",
-            "HTML",
-            "Lean",
-            "Python",
-            "WebAssembly",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "Software-defined radio",
-            "MCP",
-            "NumPy",
-            "Web Audio",
-            "Web Workers",
-            "WebMCP",
-            "OpenAPI",
-            "Tailwind CSS",
-            "Alpine.js",
-            "Playwright",
-            "axe-core",
-            "systemd",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -18639,6 +18646,46 @@
       ],
       "repos": [
         {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "work": true,
+          "slug": "korczis-github-io",
+          "site": null,
+          "category": "web",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2024-12-24",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "GitHub Pages",
+            "Majordomus",
+            "p5.js",
+            "Tailwind CSS",
+            "Zola",
+            "Tera",
+            "D3.js",
+            "Node.js",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions"
+          ]
+        },
+        {
           "name": "homenet-public",
           "title": "homenet",
           "url": "https://github.com/korczis/homenet-public",
@@ -18672,46 +18719,6 @@
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "work": true,
-          "slug": "korczis-github-io",
-          "site": null,
-          "category": "web",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-24",
-          "pushed": "2026-12-26",
-          "primary": false,
-          "share": null,
-          "via": [
-            "topic"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "GitHub Pages",
-            "Majordomus",
-            "p5.js",
-            "Tailwind CSS",
-            "Zola",
-            "Tera",
-            "D3.js",
-            "Node.js",
-            "esbuild",
-            "Playwright",
-            "axe-core",
-            "GitHub Actions"
           ]
         },
         {
@@ -18933,7 +18940,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -18964,6 +18971,94 @@
             "WebAssembly",
             "MCP",
             "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "work": true,
+          "slug": "korczis-github-io",
+          "site": null,
+          "category": "web",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2024-12-24",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "GitHub Pages",
+            "Majordomus",
+            "p5.js",
+            "Tailwind CSS",
+            "Zola",
+            "Tera",
+            "D3.js",
+            "Node.js",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions"
+          ]
+        },
+        {
+          "name": "waveglass",
+          "title": "waveglass",
+          "url": "https://github.com/korczis/waveglass",
+          "work": true,
+          "slug": "waveglass",
+          "site": "https://korczis.github.io/waveglass/",
+          "category": "science",
+          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
+          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack",
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Rust",
+            "Rhai",
+            "Lean",
+            "HTML",
+            "Python",
+            "WebAssembly",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "Software-defined radio",
+            "MCP",
+            "NumPy",
+            "Web Audio",
+            "Web Workers",
+            "WebMCP",
+            "OpenAPI",
+            "Tailwind CSS",
+            "Alpine.js",
+            "Playwright",
+            "axe-core",
+            "systemd",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -19003,47 +19098,6 @@
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "work": true,
-          "slug": "korczis-github-io",
-          "site": null,
-          "category": "web",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-24",
-          "pushed": "2026-12-26",
-          "primary": false,
-          "share": null,
-          "via": [
-            "topic",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "GitHub Pages",
-            "Majordomus",
-            "p5.js",
-            "Tailwind CSS",
-            "Zola",
-            "Tera",
-            "D3.js",
-            "Node.js",
-            "esbuild",
-            "Playwright",
-            "axe-core",
-            "GitHub Actions"
           ]
         },
         {
@@ -19087,52 +19141,6 @@
             "Cytoscape.js",
             "Apache ECharts",
             "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "waveglass",
-          "title": "waveglass",
-          "url": "https://github.com/korczis/waveglass",
-          "work": true,
-          "slug": "waveglass",
-          "site": "https://korczis.github.io/waveglass/",
-          "category": "science",
-          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
-          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-26",
-          "primary": false,
-          "share": null,
-          "via": [
-            "stack",
-            "topic",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Rust",
-            "HTML",
-            "Lean",
-            "Python",
-            "WebAssembly",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "Software-defined radio",
-            "MCP",
-            "NumPy",
-            "Web Audio",
-            "Web Workers",
-            "WebMCP",
-            "OpenAPI",
-            "Tailwind CSS",
-            "Alpine.js",
-            "Playwright",
-            "axe-core",
-            "systemd",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -19548,7 +19556,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -19630,7 +19638,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -19678,7 +19686,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -20041,7 +20049,7 @@
           "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
           "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
           "created": "2026-12-17",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -20072,7 +20080,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -20576,7 +20584,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -20622,7 +20630,7 @@
           "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
           "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
           "created": "2026-12-17",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -20652,7 +20660,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -20887,14 +20895,86 @@
         },
         {
           "key": "security",
-          "n": 1
-        },
-        {
-          "key": "tools",
-          "n": 1
+          "n": 2
         }
       ],
       "repos": [
+        {
+          "name": "waveglass",
+          "title": "waveglass",
+          "url": "https://github.com/korczis/waveglass",
+          "work": true,
+          "slug": "waveglass",
+          "site": "https://korczis.github.io/waveglass/",
+          "category": "science",
+          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
+          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Rust",
+            "Rhai",
+            "Lean",
+            "HTML",
+            "Python",
+            "WebAssembly",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "Software-defined radio",
+            "MCP",
+            "NumPy",
+            "Web Audio",
+            "Web Workers",
+            "WebMCP",
+            "OpenAPI",
+            "Tailwind CSS",
+            "Alpine.js",
+            "Playwright",
+            "axe-core",
+            "systemd",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "work": true,
+          "slug": "weapon",
+          "site": "https://korczis.github.io/weapon/",
+          "category": "security",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-12-25",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Lean",
+            "CSS",
+            "Shell",
+            "MCP",
+            "OpenAPI",
+            "Rhai"
+          ]
+        },
         {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
@@ -20938,81 +21018,6 @@
             "p5.js",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "waveglass",
-          "title": "waveglass",
-          "url": "https://github.com/korczis/waveglass",
-          "work": true,
-          "slug": "waveglass",
-          "site": "https://korczis.github.io/waveglass/",
-          "category": "science",
-          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
-          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-26",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Rust",
-            "HTML",
-            "Lean",
-            "Python",
-            "WebAssembly",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "Software-defined radio",
-            "MCP",
-            "NumPy",
-            "Web Audio",
-            "Web Workers",
-            "WebMCP",
-            "OpenAPI",
-            "Tailwind CSS",
-            "Alpine.js",
-            "Playwright",
-            "axe-core",
-            "systemd",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "weapon",
-          "title": "weapon",
-          "url": "https://github.com/korczis/weapon",
-          "work": true,
-          "slug": "weapon",
-          "site": "https://korczis.github.io/weapon/",
-          "category": "tools",
-          "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2026-12-25",
-          "pushed": "2026-12-26",
-          "primary": false,
-          "share": null,
-          "via": [
-            "topic"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "Lean",
-            "Shell",
-            "CSS",
-            "MCP",
-            "OpenAPI",
-            "Rhai"
           ]
         },
         {
@@ -21284,14 +21289,10 @@
         },
         {
           "key": "security",
-          "n": 1
+          "n": 2
         },
         {
           "key": "systems",
-          "n": 1
-        },
-        {
-          "key": "tools",
           "n": 1
         }
       ],
@@ -21308,7 +21309,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -21340,6 +21341,83 @@
             "WebMCP",
             "GitHub Actions",
             "GitHub Pages"
+          ]
+        },
+        {
+          "name": "waveglass",
+          "title": "waveglass",
+          "url": "https://github.com/korczis/waveglass",
+          "work": true,
+          "slug": "waveglass",
+          "site": "https://korczis.github.io/waveglass/",
+          "category": "science",
+          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
+          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Rust",
+            "Rhai",
+            "Lean",
+            "HTML",
+            "Python",
+            "WebAssembly",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "Software-defined radio",
+            "MCP",
+            "NumPy",
+            "Web Audio",
+            "Web Workers",
+            "WebMCP",
+            "OpenAPI",
+            "Tailwind CSS",
+            "Alpine.js",
+            "Playwright",
+            "axe-core",
+            "systemd",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "work": true,
+          "slug": "weapon",
+          "site": "https://korczis.github.io/weapon/",
+          "category": "security",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-12-25",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Lean",
+            "CSS",
+            "Shell",
+            "MCP",
+            "OpenAPI",
+            "Rhai"
           ]
         },
         {
@@ -21424,82 +21502,6 @@
             "p5.js",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "waveglass",
-          "title": "waveglass",
-          "url": "https://github.com/korczis/waveglass",
-          "work": true,
-          "slug": "waveglass",
-          "site": "https://korczis.github.io/waveglass/",
-          "category": "science",
-          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
-          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-26",
-          "primary": false,
-          "share": null,
-          "via": [
-            "topic",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Rust",
-            "HTML",
-            "Lean",
-            "Python",
-            "WebAssembly",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "Software-defined radio",
-            "MCP",
-            "NumPy",
-            "Web Audio",
-            "Web Workers",
-            "WebMCP",
-            "OpenAPI",
-            "Tailwind CSS",
-            "Alpine.js",
-            "Playwright",
-            "axe-core",
-            "systemd",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "weapon",
-          "title": "weapon",
-          "url": "https://github.com/korczis/weapon",
-          "work": true,
-          "slug": "weapon",
-          "site": "https://korczis.github.io/weapon/",
-          "category": "tools",
-          "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2026-12-25",
-          "pushed": "2026-12-26",
-          "primary": false,
-          "share": null,
-          "via": [
-            "topic"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "Lean",
-            "Shell",
-            "CSS",
-            "MCP",
-            "OpenAPI",
-            "Rhai"
           ]
         },
         {
@@ -21782,7 +21784,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -21828,7 +21830,7 @@
           "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
           "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -21838,8 +21840,9 @@
           "uses": [
             "JavaScript",
             "Rust",
-            "HTML",
+            "Rhai",
             "Lean",
+            "HTML",
             "Python",
             "WebAssembly",
             "Apache ECharts",
@@ -22851,7 +22854,7 @@
           "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
           "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -22861,8 +22864,9 @@
           "uses": [
             "JavaScript",
             "Rust",
-            "HTML",
+            "Rhai",
             "Lean",
+            "HTML",
             "Python",
             "WebAssembly",
             "Apache ECharts",
@@ -23071,7 +23075,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -23101,6 +23105,92 @@
             "WebAssembly",
             "MCP",
             "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "work": true,
+          "slug": "korczis-github-io",
+          "site": null,
+          "category": "web",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2024-12-24",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "GitHub Pages",
+            "Majordomus",
+            "p5.js",
+            "Tailwind CSS",
+            "Zola",
+            "Tera",
+            "D3.js",
+            "Node.js",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions"
+          ]
+        },
+        {
+          "name": "waveglass",
+          "title": "waveglass",
+          "url": "https://github.com/korczis/waveglass",
+          "work": true,
+          "slug": "waveglass",
+          "site": "https://korczis.github.io/waveglass/",
+          "category": "science",
+          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
+          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Rust",
+            "Rhai",
+            "Lean",
+            "HTML",
+            "Python",
+            "WebAssembly",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "Software-defined radio",
+            "MCP",
+            "NumPy",
+            "Web Audio",
+            "Web Workers",
+            "WebMCP",
+            "OpenAPI",
+            "Tailwind CSS",
+            "Alpine.js",
+            "Playwright",
+            "axe-core",
+            "systemd",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -23139,47 +23229,6 @@
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "work": true,
-          "slug": "korczis-github-io",
-          "site": null,
-          "category": "web",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-24",
-          "pushed": "2026-12-26",
-          "primary": false,
-          "share": null,
-          "via": [
-            "topic",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "GitHub Pages",
-            "Majordomus",
-            "p5.js",
-            "Tailwind CSS",
-            "Zola",
-            "Tera",
-            "D3.js",
-            "Node.js",
-            "esbuild",
-            "Playwright",
-            "axe-core",
-            "GitHub Actions"
           ]
         },
         {
@@ -23223,50 +23272,6 @@
             "Cytoscape.js",
             "Apache ECharts",
             "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "waveglass",
-          "title": "waveglass",
-          "url": "https://github.com/korczis/waveglass",
-          "work": true,
-          "slug": "waveglass",
-          "site": "https://korczis.github.io/waveglass/",
-          "category": "science",
-          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
-          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-26",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Rust",
-            "HTML",
-            "Lean",
-            "Python",
-            "WebAssembly",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "Software-defined radio",
-            "MCP",
-            "NumPy",
-            "Web Audio",
-            "Web Workers",
-            "WebMCP",
-            "OpenAPI",
-            "Tailwind CSS",
-            "Alpine.js",
-            "Playwright",
-            "axe-core",
-            "systemd",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -24239,30 +24244,26 @@
       "name": "Rhai",
       "kind": "technology",
       "counts": {
-        "repos": 6,
+        "repos": 7,
         "primary": 0,
-        "sites": 6,
-        "work": 6,
+        "sites": 7,
+        "work": 7,
         "engagements": 0
       },
       "first": 2026,
       "last": 2026,
       "categories": [
         {
+          "key": "science",
+          "n": 3
+        },
+        {
           "key": "ai",
           "n": 2
         },
         {
-          "key": "science",
-          "n": 2
-        },
-        {
           "key": "security",
-          "n": 1
-        },
-        {
-          "key": "tools",
-          "n": 1
+          "n": 2
         }
       ],
       "repos": [
@@ -24278,7 +24279,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": 4,
           "via": [
@@ -24325,7 +24326,7 @@
           "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
           "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
           "created": "2026-12-17",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -24341,6 +24342,82 @@
             "WebAssembly",
             "Zola",
             "Majordomus"
+          ]
+        },
+        {
+          "name": "waveglass",
+          "title": "waveglass",
+          "url": "https://github.com/korczis/waveglass",
+          "work": true,
+          "slug": "waveglass",
+          "site": "https://korczis.github.io/waveglass/",
+          "category": "science",
+          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
+          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": 11.4,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Rust",
+            "Rhai",
+            "Lean",
+            "HTML",
+            "Python",
+            "WebAssembly",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "Software-defined radio",
+            "MCP",
+            "NumPy",
+            "Web Audio",
+            "Web Workers",
+            "WebMCP",
+            "OpenAPI",
+            "Tailwind CSS",
+            "Alpine.js",
+            "Playwright",
+            "axe-core",
+            "systemd",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "work": true,
+          "slug": "weapon",
+          "site": "https://korczis.github.io/weapon/",
+          "category": "security",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-12-25",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Lean",
+            "CSS",
+            "Shell",
+            "MCP",
+            "OpenAPI",
+            "Rhai"
           ]
         },
         {
@@ -24386,37 +24463,6 @@
             "p5.js",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "weapon",
-          "title": "weapon",
-          "url": "https://github.com/korczis/weapon",
-          "work": true,
-          "slug": "weapon",
-          "site": "https://korczis.github.io/weapon/",
-          "category": "tools",
-          "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2026-12-25",
-          "pushed": "2026-12-26",
-          "primary": false,
-          "share": null,
-          "via": [
-            "topic"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "Lean",
-            "Shell",
-            "CSS",
-            "MCP",
-            "OpenAPI",
-            "Rhai"
           ]
         },
         {
@@ -25997,7 +26043,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -26676,7 +26722,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -26711,42 +26757,6 @@
           ]
         },
         {
-          "name": "homenet-public",
-          "title": "homenet",
-          "url": "https://github.com/korczis/homenet-public",
-          "work": true,
-          "slug": "homenet-public",
-          "site": "https://korczis.github.io/homenet-public/",
-          "category": "systems",
-          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
-          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-26",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "TypeScript",
-            "Next.js",
-            "React",
-            "Apache ECharts",
-            "MCP",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Cytoscape.js",
-            "Mermaid",
-            "Vitest",
-            "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -26758,7 +26768,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -26798,7 +26808,7 @@
           "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
           "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -26808,8 +26818,9 @@
           "uses": [
             "JavaScript",
             "Rust",
-            "HTML",
+            "Rhai",
             "Lean",
+            "HTML",
             "Python",
             "WebAssembly",
             "Apache ECharts",
@@ -26826,6 +26837,42 @@
             "Playwright",
             "axe-core",
             "systemd",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-26",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Cytoscape.js",
+            "Mermaid",
+            "Vitest",
+            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -27756,7 +27803,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -27786,6 +27833,91 @@
             "WebAssembly",
             "MCP",
             "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "work": true,
+          "slug": "korczis-github-io",
+          "site": null,
+          "category": "web",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2024-12-24",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "GitHub Pages",
+            "Majordomus",
+            "p5.js",
+            "Tailwind CSS",
+            "Zola",
+            "Tera",
+            "D3.js",
+            "Node.js",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions"
+          ]
+        },
+        {
+          "name": "waveglass",
+          "title": "waveglass",
+          "url": "https://github.com/korczis/waveglass",
+          "work": true,
+          "slug": "waveglass",
+          "site": "https://korczis.github.io/waveglass/",
+          "category": "science",
+          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
+          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Rust",
+            "Rhai",
+            "Lean",
+            "HTML",
+            "Python",
+            "WebAssembly",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "Software-defined radio",
+            "MCP",
+            "NumPy",
+            "Web Audio",
+            "Web Workers",
+            "WebMCP",
+            "OpenAPI",
+            "Tailwind CSS",
+            "Alpine.js",
+            "Playwright",
+            "axe-core",
+            "systemd",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -27824,46 +27956,6 @@
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "work": true,
-          "slug": "korczis-github-io",
-          "site": null,
-          "category": "web",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-24",
-          "pushed": "2026-12-26",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "GitHub Pages",
-            "Majordomus",
-            "p5.js",
-            "Tailwind CSS",
-            "Zola",
-            "Tera",
-            "D3.js",
-            "Node.js",
-            "esbuild",
-            "Playwright",
-            "axe-core",
-            "GitHub Actions"
           ]
         },
         {
@@ -27907,50 +27999,6 @@
             "Cytoscape.js",
             "Apache ECharts",
             "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "waveglass",
-          "title": "waveglass",
-          "url": "https://github.com/korczis/waveglass",
-          "work": true,
-          "slug": "waveglass",
-          "site": "https://korczis.github.io/waveglass/",
-          "category": "science",
-          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
-          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-26",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Rust",
-            "HTML",
-            "Lean",
-            "Python",
-            "WebAssembly",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "Software-defined radio",
-            "MCP",
-            "NumPy",
-            "Web Audio",
-            "Web Workers",
-            "WebMCP",
-            "OpenAPI",
-            "Tailwind CSS",
-            "Alpine.js",
-            "Playwright",
-            "axe-core",
-            "systemd",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -29885,11 +29933,7 @@
         },
         {
           "key": "security",
-          "n": 1
-        },
-        {
-          "key": "tools",
-          "n": 1
+          "n": 2
         }
       ],
       "repos": [
@@ -29905,7 +29949,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": 6.7,
           "via": [
@@ -29952,7 +29996,7 @@
           "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
           "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
           "created": "2026-12-17",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": 5.8,
           "via": [
@@ -29982,9 +30026,9 @@
           "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
           "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
-          "share": 4.2,
+          "share": 4.3,
           "via": [
             "code"
           ],
@@ -29992,8 +30036,9 @@
           "uses": [
             "JavaScript",
             "Rust",
-            "HTML",
+            "Rhai",
             "Lean",
+            "HTML",
             "Python",
             "WebAssembly",
             "Apache ECharts",
@@ -30021,14 +30066,14 @@
           "work": true,
           "slug": "weapon",
           "site": "https://korczis.github.io/weapon/",
-          "category": "tools",
-          "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
+          "category": "security",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
           "summary": null,
           "summary_cs": null,
           "created": "2026-12-25",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
-          "share": 2.7,
+          "share": 2.5,
           "via": [
             "code"
           ],
@@ -30038,8 +30083,8 @@
             "JavaScript",
             "HTML",
             "Lean",
-            "Shell",
             "CSS",
+            "Shell",
             "MCP",
             "OpenAPI",
             "Rhai"
@@ -30676,7 +30721,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -41446,7 +41491,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -41492,7 +41537,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -41532,7 +41577,7 @@
           "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
           "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -41542,8 +41587,9 @@
           "uses": [
             "JavaScript",
             "Rust",
-            "HTML",
+            "Rhai",
             "Lean",
+            "HTML",
             "Python",
             "WebAssembly",
             "Apache ECharts",
@@ -44247,7 +44293,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -44771,7 +44817,7 @@
           "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
           "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -44781,8 +44827,9 @@
           "uses": [
             "JavaScript",
             "Rust",
-            "HTML",
+            "Rhai",
             "Lean",
+            "HTML",
             "Python",
             "WebAssembly",
             "Apache ECharts",
@@ -46159,7 +46206,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -47335,7 +47382,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -47594,7 +47641,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -48034,7 +48081,7 @@
           "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
           "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -48044,8 +48091,9 @@
           "uses": [
             "JavaScript",
             "Rust",
-            "HTML",
+            "Rhai",
             "Lean",
+            "HTML",
             "Python",
             "WebAssembly",
             "Apache ECharts",
@@ -48640,7 +48688,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -48686,7 +48734,7 @@
           "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
           "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
           "created": "2026-12-17",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -48702,6 +48750,52 @@
             "WebAssembly",
             "Zola",
             "Majordomus"
+          ]
+        },
+        {
+          "name": "waveglass",
+          "title": "waveglass",
+          "url": "https://github.com/korczis/waveglass",
+          "work": true,
+          "slug": "waveglass",
+          "site": "https://korczis.github.io/waveglass/",
+          "category": "science",
+          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
+          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Rust",
+            "Rhai",
+            "Lean",
+            "HTML",
+            "Python",
+            "WebAssembly",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "Software-defined radio",
+            "MCP",
+            "NumPy",
+            "Web Audio",
+            "Web Workers",
+            "WebMCP",
+            "OpenAPI",
+            "Tailwind CSS",
+            "Alpine.js",
+            "Playwright",
+            "axe-core",
+            "systemd",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -48745,51 +48839,6 @@
             "Cytoscape.js",
             "Apache ECharts",
             "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "waveglass",
-          "title": "waveglass",
-          "url": "https://github.com/korczis/waveglass",
-          "work": true,
-          "slug": "waveglass",
-          "site": "https://korczis.github.io/waveglass/",
-          "category": "science",
-          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
-          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-26",
-          "primary": false,
-          "share": null,
-          "via": [
-            "stack",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Rust",
-            "HTML",
-            "Lean",
-            "Python",
-            "WebAssembly",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "Software-defined radio",
-            "MCP",
-            "NumPy",
-            "Web Audio",
-            "Web Workers",
-            "WebMCP",
-            "OpenAPI",
-            "Tailwind CSS",
-            "Alpine.js",
-            "Playwright",
-            "axe-core",
-            "systemd",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -49552,7 +49601,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -49933,7 +49982,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -50182,7 +50231,7 @@
           "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
           "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -50193,8 +50242,9 @@
           "uses": [
             "JavaScript",
             "Rust",
-            "HTML",
+            "Rhai",
             "Lean",
+            "HTML",
             "Python",
             "WebAssembly",
             "Apache ECharts",
@@ -51103,7 +51153,7 @@
           "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
           "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -51113,8 +51163,9 @@
           "uses": [
             "JavaScript",
             "Rust",
-            "HTML",
+            "Rhai",
             "Lean",
+            "HTML",
             "Python",
             "WebAssembly",
             "Apache ECharts",

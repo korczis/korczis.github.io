@@ -40,7 +40,7 @@
         {
           "id": "playwright",
           "name": "Playwright",
-          "n": 8,
+          "n": 7,
           "declared": true
         }
       ],
@@ -90,6 +90,18 @@
           "site": null,
           "pushed": "2026-12-13",
           "skill": "decision-support"
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "score": 2,
+          "slug": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "category": "security",
+          "site": "https://korczis.github.io/weapon/",
+          "pushed": "2026-12-27",
+          "skill": "registry-intelligence"
         },
         {
           "name": "gooddata-graphql",
@@ -151,12 +163,12 @@
         {
           "id": "html",
           "name": "HTML",
-          "n": 13
+          "n": 14
         },
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 13
+          "n": 14
         },
         {
           "id": "flowbite-pro",
@@ -184,6 +196,11 @@
           "n": 6
         },
         {
+          "id": "css",
+          "name": "CSS",
+          "n": 5
+        },
+        {
           "id": "dockerfile",
           "name": "Dockerfile",
           "n": 5
@@ -197,11 +214,6 @@
           "id": "shell",
           "name": "Shell",
           "n": 5
-        },
-        {
-          "id": "css",
-          "name": "CSS",
-          "n": 4
         },
         {
           "id": "github-pages",
@@ -456,7 +468,7 @@
           "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
           "category": "web",
           "site": null,
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "skill": "market-intelligence"
         },
         {
@@ -734,7 +746,7 @@
         {
           "id": "playwright",
           "name": "Playwright",
-          "n": 10,
+          "n": 9,
           "declared": true
         },
         {
@@ -894,11 +906,11 @@
           "score": 2,
           "slug": "weapon",
           "url": "https://github.com/korczis/weapon",
-          "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
-          "category": "tools",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "category": "security",
           "site": "https://korczis.github.io/weapon/",
-          "pushed": "2026-12-26",
-          "skill": "web-automation"
+          "pushed": "2026-12-27",
+          "skill": "osint-investigation"
         },
         {
           "name": "streamflow",
@@ -1114,12 +1126,12 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 27
+          "n": 28
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 15
+          "n": 16
         },
         {
           "id": "nodejs",
@@ -1142,6 +1154,11 @@
           "n": 10
         },
         {
+          "id": "css",
+          "name": "CSS",
+          "n": 8
+        },
+        {
           "id": "github-pages",
           "name": "GitHub Pages",
           "n": 8
@@ -1157,13 +1174,18 @@
           "n": 8
         },
         {
-          "id": "css",
-          "name": "CSS",
-          "n": 7
-        },
-        {
           "id": "axe-core",
           "name": "axe-core",
+          "n": 6
+        },
+        {
+          "id": "mcp",
+          "name": "MCP",
+          "n": 6
+        },
+        {
+          "id": "openapi",
+          "name": "OpenAPI",
           "n": 6
         },
         {
@@ -1179,16 +1201,6 @@
         {
           "id": "dockerfile",
           "name": "Dockerfile",
-          "n": 4
-        },
-        {
-          "id": "majordomus",
-          "name": "Majordomus",
-          "n": 4
-        },
-        {
-          "id": "mcp",
-          "name": "MCP",
           "n": 4
         }
       ],
@@ -1377,7 +1389,7 @@
           "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "category": "security",
           "site": "https://ifever.dev/en/",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "skill": "audit-trail"
         },
         {
@@ -1758,6 +1770,18 @@
           "skill": "decision-support"
         },
         {
+          "name": "weapon",
+          "title": "weapon",
+          "score": 2,
+          "slug": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "category": "security",
+          "site": "https://korczis.github.io/weapon/",
+          "pushed": "2026-12-27",
+          "skill": "osint-investigation"
+        },
+        {
           "name": "streamflow",
           "title": "streamflow",
           "score": 2,
@@ -1850,12 +1874,12 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 17
+          "n": 18
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 15
+          "n": 16
         },
         {
           "id": "flowbite-pro",
@@ -1878,6 +1902,11 @@
           "n": 10
         },
         {
+          "id": "shell",
+          "name": "Shell",
+          "n": 10
+        },
+        {
           "id": "alpine-js",
           "name": "Alpine.js",
           "n": 9
@@ -1888,9 +1917,9 @@
           "n": 9
         },
         {
-          "id": "shell",
-          "name": "Shell",
-          "n": 9
+          "id": "css",
+          "name": "CSS",
+          "n": 8
         },
         {
           "id": "github-pages",
@@ -1903,28 +1932,23 @@
           "n": 7
         },
         {
-          "id": "css",
-          "name": "CSS",
-          "n": 7
-        },
-        {
           "id": "nodejs",
           "name": "Node.js",
           "n": 5
         },
         {
-          "id": "majordomus",
-          "name": "Majordomus",
-          "n": 3
-        },
-        {
           "id": "mcp",
           "name": "MCP",
-          "n": 3
+          "n": 4
         },
         {
           "id": "openapi",
           "name": "OpenAPI",
+          "n": 4
+        },
+        {
+          "id": "majordomus",
+          "name": "Majordomus",
           "n": 3
         }
       ],
@@ -2341,6 +2365,18 @@
           "skill": "registry-intelligence"
         },
         {
+          "name": "weapon",
+          "title": "weapon",
+          "score": 2,
+          "slug": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "category": "security",
+          "site": "https://korczis.github.io/weapon/",
+          "pushed": "2026-12-27",
+          "skill": "registry-intelligence"
+        },
+        {
           "name": "streamflow",
           "title": "streamflow",
           "score": 2,
@@ -2410,12 +2446,12 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 9
+          "n": 10
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 7
+          "n": 8
         },
         {
           "id": "alpine-js",
@@ -2448,14 +2484,14 @@
           "n": 4
         },
         {
-          "id": "playwright",
-          "name": "Playwright",
-          "n": 4
-        },
-        {
           "id": "python",
           "name": "Python",
           "n": 4
+        },
+        {
+          "id": "css",
+          "name": "CSS",
+          "n": 3
         },
         {
           "id": "kubernetes",
@@ -2473,6 +2509,11 @@
           "n": 3
         },
         {
+          "id": "playwright",
+          "name": "Playwright",
+          "n": 3
+        },
+        {
           "id": "pydantic",
           "name": "Pydantic",
           "n": 3
@@ -2481,11 +2522,6 @@
           "id": "react",
           "name": "React",
           "n": 3
-        },
-        {
-          "id": "bootstrap",
-          "name": "Bootstrap",
-          "n": 2
         }
       ],
       "related": [
@@ -2655,18 +2691,6 @@
           "category": "data",
           "site": null,
           "pushed": "2025-12-20",
-          "skill": "web-automation"
-        },
-        {
-          "name": "weapon",
-          "title": "weapon",
-          "score": 2,
-          "slug": "weapon",
-          "url": "https://github.com/korczis/weapon",
-          "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
-          "category": "tools",
-          "site": "https://korczis.github.io/weapon/",
-          "pushed": "2026-12-26",
           "skill": "web-automation"
         },
         {
@@ -2845,7 +2869,7 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 18
+          "n": 17
         },
         {
           "id": "nodejs",
@@ -2855,21 +2879,11 @@
         {
           "id": "html",
           "name": "HTML",
-          "n": 7
-        },
-        {
-          "id": "shell",
-          "name": "Shell",
           "n": 6
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 5
-        },
-        {
-          "id": "css",
-          "name": "CSS",
           "n": 5
         },
         {
@@ -2883,6 +2897,11 @@
           "n": 5
         },
         {
+          "id": "shell",
+          "name": "Shell",
+          "n": 5
+        },
+        {
           "id": "axe-core",
           "name": "axe-core",
           "n": 4
@@ -2890,6 +2909,11 @@
         {
           "id": "cheerio",
           "name": "Cheerio",
+          "n": 4
+        },
+        {
+          "id": "css",
+          "name": "CSS",
           "n": 4
         },
         {
@@ -3077,6 +3101,18 @@
           "skill": "llm-agents"
         },
         {
+          "name": "weapon",
+          "title": "weapon",
+          "score": 3.6,
+          "slug": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "category": "security",
+          "site": "https://korczis.github.io/weapon/",
+          "pushed": "2026-12-27",
+          "skill": "llm-agents"
+        },
+        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "score": 3.5,
@@ -3145,7 +3181,7 @@
           "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "category": "security",
           "site": "https://ifever.dev/en/",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "skill": "audit-trail"
         },
         {
@@ -3181,7 +3217,7 @@
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "skill": "llm-agents"
         },
         {
@@ -3193,7 +3229,7 @@
           "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
           "category": "science",
           "site": "https://korczis.github.io/waveglass/",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "skill": "llm-agents"
         },
         {
@@ -3219,18 +3255,6 @@
           "site": "https://korczis.github.io/crisis-map/",
           "pushed": "2026-12-16",
           "skill": "decision-support"
-        },
-        {
-          "name": "weapon",
-          "title": "weapon",
-          "score": 2,
-          "slug": "weapon",
-          "url": "https://github.com/korczis/weapon",
-          "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
-          "category": "tools",
-          "site": "https://korczis.github.io/weapon/",
-          "pushed": "2026-12-26",
-          "skill": "llm-agents"
         },
         {
           "name": "data-atlas",
@@ -3607,8 +3631,20 @@
           "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
           "category": "web",
           "site": null,
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "skill": "policy-as-code"
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "score": 3.6,
+          "slug": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "category": "security",
+          "site": "https://korczis.github.io/weapon/",
+          "pushed": "2026-12-27",
+          "skill": "llm-agents"
         },
         {
           "name": "kompendium-epistemicke-anihilace",
@@ -3679,7 +3715,7 @@
           "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "category": "security",
           "site": "https://ifever.dev/en/",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "skill": "audit-trail"
         },
         {
@@ -3695,18 +3731,6 @@
           "skill": "audit-trail"
         },
         {
-          "name": "weapon",
-          "title": "weapon",
-          "score": 2.3,
-          "slug": "weapon",
-          "url": "https://github.com/korczis/weapon",
-          "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
-          "category": "tools",
-          "site": "https://korczis.github.io/weapon/",
-          "pushed": "2026-12-26",
-          "skill": "policy-as-code"
-        },
-        {
           "name": "algoglyph",
           "title": "algoglyph",
           "score": 2.3,
@@ -3715,7 +3739,7 @@
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "skill": "llm-agents"
         },
         {
@@ -3727,7 +3751,7 @@
           "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
           "category": "science",
           "site": "https://korczis.github.io/waveglass/",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "skill": "llm-agents"
         },
         {
@@ -3918,7 +3942,7 @@
         {
           "id": "rhai",
           "name": "Rhai",
-          "n": 5
+          "n": 6
         },
         {
           "id": "dockerfile",
@@ -4095,7 +4119,7 @@
           "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "category": "security",
           "site": "https://ifever.dev/en/",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "skill": "data-integration"
         },
         {
@@ -4155,7 +4179,7 @@
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "skill": "interactive-visualisation"
         },
         {
@@ -5088,7 +5112,7 @@
           "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
           "category": "web",
           "site": null,
-          "pushed": "2026-12-26"
+          "pushed": "2026-12-27"
         }
       ],
       "engagements": [
@@ -5416,6 +5440,17 @@
           "pushed": "2026-12-16"
         },
         {
+          "name": "weapon",
+          "title": "weapon",
+          "score": 2,
+          "slug": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "category": "security",
+          "site": "https://korczis.github.io/weapon/",
+          "pushed": "2026-12-27"
+        },
+        {
           "name": "sig",
           "title": "SIG",
           "score": 0,
@@ -5474,12 +5509,12 @@
         {
           "id": "html",
           "name": "HTML",
-          "n": 8
+          "n": 9
         },
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 8
+          "n": 9
         },
         {
           "id": "flowbite-pro",
@@ -5494,6 +5529,11 @@
         {
           "id": "python",
           "name": "Python",
+          "n": 6
+        },
+        {
+          "id": "shell",
+          "name": "Shell",
           "n": 6
         },
         {
@@ -5517,11 +5557,6 @@
           "n": 5
         },
         {
-          "id": "shell",
-          "name": "Shell",
-          "n": 5
-        },
-        {
           "id": "axe-core",
           "name": "axe-core",
           "n": 4
@@ -5529,7 +5564,17 @@
         {
           "id": "css",
           "name": "CSS",
-          "n": 3
+          "n": 4
+        },
+        {
+          "id": "mcp",
+          "name": "MCP",
+          "n": 4
+        },
+        {
+          "id": "openapi",
+          "name": "OpenAPI",
+          "n": 4
         },
         {
           "id": "majordomus",
@@ -5537,18 +5582,8 @@
           "n": 3
         },
         {
-          "id": "mcp",
-          "name": "MCP",
-          "n": 3
-        },
-        {
           "id": "nodejs",
           "name": "Node.js",
-          "n": 3
-        },
-        {
-          "id": "openapi",
-          "name": "OpenAPI",
           "n": 3
         }
       ]
@@ -5934,7 +5969,7 @@
           "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "category": "security",
           "site": "https://ifever.dev/en/",
-          "pushed": "2026-12-26"
+          "pushed": "2026-12-27"
         },
         {
           "name": "microcrawler-crawler-sreality-cz",
@@ -6210,7 +6245,7 @@
           "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "category": "security",
           "site": "https://ifever.dev/en/",
-          "pushed": "2026-12-26"
+          "pushed": "2026-12-27"
         },
         {
           "name": "catharsis-as-a-service",
@@ -6513,6 +6548,17 @@
           "pushed": "2026-12-19"
         },
         {
+          "name": "weapon",
+          "title": "weapon",
+          "score": 3.6,
+          "slug": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "category": "security",
+          "site": "https://korczis.github.io/weapon/",
+          "pushed": "2026-12-27"
+        },
+        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "score": 3.5,
@@ -6554,7 +6600,7 @@
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-26"
+          "pushed": "2026-12-27"
         },
         {
           "name": "waveglass",
@@ -6565,7 +6611,7 @@
           "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
           "category": "science",
           "site": "https://korczis.github.io/waveglass/",
-          "pushed": "2026-12-26"
+          "pushed": "2026-12-27"
         },
         {
           "name": "prismatic-boxer",
@@ -6588,17 +6634,6 @@
           "category": "tools",
           "site": "https://korczis.github.io/astronomists/",
           "pushed": "2026-12-21"
-        },
-        {
-          "name": "weapon",
-          "title": "weapon",
-          "score": 2,
-          "slug": "weapon",
-          "url": "https://github.com/korczis/weapon",
-          "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
-          "category": "tools",
-          "site": "https://korczis.github.io/weapon/",
-          "pushed": "2026-12-26"
         },
         {
           "name": "sig",
@@ -6692,6 +6727,11 @@
           "n": 6
         },
         {
+          "id": "rhai",
+          "name": "Rhai",
+          "n": 6
+        },
+        {
           "id": "shell",
           "name": "Shell",
           "n": 6
@@ -6704,11 +6744,6 @@
         {
           "id": "python",
           "name": "Python",
-          "n": 5
-        },
-        {
-          "id": "rhai",
-          "name": "Rhai",
           "n": 5
         }
       ]
@@ -6974,10 +7009,46 @@
           "category": "data",
           "site": "https://korczis.github.io/crisis-map/",
           "pushed": "2026-12-16"
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "score": 2,
+          "slug": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "category": "security",
+          "site": "https://korczis.github.io/weapon/",
+          "pushed": "2026-12-27"
         }
       ],
       "engagements": [],
       "technologies": [
+        {
+          "id": "css",
+          "name": "CSS",
+          "n": 2
+        },
+        {
+          "id": "html",
+          "name": "HTML",
+          "n": 2
+        },
+        {
+          "id": "javascript",
+          "name": "JavaScript",
+          "n": 2
+        },
+        {
+          "id": "mcp",
+          "name": "MCP",
+          "n": 2
+        },
+        {
+          "id": "openapi",
+          "name": "OpenAPI",
+          "n": 2
+        },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
@@ -6986,11 +7057,6 @@
         {
           "id": "axe-core",
           "name": "axe-core",
-          "n": 1
-        },
-        {
-          "id": "css",
-          "name": "CSS",
           "n": 1
         },
         {
@@ -7019,23 +7085,13 @@
           "n": 1
         },
         {
-          "id": "html",
-          "name": "HTML",
-          "n": 1
-        },
-        {
-          "id": "javascript",
-          "name": "JavaScript",
-          "n": 1
-        },
-        {
           "id": "leaflet",
           "name": "Leaflet",
           "n": 1
         },
         {
-          "id": "mcp",
-          "name": "MCP",
+          "id": "lean",
+          "name": "Lean",
           "n": 1
         },
         {
@@ -7044,18 +7100,8 @@
           "n": 1
         },
         {
-          "id": "openapi",
-          "name": "OpenAPI",
-          "n": 1
-        },
-        {
           "id": "phoenix",
           "name": "Phoenix",
-          "n": 1
-        },
-        {
-          "id": "playwright",
-          "name": "Playwright",
           "n": 1
         }
       ]
@@ -7715,17 +7761,6 @@
           "category": "data",
           "site": null,
           "pushed": "2025-12-20"
-        },
-        {
-          "name": "weapon",
-          "title": "weapon",
-          "score": 2,
-          "slug": "weapon",
-          "url": "https://github.com/korczis/weapon",
-          "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
-          "category": "tools",
-          "site": "https://korczis.github.io/weapon/",
-          "pushed": "2026-12-26"
         }
       ],
       "engagements": [],
@@ -7733,7 +7768,7 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 12
+          "n": 11
         },
         {
           "id": "nodejs",
@@ -7748,16 +7783,11 @@
         {
           "id": "html",
           "name": "HTML",
-          "n": 3
+          "n": 2
         },
         {
           "id": "shell",
           "name": "Shell",
-          "n": 3
-        },
-        {
-          "id": "css",
-          "name": "CSS",
           "n": 2
         },
         {
@@ -7778,6 +7808,11 @@
         {
           "id": "couchbase",
           "name": "Couchbase",
+          "n": 1
+        },
+        {
+          "id": "css",
+          "name": "CSS",
           "n": 1
         },
         {
@@ -8022,7 +8057,7 @@
           "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
           "category": "web",
           "site": null,
-          "pushed": "2026-12-26"
+          "pushed": "2026-12-27"
         },
         {
           "name": "kompendium-epistemicke-anihilace",
@@ -8058,17 +8093,6 @@
           "pushed": "2026-12-15"
         },
         {
-          "name": "weapon",
-          "title": "weapon",
-          "score": 2.3,
-          "slug": "weapon",
-          "url": "https://github.com/korczis/weapon",
-          "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
-          "category": "tools",
-          "site": "https://korczis.github.io/weapon/",
-          "pushed": "2026-12-26"
-        },
-        {
           "name": "catharsis-as-a-service",
           "title": "Catharsis as a Service",
           "score": 2.3,
@@ -8078,6 +8102,17 @@
           "category": "media",
           "site": "https://korczis.github.io/catharsis-as-a-service/",
           "pushed": "2026-12-21"
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "score": 2,
+          "slug": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "category": "security",
+          "site": "https://korczis.github.io/weapon/",
+          "pushed": "2026-12-27"
         },
         {
           "name": "prismatic-boxer",
@@ -8235,7 +8270,7 @@
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-26"
+          "pushed": "2026-12-27"
         },
         {
           "name": "gooddata-graphql",
@@ -8268,7 +8303,7 @@
           "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "category": "security",
           "site": "https://ifever.dev/en/",
-          "pushed": "2026-12-26"
+          "pushed": "2026-12-27"
         }
       ],
       "engagements": [],

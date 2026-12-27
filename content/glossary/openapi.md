@@ -16,8 +16,8 @@ kind = "technology"
 definition = "A standard, language-neutral description of an HTTP interface: its paths, operations and data, readable by people and tools such as Swagger UI."
 aliases = ["Swagger"]
 reference = { title = "OpenAPI Specification", url = "https://spec.openapis.org/oas/latest.html" }
-pages = ["blog/every-flag-of-masscan-typed.md", "interfaces.md", "projects/security.md", "services/compliance-screening.md", "skills/geospatial-analysis.md", "work/crisis-map.md", "work/data-atlas.md", "work/masscan.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md", "work/waveglass.md", "work/znojemska-trzni-ochrana.md"]
-related = ["mcp", "github-pages", "html", "javascript", "repository", "alpine-js", "commit", "flowbite-pro"]
+pages = ["blog/every-flag-of-masscan-typed.md", "interfaces.md", "projects/security.md", "services/compliance-screening.md", "skills/geospatial-analysis.md", "skills/registry-intelligence.md", "work/crisis-map.md", "work/data-atlas.md", "work/masscan.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md", "work/waveglass.md", "work/znojemska-trzni-ochrana.md"]
+related = ["mcp", "html", "javascript", "github-pages", "alpine-js", "flowbite-pro", "repository", "commit"]
 og_title = "OpenAPI: glossary"
 og_image = "og/glossary-openapi.png"
 keywords = ["OpenAPI", "Technology", "Glossary", "Tomas Korcak"]
@@ -42,9 +42,9 @@ tone = "night"
 +++
 OpenAPI is part of 9 of my public repositories, from 2014 to 2026.
 
-What it was for: [AI engineering](@/projects/ai.md) (3), [Data and GIS](@/projects/data.md) (2), [Science and visualisation](@/projects/science.md) (2) and [Security and OSINT](@/projects/security.md) (1).
+What it was for: [AI engineering](@/projects/ai.md) (3), [Data and GIS](@/projects/data.md) (2), [Science and visualisation](@/projects/science.md) (2) and [Security and OSINT](@/projects/security.md) (2).
 
-Most recently: [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [waveglass](@/work/waveglass.md): Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools; [weapon](@/work/weapon.md): A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.
+Most recently: [waveglass](@/work/waveglass.md): Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools; [weapon](@/work/weapon.md): Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to; [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.
 
 9 of these projects run as live sites.
 

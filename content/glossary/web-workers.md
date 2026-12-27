@@ -17,7 +17,7 @@ definition = "Browser threads that run JavaScript or WebAssembly off the page's 
 aliases = ["Web Worker"]
 reference = { title = "MDN Web Docs: Web Workers API", url = "https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API" }
 pages = ["work/oscilla.md", "work/waveglass.md"]
-related = ["alpine-js", "axe-core", "commit", "data-visualisation", "flowbite-pro", "github-actions", "github-pages", "html"]
+related = ["alpine-js", "axe-core", "commit", "css", "data-visualisation", "flowbite-pro", "github-actions", "github-pages"]
 og_title = "Web Workers: glossary"
 og_image = "og/glossary-web-workers.png"
 keywords = ["Web Workers", "Technology", "Glossary", "Tomas Korcak"]

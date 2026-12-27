@@ -46,7 +46,7 @@ vars = { cadence = "každých 6 hodin" }
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/comtesse).
 
-Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [vomaste.cz](@/work/vomaste-cz.cs.md) (2026), [weapon](@/work/weapon.cs.md) (2026), [bcnode-old](@/work/bcnode-old.cs.md) (2018) a [prismatic](@/work/prismatic.cs.md) (2025).
+Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [vomaste.cz](@/work/vomaste-cz.cs.md) (2026), [bcnode-old](@/work/bcnode-old.cs.md) (2018), [prismatic](@/work/prismatic.cs.md) (2025) a [corvidae](@/work/corvidae.cs.md) (2025).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [GHT](@/work/ght.cs.md) a [meili\_rsex](@/work/meili-rsex.cs.md).
 

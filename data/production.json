@@ -1,6 +1,6 @@
 {
   "schema": "korczis-hub-production/v1",
-  "measured_at": "2026-12-27T00:03:08.856Z",
+  "measured_at": "2026-12-27T06:13:17.000Z",
   "max_gaps": 1,
   "totals": {
     "live": 21,
@@ -13,10 +13,10 @@
       "unknown": 0
     },
     "verify": {
-      "verified": 19,
-      "verifying": 1,
+      "verified": 18,
+      "verifying": 0,
       "gap": 1,
-      "failed": 0,
+      "failed": 2,
       "unrun": 0,
       "undeclared": 0
     }
@@ -99,11 +99,11 @@
         "failing": false
       },
       "verify": {
-        "state": "verifying",
-        "detail": "Verify production (1 job, run 52019909070) on the served a0a3f78d: still running",
+        "state": "failed",
+        "detail": "Verify production (1 job, run 52019909070) on the served a0a3f78d: Verify production / Verify production failure",
         "job": "Verify production",
         "run": "https://github.com/korczis/algoglyph/actions/runs/52019909070",
-        "failing": false
+        "failing": true
       }
     },
     {
@@ -112,19 +112,19 @@
       "repo": "waveglass",
       "source": "https://github.com/korczis/waveglass",
       "trunk": "main",
-      "head": "1ddbabe6a5003613b571ed7991798ef001a36727",
-      "served": "1ddbabe6a5003613b571ed7991798ef001a36727",
+      "head": "01416356bdec9f51cadc8ed3c8621b15dccb460b",
+      "served": "dc989641781b82038bd5544ce4d212212027dba1",
       "deploy": {
-        "state": "current",
-        "detail": "production 1ddbabe6 (revision.txt), trunk main 1ddbabe6",
+        "state": "deploying",
+        "detail": "production dc989641 (revision.txt), trunk main 01416356: 23 commit(s) ahead, undeployed since 2026-12-27T02:42:31Z (3 h)",
         "failing": false
       },
       "verify": {
-        "state": "verified",
-        "detail": "Verify production (1 job, run 51980873101) on the served 1ddbabe6",
+        "state": "failed",
+        "detail": "Verify production (1 job, run 52029082473) on the served dc989641: Verify production failure",
         "job": "Verify production",
-        "run": "https://github.com/korczis/waveglass/actions/runs/51980873101",
-        "failing": false
+        "run": "https://github.com/korczis/waveglass/actions/runs/52029082473",
+        "failing": true
       }
     },
     {
@@ -343,18 +343,18 @@
       "repo": "grand-finale",
       "source": "https://github.com/korczis/grand-finale",
       "trunk": "main",
-      "head": "f09fc2f49b5f4509cf0e98f700299f0fad059725",
-      "served": "00f4d6c2fcda531b931cfcefa29268c105cc5b4b",
+      "head": "cb35eb7e89d06fb5d0ea8474c339b62ab1e8dbe0",
+      "served": "cb35eb7e89d06fb5d0ea8474c339b62ab1e8dbe0",
       "deploy": {
-        "state": "deploying",
-        "detail": "production 00f4d6c2, trunk main f09fc2f4: 8 commit(s) ahead, undeployed since 2026-12-26T22:14:19Z (1 h)",
+        "state": "current",
+        "detail": "production cb35eb7e, trunk main cb35eb7e",
         "failing": false
       },
       "verify": {
         "state": "verified",
-        "detail": "verify (1 job, run 51999781891) on the served 00f4d6c2",
+        "detail": "verify (1 job, run 52049340482) on the served cb35eb7e",
         "job": "verify",
-        "run": "https://github.com/korczis/grand-finale/actions/runs/51999781891",
+        "run": "https://github.com/korczis/grand-finale/actions/runs/52049340482",
         "failing": false
       }
     },

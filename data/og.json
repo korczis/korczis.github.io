@@ -228,9 +228,9 @@
    "by": "pngquant 3.0.3"
   },
   "category-security": {
-   "svg": "5c387f117c771634",
-   "png": "e97acea8d0b529c1",
-   "by": "pngquant 3.0.3"
+   "svg": "07530cd9f7f7cc09",
+   "png": "2b7ebffdf72706a7",
+   "by": "pngquant 4.0.3"
   },
   "category-systems": {
    "svg": "977ff9dabd0864f5",
@@ -238,8 +238,8 @@
    "by": "pngquant 3.0.3"
   },
   "category-tools": {
-   "svg": "9425767cb6eb32f5",
-   "png": "30ab20fcad24e6d8",
+   "svg": "dfb0638d9d0682c0",
+   "png": "6ba68334db6d9ee7",
    "by": "pngquant 4.0.3"
   },
   "category-web": {
@@ -473,9 +473,9 @@
    "by": "pngquant 3.0.3"
   },
   "cs-category-security": {
-   "svg": "db60bc0e950387de",
-   "png": "4cb31219ae6208d8",
-   "by": "pngquant 3.0.3"
+   "svg": "0e3f39e2476eda8d",
+   "png": "624069ec2285c4d1",
+   "by": "pngquant 4.0.3"
   },
   "cs-category-systems": {
    "svg": "605fe747ddb3844d",
@@ -483,8 +483,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-category-tools": {
-   "svg": "6527b186e41547af",
-   "png": "1d6db76220601b88",
+   "svg": "813ecdc66b533835",
+   "png": "99b79643924177ba",
    "by": "pngquant 4.0.3"
   },
   "cs-category-web": {
@@ -2252,15 +2252,20 @@
    "png": "59d6ba85f7627b0c",
    "by": "pngquant 3.0.3"
   },
+  "cs-tag-astronomists": {
+   "svg": "5dbc9996785a9115",
+   "png": "ab768798c393f8fb",
+   "by": "pngquant 4.0.3"
+  },
   "cs-tag-auditni-stopa": {
    "svg": "3cf44037e107eb09",
    "png": "a8cb2fdc16a937ef",
    "by": "pngquant 3.0.3"
   },
   "cs-tag-bezpecnost-a-osint": {
-   "svg": "3588e3b3c53e9d18",
-   "png": "ee267da635f5bb4c",
-   "by": "pngquant 3.0.3"
+   "svg": "bd8fb581f0e0f786",
+   "png": "0d97a4dfc5de16d0",
+   "by": "pngquant 4.0.3"
   },
   "cs-tag-blog": {
    "svg": "48be9e60c5a86c25",
@@ -2403,8 +2408,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-tag-html": {
-   "svg": "dd1c568d5623a2b9",
-   "png": "4eaf021de3d25b6a",
+   "svg": "8fdf0d1077e79e91",
+   "png": "bf5fcf3dc02762e8",
    "by": "pngquant 4.0.3"
   },
   "cs-tag-html-eex": {
@@ -2548,8 +2553,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-tag-nastroje": {
-   "svg": "fd4bc573c7001c70",
-   "png": "905f52b32a5332c5",
+   "svg": "8f8c72d32c3cccce",
+   "png": "b300953aed469861",
    "by": "pngquant 4.0.3"
   },
   "cs-tag-nette-benchmark": {
@@ -2580,11 +2585,6 @@
   "cs-tag-oscilla": {
    "svg": "84d8f466e5e5c154",
    "png": "9abb33adde2e8f7a",
-   "by": "pngquant 3.0.3"
-  },
-  "cs-tag-osint-case-ratcliffe-moscow-2026": {
-   "svg": "e3111d24bf35bcd6",
-   "png": "a0e8cc98fdc97325",
    "by": "pngquant 3.0.3"
   },
   "cs-tag-osint-setreni": {
@@ -2671,6 +2671,11 @@
    "svg": "165d17452f56e583",
    "png": "660c83c621150516",
    "by": "pngquant 3.0.3"
+  },
+  "cs-tag-rhai": {
+   "svg": "a7b2a2f49b8bbc35",
+   "png": "636e73fd8f789d74",
+   "by": "pngquant 4.0.3"
   },
   "cs-tag-ruby": {
    "svg": "8d025b6f6baf20a0",
@@ -3338,8 +3343,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-work-korczis-github-io": {
-   "svg": "6a1c0034678d6522",
-   "png": "b404f97c8b628f01",
+   "svg": "5a1fc16ffbc6d191",
+   "png": "6409b97b67bbf1b8",
    "by": "pngquant 4.0.3"
   },
   "cs-work-korczis-gitlab-io": {
@@ -3898,8 +3903,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-work-weapon": {
-   "svg": "64ead96776e7029f",
-   "png": "bd20170b75cafd41",
+   "svg": "3415001fec2d95ab",
+   "png": "c69f30440d34b0f0",
    "by": "pngquant 4.0.3"
   },
   "cs-work-web-spa": {
@@ -5687,6 +5692,11 @@
    "png": "767c33a0b99b4950",
    "by": "pngquant 3.0.3"
   },
+  "tag-astronomists": {
+   "svg": "0cee621d8d341031",
+   "png": "3b4cbbdb196de195",
+   "by": "pngquant 4.0.3"
+  },
   "tag-audit-trail": {
    "svg": "01de5c36bd0e6d0c",
    "png": "ab59f1e7663cfaa1",
@@ -5873,8 +5883,8 @@
    "by": "pngquant 3.0.3"
   },
   "tag-html": {
-   "svg": "819036ec3ede8cc8",
-   "png": "4dc0ac1c42795f41",
+   "svg": "2ce1d1912f578e62",
+   "png": "e296044ac38e0a73",
    "by": "pngquant 4.0.3"
   },
   "tag-html-eex": {
@@ -6057,11 +6067,6 @@
    "png": "eb93d606c1341f9b",
    "by": "pngquant 3.0.3"
   },
-  "tag-osint-case-ratcliffe-moscow-2026": {
-   "svg": "240cccc51253edf9",
-   "png": "8c3064840bdbe756",
-   "by": "pngquant 3.0.3"
-  },
   "tag-osint-investigation": {
    "svg": "31501a09cadc8f37",
    "png": "a71e37ae1c11656f",
@@ -6132,6 +6137,11 @@
    "png": "edfe8cca6c3d786d",
    "by": "pngquant 3.0.3"
   },
+  "tag-rhai": {
+   "svg": "afa9474f66951e09",
+   "png": "760e189bc6feb4de",
+   "by": "pngquant 4.0.3"
+  },
   "tag-ruby": {
    "svg": "c906e71a6a78c004",
    "png": "2f043764f1c687c5",
@@ -6163,9 +6173,9 @@
    "by": "pngquant 3.0.3"
   },
   "tag-security-and-osint": {
-   "svg": "8d577ae598f474e6",
-   "png": "1fe4a7d439f236fb",
-   "by": "pngquant 3.0.3"
+   "svg": "53318f50087d9da6",
+   "png": "fa2e33905b5e2cf9",
+   "by": "pngquant 4.0.3"
   },
   "tag-server-archlinux": {
    "svg": "28b791e262182ae4",
@@ -6248,8 +6258,8 @@
    "by": "pngquant 3.0.3"
   },
   "tag-tools": {
-   "svg": "f8d02b98e73615db",
-   "png": "18ca86ee06ffb637",
+   "svg": "1359a32b0a95f035",
+   "png": "e31e7f310a18d3a5",
    "by": "pngquant 4.0.3"
   },
   "tag-typescript": {
@@ -7343,8 +7353,8 @@
    "by": "pngquant 3.0.3"
   },
   "work-weapon": {
-   "svg": "b4793933cf5d0e06",
-   "png": "348912ec6ea2049b",
+   "svg": "7d27cb0432c93c05",
+   "png": "55940b26ae7579e1",
    "by": "pngquant 4.0.3"
   },
   "work-web-spa": {

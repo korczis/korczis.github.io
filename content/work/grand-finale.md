@@ -3,8 +3,8 @@
 title = "Grand Finale"
 description = "Actions you authorize in advance, run after loss of contact, simulated end to end."
 template = "work.html"
-weight = 2
-updated = "2026-12-26T23:22:10Z"
+weight = 3
+updated = "2026-12-27T03:15:23Z"
 
 [taxonomies]
 tags = ["Security and OSINT", "Rust", "JavaScript", "HTML"]
@@ -31,7 +31,7 @@ tone = "night"
 +++
 **Grand Finale** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [Rust](@/glossary/rust.md) (57.9 %), with [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md) and [Lean](@/glossary/lean.md).
 
-The [repository](@/glossary/repository.md) was created on 17 December 2026; its latest [commit](@/glossary/commit.md) is from 26 December 2026. It reads “<span data-verbatim>Merge pull request \#201 from korczis/feature/connector-trials-by-message</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 17 December 2026; its latest [commit](@/glossary/commit.md) is from 27 December 2026. It reads “<span data-verbatim>Merge pull request \#202 from korczis/feature/connector-trials-by-signature</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [Rhai](@/glossary/rhai.md), [WebAssembly](@/glossary/webassembly.md) and [Zola](@/glossary/zola.md).
 
@@ -39,7 +39,7 @@ It runs as a live site: <https://ifever.dev/en/>.
 
 Its source is on [GitHub](https://github.com/korczis/grand-finale).
 
-Related work in [Security and OSINT](@/projects/security.md): [masscan surfaces](@/work/masscan.md) (2014–2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) (2026), [Prismatic site](@/work/prismatic-site.md) (2026) and [magic](@/work/magic.md) (2017).
+Related work in [Security and OSINT](@/projects/security.md): [weapon](@/work/weapon.md) (2026), [masscan surfaces](@/work/masscan.md) (2014–2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) (2026) and [Prismatic site](@/work/prismatic-site.md) (2026).
 
 Its source proves that it builds on [algoglyph](@/work/algoglyph.md) (library).
 

@@ -46,7 +46,7 @@ The [repository](@/glossary/repository.md) was created on 27 August 2025; its la
 
 Its source is on [GitLab](https://gitlab.com/korczis/comtesse).
 
-Related work in [Tools](@/projects/tools.md): [vomaste.cz](@/work/vomaste-cz.md) (2026), [weapon](@/work/weapon.md) (2026), [bcnode-old](@/work/bcnode-old.md) (2018) and [prismatic](@/work/prismatic.md) (2025).
+Related work in [Tools](@/projects/tools.md): [vomaste.cz](@/work/vomaste-cz.md) (2026), [bcnode-old](@/work/bcnode-old.md) (2018), [prismatic](@/work/prismatic.md) (2025) and [corvidae](@/work/corvidae.md) (2025).
 
 Its dossier, inferred from its files, relates it to [GHT](@/work/ght.md) and [meili\_rsex](@/work/meili-rsex.md).
 
