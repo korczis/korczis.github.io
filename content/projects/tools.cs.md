@@ -4,7 +4,7 @@ title = "Nástroje"
 description = "Malé, ostré nástroje pro příkazovou řádku a indexy: převody dat, CSV do SQL, hledání v gistech."
 template = "category.html"
 weight = 11
-updated = "2026-12-26T15:37:06Z"
+updated = "2026-12-26T23:30:24Z"
 
 [taxonomies]
 tags = ["Nástroje", "json2csv", "csv2psql", "weapon", "kanec"]
@@ -14,7 +14,7 @@ category = "tools"
 og_title = "Nástroje: 62 repozitářů."
 og_image = "og/cs-category-tools.png"
 schema = "collection"
-terms = ["open-source", "javascript", "elixir", "ruby", "rust", "python", "shell", "typescript", "csharp", "cpp", "html", "just", "openscad", "swift", "tex", "postgresql", "repository"]
+terms = ["open-source", "javascript", "elixir", "ruby", "rust", "python", "shell", "typescript", "csharp", "cpp", "just", "openscad", "swift", "tex", "postgresql", "repository"]
 keywords = ["Nástroje", "json2csv", "csv2psql", "weapon", "kanec", "astronomists", "vomaste.cz", "the-psycho", "simple_geocoder", "Tomáš Korčák"]
 
 [[extra.viz]]

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:23:58.893Z",
+  "generated_at": "2026-12-27T00:02:51.754Z",
   "integrations": [
     {
       "id": "waveglass-library-algoglyph",
@@ -13,9 +13,9 @@
       },
       "path": "native/Cargo.toml",
       "contains": "algoglyph-kernels = { git = \"https://github.com/korczis/algoglyph\"",
-      "commit": "d3d7da2f2d57625ece63a2d0d29a413ccef6c70d",
+      "commit": "1ddbabe6a5003613b571ed7991798ef001a36727",
       "line": 20,
-      "url": "https://github.com/korczis/waveglass/blob/d3d7da2f2d57625ece63a2d0d29a413ccef6c70d/native/Cargo.toml#L20"
+      "url": "https://github.com/korczis/waveglass/blob/1ddbabe6a5003613b571ed7991798ef001a36727/native/Cargo.toml#L20"
     },
     {
       "id": "grand-finale-library-algoglyph",
@@ -29,9 +29,9 @@
       },
       "path": "Cargo.toml",
       "contains": "algoglyph-kernels = { git = \"https://github.com/korczis/algoglyph\"",
-      "commit": "815b756d1538441384f0f1bb96a7d8cb1bb0969a",
+      "commit": "f09fc2f49b5f4509cf0e98f700299f0fad059725",
       "line": 23,
-      "url": "https://github.com/korczis/grand-finale/blob/815b756d1538441384f0f1bb96a7d8cb1bb0969a/Cargo.toml#L23"
+      "url": "https://github.com/korczis/grand-finale/blob/f09fc2f49b5f4509cf0e98f700299f0fad059725/Cargo.toml#L23"
     },
     {
       "id": "sig-service-algoglyph",
@@ -109,9 +109,9 @@
       },
       "path": "crates/algoglyph-kernels/Cargo.toml",
       "contains": "ported from github.com/korczis/maze-rs",
-      "commit": "625c7694db21a401279eb9818eeb7e63b643fdde",
-      "line": 78,
-      "url": "https://github.com/korczis/algoglyph/blob/625c7694db21a401279eb9818eeb7e63b643fdde/crates/algoglyph-kernels/Cargo.toml#L78"
+      "commit": "a0a3f78dbc0e1baf497573af2ac07a544503eba7",
+      "line": 102,
+      "url": "https://github.com/korczis/algoglyph/blob/a0a3f78dbc0e1baf497573af2ac07a544503eba7/crates/algoglyph-kernels/Cargo.toml#L102"
     }
   ]
 }

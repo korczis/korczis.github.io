@@ -49,7 +49,7 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/csv2psql) and [GitLab](https://gitlab.com/korczis/csv2psql).
 
-Related work in [Tools](@/projects/tools.md): [vomaste.cz](@/work/vomaste-cz.md) (2026), [astronomists](@/work/astronomists.md) (2026), [prismatic](@/work/prismatic.md) (2025) and [kanec](@/work/kanec.md) (2019–2026).
+Related work in [Tools](@/projects/tools.md): [vomaste.cz](@/work/vomaste-cz.md) (2026), [astronomists](@/work/astronomists.md) (2026), [weapon](@/work/weapon.md) (2026) and [prismatic](@/work/prismatic.md) (2025).
 
 Its dossier, inferred from its files, relates it to [jetel](@/work/jetel.md) and [json2csv](@/work/json2csv.md).
 

@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Nástroje pro souběžné programování v Rustu: kanály, vlákna s rozsahem, fronty bez zámků a uvolňování paměti podle epoch."
 aliases = ["crossbeam"]
 reference = { title = "Crossbeam on docs.rs", url = "https://docs.rs/crossbeam/" }
-pages = ["work/streamflow.cs.md"]
-related = ["clap", "commit", "csv", "makefile", "open-source", "opencl", "rayon", "repository"]
+pages = ["skills/change-monitoring.cs.md", "work/streamflow.cs.md"]
+related = ["clap", "csv", "bootstrap", "bower", "change-detection", "commit", "couchdb", "css"]
 og_title = "Crossbeam: slovník"
 og_image = "og/cs-glossary-crossbeam.png"
 keywords = ["Crossbeam", "Technologie", "Slovník", "Tomáš Korčák"]

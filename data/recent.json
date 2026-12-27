@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-recent/v2",
- "generated_at": "2026-12-26T16:23:56Z",
+ "generated_at": "2026-12-27T00:02:48Z",
  "window_days": 1461,
  "periods": [
   {
@@ -25,12 +25,77 @@
    "period": 12,
    "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
    "category": "tools",
-   "language": "HTML",
+   "language": "Rust",
    "created_at": "2026-12-25T14:14:42Z",
-   "pushed_at": "2026-12-26T15:37:06Z",
-   "last_commit": "2026-12-26T15:37:04Z",
-   "last_message": "fix(ci): bust the build.json poll per attempt so verify sees the fresh deploy (#15)",
+   "pushed_at": "2026-12-26T23:30:24Z",
+   "last_commit": "2026-12-26T23:30:24Z",
+   "last_message": "Merge pull request #23 from korczis/fix/http-refuses-foreign-pages",
    "commits": [
+    {
+     "at": "2026-12-26T23:30:24Z",
+     "message": "Merge pull request #23 from korczis/fix/http-refuses-foreign-pages",
+     "url": "https://github.com/korczis/weapon/commit/c717f2a6ad8ae76fcab4e24ccd20bcae9bff2271"
+    },
+    {
+     "at": "2026-12-26T23:12:01Z",
+     "message": "fix(http): refuse web pages of another origin before any route runs",
+     "url": "https://github.com/korczis/weapon/commit/c92eaad1b79d9a6b9b1d53f058904866a1a096fa"
+    },
+    {
+     "at": "2026-12-26T22:36:52Z",
+     "message": "Merge pull request #22 from korczis/feature/rhai-live-editor",
+     "url": "https://github.com/korczis/weapon/commit/e214e9b0b81cb107c8b91ff637b7faf53dc92c51"
+    },
+    {
+     "at": "2026-12-26T22:27:02Z",
+     "message": "test(editor): run every branch, and answer who waits when the connection ends",
+     "url": "https://github.com/korczis/weapon/commit/17a527f9e4d8167c3fc49f73179c2a73ebe10647"
+    },
+    {
+     "at": "2026-12-26T22:04:59Z",
+     "message": "feat(editor): write, check and run Rhai live over a WebSocket",
+     "url": "https://github.com/korczis/weapon/commit/8bd58bd9af03ddc0871ce997d3ebf1837e948956"
+    },
+    {
+     "at": "2026-12-26T21:22:47Z",
+     "message": "Merge pull request #21 from korczis/feature/site-topic-pages",
+     "url": "https://github.com/korczis/weapon/commit/6141a8ed5323ae838b4b9a54d86f25b200554810"
+    },
+    {
+     "at": "2026-12-26T21:12:05Z",
+     "message": "docs(paper): add the egress chokepoint (ADR 0001 §4) to the security model (#18)",
+     "url": "https://github.com/korczis/weapon/commit/afdf4bdc725cb64200cc0ab30232705c998220d8"
+    },
+    {
+     "at": "2026-12-26T21:06:47Z",
+     "message": "feat(site): lead every tile to a topic page with sources, references and a lab",
+     "url": "https://github.com/korczis/weapon/commit/0170bc28f0aa4281c48d4b9ce2178b8379074af0"
+    },
+    {
+     "at": "2026-12-26T20:22:13Z",
+     "message": "feat(site): render the site with Zola, whole in Czech and English (#19)",
+     "url": "https://github.com/korczis/weapon/commit/604e244dd971c5a73b918412e2e0689f337f3e85"
+    },
+    {
+     "at": "2026-12-26T20:04:04Z",
+     "message": "feat(core): offline cross-layer RF↔network correlation, capped against chance (ADR 0001 §2/§3) (#20)",
+     "url": "https://github.com/korczis/weapon/commit/b22dc75db4e15ceac8c1b4ead4d67daa29c54a44"
+    },
+    {
+     "at": "2026-12-26T19:19:08Z",
+     "message": "fix(ci): hand the verify-production step node's CA bundle so its build.json poll sees the live deploy (#17)",
+     "url": "https://github.com/korczis/weapon/commit/387c7a43d355703d7a532a2a4a887bc71932d48f"
+    },
+    {
+     "at": "2026-12-26T19:09:21Z",
+     "message": "feat(core): scope-gated egress chokepoint for the masscan emit path (ADR 0001 §4) (#14)",
+     "url": "https://github.com/korczis/weapon/commit/e6ae9a23ca717bad6cfd111ce2dbd2a8526a6b33"
+    },
+    {
+     "at": "2026-12-26T19:04:25Z",
+     "message": "fix(ci): wait up to 30 min for Pages to propagate before the browser check (#16)",
+     "url": "https://github.com/korczis/weapon/commit/7c09ab018f6d543844e8b1e95f95c2b9a1f174d7"
+    },
     {
      "at": "2026-12-26T15:37:04Z",
      "message": "fix(ci): bust the build.json poll per attempt so verify sees the fresh deploy (#15)",
@@ -115,57 +180,32 @@
      "at": "2026-12-25T15:57:17Z",
      "message": "ci(pages): validate derived data without node",
      "url": "https://github.com/korczis/weapon/commit/5a7607e84f90e7bb0b020ad176fad1c2f60b319d"
-    },
-    {
-     "at": "2026-12-25T15:46:28Z",
-     "message": "fix(openapi): make SWAGGER_HTML a correctly delimited raw string",
-     "url": "https://github.com/korczis/weapon/commit/2449d1a183a67abc23e853ce99be1c6ffbfe9809"
-    },
-    {
-     "at": "2026-12-25T15:35:47Z",
-     "message": "fix(core): bench target, 100% coverage branch, and formatting",
-     "url": "https://github.com/korczis/weapon/commit/6b79c69e94fdb5f338cf81c57a3626892fffd027"
-    },
-    {
-     "at": "2026-12-25T15:30:07Z",
-     "message": "ci(runner): run CI and Pages on the self-hosted weapon runner",
-     "url": "https://github.com/korczis/weapon/commit/4b3352f6c27fe2f5b8f09a34f0ebd157d82ca7d2"
-    },
-    {
-     "at": "2026-12-25T14:26:07Z",
-     "message": "feat(extend): native plugin ABI, Rhai-script capabilities, OG/meta gate, illustrations",
-     "url": "https://github.com/korczis/weapon/commit/e4fffbacc5a51291fd6d8e2eba06b7fafbede52e"
-    },
-    {
-     "at": "2026-12-25T14:14:28Z",
-     "message": "feat(weapon): weaponize a dev workspace over MCP and Swagger (v0.1)",
-     "url": "https://github.com/korczis/weapon/commit/27ca4b482b16918e5fd61c9c7452986af23b6c16"
     }
    ],
    "languages": [
     {
-     "name": "HTML",
-     "share": 62
-    },
-    {
      "name": "Rust",
-     "share": 27.1
+     "share": 65.4
     },
     {
      "name": "JavaScript",
-     "share": 8.8
+     "share": 17.8
+    },
+    {
+     "name": "HTML",
+     "share": 11.4
     },
     {
      "name": "Lean",
-     "share": 0.8
+     "share": 2.7
     },
     {
      "name": "Shell",
-     "share": 0.8
+     "share": 1.2
     },
     {
-     "name": "Just",
-     "share": 0.4
+     "name": "CSS",
+     "share": 1
     }
    ],
    "readme": "A CEH / purple-team toolkit for an authorized dev workspace. weapon discovers every capability under a dev tree — just recipes, Cargo binaries, scripts, federated MCP servers — and re-exposes them over MCP and an OpenAPI/Swagger API. Capabilities are composed with Rhai pipelines: recon on the offensive side, the same discipline turned to defence.",
@@ -196,10 +236,65 @@
    "category": "security",
    "language": "Rust",
    "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2026-12-26T15:57:06Z",
-   "last_commit": "2026-12-26T15:29:07Z",
-   "last_message": "Merge pull request #197 from korczis/feature/static-safety-proven",
+   "pushed_at": "2026-12-26T23:53:38Z",
+   "last_commit": "2026-12-26T23:22:10Z",
+   "last_message": "Merge pull request #201 from korczis/feature/connector-trials-by-message",
    "commits": [
+    {
+     "at": "2026-12-26T23:22:10Z",
+     "message": "Merge pull request #201 from korczis/feature/connector-trials-by-message",
+     "url": "https://github.com/korczis/grand-finale/commit/f09fc2f49b5f4509cf0e98f700299f0fad059725"
+    },
+    {
+     "at": "2026-12-26T22:14:19Z",
+     "message": "Merge pull request #200 from korczis/feature/connector-real-trial",
+     "url": "https://github.com/korczis/grand-finale/commit/de5496395d6be6f3c3acaa54fe8232a0b8647909"
+    },
+    {
+     "at": "2026-12-26T21:06:31Z",
+     "message": "feat(connect): SMS, Telegram, Matrix and team chat are tried for real too (I0512)",
+     "url": "https://github.com/korczis/grand-finale/commit/ff710b02d75ff745f7cfd051517bdd4b493c5ada"
+    },
+    {
+     "at": "2026-12-26T20:50:13Z",
+     "message": "test(e2e): a connector's page may hold its trial beside its settings form (I0512)",
+     "url": "https://github.com/korczis/grand-finale/commit/539bd66a2673e46358317e08c6c0fb926b885915"
+    },
+    {
+     "at": "2026-12-26T19:59:01Z",
+     "message": "Merge remote-tracking branch 'origin/main' into feature/connector-real-trial",
+     "url": "https://github.com/korczis/grand-finale/commit/e52e3966dd892bdc2a5b176ea9791c885d6d2c6c"
+    },
+    {
+     "at": "2026-12-26T19:57:27Z",
+     "message": "feat(site): the e-mail check-in is tried for real on its page (I0512)",
+     "url": "https://github.com/korczis/grand-finale/commit/8e7230e13bae80210e2eb0f242f55ea36fe17056"
+    },
+    {
+     "at": "2026-12-26T19:50:41Z",
+     "message": "Merge pull request #199 from korczis/fix/route-question-covers-sos",
+     "url": "https://github.com/korczis/grand-finale/commit/00f4d6c2fcda531b931cfcefa29268c105cc5b4b"
+    },
+    {
+     "at": "2026-12-26T18:55:02Z",
+     "message": "chore(plan): the evidence of I0511, I0513 and I0514, read on production and in CI",
+     "url": "https://github.com/korczis/grand-finale/commit/e2b3260cef9f44049ea3d0ba05068bf132ecbb2c"
+    },
+    {
+     "at": "2026-12-26T18:48:52Z",
+     "message": "feat(connect): an e-mail check-in can be tried in the browser with its own reading (I0512)",
+     "url": "https://github.com/korczis/grand-finale/commit/db2d6274b27ffd6f588c60571f2da6d99c1a9e95"
+    },
+    {
+     "at": "2026-12-26T18:21:12Z",
+     "message": "docs(adr): a connector is tried for real in the reader's browser, or says why not (I0512)",
+     "url": "https://github.com/korczis/grand-finale/commit/ff2f7d010aeb85e433062611f555328d4bae96b3"
+    },
+    {
+     "at": "2026-12-26T17:32:19Z",
+     "message": "test(model): the question about the routes is held for an SOS plan too (I0513)",
+     "url": "https://github.com/korczis/grand-finale/commit/af635b5b126c9c938a166e90b8052eddb54bf30e"
+    },
     {
      "at": "2026-12-26T15:29:07Z",
      "message": "Merge pull request #197 from korczis/feature/static-safety-proven",
@@ -294,61 +389,6 @@
      "at": "2026-12-26T02:05:50Z",
      "message": "Merge pull request #192 from korczis/fix/production-check-waits-for-assets",
      "url": "https://github.com/korczis/grand-finale/commit/2912169742a7da5af8845292523c8e7d717938a7"
-    },
-    {
-     "at": "2026-12-26T01:50:24Z",
-     "message": "feat(ci): a changed Rust line no test ran is refused (I0513)",
-     "url": "https://github.com/korczis/grand-finale/commit/3283caf7f2525b6434e7b48851a1e0985b3f749f"
-    },
-    {
-     "at": "2026-12-26T01:41:35Z",
-     "message": "test(xtask): the example bindings are generated, pruned and refused in a test (I0511)",
-     "url": "https://github.com/korczis/grand-finale/commit/6d10fefa371c90c6ec2e80d5d07aa661bf476e61"
-    },
-    {
-     "at": "2026-12-26T01:31:02Z",
-     "message": "feat(api): connectors are public tools, each built one with a checked example (I0511)",
-     "url": "https://github.com/korczis/grand-finale/commit/814bc2f19a36d440da9ce466d0e8de6935317879"
-    },
-    {
-     "at": "2026-12-26T01:03:41Z",
-     "message": "fix(e2e): the production check waits for a script still on its way (I0490)",
-     "url": "https://github.com/korczis/grand-finale/commit/5235646759cf995ba0e3c33068cd2cd36acab457"
-    },
-    {
-     "at": "2026-12-25T18:47:00Z",
-     "message": "Merge pull request #188 from korczis/feature/algorithms-explained",
-     "url": "https://github.com/korczis/grand-finale/commit/e7ed2321aecaadeb25d22bc74952f4809b6518e2"
-    },
-    {
-     "at": "2026-12-25T18:46:47Z",
-     "message": "Merge pull request #189 from korczis/fix/select-arrow",
-     "url": "https://github.com/korczis/grand-finale/commit/147d2404b43e98e754edf3c02fd846fe4a655ab7"
-    },
-    {
-     "at": "2026-12-25T17:44:06Z",
-     "message": "fix(site): the text of a select ends before its arrow (I0507)",
-     "url": "https://github.com/korczis/grand-finale/commit/0230f4423f70a0d743244c825cf4a9033055c058"
-    },
-    {
-     "at": "2026-12-25T17:13:57Z",
-     "message": "Merge origin/main into feature/algorithms-explained",
-     "url": "https://github.com/korczis/grand-finale/commit/dbb6cfd8bf0352c481dba7f8b7f64fe451c7efe2"
-    },
-    {
-     "at": "2026-12-25T16:37:50Z",
-     "message": "feat(site): each algorithm in use runs in the page, checked and timed there (I0510)",
-     "url": "https://github.com/korczis/grand-finale/commit/e9d476df580de42db5b9b5b673b15731f5a0f40c"
-    },
-    {
-     "at": "2026-12-25T16:11:37Z",
-     "message": "Merge pull request #187 from korczis/feature/connector-modules",
-     "url": "https://github.com/korczis/grand-finale/commit/b37953483bb17b8068f854fafec2a8960078046e"
-    },
-    {
-     "at": "2026-12-25T15:42:05Z",
-     "message": "test(site): the lessons test has the time its neighbours have (I0510)",
-     "url": "https://github.com/korczis/grand-finale/commit/87d5a748f96e71c7fcfaaf24979c8b2fdefb4fb1"
     }
    ],
    "languages": [
@@ -362,7 +402,7 @@
     },
     {
      "name": "HTML",
-     "share": 7.6
+     "share": 7.7
     },
     {
      "name": "Lean",
@@ -395,16 +435,443 @@
    "supervised": true
   },
   {
+   "name": "algoglyph",
+   "period": 12,
+   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+   "category": "science",
+   "language": "TypeScript",
+   "created_at": "2026-11-11T18:09:38Z",
+   "pushed_at": "2026-12-26T23:43:46Z",
+   "last_commit": "2026-12-26T22:43:29Z",
+   "last_message": "Merge pull request #198 from korczis/integration/everything",
+   "commits": [
+    {
+     "at": "2026-12-26T22:43:29Z",
+     "message": "Merge pull request #198 from korczis/integration/everything",
+     "url": "https://github.com/korczis/algoglyph/commit/a0a3f78dbc0e1baf497573af2ac07a544503eba7"
+    },
+    {
+     "at": "2026-12-26T20:48:16Z",
+     "message": "fix(ci): the capability matrix prints its whole list before it ends",
+     "url": "https://github.com/korczis/algoglyph/commit/b2accabbc3d2cfe91d2506bbc59b1ac3b604555a"
+    },
+    {
+     "at": "2026-12-26T17:54:47Z",
+     "message": "fix(contract): three contracts carry the digest of the references they now name",
+     "url": "https://github.com/korczis/algoglyph/commit/2eb43d5e8a19e0d9a6d27b66f286c9f39ecdd53b"
+    },
+    {
+     "at": "2026-12-26T16:45:10Z",
+     "message": "Merge the contract walk with one page per algorithm, dealt to the parts",
+     "url": "https://github.com/korczis/algoglyph/commit/b271103e735636d55f876aa44e4e59a55383dc87"
+    },
+    {
+     "at": "2026-12-26T16:16:21Z",
+     "message": "fix(ci): the contract walk is dealt over the shards, a page per algorithm",
+     "url": "https://github.com/korczis/algoglyph/commit/f751b01eb5fb7bd2a27e7e0203bbd21943b3031c"
+    },
+    {
+     "at": "2026-12-26T16:07:47Z",
+     "message": "Merge the case theorems of additive-congruential and strassen",
+     "url": "https://github.com/korczis/algoglyph/commit/bb511ce0078d4b8a4fd1b29ef2e4b5692954b4b4"
+    },
+    {
+     "at": "2026-12-26T15:36:00Z",
+     "message": "feat(proofs): the reference cases of two more papers are proved in Lean",
+     "url": "https://github.com/korczis/algoglyph/commit/fb4592787e331fbe2f30f74cfe3632bb42ae7f2e"
+    },
+    {
+     "at": "2026-12-26T15:28:14Z",
+     "message": "docs(papers): five book references say which chapter they mean",
+     "url": "https://github.com/korczis/algoglyph/commit/6590941018f49c9c190e68939647355e9c248dd1"
+    },
+    {
+     "at": "2026-12-26T14:49:21Z",
+     "message": "fix(dsp): the modulation plate and its list say what they do and can be set",
+     "url": "https://github.com/korczis/algoglyph/commit/08d646ced54bada5c762ec44f4c3a527b819fc31"
+    },
+    {
+     "at": "2026-12-26T13:10:44Z",
+     "message": "fix(contract): the planted-defect control asks each oracle's own judgement first",
+     "url": "https://github.com/korczis/algoglyph/commit/22f0e0b3d97883447a4082684ce71f43d1da60e3"
+    },
+    {
+     "at": "2026-12-26T13:10:43Z",
+     "message": "Merge origin/main, which holds #196 already",
+     "url": "https://github.com/korczis/algoglyph/commit/6302017fb85e05bfa8b72aadb3938af746c64cbd"
+    },
+    {
+     "at": "2026-12-26T12:54:31Z",
+     "message": "Merge PRs #186, #187, #190, #195, #197 and the last commits of #184, #191 and #196 into the train",
+     "url": "https://github.com/korczis/algoglyph/commit/92ce3451de3c848a7d8897fbac385b20e94221d2"
+    },
+    {
+     "at": "2026-12-26T12:41:04Z",
+     "message": "Merge pull request #196 from korczis/fix/mcp-tools-list-in-time",
+     "url": "https://github.com/korczis/algoglyph/commit/625c7694db21a401279eb9818eeb7e63b643fdde"
+    },
+    {
+     "at": "2026-12-26T11:48:51Z",
+     "message": "Merge PR #185 into the train of every open pull request",
+     "url": "https://github.com/korczis/algoglyph/commit/6c467367d6b84499ea1546801bed04265b9e415d"
+    },
+    {
+     "at": "2026-12-26T11:48:51Z",
+     "message": "Merge PR #183 into the train of every open pull request",
+     "url": "https://github.com/korczis/algoglyph/commit/5f0af74f11eee069b3bee5ef47dbc4272426da0b"
+    },
+    {
+     "at": "2026-12-26T11:48:38Z",
+     "message": "Merge PR #191 into the train of every open pull request",
+     "url": "https://github.com/korczis/algoglyph/commit/c400210b431bb93d6bf98f0c218bf92575843410"
+    },
+    {
+     "at": "2026-12-26T11:48:20Z",
+     "message": "Merge PR #196 into the train of every open pull request",
+     "url": "https://github.com/korczis/algoglyph/commit/168eba30c654707ae6275e60e400f8fc9fdadc99"
+    },
+    {
+     "at": "2026-12-26T11:48:19Z",
+     "message": "Merge PR #189 into the train of every open pull request",
+     "url": "https://github.com/korczis/algoglyph/commit/ca0a391714bd0dc79a25d1c8c51a4f9ec0bd383d"
+    },
+    {
+     "at": "2026-12-26T11:48:17Z",
+     "message": "Merge PR #188 into the train of every open pull request",
+     "url": "https://github.com/korczis/algoglyph/commit/b46ecdc725fa39419d268e0f959a8aaac2f65441"
+    },
+    {
+     "at": "2026-12-26T11:48:14Z",
+     "message": "Merge PR #184 into the train of every open pull request",
+     "url": "https://github.com/korczis/algoglyph/commit/56eb1f2e3211d5bdd4154631cc18d5e4d45d95f6"
+    },
+    {
+     "at": "2026-12-26T11:26:40Z",
+     "message": "feat(lab): the eye and the spectrum of a modulation, beside its decision points",
+     "url": "https://github.com/korczis/algoglyph/commit/c40337398e65ecc39881b89c8b19b7442038a795"
+    },
+    {
+     "at": "2026-12-26T11:23:13Z",
+     "message": "test(runtime): the recorded schemas are proved over a model and timed",
+     "url": "https://github.com/korczis/algoglyph/commit/7dc03f51ca7836ff401f42911f9586dd37aa9d6b"
+    },
+    {
+     "at": "2026-12-26T11:10:15Z",
+     "message": "docs(prompts): the coverage crate is named by its pull request until it lands",
+     "url": "https://github.com/korczis/algoglyph/commit/5fe2be03ec483ae709f61e91ffd0347dd7e2c2ed"
+    },
+    {
+     "at": "2026-12-26T11:08:49Z",
+     "message": "docs(prompt): the Rhai coverage crate is named by its pull request until main has it",
+     "url": "https://github.com/korczis/algoglyph/commit/443059b5069560365338915338a6b031a7bd7b6e"
+    },
+    {
+     "at": "2026-12-26T11:00:53Z",
+     "message": "fix(ci): the book section parks the page behind it, so a lesson loads in time",
+     "url": "https://github.com/korczis/algoglyph/commit/34c09c2a105325e6c02873d46a7917433e70664e"
+    },
+    {
+     "at": "2026-12-26T10:47:15Z",
+     "message": "fix(ci): the book section parks the page behind it, so a lesson loads in time",
+     "url": "https://github.com/korczis/algoglyph/commit/5938b01de5184e7208bfb8f11371417daa54d5d1"
+    },
+    {
+     "at": "2026-12-26T10:45:25Z",
+     "message": "Merge remote-tracking branch 'origin/feature/modem' into feature/modem-live",
+     "url": "https://github.com/korczis/algoglyph/commit/e709325fa5aa1f9a6dacdd2c945abbcbff410a4a"
+    },
+    {
+     "at": "2026-12-26T10:38:52Z",
+     "message": "feat(dsp): twenty modulations received live, each with the settings it lists",
+     "url": "https://github.com/korczis/algoglyph/commit/ddee7d3f08f5160a194d59ca722ffd1d8fcb825f"
+    },
+    {
+     "at": "2026-12-26T10:31:50Z",
+     "message": "fix(mcp): the installed server lists its tools within Claude Code's limit",
+     "url": "https://github.com/korczis/algoglyph/commit/5052bf4b9676c316a02e5d7a4a4471459d4351b2"
+    },
+    {
+     "at": "2026-12-26T10:23:38Z",
+     "message": "feat(union-find): five ways to keep connected sites, and their lab, are complete",
+     "url": "https://github.com/korczis/algoglyph/commit/de3bc9cb5246fd0c7e7bd9e9d4c3eea0f17a1795"
+    }
+   ],
+   "languages": [
+    {
+     "name": "TypeScript",
+     "share": 60.7
+    },
+    {
+     "name": "Rust",
+     "share": 15.3
+    },
+    {
+     "name": "JavaScript",
+     "share": 11.8
+    },
+    {
+     "name": "Lean",
+     "share": 6.7
+    },
+    {
+     "name": "Rhai",
+     "share": 4
+    },
+    {
+     "name": "HTML",
+     "share": 1.1
+    }
+   ],
+   "readme": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js simulations whose every number is measured from the running state.",
+   "readme_shared": false,
+   "description_shared": false,
+   "topics": [
+    "algorithms",
+    "alpinejs",
+    "creative-coding",
+    "data-visualization",
+    "flowbite",
+    "generative-art",
+    "majordomus",
+    "p5js",
+    "physics-simulation",
+    "tailwindcss",
+    "typescript",
+    "webgl"
+   ],
+   "hosts": {
+    "github": "https://github.com/korczis/algoglyph"
+   },
+   "site": "https://korczis.github.io/algoglyph/",
+   "curated": true,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "waveglass",
+   "period": 12,
+   "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+   "category": "science",
+   "language": "JavaScript",
+   "created_at": "2026-12-13T20:59:22Z",
+   "pushed_at": "2026-12-26T23:34:10Z",
+   "last_commit": "2026-12-26T17:13:43Z",
+   "last_message": "Merge pull request #111 from korczis/fix/flipper-session",
+   "commits": [
+    {
+     "at": "2026-12-26T17:13:43Z",
+     "message": "Merge pull request #111 from korczis/fix/flipper-session",
+     "url": "https://github.com/korczis/waveglass/commit/1ddbabe6a5003613b571ed7991798ef001a36727"
+    },
+    {
+     "at": "2026-12-26T16:00:07Z",
+     "message": "feat(radios): expose connection facts, test Rhai examples and prove selector navigation",
+     "url": "https://github.com/korczis/waveglass/commit/944b4f553e0410bf65e7d1436e06c4edab30938a"
+    },
+    {
+     "at": "2026-12-26T15:05:34Z",
+     "message": "test(radios): verify the selector releases and reopens a live WebRTC radio",
+     "url": "https://github.com/korczis/waveglass/commit/28b24eff038ef3b4e661ee78691ed705f5beebd2"
+    },
+    {
+     "at": "2026-12-26T14:39:47Z",
+     "message": "test(radios): exercise the audio worker with USB samples queued before startup",
+     "url": "https://github.com/korczis/waveglass/commit/8155acbef7c587c0c1dc610d98aa98ad71d990b3"
+    },
+    {
+     "at": "2026-12-26T14:13:15Z",
+     "message": "test(radios): exercise a bridge dropping out during selection and returning",
+     "url": "https://github.com/korczis/waveglass/commit/9d8d8ce5b2c17a0309f4b52c97c71ade53b18213"
+    },
+    {
+     "at": "2026-12-26T13:45:31Z",
+     "message": "fix(radios): keep late connections and tuning replies from replacing the latest choice",
+     "url": "https://github.com/korczis/waveglass/commit/45091cdd93869a9f4c13fd457285b2b66e909ffb"
+    },
+    {
+     "at": "2026-12-26T12:45:49Z",
+     "message": "fix(flipper): connect from the radio selector at startup and recover USB sessions",
+     "url": "https://github.com/korczis/waveglass/commit/51af8bf7e09bd569fe5e8b867d6066b58ed2773a"
+    },
+    {
+     "at": "2026-12-26T10:52:43Z",
+     "message": "Merge pull request #99 from korczis/feature/python-gone",
+     "url": "https://github.com/korczis/waveglass/commit/d3d7da2f2d57625ece63a2d0d29a413ccef6c70d"
+    },
+    {
+     "at": "2026-12-26T09:52:02Z",
+     "message": "fix(ci): the Rust reading counts small functions where they are written",
+     "url": "https://github.com/korczis/waveglass/commit/8d2f9ac29902b37150ea38ca8d39f738092ac2f3"
+    },
+    {
+     "at": "2026-12-26T09:38:56Z",
+     "message": "fix(test): a slow reader is asked once every reader has its item",
+     "url": "https://github.com/korczis/waveglass/commit/f6c0fa6d8bf0a099fbd5643d0726521d30d10845"
+    },
+    {
+     "at": "2026-12-26T08:25:07Z",
+     "message": "ci: the whole job needs about 45 minutes, and has 60",
+     "url": "https://github.com/korczis/waveglass/commit/b955c5cc5718e1f0203437308852f65967dd5376"
+    },
+    {
+     "at": "2026-12-26T07:17:35Z",
+     "message": "fix(test): a program's output is read for as long as it runs",
+     "url": "https://github.com/korczis/waveglass/commit/6ffd97641e8ef785538df9972289fdaf1f22d6de"
+    },
+    {
+     "at": "2026-12-26T07:11:02Z",
+     "message": "test(ws): a write that fails ends the whole connection, every time",
+     "url": "https://github.com/korczis/waveglass/commit/6302e6110f2fbd0ae7238a2f42c38c06e2598211"
+    },
+    {
+     "at": "2026-12-26T06:43:56Z",
+     "message": "merge: feature/stations-sorted-join, the silence after a retune is counted in sound too",
+     "url": "https://github.com/korczis/waveglass/commit/1bcf75bf88095644b08fbf20a06a2525a111bc4c"
+    },
+    {
+     "at": "2026-12-26T06:43:35Z",
+     "message": "fix(hush): the silence between two stations is counted in sound too, so noise that comes late is not heard",
+     "url": "https://github.com/korczis/waveglass/commit/f3efb0fd9ce096102383fcb79674a827878d17ec"
+    },
+    {
+     "at": "2026-12-26T06:38:45Z",
+     "message": "merge: fix/remote-says-it-stands",
+     "url": "https://github.com/korczis/waveglass/commit/43ab35c0a1ceaab1ac5791516b34559438326c7d"
+    },
+    {
+     "at": "2026-12-26T06:38:00Z",
+     "message": "merge: feature/stations-sorted-join",
+     "url": "https://github.com/korczis/waveglass/commit/f15dc985256e5658721d839c93e72ec040f5bc9b"
+    },
+    {
+     "at": "2026-12-26T06:37:25Z",
+     "message": "merge: main with the Holtek chips and the framing proof (#91, #97)",
+     "url": "https://github.com/korczis/waveglass/commit/b14a704f9c8a8f567b1d70c969ae89f6c757bb06"
+    },
+    {
+     "at": "2026-12-26T06:35:03Z",
+     "message": "merge: the browser steps of feature/stations-sorted (6f4ce99)",
+     "url": "https://github.com/korczis/waveglass/commit/dbd4666aad1ac5d0c87be318e53c672f79e1306d"
+    },
+    {
+     "at": "2026-12-26T06:34:24Z",
+     "message": "merge: feature/python-gone (4170c5e) into the sorted stations",
+     "url": "https://github.com/korczis/waveglass/commit/633b484a912e0bad550354d7ee727b2a1dd0bed0"
+    },
+    {
+     "at": "2026-12-26T06:32:57Z",
+     "message": "feat(proofs): prove the gap-first framing shift of the decoder's rows() (#97)",
+     "url": "https://github.com/korczis/waveglass/commit/8ce59f5aa3deb6b6004e0edc8a51de9e908758db"
+    },
+    {
+     "at": "2026-12-26T06:30:45Z",
+     "message": "test(e2e): the silence on both engines, a row that goes, a long FLAC and a format that fails, in a real browser",
+     "url": "https://github.com/korczis/waveglass/commit/6f4ce995db1c2447975c49c104468ddc64e1c14b"
+    },
+    {
+     "at": "2026-12-26T06:30:43Z",
+     "message": "fix(protocols): read the Holtek HT12E and HT6P20 as the gap-first chips they are (#91)",
+     "url": "https://github.com/korczis/waveglass/commit/0ae16022cf111a78bbc26240fd0d52922a994581"
+    },
+    {
+     "at": "2026-12-26T06:26:49Z",
+     "message": "fix(test): strongest first is judged as it is promised, two of nearly one level in either order",
+     "url": "https://github.com/korczis/waveglass/commit/f04374d7758eb2053c6779caa74dff9398f72285"
+    },
+    {
+     "at": "2026-12-26T06:25:27Z",
+     "message": "fix(tips): the pointer under a closing tip does not cancel the one the keyboard asked for",
+     "url": "https://github.com/korczis/waveglass/commit/91bd490247e5e185fcef63ad31d0ef75c0266bd4"
+    },
+    {
+     "at": "2026-12-26T06:20:16Z",
+     "message": "fix(remote): a connection says it stands, however late the browser names its way",
+     "url": "https://github.com/korczis/waveglass/commit/ca98a13a918b3f1e1da1a30392f990e990f40eba"
+    },
+    {
+     "at": "2026-12-26T06:20:16Z",
+     "message": "fix(watch): a station whose peak swings with its sound is one signal",
+     "url": "https://github.com/korczis/waveglass/commit/80e609ebdba0d44c9882f70b4691cee96e809f92"
+    },
+    {
+     "at": "2026-12-26T06:20:16Z",
+     "message": "fix(bench): the band of watch has a name of its own",
+     "url": "https://github.com/korczis/waveglass/commit/037ff594c156916cc33f8b0adc9455541be0d7b4"
+    },
+    {
+     "at": "2026-12-26T06:16:11Z",
+     "message": "test(json): the interface of the wasm modules has a test of its own",
+     "url": "https://github.com/korczis/waveglass/commit/4170c5e98e6972d788cc55e47842819943435ab5"
+    },
+    {
+     "at": "2026-12-26T06:05:54Z",
+     "message": "merge: the rendezvous in Rust, up to date (#60)",
+     "url": "https://github.com/korczis/waveglass/commit/04b1645b667eb563e261ea8b480ef4a6cfdbb679"
+    }
+   ],
+   "languages": [
+    {
+     "name": "JavaScript",
+     "share": 59.1
+    },
+    {
+     "name": "Rust",
+     "share": 30.3
+    },
+    {
+     "name": "HTML",
+     "share": 5
+    },
+    {
+     "name": "Lean",
+     "share": 4.2
+    },
+    {
+     "name": "Rhai",
+     "share": 0.6
+    },
+    {
+     "name": "Shell",
+     "share": 0.5
+    }
+   ],
+   "readme": "A software-defined radio in your browser: spectrum, waterfall, and a WFM, NFM and AM receiver with stereo and RDS, shared by every browser, script and agent on your network.",
+   "readme_shared": false,
+   "description_shared": false,
+   "topics": [
+    "echarts",
+    "fm-radio",
+    "hackrf",
+    "mcp",
+    "sdr",
+    "soapysdr",
+    "software-defined-radio",
+    "webaudio"
+   ],
+   "hosts": {
+    "github": "https://github.com/korczis/waveglass"
+   },
+   "site": "https://korczis.github.io/waveglass/",
+   "curated": true,
+   "stars": 0,
+   "supervised": true
+  },
+  {
    "name": "homenet-public",
    "period": 12,
    "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
    "category": "systems",
    "language": "JavaScript",
    "created_at": "2026-12-13T16:00:05Z",
-   "pushed_at": "2026-12-26T14:25:30Z",
-   "last_commit": "2026-12-26T14:25:27Z",
-   "last_message": "chore(export): publish homenet a4c9dbf",
+   "pushed_at": "2026-12-26T17:05:59Z",
+   "last_commit": "2026-12-26T17:05:57Z",
+   "last_message": "chore(export): publish homenet 9c27146",
    "commits": [
+    {
+     "at": "2026-12-26T17:05:57Z",
+     "message": "chore(export): publish homenet 9c27146",
+     "url": "https://github.com/korczis/homenet-public/commit/6145b40ad6aecd1a160224dad3e9cea6b2173349"
+    },
     {
      "at": "2026-12-26T14:25:27Z",
      "message": "chore(export): publish homenet a4c9dbf",
@@ -549,21 +1016,16 @@
      "at": "2026-12-17T21:20:29Z",
      "message": "chore(export): publish homenet d4da3fb",
      "url": "https://github.com/korczis/homenet-public/commit/d60cb3c32c9b33a457ea42fa70219b7828d1704a"
-    },
-    {
-     "at": "2026-12-17T21:13:26Z",
-     "message": "chore(export): publish homenet 537487f",
-     "url": "https://github.com/korczis/homenet-public/commit/376a68576c5dded9c6c247d705305ea3b6f5c98d"
     }
    ],
    "languages": [
     {
      "name": "JavaScript",
-     "share": 72.1
+     "share": 71.5
     },
     {
      "name": "TypeScript",
-     "share": 27.5
+     "share": 28.1
     },
     {
      "name": "CSS",
@@ -587,438 +1049,21 @@
    "supervised": false
   },
   {
-   "name": "algoglyph",
-   "period": 12,
-   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-   "category": "science",
-   "language": "TypeScript",
-   "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-26T15:11:45Z",
-   "last_commit": "2026-12-26T12:41:04Z",
-   "last_message": "Merge pull request #196 from korczis/fix/mcp-tools-list-in-time",
-   "commits": [
-    {
-     "at": "2026-12-26T12:41:04Z",
-     "message": "Merge pull request #196 from korczis/fix/mcp-tools-list-in-time",
-     "url": "https://github.com/korczis/algoglyph/commit/625c7694db21a401279eb9818eeb7e63b643fdde"
-    },
-    {
-     "at": "2026-12-26T11:23:13Z",
-     "message": "test(runtime): the recorded schemas are proved over a model and timed",
-     "url": "https://github.com/korczis/algoglyph/commit/7dc03f51ca7836ff401f42911f9586dd37aa9d6b"
-    },
-    {
-     "at": "2026-12-26T10:31:50Z",
-     "message": "fix(mcp): the installed server lists its tools within Claude Code's limit",
-     "url": "https://github.com/korczis/algoglyph/commit/5052bf4b9676c316a02e5d7a4a4471459d4351b2"
-    },
-    {
-     "at": "2026-12-25T19:43:23Z",
-     "message": "Merge pull request #171 from korczis/feature/dsp-mode-s",
-     "url": "https://github.com/korczis/algoglyph/commit/0f8c0c7ccb290fc04ab0a5f75e9d9b04c8311715"
-    },
-    {
-     "at": "2026-12-25T15:21:54Z",
-     "message": "Merge pull request #168 from korczis/feature/direction-optimizing-bfs",
-     "url": "https://github.com/korczis/algoglyph/commit/dad1709c88f96a2f0d131f6e8e0347711c429efd"
-    },
-    {
-     "at": "2026-12-25T11:24:56Z",
-     "message": "Merge pull request #172 from korczis/fix/pr-runs-leave-runners-free",
-     "url": "https://github.com/korczis/algoglyph/commit/91e235731c838116070d276e5a57ec92f78ab544"
-    },
-    {
-     "at": "2026-12-25T10:59:54Z",
-     "message": "Merge pull request #169 from korczis/fix/inputs-gate-waits-for-the-worker",
-     "url": "https://github.com/korczis/algoglyph/commit/089ba8a86a434d653ed724248b9ece0f621186c4"
-    },
-    {
-     "at": "2026-12-25T09:28:46Z",
-     "message": "fix(ci): a pull request's run holds at most five hosted runners",
-     "url": "https://github.com/korczis/algoglyph/commit/06fdcb5db36f36474c33560863bcbf32be05ba67"
-    },
-    {
-     "at": "2026-12-25T08:07:46Z",
-     "message": "feat(dsp): a Mode S and ADS-B receiver, as kernel, C ABI and capability",
-     "url": "https://github.com/korczis/algoglyph/commit/9fee489da741fb061cace16aa4d948c781193b38"
-    },
-    {
-     "at": "2026-12-25T07:31:29Z",
-     "message": "Merge branch 'main' into feature/direction-optimizing-bfs",
-     "url": "https://github.com/korczis/algoglyph/commit/5dc865c31a71c5113fd3298a51b5f99c7367257e"
-    },
-    {
-     "at": "2026-12-25T05:53:50Z",
-     "message": "Merge pull request #167 from korczis/feature/dsp-spectrum",
-     "url": "https://github.com/korczis/algoglyph/commit/f07f9759cc15b8beff82a6b9ed876df8ead1ad5d"
-    },
-    {
-     "at": "2026-12-25T04:24:23Z",
-     "message": "fix(ci): the inputs gate waits for a worker's answer before it reads a plate",
-     "url": "https://github.com/korczis/algoglyph/commit/eb9a7cb6c98855024c21e32963ba4a81ce48a76c"
-    },
-    {
-     "at": "2026-12-25T01:44:19Z",
-     "message": "fix(graphs): the direction-optimizing BFS plate's default run ends within a minute",
-     "url": "https://github.com/korczis/algoglyph/commit/844df8725153546710ca9a9b385a4c142bc7d981"
-    },
-    {
-     "at": "2026-12-25T01:23:08Z",
-     "message": "chore(dsp): merge main, and test the spectrum on every interface",
-     "url": "https://github.com/korczis/algoglyph/commit/21cc311bd38961fec0c8ae396efcbfaedeff79d2"
-    },
-    {
-     "at": "2026-12-25T00:59:08Z",
-     "message": "Merge remote-tracking branch 'origin/main' into feature/direction-optimizing-bfs",
-     "url": "https://github.com/korczis/algoglyph/commit/c2b34eb261cca33a4bcb5d3904fe72320cccbd17"
-    },
-    {
-     "at": "2026-12-25T00:58:27Z",
-     "message": "Merge pull request #166 from korczis/feature/ccw-intersection-whole",
-     "url": "https://github.com/korczis/algoglyph/commit/76dbcb7d2f41cf48f1e7d1614899edbb5fc7d5a4"
-    },
-    {
-     "at": "2026-12-24T23:26:59Z",
-     "message": "feat(dsp): one streaming spectrum analyser, as kernel, C ABI and capability",
-     "url": "https://github.com/korczis/algoglyph/commit/0af877f8466e9d1c84be72fbfaf04454fa023580"
-    },
-    {
-     "at": "2026-12-24T21:29:23Z",
-     "message": "Merge remote-tracking branch 'origin/feature/ccw-intersection-whole' into feature/direction-optimizing-bfs",
-     "url": "https://github.com/korczis/algoglyph/commit/b3c06e9b0e558ad11d0f7b795e75d136f2221716"
-    },
-    {
-     "at": "2026-12-24T21:25:49Z",
-     "message": "fix(gate): the livebook section waits for a slow page and still names one that hangs",
-     "url": "https://github.com/korczis/algoglyph/commit/5f282b445c5998bf3cdb6cee756cacec003fee21"
-    },
-    {
-     "at": "2026-12-24T21:22:38Z",
-     "message": "Merge branch 'fix/update-gate-lets-the-old-worker-finish' into feature/ccw-intersection-whole",
-     "url": "https://github.com/korczis/algoglyph/commit/920fc3286622472cf3706deb92904bb1e33f876b"
-    },
-    {
-     "at": "2026-12-24T21:11:00Z",
-     "message": "fix(ide): a Run pressed before the panel has its request waits for it",
-     "url": "https://github.com/korczis/algoglyph/commit/dbaab8d698b06ec7e7b880ea7667b9e9f78ad767"
-    },
-    {
-     "at": "2026-12-24T20:47:40Z",
-     "message": "fix(gate): the update section no longer holds the worker it waits to see replaced",
-     "url": "https://github.com/korczis/algoglyph/commit/afdf20de69903877c49c6ce98a8dfa44b5610fb9"
-    },
-    {
-     "at": "2026-12-24T20:26:44Z",
-     "message": "fix(graphs): the direction-optimizing package says what it does not promise",
-     "url": "https://github.com/korczis/algoglyph/commit/344a67dd7c0a7235cf15a8bb9d51b17202483d99"
-    },
-    {
-     "at": "2026-12-24T19:58:21Z",
-     "message": "feat(graphs): direction-optimizing BFS as a whole package, for graphs a few links deep",
-     "url": "https://github.com/korczis/algoglyph/commit/0b2a3ab82c0e7bd55f124d76354645406a833f2a"
-    },
-    {
-     "at": "2026-12-24T19:18:02Z",
-     "message": "perf(lab): the lab starts in 1.6 s instead of 2.6 s, and the livebook check says what it waits for",
-     "url": "https://github.com/korczis/algoglyph/commit/e082432e79917eb0013a4ce4e2b7bcc367e35dba"
-    },
-    {
-     "at": "2026-12-24T15:31:08Z",
-     "message": "feat(contract): the segment pairs are drawn, not listed",
-     "url": "https://github.com/korczis/algoglyph/commit/fce8290e917e25e9d953880810e1afd596b7162a"
-    },
-    {
-     "at": "2026-12-24T15:24:08Z",
-     "message": "feat(geometry): segment intersection as a whole package, with a complete proof and a kernel",
-     "url": "https://github.com/korczis/algoglyph/commit/d3a84079a2482152289beb0e96e5c83c879dfc7e"
-    },
-    {
-     "at": "2026-12-23T06:08:47Z",
-     "message": "Merge pull request #161 from korczis/feature/site-files",
-     "url": "https://github.com/korczis/algoglyph/commit/47d0821a8512979654ad9cbea0048165a39890a4"
-    },
-    {
-     "at": "2026-12-23T05:40:30Z",
-     "message": "Merge pull request #162 from korczis/docs/interaction-sorting",
-     "url": "https://github.com/korczis/algoglyph/commit/6ee2b7153685fc1fb8aafbc6e84d15e976c2b86a"
-    },
-    {
-     "at": "2026-12-23T04:10:22Z",
-     "message": "Merge pull request #160 from korczis/feature/camera-reads-an-arm",
-     "url": "https://github.com/korczis/algoglyph/commit/68e66fd62434376eb2cc9ffec50a866d38ec8220"
-    }
-   ],
-   "languages": [
-    {
-     "name": "TypeScript",
-     "share": 67.2
-    },
-    {
-     "name": "Rust",
-     "share": 13.2
-    },
-    {
-     "name": "JavaScript",
-     "share": 10.8
-    },
-    {
-     "name": "Lean",
-     "share": 4.3
-    },
-    {
-     "name": "Rhai",
-     "share": 2.9
-    },
-    {
-     "name": "HTML",
-     "share": 1.2
-    }
-   ],
-   "readme": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js simulations whose every number is measured from the running state.",
-   "readme_shared": false,
-   "description_shared": false,
-   "topics": [
-    "algorithms",
-    "alpinejs",
-    "creative-coding",
-    "data-visualization",
-    "flowbite",
-    "generative-art",
-    "majordomus",
-    "p5js",
-    "physics-simulation",
-    "tailwindcss",
-    "typescript",
-    "webgl"
-   ],
-   "hosts": {
-    "github": "https://github.com/korczis/algoglyph"
-   },
-   "site": "https://korczis.github.io/algoglyph/",
-   "curated": true,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "waveglass",
-   "period": 12,
-   "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-   "category": "science",
-   "language": "JavaScript",
-   "created_at": "2026-12-13T20:59:22Z",
-   "pushed_at": "2026-12-26T16:18:12Z",
-   "last_commit": "2026-12-26T10:52:43Z",
-   "last_message": "Merge pull request #99 from korczis/feature/python-gone",
-   "commits": [
-    {
-     "at": "2026-12-26T10:52:43Z",
-     "message": "Merge pull request #99 from korczis/feature/python-gone",
-     "url": "https://github.com/korczis/waveglass/commit/d3d7da2f2d57625ece63a2d0d29a413ccef6c70d"
-    },
-    {
-     "at": "2026-12-26T09:52:02Z",
-     "message": "fix(ci): the Rust reading counts small functions where they are written",
-     "url": "https://github.com/korczis/waveglass/commit/8d2f9ac29902b37150ea38ca8d39f738092ac2f3"
-    },
-    {
-     "at": "2026-12-26T09:38:56Z",
-     "message": "fix(test): a slow reader is asked once every reader has its item",
-     "url": "https://github.com/korczis/waveglass/commit/f6c0fa6d8bf0a099fbd5643d0726521d30d10845"
-    },
-    {
-     "at": "2026-12-26T08:25:07Z",
-     "message": "ci: the whole job needs about 45 minutes, and has 60",
-     "url": "https://github.com/korczis/waveglass/commit/b955c5cc5718e1f0203437308852f65967dd5376"
-    },
-    {
-     "at": "2026-12-26T07:17:35Z",
-     "message": "fix(test): a program's output is read for as long as it runs",
-     "url": "https://github.com/korczis/waveglass/commit/6ffd97641e8ef785538df9972289fdaf1f22d6de"
-    },
-    {
-     "at": "2026-12-26T07:11:02Z",
-     "message": "test(ws): a write that fails ends the whole connection, every time",
-     "url": "https://github.com/korczis/waveglass/commit/6302e6110f2fbd0ae7238a2f42c38c06e2598211"
-    },
-    {
-     "at": "2026-12-26T06:43:56Z",
-     "message": "merge: feature/stations-sorted-join, the silence after a retune is counted in sound too",
-     "url": "https://github.com/korczis/waveglass/commit/1bcf75bf88095644b08fbf20a06a2525a111bc4c"
-    },
-    {
-     "at": "2026-12-26T06:43:35Z",
-     "message": "fix(hush): the silence between two stations is counted in sound too, so noise that comes late is not heard",
-     "url": "https://github.com/korczis/waveglass/commit/f3efb0fd9ce096102383fcb79674a827878d17ec"
-    },
-    {
-     "at": "2026-12-26T06:38:45Z",
-     "message": "merge: fix/remote-says-it-stands",
-     "url": "https://github.com/korczis/waveglass/commit/43ab35c0a1ceaab1ac5791516b34559438326c7d"
-    },
-    {
-     "at": "2026-12-26T06:38:00Z",
-     "message": "merge: feature/stations-sorted-join",
-     "url": "https://github.com/korczis/waveglass/commit/f15dc985256e5658721d839c93e72ec040f5bc9b"
-    },
-    {
-     "at": "2026-12-26T06:37:25Z",
-     "message": "merge: main with the Holtek chips and the framing proof (#91, #97)",
-     "url": "https://github.com/korczis/waveglass/commit/b14a704f9c8a8f567b1d70c969ae89f6c757bb06"
-    },
-    {
-     "at": "2026-12-26T06:35:03Z",
-     "message": "merge: the browser steps of feature/stations-sorted (6f4ce99)",
-     "url": "https://github.com/korczis/waveglass/commit/dbd4666aad1ac5d0c87be318e53c672f79e1306d"
-    },
-    {
-     "at": "2026-12-26T06:34:24Z",
-     "message": "merge: feature/python-gone (4170c5e) into the sorted stations",
-     "url": "https://github.com/korczis/waveglass/commit/633b484a912e0bad550354d7ee727b2a1dd0bed0"
-    },
-    {
-     "at": "2026-12-26T06:32:57Z",
-     "message": "feat(proofs): prove the gap-first framing shift of the decoder's rows() (#97)",
-     "url": "https://github.com/korczis/waveglass/commit/8ce59f5aa3deb6b6004e0edc8a51de9e908758db"
-    },
-    {
-     "at": "2026-12-26T06:30:45Z",
-     "message": "test(e2e): the silence on both engines, a row that goes, a long FLAC and a format that fails, in a real browser",
-     "url": "https://github.com/korczis/waveglass/commit/6f4ce995db1c2447975c49c104468ddc64e1c14b"
-    },
-    {
-     "at": "2026-12-26T06:30:43Z",
-     "message": "fix(protocols): read the Holtek HT12E and HT6P20 as the gap-first chips they are (#91)",
-     "url": "https://github.com/korczis/waveglass/commit/0ae16022cf111a78bbc26240fd0d52922a994581"
-    },
-    {
-     "at": "2026-12-26T06:26:49Z",
-     "message": "fix(test): strongest first is judged as it is promised, two of nearly one level in either order",
-     "url": "https://github.com/korczis/waveglass/commit/f04374d7758eb2053c6779caa74dff9398f72285"
-    },
-    {
-     "at": "2026-12-26T06:25:27Z",
-     "message": "fix(tips): the pointer under a closing tip does not cancel the one the keyboard asked for",
-     "url": "https://github.com/korczis/waveglass/commit/91bd490247e5e185fcef63ad31d0ef75c0266bd4"
-    },
-    {
-     "at": "2026-12-26T06:20:16Z",
-     "message": "fix(remote): a connection says it stands, however late the browser names its way",
-     "url": "https://github.com/korczis/waveglass/commit/ca98a13a918b3f1e1da1a30392f990e990f40eba"
-    },
-    {
-     "at": "2026-12-26T06:20:16Z",
-     "message": "fix(watch): a station whose peak swings with its sound is one signal",
-     "url": "https://github.com/korczis/waveglass/commit/80e609ebdba0d44c9882f70b4691cee96e809f92"
-    },
-    {
-     "at": "2026-12-26T06:20:16Z",
-     "message": "fix(bench): the band of watch has a name of its own",
-     "url": "https://github.com/korczis/waveglass/commit/037ff594c156916cc33f8b0adc9455541be0d7b4"
-    },
-    {
-     "at": "2026-12-26T06:16:11Z",
-     "message": "test(json): the interface of the wasm modules has a test of its own",
-     "url": "https://github.com/korczis/waveglass/commit/4170c5e98e6972d788cc55e47842819943435ab5"
-    },
-    {
-     "at": "2026-12-26T06:05:54Z",
-     "message": "merge: the rendezvous in Rust, up to date (#60)",
-     "url": "https://github.com/korczis/waveglass/commit/04b1645b667eb563e261ea8b480ef4a6cfdbb679"
-    },
-    {
-     "at": "2026-12-26T06:05:30Z",
-     "message": "merge: the last of the smooth frames, the Rust radio and the spectrum core (#63, #65, #69)",
-     "url": "https://github.com/korczis/waveglass/commit/a518efdf899485cd32d8e8dcb94fd77158690783"
-    },
-    {
-     "at": "2026-12-26T06:00:58Z",
-     "message": "fix(remote): a radio's key is kept before the page says it may tune",
-     "url": "https://github.com/korczis/waveglass/commit/daecfa0a5d326ea7794a4f4cc5227877a875ff4b"
-    },
-    {
-     "at": "2026-12-26T05:55:09Z",
-     "message": "Merge branch 'feature/rust-radio' into feature/spectrum-core",
-     "url": "https://github.com/korczis/waveglass/commit/846a6ef51e4591b20fb843077a6972c558bd332d"
-    },
-    {
-     "at": "2026-12-26T05:55:06Z",
-     "message": "Merge branch 'feature/smooth-frames' into feature/rust-radio",
-     "url": "https://github.com/korczis/waveglass/commit/109a9572cbc91274f26ef8a79f067f2afd00e30b"
-    },
-    {
-     "at": "2026-12-26T05:54:41Z",
-     "message": "test(e2e): the tooltip's step answers the smooth stream too",
-     "url": "https://github.com/korczis/waveglass/commit/007c221893aa48172a27a64548fb625522baeaf0"
-    },
-    {
-     "at": "2026-12-26T05:50:31Z",
-     "message": "fix(proven): benchmarks run without coverage, with bounds a hosted runner holds",
-     "url": "https://github.com/korczis/waveglass/commit/2a341a14e8f131de99253b461eccbd9e70b28415"
-    },
-    {
-     "at": "2026-12-26T05:35:19Z",
-     "message": "merge: main with the landing's real radio (#88) and the live plates (#80)",
-     "url": "https://github.com/korczis/waveglass/commit/58d1f40885034d14220b335daf62ae88a40e6b93"
-    }
-   ],
-   "languages": [
-    {
-     "name": "JavaScript",
-     "share": 66.8
-    },
-    {
-     "name": "Python",
-     "share": 15.6
-    },
-    {
-     "name": "Rust",
-     "share": 7.4
-    },
-    {
-     "name": "HTML",
-     "share": 6.3
-    },
-    {
-     "name": "Lean",
-     "share": 2.2
-    },
-    {
-     "name": "Rhai",
-     "share": 0.8
-    }
-   ],
-   "readme": "A software-defined radio in your browser: spectrum, waterfall, and a WFM, NFM and AM receiver with stereo and RDS, shared by every browser, script and agent on your network.",
-   "readme_shared": false,
-   "description_shared": false,
-   "topics": [
-    "echarts",
-    "fm-radio",
-    "hackrf",
-    "mcp",
-    "sdr",
-    "soapysdr",
-    "software-defined-radio",
-    "webaudio"
-   ],
-   "hosts": {
-    "github": "https://github.com/korczis/waveglass"
-   },
-   "site": "https://korczis.github.io/waveglass/",
-   "curated": true,
-   "stars": 0,
-   "supervised": true
-  },
-  {
    "name": "korczis.github.io",
    "period": 12,
    "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
    "category": "web",
    "language": "JavaScript",
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-26T09:08:54Z",
-   "last_commit": "2026-12-26T09:06:23Z",
+   "pushed_at": "2026-12-26T16:28:50Z",
+   "last_commit": "2026-12-26T16:26:28Z",
    "last_message": "chore(data): refresh the snapshot and the index",
    "commits": [
+    {
+     "at": "2026-12-26T16:26:28Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/50adbefe95e5507f047d2cc019d7f45730487c82"
+    },
     {
      "at": "2026-12-26T09:06:23Z",
      "message": "chore(data): refresh the snapshot and the index",
@@ -1163,11 +1208,6 @@
      "at": "2026-12-24T19:07:42Z",
      "message": "chore(data): refresh the snapshot and the index",
      "url": "https://github.com/korczis/korczis.github.io/commit/a5fa4ed55d0120989f45a9b80ada917ea1dbde0a"
-    },
-    {
-     "at": "2026-12-24T11:53:16Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/7508e2e4d2a101d4d32e4d16ddc46bcd6af4474b"
     }
    ],
    "languages": [
@@ -1641,7 +1681,7 @@
    "category": "ai",
    "language": "Rust",
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-26T13:41:27Z",
+   "pushed_at": "2026-12-26T17:57:41Z",
    "last_commit": "2026-12-25T04:06:51Z",
    "last_message": "fix(ci): the audit plan asks the executable guard, and a fork guard reads as a planned runner",
    "commits": [

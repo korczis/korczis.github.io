@@ -1033,7 +1033,7 @@
           "created": "2026-11-11",
           "pushed": "2026-12-26",
           "primary": false,
-          "share": 10.8,
+          "share": 11.8,
           "via": [
             "code"
           ],
@@ -1109,7 +1109,7 @@
           "created": "2026-12-13",
           "pushed": "2026-12-26",
           "primary": true,
-          "share": 72.1,
+          "share": 71.5,
           "via": [
             "primary",
             "code"
@@ -1232,7 +1232,7 @@
           "created": "2026-12-13",
           "pushed": "2026-12-26",
           "primary": true,
-          "share": 66.8,
+          "share": 59.1,
           "via": [
             "primary",
             "code",
@@ -1242,10 +1242,10 @@
           "supervised": true,
           "uses": [
             "JavaScript",
-            "Python",
             "Rust",
             "HTML",
             "Lean",
+            "Python",
             "WebAssembly",
             "Apache ECharts",
             "Flowbite Pro",
@@ -1279,15 +1279,18 @@
           "created": "2026-12-25",
           "pushed": "2026-12-26",
           "primary": false,
-          "share": 8.8,
+          "share": 17.8,
           "via": [
             "code"
           ],
           "supervised": true,
           "uses": [
-            "HTML",
             "Rust",
             "JavaScript",
+            "HTML",
+            "Lean",
+            "Shell",
+            "CSS",
             "MCP",
             "OpenAPI",
             "Rhai"
@@ -4028,7 +4031,7 @@
           "created": "2026-11-11",
           "pushed": "2026-12-26",
           "primary": true,
-          "share": 67.2,
+          "share": 60.7,
           "via": [
             "primary",
             "code",
@@ -4078,7 +4081,7 @@
           "created": "2026-12-13",
           "pushed": "2026-12-26",
           "primary": false,
-          "share": 27.5,
+          "share": 28.1,
           "via": [
             "code",
             "files"
@@ -7144,7 +7147,7 @@
       "kind": "language",
       "counts": {
         "repos": 41,
-        "primary": 13,
+        "primary": 14,
         "sites": 12,
         "work": 41,
         "engagements": 0
@@ -7212,7 +7215,7 @@
           "created": "2026-11-11",
           "pushed": "2026-12-26",
           "primary": false,
-          "share": 13.2,
+          "share": 15.3,
           "via": [
             "code",
             "files"
@@ -7341,7 +7344,7 @@
           "created": "2026-12-13",
           "pushed": "2026-12-26",
           "primary": false,
-          "share": 7.4,
+          "share": 30.3,
           "via": [
             "code",
             "stack",
@@ -7350,10 +7353,10 @@
           "supervised": true,
           "uses": [
             "JavaScript",
-            "Python",
             "Rust",
             "HTML",
             "Lean",
+            "Python",
             "WebAssembly",
             "Apache ECharts",
             "Flowbite Pro",
@@ -7386,17 +7389,21 @@
           "summary_cs": null,
           "created": "2026-12-25",
           "pushed": "2026-12-26",
-          "primary": false,
-          "share": 27.1,
+          "primary": true,
+          "share": 65.4,
           "via": [
+            "primary",
             "code",
             "topic"
           ],
           "supervised": true,
           "uses": [
-            "HTML",
             "Rust",
             "JavaScript",
+            "HTML",
+            "Lean",
+            "Shell",
+            "CSS",
             "MCP",
             "OpenAPI",
             "Rhai"
@@ -8611,19 +8618,18 @@
           "created": "2026-12-13",
           "pushed": "2026-12-26",
           "primary": false,
-          "share": 15.6,
+          "share": null,
           "via": [
-            "code",
             "stack",
             "files"
           ],
           "supervised": true,
           "uses": [
             "JavaScript",
-            "Python",
             "Rust",
             "HTML",
             "Lean",
+            "Python",
             "WebAssembly",
             "Apache ECharts",
             "Flowbite Pro",
@@ -9371,21 +9377,21 @@
       "name": "Shell",
       "kind": "language",
       "counts": {
-        "repos": 44,
+        "repos": 45,
         "primary": 13,
-        "sites": 12,
-        "work": 44,
+        "sites": 13,
+        "work": 45,
         "engagements": 1
       },
       "first": 2013,
       "last": 2026,
       "categories": [
         {
-          "key": "systems",
-          "n": 10
+          "key": "tools",
+          "n": 11
         },
         {
-          "key": "tools",
+          "key": "systems",
           "n": 10
         },
         {
@@ -9470,6 +9476,37 @@
             "p5.js",
             "GitHub Actions",
             "GitHub Pages"
+          ]
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "work": true,
+          "slug": "weapon",
+          "site": "https://korczis.github.io/weapon/",
+          "category": "tools",
+          "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-12-25",
+          "pushed": "2026-12-26",
+          "primary": false,
+          "share": 1.2,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Lean",
+            "Shell",
+            "CSS",
+            "MCP",
+            "OpenAPI",
+            "Rhai"
           ]
         },
         {
@@ -10878,7 +10915,7 @@
       "kind": "language",
       "counts": {
         "repos": 46,
-        "primary": 6,
+        "primary": 5,
         "sites": 24,
         "work": 46,
         "engagements": 2
@@ -10938,7 +10975,7 @@
           "created": "2026-11-11",
           "pushed": "2026-12-26",
           "primary": false,
-          "share": 1.2,
+          "share": 1.1,
           "via": [
             "code"
           ],
@@ -10984,7 +11021,7 @@
           "created": "2026-12-17",
           "pushed": "2026-12-26",
           "primary": false,
-          "share": 7.6,
+          "share": 7.7,
           "via": [
             "code"
           ],
@@ -11099,17 +11136,17 @@
           "created": "2026-12-13",
           "pushed": "2026-12-26",
           "primary": false,
-          "share": 6.3,
+          "share": 5,
           "via": [
             "code"
           ],
           "supervised": true,
           "uses": [
             "JavaScript",
-            "Python",
             "Rust",
             "HTML",
             "Lean",
+            "Python",
             "WebAssembly",
             "Apache ECharts",
             "Flowbite Pro",
@@ -11142,17 +11179,19 @@
           "summary_cs": null,
           "created": "2026-12-25",
           "pushed": "2026-12-26",
-          "primary": true,
-          "share": 62,
+          "primary": false,
+          "share": 11.4,
           "via": [
-            "primary",
             "code"
           ],
           "supervised": true,
           "uses": [
-            "HTML",
             "Rust",
             "JavaScript",
+            "HTML",
+            "Lean",
+            "Shell",
+            "CSS",
             "MCP",
             "OpenAPI",
             "Rhai"
@@ -12528,10 +12567,10 @@
       "name": "CSS",
       "kind": "language",
       "counts": {
-        "repos": 30,
+        "repos": 31,
         "primary": 4,
-        "sites": 12,
-        "work": 30,
+        "sites": 13,
+        "work": 31,
         "engagements": 0
       },
       "first": 2014,
@@ -12543,7 +12582,7 @@
         },
         {
           "key": "tools",
-          "n": 7
+          "n": 8
         },
         {
           "key": "data",
@@ -12571,6 +12610,37 @@
         }
       ],
       "repos": [
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "work": true,
+          "slug": "weapon",
+          "site": "https://korczis.github.io/weapon/",
+          "category": "tools",
+          "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-12-25",
+          "pushed": "2026-12-26",
+          "primary": false,
+          "share": 1,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Lean",
+            "Shell",
+            "CSS",
+            "MCP",
+            "OpenAPI",
+            "Rhai"
+          ]
+        },
         {
           "name": "oscilla",
           "title": "Oscilla",
@@ -16151,10 +16221,10 @@
           "supervised": true,
           "uses": [
             "JavaScript",
-            "Python",
             "Rust",
             "HTML",
             "Lean",
+            "Python",
             "WebAssembly",
             "Apache ECharts",
             "Flowbite Pro",
@@ -17059,10 +17129,10 @@
           "supervised": true,
           "uses": [
             "JavaScript",
-            "Python",
             "Rust",
             "HTML",
             "Lean",
+            "Python",
             "WebAssembly",
             "Apache ECharts",
             "Flowbite Pro",
@@ -18014,10 +18084,10 @@
           "supervised": true,
           "uses": [
             "JavaScript",
-            "Python",
             "Rust",
             "HTML",
             "Lean",
+            "Python",
             "WebAssembly",
             "Apache ECharts",
             "Flowbite Pro",
@@ -19044,10 +19114,10 @@
           "supervised": true,
           "uses": [
             "JavaScript",
-            "Python",
             "Rust",
             "HTML",
             "Lean",
+            "Python",
             "WebAssembly",
             "Apache ECharts",
             "Flowbite Pro",
@@ -20891,10 +20961,10 @@
           "supervised": true,
           "uses": [
             "JavaScript",
-            "Python",
             "Rust",
             "HTML",
             "Lean",
+            "Python",
             "WebAssembly",
             "Apache ECharts",
             "Flowbite Pro",
@@ -20934,9 +21004,12 @@
           ],
           "supervised": true,
           "uses": [
-            "HTML",
             "Rust",
             "JavaScript",
+            "HTML",
+            "Lean",
+            "Shell",
+            "CSS",
             "MCP",
             "OpenAPI",
             "Rhai"
@@ -21375,10 +21448,10 @@
           "supervised": true,
           "uses": [
             "JavaScript",
-            "Python",
             "Rust",
             "HTML",
             "Lean",
+            "Python",
             "WebAssembly",
             "Apache ECharts",
             "Flowbite Pro",
@@ -21418,9 +21491,12 @@
           ],
           "supervised": true,
           "uses": [
-            "HTML",
             "Rust",
             "JavaScript",
+            "HTML",
+            "Lean",
+            "Shell",
+            "CSS",
             "MCP",
             "OpenAPI",
             "Rhai"
@@ -21761,10 +21837,10 @@
           "supervised": true,
           "uses": [
             "JavaScript",
-            "Python",
             "Rust",
             "HTML",
             "Lean",
+            "Python",
             "WebAssembly",
             "Apache ECharts",
             "Flowbite Pro",
@@ -22784,10 +22860,10 @@
           "supervised": true,
           "uses": [
             "JavaScript",
-            "Python",
             "Rust",
             "HTML",
             "Lean",
+            "Python",
             "WebAssembly",
             "Apache ECharts",
             "Flowbite Pro",
@@ -23172,10 +23248,10 @@
           "supervised": true,
           "uses": [
             "JavaScript",
-            "Python",
             "Rust",
             "HTML",
             "Lean",
+            "Python",
             "WebAssembly",
             "Apache ECharts",
             "Flowbite Pro",
@@ -24204,7 +24280,7 @@
           "created": "2026-11-11",
           "pushed": "2026-12-26",
           "primary": false,
-          "share": 2.9,
+          "share": 4,
           "via": [
             "code",
             "files"
@@ -24332,9 +24408,12 @@
           ],
           "supervised": true,
           "uses": [
-            "HTML",
             "Rust",
             "JavaScript",
+            "HTML",
+            "Lean",
+            "Shell",
+            "CSS",
             "MCP",
             "OpenAPI",
             "Rhai"
@@ -26728,10 +26807,10 @@
           "supervised": true,
           "uses": [
             "JavaScript",
-            "Python",
             "Rust",
             "HTML",
             "Lean",
+            "Python",
             "WebAssembly",
             "Apache ECharts",
             "Flowbite Pro",
@@ -27853,10 +27932,10 @@
           "supervised": true,
           "uses": [
             "JavaScript",
-            "Python",
             "Rust",
             "HTML",
             "Lean",
+            "Python",
             "WebAssembly",
             "Apache ECharts",
             "Flowbite Pro",
@@ -29791,10 +29870,10 @@
       "name": "Lean",
       "kind": "language",
       "counts": {
-        "repos": 3,
+        "repos": 4,
         "primary": 0,
-        "sites": 3,
-        "work": 3,
+        "sites": 4,
+        "work": 4,
         "engagements": 0
       },
       "first": 2026,
@@ -29806,6 +29885,10 @@
         },
         {
           "key": "security",
+          "n": 1
+        },
+        {
+          "key": "tools",
           "n": 1
         }
       ],
@@ -29824,7 +29907,7 @@
           "created": "2026-11-11",
           "pushed": "2026-12-26",
           "primary": false,
-          "share": 4.3,
+          "share": 6.7,
           "via": [
             "code",
             "files"
@@ -29901,17 +29984,17 @@
           "created": "2026-12-13",
           "pushed": "2026-12-26",
           "primary": false,
-          "share": 2.2,
+          "share": 4.2,
           "via": [
             "code"
           ],
           "supervised": true,
           "uses": [
             "JavaScript",
-            "Python",
             "Rust",
             "HTML",
             "Lean",
+            "Python",
             "WebAssembly",
             "Apache ECharts",
             "Flowbite Pro",
@@ -29929,6 +30012,37 @@
             "systemd",
             "GitHub Actions",
             "GitHub Pages"
+          ]
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "work": true,
+          "slug": "weapon",
+          "site": "https://korczis.github.io/weapon/",
+          "category": "tools",
+          "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-12-25",
+          "pushed": "2026-12-26",
+          "primary": false,
+          "share": 2.7,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Lean",
+            "Shell",
+            "CSS",
+            "MCP",
+            "OpenAPI",
+            "Rhai"
           ]
         }
       ],
@@ -41427,10 +41541,10 @@
           "supervised": true,
           "uses": [
             "JavaScript",
-            "Python",
             "Rust",
             "HTML",
             "Lean",
+            "Python",
             "WebAssembly",
             "Apache ECharts",
             "Flowbite Pro",
@@ -44666,10 +44780,10 @@
           "supervised": true,
           "uses": [
             "JavaScript",
-            "Python",
             "Rust",
             "HTML",
             "Lean",
+            "Python",
             "WebAssembly",
             "Apache ECharts",
             "Flowbite Pro",
@@ -47929,10 +48043,10 @@
           "supervised": true,
           "uses": [
             "JavaScript",
-            "Python",
             "Rust",
             "HTML",
             "Lean",
+            "Python",
             "WebAssembly",
             "Apache ECharts",
             "Flowbite Pro",
@@ -48657,10 +48771,10 @@
           "supervised": true,
           "uses": [
             "JavaScript",
-            "Python",
             "Rust",
             "HTML",
             "Lean",
+            "Python",
             "WebAssembly",
             "Apache ECharts",
             "Flowbite Pro",
@@ -50078,10 +50192,10 @@
           "supervised": true,
           "uses": [
             "JavaScript",
-            "Python",
             "Rust",
             "HTML",
             "Lean",
+            "Python",
             "WebAssembly",
             "Apache ECharts",
             "Flowbite Pro",
@@ -50998,10 +51112,10 @@
           "supervised": true,
           "uses": [
             "JavaScript",
-            "Python",
             "Rust",
             "HTML",
             "Lean",
+            "Python",
             "WebAssembly",
             "Apache ECharts",
             "Flowbite Pro",

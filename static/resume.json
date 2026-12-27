@@ -148,8 +148,8 @@
    "url": "https://korczis.github.io/glossary/rust/",
    "keywords": [
     "grand-finale",
-    "prismatic-majordomus",
-    "sig"
+    "weapon",
+    "prismatic-majordomus"
    ]
   },
   {
@@ -174,9 +174,9 @@
    "name": "HTML",
    "url": "https://korczis.github.io/glossary/html/",
    "keywords": [
-    "weapon",
     "catharsis-as-a-service",
-    "osint-case-ratcliffe-moscow-2026"
+    "osint-case-ratcliffe-moscow-2026",
+    "ApolloCrawler-github-io"
    ]
   },
   {
@@ -757,6 +757,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-26T16:23:55Z"
+  "lastModified": "2026-12-27T00:02:48Z"
  }
 }

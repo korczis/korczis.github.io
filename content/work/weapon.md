@@ -4,20 +4,20 @@ title = "weapon"
 description = "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai."
 template = "work.html"
 weight = 1
-updated = "2026-12-26T15:37:04Z"
+updated = "2026-12-26T23:30:24Z"
 
 [taxonomies]
-tags = ["Tools", "HTML", "Rust", "JavaScript"]
+tags = ["Tools", "Rust", "JavaScript", "HTML"]
 
 [extra]
 repo = "weapon"
-seo_title = "weapon: Tools in HTML, 2026 · Tomas Korcak"
+seo_title = "weapon: Tools in Rust, 2026 · Tomas Korcak"
 og_title = "weapon: A CEH / purple-team toolkit for authorized dev workspaces"
 og_description = "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai. Live site."
 og_image = "og/work-weapon.png"
 schema = "project"
-keywords = ["weapon", "Tools", "HTML", "Rust", "JavaScript", "ceh", "ethical-hacking", "mcp", "openapi", "purple-team", "rhai", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["html", "rust", "javascript", "lean", "shell", "just", "open-source", "github-pages", "repository", "commit"]
+keywords = ["weapon", "Tools", "Rust", "JavaScript", "HTML", "ceh", "ethical-hacking", "mcp", "openapi", "purple-team", "rhai", "2026", "GitHub", "Tomas Korcak", "korczis"]
+terms = ["rust", "javascript", "html", "lean", "shell", "css", "open-source", "github-pages", "repository", "commit"]
 related_work = []
 
 [[extra.viz]]
@@ -29,14 +29,14 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**weapon** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [HTML](@/glossary/html.md) (62 %), with [Rust](@/glossary/rust.md), [JavaScript](@/glossary/javascript.md) and [Lean](@/glossary/lean.md).
+**weapon** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [Rust](@/glossary/rust.md) (65.4 %), with [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md) and [Lean](@/glossary/lean.md).
 
-The [repository](@/glossary/repository.md) was created on 25 December 2026; its latest [commit](@/glossary/commit.md) is from 26 December 2026. It reads “<span data-verbatim>fix(ci): bust the build.json poll per attempt so verify sees the fresh deploy (\#15)</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 25 December 2026; its latest [commit](@/glossary/commit.md) is from 26 December 2026. It reads “<span data-verbatim>Merge pull request \#23 from korczis/fix/http-refuses-foreign-pages</span>”. That places it among the projects active in the last 12 months.
 
 It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/weapon/>.
 
 Its source is on [GitHub](https://github.com/korczis/weapon).
 
-Related work in [Tools](@/projects/tools.md): [vomaste.cz](@/work/vomaste-cz.md) (2026), [csv2psql](@/work/csv2psql.md) (2014–2026), [astronomists](@/work/astronomists.md) (2026) and [comtesse](@/work/comtesse.md) (2025).
+Related work in [Tools](@/projects/tools.md): [csv2psql](@/work/csv2psql.md) (2014–2026), [vomaste.cz](@/work/vomaste-cz.md) (2026), [astronomists](@/work/astronomists.md) (2026) and [prismatic](@/work/prismatic.md) (2025).
 
-*How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 22 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).
+*How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

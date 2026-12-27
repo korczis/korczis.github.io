@@ -3,11 +3,11 @@
 title = "waveglass"
 description = "A software-defined radio in the browser: WFM, NFM and AM you can hear."
 template = "work.html"
-weight = 5
-updated = "2026-12-26T10:52:43Z"
+weight = 4
+updated = "2026-12-26T17:13:43Z"
 
 [taxonomies]
-tags = ["Science and visualisation", "JavaScript", "Python", "Rust"]
+tags = ["Science and visualisation", "JavaScript", "Rust", "HTML"]
 
 [extra]
 repo = "waveglass"
@@ -16,8 +16,8 @@ og_title = "waveglass: A software-defined radio in the browser: WFM, NFM and AM 
 og_description = "A software-defined radio in the browser: WFM, NFM and AM you can hear. Live site. Source on GitHub. Supervised by Majordomus."
 og_image = "og/work-waveglass.png"
 schema = "project"
-keywords = ["waveglass", "Science and visualisation", "JavaScript", "Python", "Rust", "echarts", "fm-radio", "hackrf", "mcp", "sdr", "soapysdr", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["javascript", "python", "rust", "html", "lean", "rhai", "webassembly", "apache-echarts", "flowbite-pro", "numpy", "software-defined-radio", "web-audio", "web-workers", "mcp", "webmcp", "openapi", "tailwind-css", "alpine-js", "playwright", "axe-core", "systemd", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
+keywords = ["waveglass", "Science and visualisation", "JavaScript", "Rust", "HTML", "echarts", "fm-radio", "hackrf", "mcp", "sdr", "soapysdr", "2026", "GitHub", "Tomas Korcak", "korczis"]
+terms = ["javascript", "rust", "html", "lean", "rhai", "shell", "python", "webassembly", "apache-echarts", "flowbite-pro", "numpy", "software-defined-radio", "web-audio", "web-workers", "mcp", "webmcp", "openapi", "tailwind-css", "alpine-js", "playwright", "axe-core", "systemd", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "oscilla", "prismatic-majordomus"]
 
 [[extra.viz]]
@@ -39,17 +39,17 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**waveglass** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (66.8 %), with [Python](@/glossary/python.md), [Rust](@/glossary/rust.md) and [HTML](@/glossary/html.md).
+**waveglass** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (59.1 %), with [Rust](@/glossary/rust.md), [HTML](@/glossary/html.md) and [Lean](@/glossary/lean.md).
 
-The [repository](@/glossary/repository.md) was created on 13 December 2026; its latest [commit](@/glossary/commit.md) is from 26 December 2026. It reads “<span data-verbatim>Merge pull request \#99 from korczis/feature/python-gone</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 13 December 2026; its latest [commit](@/glossary/commit.md) is from 26 December 2026. It reads “<span data-verbatim>Merge pull request \#111 from korczis/fix/flipper-session</span>”. That places it among the projects active in the last 12 months.
 
-It is built with [WebAssembly](@/glossary/webassembly.md), [Apache ECharts](@/glossary/apache-echarts.md) and [Flowbite Pro](@/glossary/flowbite-pro.md).
+It is built with [Python](@/glossary/python.md), [WebAssembly](@/glossary/webassembly.md), [Apache ECharts](@/glossary/apache-echarts.md) and [Flowbite Pro](@/glossary/flowbite-pro.md).
 
 It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/waveglass/>.
 
 Its source is on [GitHub](https://github.com/korczis/waveglass).
 
-Related work in [Science and visualisation](@/projects/science.md): [algoglyph](@/work/algoglyph.md) (2026), [Prismatic BoxER](@/work/prismatic-boxer.md) (2026), [maze-rs](@/work/maze-rs.md) (2016–2026) and [Oscilla](@/work/oscilla.md) (2026).
+Related work in [Science and visualisation](@/projects/science.md): [algoglyph](@/work/algoglyph.md) (2026), [maze-rs](@/work/maze-rs.md) (2016–2026), [Prismatic BoxER](@/work/prismatic-boxer.md) (2026) and [Oscilla](@/work/oscilla.md) (2026).
 
 Its source proves that it builds on [algoglyph](@/work/algoglyph.md) (library).
 

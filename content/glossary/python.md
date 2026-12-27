@@ -17,7 +17,7 @@ definition = "A general-purpose language valued for readability, common in data 
 aliases = ["Python 2"]
 reference = { title = "python.org", url = "https://www.python.org/about/" }
 pages = ["cases/financial-group.md", "projects/data.md", "projects/knowledge.md", "projects/media.md", "projects/science.md", "projects/tools.md", "services/_index.md", "skills/_index.md", "skills/audit-trail.md", "skills/decision-support.md", "skills/document-extraction.md", "skills/due-diligence.md", "skills/entity-resolution.md", "skills/m-and-a-screening.md", "skills/osint-investigation.md", "work/apollo-box.md", "work/astronomists.md", "work/aws-lambda-docker.md", "work/big-png.md", "work/catharsis-as-a-service.md", "work/data-atlas.md", "work/docker-datasciencetoolbox.md", "work/docker-dstk.md", "work/kompendium-epistemicke-anihilace.md", "work/kuzu-ex.md", "work/majordomus-reel.md", "work/openttd-prismatic-bridge.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/pdf-renderer.md", "work/prismatic-flipperzero.md", "work/prismatic-majordomus.md", "work/prismatic.md", "work/server-nixos.md", "work/sig.md", "work/sonic-playground.md", "work/waveglass.md", "work/zdeny-docker.md", "_index.md"]
-related = ["javascript", "repository", "html", "shell", "open-source", "commit", "flowbite-pro", "tailwind-css"]
+related = ["javascript", "repository", "shell", "html", "open-source", "commit", "flowbite-pro", "tailwind-css"]
 og_title = "Python: glossary"
 og_image = "og/glossary-python.png"
 keywords = ["Python", "Programming language", "Glossary", "Tomas Korcak"]

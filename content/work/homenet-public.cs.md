@@ -3,8 +3,8 @@
 title = "homenet"
 description = "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert."
 template = "work.html"
-weight = 3
-updated = "2026-12-26T14:25:27Z"
+weight = 5
+updated = "2026-12-26T17:05:57Z"
 
 [taxonomies]
 tags = ["Systémy a infrastruktura", "JavaScript", "TypeScript", "CSS"]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**homenet** je projekt z kategorie [Systémy a infrastruktura](@/projects/systems.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (72,1 %), dále [TypeScript](@/glossary/typescript.cs.md), [CSS](@/glossary/css.cs.md) a [Shell](@/glossary/shell.cs.md).
+**homenet** je projekt z kategorie [Systémy a infrastruktura](@/projects/systems.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (71,5 %), dále [TypeScript](@/glossary/typescript.cs.md), [CSS](@/glossary/css.cs.md) a [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 13. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 26. prosince 2026. Zní „<span data-verbatim>chore(export): publish homenet a4c9dbf</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 13. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 26. prosince 2026. Zní „<span data-verbatim>chore(export): publish homenet 9c27146</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [Next.js](@/glossary/nextjs.cs.md), [React](@/glossary/react.cs.md), [ECharts](@/glossary/apache-echarts.cs.md) a [MCP](@/glossary/mcp.cs.md).
 
