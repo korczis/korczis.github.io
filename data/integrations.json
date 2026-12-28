@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T12:06:59.686Z",
+  "generated_at": "2026-12-28T22:52:00.326Z",
   "integrations": [
     {
       "id": "waveglass-library-algoglyph",
@@ -13,9 +13,9 @@
       },
       "path": "native/Cargo.toml",
       "contains": "algoglyph-kernels = { git = \"https://github.com/korczis/algoglyph\"",
-      "commit": "d1fde67279303cb3c27ffbb300753cd4e3d490de",
+      "commit": "a05ca7d8f0bf679d4b701c995af1231368589b36",
       "line": 20,
-      "url": "https://github.com/korczis/waveglass/blob/d1fde67279303cb3c27ffbb300753cd4e3d490de/native/Cargo.toml#L20"
+      "url": "https://github.com/korczis/waveglass/blob/a05ca7d8f0bf679d4b701c995af1231368589b36/native/Cargo.toml#L20"
     },
     {
       "id": "grand-finale-library-algoglyph",

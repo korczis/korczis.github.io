@@ -44,7 +44,7 @@ Flowbite Pro je součástí 21 mých veřejných repozitářů, od roku 2014 do 
 
 K čemu to sloužilo: [Média a umění](@/projects/media.cs.md) (4), [Věda a vizualizace](@/projects/science.cs.md) (4), [Inženýrství AI](@/projects/ai.cs.md) (3) a [Bezpečnost a OSINT](@/projects/security.cs.md) (3).
 
-Naposledy: [korczis.github.io](@/work/korczis-github-io.cs.md); [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP; [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.
+Naposledy: [astronomists](@/work/astronomists.cs.md); [korczis.github.io](@/work/korczis-github-io.cs.md); [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.
 
 19 z těchto projektů běží jako živé weby.
 

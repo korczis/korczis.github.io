@@ -44,7 +44,7 @@ Shell jsem psal v 45 veřejných repozitářích, od roku 2013 do 2026; v 13 z n
 
 K čemu to sloužilo: [Systémy a infrastruktura](@/projects/systems.cs.md) (10), [Nástroje](@/projects/tools.cs.md) (10), [Data a GIS](@/projects/data.cs.md) (5) a [Média a umění](@/projects/media.cs.md) (5).
 
-Naposledy: [weapon](@/work/weapon.cs.md); [Majordomus](@/work/prismatic-majordomus.cs.md): Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model; [astronomists](@/work/astronomists.cs.md).
+Naposledy: [astronomists](@/work/astronomists.cs.md); [weapon](@/work/weapon.cs.md); [Majordomus](@/work/prismatic-majordomus.cs.md): Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.
 
 13 z těchto projektů běží jako živé weby.
 

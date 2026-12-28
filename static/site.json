@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-28T12:01:07Z",
-  "index": "2026-12-28T12:06:56Z"
+  "snapshot": "2026-12-28T22:46:14Z",
+  "index": "2026-12-28T22:51:57Z"
  },
  "pages": [
   {
@@ -6176,8 +6176,8 @@
     "Nástroje",
     "json2csv",
     "csv2psql",
-    "kanec",
     "astronomists",
+    "kanec",
     "vomaste.cz",
     "the-psycho",
     "simple_geocoder",
@@ -15924,8 +15924,8 @@
     "Tools",
     "json2csv",
     "csv2psql",
-    "kanec",
     "astronomists",
+    "kanec",
     "vomaste.cz",
     "the-psycho",
     "simple_geocoder",
@@ -21399,6 +21399,27 @@
  ],
  "repositories": [
   {
+   "name": "astronomists",
+   "description": null,
+   "language": "Python",
+   "category": "tools",
+   "page": "https://korczis.github.io/work/astronomists/",
+   "pages": {
+    "en": "https://korczis.github.io/work/astronomists/",
+    "cs": "https://korczis.github.io/cs/work/astronomists/"
+   },
+   "github": "https://github.com/korczis/astronomists",
+   "gitlab": null,
+   "site": "https://korczis.github.io/astronomists/",
+   "created": "2026-06-15T09:04:31Z",
+   "active": "2026-12-28T16:49:34Z",
+   "last_commit": "2026-12-14T21:08:35Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": false
+  },
+  {
    "name": "waveglass",
    "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
    "language": "JavaScript",
@@ -21412,8 +21433,8 @@
    "gitlab": null,
    "site": "https://korczis.github.io/waveglass/",
    "created": "2026-12-13T20:59:22Z",
-   "active": "2026-12-28T11:51:54Z",
-   "last_commit": "2026-12-28T11:00:12Z",
+   "active": "2026-12-28T13:21:20Z",
+   "last_commit": "2026-12-28T13:02:55Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -21433,8 +21454,8 @@
    "gitlab": null,
    "site": null,
    "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-28T06:57:54Z",
-   "last_commit": "2026-12-28T03:09:49Z",
+   "active": "2026-12-28T12:11:57Z",
+   "last_commit": "2026-12-28T12:09:31Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -21649,27 +21670,6 @@
    "archive": false,
    "stars": 0,
    "supervised": true
-  },
-  {
-   "name": "astronomists",
-   "description": null,
-   "language": "Python",
-   "category": "tools",
-   "page": "https://korczis.github.io/work/astronomists/",
-   "pages": {
-    "en": "https://korczis.github.io/work/astronomists/",
-    "cs": "https://korczis.github.io/cs/work/astronomists/"
-   },
-   "github": "https://github.com/korczis/astronomists",
-   "gitlab": null,
-   "site": "https://korczis.github.io/astronomists/",
-   "created": "2026-06-15T09:04:31Z",
-   "active": "2026-12-21T15:43:24Z",
-   "last_commit": "2026-12-14T21:08:35Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
   },
   {
    "name": "masscan",
@@ -25905,8 +25905,8 @@
    },
    "path": "native/Cargo.toml",
    "line": 20,
-   "commit": "d1fde67279303cb3c27ffbb300753cd4e3d490de",
-   "proof": "https://github.com/korczis/waveglass/blob/d1fde67279303cb3c27ffbb300753cd4e3d490de/native/Cargo.toml#L20"
+   "commit": "a05ca7d8f0bf679d4b701c995af1231368589b36",
+   "proof": "https://github.com/korczis/waveglass/blob/a05ca7d8f0bf679d4b701c995af1231368589b36/native/Cargo.toml#L20"
   },
   {
    "id": "grand-finale-library-algoglyph",

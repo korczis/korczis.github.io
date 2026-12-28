@@ -1020,6 +1020,42 @@
       ],
       "repos": [
         {
+          "name": "astronomists",
+          "title": "astronomists",
+          "url": "https://github.com/korczis/astronomists",
+          "work": true,
+          "slug": "astronomists",
+          "site": "https://korczis.github.io/astronomists/",
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-06-15",
+          "pushed": "2026-12-28",
+          "primary": false,
+          "share": 2.5,
+          "via": [
+            "code"
+          ],
+          "supervised": false,
+          "uses": [
+            "Python",
+            "HTML",
+            "TypeScript",
+            "Shell",
+            "JavaScript",
+            "CSS",
+            "Zola",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "p5.js",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -1440,42 +1476,6 @@
             "PostgreSQL",
             "Cowboy",
             "webpack"
-          ]
-        },
-        {
-          "name": "astronomists",
-          "title": "astronomists",
-          "url": "https://github.com/korczis/astronomists",
-          "work": true,
-          "slug": "astronomists",
-          "site": "https://korczis.github.io/astronomists/",
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2026-06-15",
-          "pushed": "2026-12-21",
-          "primary": false,
-          "share": 2.5,
-          "via": [
-            "code"
-          ],
-          "supervised": false,
-          "uses": [
-            "Python",
-            "HTML",
-            "TypeScript",
-            "Shell",
-            "JavaScript",
-            "CSS",
-            "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "p5.js",
-            "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
           ]
         },
         {
@@ -4019,6 +4019,43 @@
       ],
       "repos": [
         {
+          "name": "astronomists",
+          "title": "astronomists",
+          "url": "https://github.com/korczis/astronomists",
+          "work": true,
+          "slug": "astronomists",
+          "site": "https://korczis.github.io/astronomists/",
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-06-15",
+          "pushed": "2026-12-28",
+          "primary": false,
+          "share": 14.3,
+          "via": [
+            "code",
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "Python",
+            "HTML",
+            "TypeScript",
+            "Shell",
+            "JavaScript",
+            "CSS",
+            "Zola",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "p5.js",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "algoglyph",
           "title": "algoglyph",
           "url": "https://github.com/korczis/algoglyph",
@@ -4150,43 +4187,6 @@
             "OpenAPI",
             "MCP",
             "GitHub Actions"
-          ]
-        },
-        {
-          "name": "astronomists",
-          "title": "astronomists",
-          "url": "https://github.com/korczis/astronomists",
-          "work": true,
-          "slug": "astronomists",
-          "site": "https://korczis.github.io/astronomists/",
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2026-06-15",
-          "pushed": "2026-12-21",
-          "primary": false,
-          "share": 14.3,
-          "via": [
-            "code",
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Python",
-            "HTML",
-            "TypeScript",
-            "Shell",
-            "JavaScript",
-            "CSS",
-            "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "p5.js",
-            "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
           ]
         },
         {
@@ -8607,6 +8607,44 @@
       ],
       "repos": [
         {
+          "name": "astronomists",
+          "title": "astronomists",
+          "url": "https://github.com/korczis/astronomists",
+          "work": true,
+          "slug": "astronomists",
+          "site": "https://korczis.github.io/astronomists/",
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-06-15",
+          "pushed": "2026-12-28",
+          "primary": true,
+          "share": 40,
+          "via": [
+            "primary",
+            "code",
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "Python",
+            "HTML",
+            "TypeScript",
+            "Shell",
+            "JavaScript",
+            "CSS",
+            "Zola",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "p5.js",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "waveglass",
           "title": "waveglass",
           "url": "https://github.com/korczis/waveglass",
@@ -8648,44 +8686,6 @@
             "Playwright",
             "axe-core",
             "systemd",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "astronomists",
-          "title": "astronomists",
-          "url": "https://github.com/korczis/astronomists",
-          "work": true,
-          "slug": "astronomists",
-          "site": "https://korczis.github.io/astronomists/",
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2026-06-15",
-          "pushed": "2026-12-21",
-          "primary": true,
-          "share": 40,
-          "via": [
-            "primary",
-            "code",
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Python",
-            "HTML",
-            "TypeScript",
-            "Shell",
-            "JavaScript",
-            "CSS",
-            "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "p5.js",
-            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -9436,6 +9436,43 @@
       ],
       "repos": [
         {
+          "name": "astronomists",
+          "title": "astronomists",
+          "url": "https://github.com/korczis/astronomists",
+          "work": true,
+          "slug": "astronomists",
+          "site": "https://korczis.github.io/astronomists/",
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-06-15",
+          "pushed": "2026-12-28",
+          "primary": false,
+          "share": 8.3,
+          "via": [
+            "code",
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "Python",
+            "HTML",
+            "TypeScript",
+            "Shell",
+            "JavaScript",
+            "CSS",
+            "Zola",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "p5.js",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "weapon",
           "title": "weapon",
           "url": "https://github.com/korczis/weapon",
@@ -9508,43 +9545,6 @@
             "Cytoscape.js",
             "Apache ECharts",
             "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "astronomists",
-          "title": "astronomists",
-          "url": "https://github.com/korczis/astronomists",
-          "work": true,
-          "slug": "astronomists",
-          "site": "https://korczis.github.io/astronomists/",
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2026-06-15",
-          "pushed": "2026-12-21",
-          "primary": false,
-          "share": 8.3,
-          "via": [
-            "code",
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Python",
-            "HTML",
-            "TypeScript",
-            "Shell",
-            "JavaScript",
-            "CSS",
-            "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "p5.js",
-            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -10965,6 +10965,42 @@
       ],
       "repos": [
         {
+          "name": "astronomists",
+          "title": "astronomists",
+          "url": "https://github.com/korczis/astronomists",
+          "work": true,
+          "slug": "astronomists",
+          "site": "https://korczis.github.io/astronomists/",
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-06-15",
+          "pushed": "2026-12-28",
+          "primary": false,
+          "share": 33.9,
+          "via": [
+            "code"
+          ],
+          "supervised": false,
+          "uses": [
+            "Python",
+            "HTML",
+            "TypeScript",
+            "Shell",
+            "JavaScript",
+            "CSS",
+            "Zola",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "p5.js",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -11296,42 +11332,6 @@
             "PostgreSQL",
             "Cowboy",
             "webpack"
-          ]
-        },
-        {
-          "name": "astronomists",
-          "title": "astronomists",
-          "url": "https://github.com/korczis/astronomists",
-          "work": true,
-          "slug": "astronomists",
-          "site": "https://korczis.github.io/astronomists/",
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2026-06-15",
-          "pushed": "2026-12-21",
-          "primary": false,
-          "share": 33.9,
-          "via": [
-            "code"
-          ],
-          "supervised": false,
-          "uses": [
-            "Python",
-            "HTML",
-            "TypeScript",
-            "Shell",
-            "JavaScript",
-            "CSS",
-            "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "p5.js",
-            "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
           ]
         },
         {
@@ -12615,6 +12615,42 @@
       ],
       "repos": [
         {
+          "name": "astronomists",
+          "title": "astronomists",
+          "url": "https://github.com/korczis/astronomists",
+          "work": true,
+          "slug": "astronomists",
+          "site": "https://korczis.github.io/astronomists/",
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-06-15",
+          "pushed": "2026-12-28",
+          "primary": false,
+          "share": 1,
+          "via": [
+            "code"
+          ],
+          "supervised": false,
+          "uses": [
+            "Python",
+            "HTML",
+            "TypeScript",
+            "Shell",
+            "JavaScript",
+            "CSS",
+            "Zola",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "p5.js",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "weapon",
           "title": "weapon",
           "url": "https://github.com/korczis/weapon",
@@ -12710,42 +12746,6 @@
             "PostgreSQL",
             "Cowboy",
             "webpack"
-          ]
-        },
-        {
-          "name": "astronomists",
-          "title": "astronomists",
-          "url": "https://github.com/korczis/astronomists",
-          "work": true,
-          "slug": "astronomists",
-          "site": "https://korczis.github.io/astronomists/",
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2026-06-15",
-          "pushed": "2026-12-21",
-          "primary": false,
-          "share": 1,
-          "via": [
-            "code"
-          ],
-          "supervised": false,
-          "uses": [
-            "Python",
-            "HTML",
-            "TypeScript",
-            "Shell",
-            "JavaScript",
-            "CSS",
-            "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "p5.js",
-            "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
           ]
         },
         {
@@ -16034,6 +16034,42 @@
       ],
       "repos": [
         {
+          "name": "astronomists",
+          "title": "astronomists",
+          "url": "https://github.com/korczis/astronomists",
+          "work": true,
+          "slug": "astronomists",
+          "site": "https://korczis.github.io/astronomists/",
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-06-15",
+          "pushed": "2026-12-28",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "Python",
+            "HTML",
+            "TypeScript",
+            "Shell",
+            "JavaScript",
+            "CSS",
+            "Zola",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "p5.js",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -16325,42 +16361,6 @@
             "esbuild",
             "Playwright",
             "axe-core",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "astronomists",
-          "title": "astronomists",
-          "url": "https://github.com/korczis/astronomists",
-          "work": true,
-          "slug": "astronomists",
-          "site": "https://korczis.github.io/astronomists/",
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2026-06-15",
-          "pushed": "2026-12-21",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Python",
-            "HTML",
-            "TypeScript",
-            "Shell",
-            "JavaScript",
-            "CSS",
-            "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "p5.js",
-            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -16945,6 +16945,42 @@
       ],
       "repos": [
         {
+          "name": "astronomists",
+          "title": "astronomists",
+          "url": "https://github.com/korczis/astronomists",
+          "work": true,
+          "slug": "astronomists",
+          "site": "https://korczis.github.io/astronomists/",
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-06-15",
+          "pushed": "2026-12-28",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "Python",
+            "HTML",
+            "TypeScript",
+            "Shell",
+            "JavaScript",
+            "CSS",
+            "Zola",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "p5.js",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -17233,42 +17269,6 @@
             "esbuild",
             "Playwright",
             "axe-core",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "astronomists",
-          "title": "astronomists",
-          "url": "https://github.com/korczis/astronomists",
-          "work": true,
-          "slug": "astronomists",
-          "site": "https://korczis.github.io/astronomists/",
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2026-06-15",
-          "pushed": "2026-12-21",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Python",
-            "HTML",
-            "TypeScript",
-            "Shell",
-            "JavaScript",
-            "CSS",
-            "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "p5.js",
-            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -17936,6 +17936,42 @@
       ],
       "repos": [
         {
+          "name": "astronomists",
+          "title": "astronomists",
+          "url": "https://github.com/korczis/astronomists",
+          "work": true,
+          "slug": "astronomists",
+          "site": "https://korczis.github.io/astronomists/",
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-06-15",
+          "pushed": "2026-12-28",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "Python",
+            "HTML",
+            "TypeScript",
+            "Shell",
+            "JavaScript",
+            "CSS",
+            "Zola",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "p5.js",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -18190,42 +18226,6 @@
             "esbuild",
             "Playwright",
             "axe-core",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "astronomists",
-          "title": "astronomists",
-          "url": "https://github.com/korczis/astronomists",
-          "work": true,
-          "slug": "astronomists",
-          "site": "https://korczis.github.io/astronomists/",
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2026-06-15",
-          "pushed": "2026-12-21",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Python",
-            "HTML",
-            "TypeScript",
-            "Shell",
-            "JavaScript",
-            "CSS",
-            "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "p5.js",
-            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -19627,6 +19627,42 @@
       ],
       "repos": [
         {
+          "name": "astronomists",
+          "title": "astronomists",
+          "url": "https://github.com/korczis/astronomists",
+          "work": true,
+          "slug": "astronomists",
+          "site": "https://korczis.github.io/astronomists/",
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-06-15",
+          "pushed": "2026-12-28",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "Python",
+            "HTML",
+            "TypeScript",
+            "Shell",
+            "JavaScript",
+            "CSS",
+            "Zola",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "p5.js",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -19841,42 +19877,6 @@
           ]
         },
         {
-          "name": "astronomists",
-          "title": "astronomists",
-          "url": "https://github.com/korczis/astronomists",
-          "work": true,
-          "slug": "astronomists",
-          "site": "https://korczis.github.io/astronomists/",
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2026-06-15",
-          "pushed": "2026-12-21",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Python",
-            "HTML",
-            "TypeScript",
-            "Shell",
-            "JavaScript",
-            "CSS",
-            "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "p5.js",
-            "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
           "name": "majordomus-reel",
           "title": "Majordomus reel",
           "url": "https://github.com/korczis/majordomus-reel",
@@ -20038,6 +20038,42 @@
       ],
       "repos": [
         {
+          "name": "astronomists",
+          "title": "astronomists",
+          "url": "https://github.com/korczis/astronomists",
+          "work": true,
+          "slug": "astronomists",
+          "site": "https://korczis.github.io/astronomists/",
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-06-15",
+          "pushed": "2026-12-28",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "Python",
+            "HTML",
+            "TypeScript",
+            "Shell",
+            "JavaScript",
+            "CSS",
+            "Zola",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "p5.js",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -20151,42 +20187,6 @@
             "Cytoscape.js",
             "Apache ECharts",
             "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "astronomists",
-          "title": "astronomists",
-          "url": "https://github.com/korczis/astronomists",
-          "work": true,
-          "slug": "astronomists",
-          "site": "https://korczis.github.io/astronomists/",
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2026-06-15",
-          "pushed": "2026-12-21",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Python",
-            "HTML",
-            "TypeScript",
-            "Shell",
-            "JavaScript",
-            "CSS",
-            "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "p5.js",
-            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -23064,6 +23064,42 @@
       ],
       "repos": [
         {
+          "name": "astronomists",
+          "title": "astronomists",
+          "url": "https://github.com/korczis/astronomists",
+          "work": true,
+          "slug": "astronomists",
+          "site": "https://korczis.github.io/astronomists/",
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-06-15",
+          "pushed": "2026-12-28",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "Python",
+            "HTML",
+            "TypeScript",
+            "Shell",
+            "JavaScript",
+            "CSS",
+            "Zola",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "p5.js",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -23352,42 +23388,6 @@
             "esbuild",
             "Playwright",
             "axe-core",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "astronomists",
-          "title": "astronomists",
-          "url": "https://github.com/korczis/astronomists",
-          "work": true,
-          "slug": "astronomists",
-          "site": "https://korczis.github.io/astronomists/",
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2026-06-15",
-          "pushed": "2026-12-21",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Python",
-            "HTML",
-            "TypeScript",
-            "Shell",
-            "JavaScript",
-            "CSS",
-            "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "p5.js",
-            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -26711,6 +26711,42 @@
       ],
       "repos": [
         {
+          "name": "astronomists",
+          "title": "astronomists",
+          "url": "https://github.com/korczis/astronomists",
+          "work": true,
+          "slug": "astronomists",
+          "site": "https://korczis.github.io/astronomists/",
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-06-15",
+          "pushed": "2026-12-28",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "Python",
+            "HTML",
+            "TypeScript",
+            "Shell",
+            "JavaScript",
+            "CSS",
+            "Zola",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "p5.js",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -26952,42 +26988,6 @@
             "esbuild",
             "Playwright",
             "axe-core",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "astronomists",
-          "title": "astronomists",
-          "url": "https://github.com/korczis/astronomists",
-          "work": true,
-          "slug": "astronomists",
-          "site": "https://korczis.github.io/astronomists/",
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2026-06-15",
-          "pushed": "2026-12-21",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Python",
-            "HTML",
-            "TypeScript",
-            "Shell",
-            "JavaScript",
-            "CSS",
-            "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "p5.js",
-            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -27792,6 +27792,42 @@
       ],
       "repos": [
         {
+          "name": "astronomists",
+          "title": "astronomists",
+          "url": "https://github.com/korczis/astronomists",
+          "work": true,
+          "slug": "astronomists",
+          "site": "https://korczis.github.io/astronomists/",
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-06-15",
+          "pushed": "2026-12-28",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "Python",
+            "HTML",
+            "TypeScript",
+            "Shell",
+            "JavaScript",
+            "CSS",
+            "Zola",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "p5.js",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -28078,42 +28114,6 @@
             "esbuild",
             "Playwright",
             "axe-core",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "astronomists",
-          "title": "astronomists",
-          "url": "https://github.com/korczis/astronomists",
-          "work": true,
-          "slug": "astronomists",
-          "site": "https://korczis.github.io/astronomists/",
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2026-06-15",
-          "pushed": "2026-12-21",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Python",
-            "HTML",
-            "TypeScript",
-            "Shell",
-            "JavaScript",
-            "CSS",
-            "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "p5.js",
-            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]

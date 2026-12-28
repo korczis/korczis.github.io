@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-recent/v2",
- "generated_at": "2026-12-28T12:06:57Z",
+ "generated_at": "2026-12-28T22:51:57Z",
  "window_days": 1461,
  "periods": [
   {
@@ -18,7 +18,7 @@
  ],
  "archive": 159,
  "rule": "every original repository of data/index.json; a repository is recent when its default branch has a commit in the window, archive otherwise; host activity dates are ignored",
- "asked": 2,
+ "asked": 3,
  "repos": [
   {
    "name": "waveglass",
@@ -27,10 +27,20 @@
    "category": "science",
    "language": "JavaScript",
    "created_at": "2026-12-13T20:59:22Z",
-   "pushed_at": "2026-12-28T11:51:54Z",
-   "last_commit": "2026-12-28T11:00:12Z",
-   "last_message": "Merge pull request #165 from korczis/fix/an-open-line-is-answered",
+   "pushed_at": "2026-12-28T13:21:20Z",
+   "last_commit": "2026-12-28T13:02:55Z",
+   "last_message": "Merge pull request #166 from korczis/fix/a-refusal-is-waited-for",
    "commits": [
+    {
+     "at": "2026-12-28T13:02:55Z",
+     "message": "Merge pull request #166 from korczis/fix/a-refusal-is-waited-for",
+     "url": "https://github.com/korczis/waveglass/commit/a05ca7d8f0bf679d4b701c995af1231368589b36"
+    },
+    {
+     "at": "2026-12-28T12:05:36Z",
+     "message": "fix(ui): a job that is on its way is not sent twice",
+     "url": "https://github.com/korczis/waveglass/commit/aa03f76483e466a2825d46fbea1e1820d813b011"
+    },
     {
      "at": "2026-12-28T11:00:12Z",
      "message": "Merge pull request #165 from korczis/fix/an-open-line-is-answered",
@@ -170,16 +180,6 @@
      "at": "2026-12-28T06:41:08Z",
      "message": "test(e2e): a page's width is judged once its charts have taken the window's",
      "url": "https://github.com/korczis/waveglass/commit/711398fbd0bf6a5d72f47dfb640bc4d5db8d526d"
-    },
-    {
-     "at": "2026-12-28T06:23:16Z",
-     "message": "test(activity): who talks on under a louder neighbour is in use again at the first look after it",
-     "url": "https://github.com/korczis/waveglass/commit/0f24796d5748e00c191e9740e23b4a6aefb56b68"
-    },
-    {
-     "at": "2026-12-28T06:21:16Z",
-     "message": "test(protocols): the benchmark is measured against plain work on the same machine",
-     "url": "https://github.com/korczis/waveglass/commit/e4552165a1e71f8ee2ef2ce07ab99f149f6504de"
     }
    ],
    "languages": [
@@ -236,10 +236,15 @@
    "category": "web",
    "language": "JavaScript",
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-28T06:57:54Z",
-   "last_commit": "2026-12-28T03:09:49Z",
+   "pushed_at": "2026-12-28T12:11:57Z",
+   "last_commit": "2026-12-28T12:09:31Z",
    "last_message": "chore(data): refresh the snapshot and the index",
    "commits": [
+    {
+     "at": "2026-12-28T12:09:31Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/81f6a9e659996601797ca12295eb5f620c753b0d"
+    },
     {
      "at": "2026-12-28T03:09:49Z",
      "message": "chore(data): refresh the snapshot and the index",
@@ -384,11 +389,6 @@
      "at": "2026-12-25T11:50:52Z",
      "message": "docs(blog): the property nobody waited for, a post on the check behind the pictures",
      "url": "https://github.com/korczis/korczis.github.io/commit/a2d560c19765323f89ab517b67d29ae47467b542"
-    },
-    {
-     "at": "2026-12-25T11:50:06Z",
-     "message": "feat(projects): show nette-benchmark, and keep unclaimed terms out of the resume",
-     "url": "https://github.com/korczis/korczis.github.io/commit/1213e7cdf708c8447c451cf1e71c8146951fc5af"
     }
    ],
    "languages": [
@@ -4956,7 +4956,7 @@
    "category": "tools",
    "language": "Python",
    "created_at": "2026-06-15T09:04:31Z",
-   "pushed_at": "2026-12-21T15:43:24Z",
+   "pushed_at": "2026-12-28T16:49:34Z",
    "last_commit": "2026-12-14T21:08:35Z",
    "last_message": "Merge pull request #3 from korczis/feature/flowbite-pro-ui",
    "commits": [

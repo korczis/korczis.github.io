@@ -460,18 +460,6 @@
           "skill": "decision-support"
         },
         {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "score": 2.3,
-          "slug": "korczis-github-io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "category": "web",
-          "site": null,
-          "pushed": "2026-12-28",
-          "skill": "market-intelligence"
-        },
-        {
           "name": "crisis-map",
           "title": "Crisis map",
           "score": 2.3,
@@ -482,6 +470,18 @@
           "site": "https://korczis.github.io/crisis-map/",
           "pushed": "2026-12-16",
           "skill": "decision-support"
+        },
+        {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "score": 2,
+          "slug": "korczis-github-io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "category": "web",
+          "site": null,
+          "pushed": "2026-12-28",
+          "skill": "market-intelligence"
         },
         {
           "name": "gooddata-graphql",
@@ -3277,7 +3277,7 @@
           "description": null,
           "category": "tools",
           "site": "https://korczis.github.io/astronomists/",
-          "pushed": "2026-12-21",
+          "pushed": "2026-12-28",
           "skill": "llm-agents"
         },
         {
@@ -3787,7 +3787,7 @@
           "description": null,
           "category": "tools",
           "site": "https://korczis.github.io/astronomists/",
-          "pushed": "2026-12-21",
+          "pushed": "2026-12-28",
           "skill": "llm-agents"
         },
         {
@@ -4359,7 +4359,7 @@
           "description": null,
           "category": "tools",
           "site": "https://korczis.github.io/astronomists/",
-          "pushed": "2026-12-21",
+          "pushed": "2026-12-28",
           "skill": "interactive-visualisation"
         },
         {
@@ -5082,7 +5082,7 @@
         {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
-          "score": 2.3,
+          "score": 2,
           "slug": "korczis-github-io",
           "url": "https://github.com/korczis/korczis.github.io",
           "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
@@ -6568,6 +6568,17 @@
           "pushed": "2026-12-13"
         },
         {
+          "name": "astronomists",
+          "title": "astronomists",
+          "score": 2.3,
+          "slug": "astronomists",
+          "url": "https://github.com/korczis/astronomists",
+          "description": null,
+          "category": "tools",
+          "site": "https://korczis.github.io/astronomists/",
+          "pushed": "2026-12-28"
+        },
+        {
           "name": "waveglass",
           "title": "waveglass",
           "score": 2.3,
@@ -6588,17 +6599,6 @@
           "category": "science",
           "site": "https://korczis.github.io/prismatic-boxer/",
           "pushed": "2026-12-27"
-        },
-        {
-          "name": "astronomists",
-          "title": "astronomists",
-          "score": 2.3,
-          "slug": "astronomists",
-          "url": "https://github.com/korczis/astronomists",
-          "description": null,
-          "category": "tools",
-          "site": "https://korczis.github.io/astronomists/",
-          "pushed": "2026-12-21"
         },
         {
           "name": "sig",
@@ -8246,7 +8246,7 @@
           "description": null,
           "category": "tools",
           "site": "https://korczis.github.io/astronomists/",
-          "pushed": "2026-12-21"
+          "pushed": "2026-12-28"
         },
         {
           "name": "grand-finale",

@@ -1,6 +1,6 @@
 {
   "schema": "korczis-hub-production/v1",
-  "measured_at": "2026-12-28T12:07:17.813Z",
+  "measured_at": "2026-12-28T22:52:15.257Z",
   "max_gaps": 1,
   "totals": {
     "live": 21,
@@ -13,8 +13,8 @@
       "unknown": 0
     },
     "verify": {
-      "verified": 18,
-      "verifying": 1,
+      "verified": 19,
+      "verifying": 0,
       "gap": 1,
       "failed": 1,
       "unrun": 0,
@@ -112,18 +112,18 @@
       "repo": "waveglass",
       "source": "https://github.com/korczis/waveglass",
       "trunk": "main",
-      "head": "d1fde67279303cb3c27ffbb300753cd4e3d490de",
-      "served": "d1fde67279303cb3c27ffbb300753cd4e3d490de",
+      "head": "a05ca7d8f0bf679d4b701c995af1231368589b36",
+      "served": "a05ca7d8f0bf679d4b701c995af1231368589b36",
       "deploy": {
         "state": "current",
-        "detail": "production d1fde672 (revision.txt), trunk main d1fde672",
+        "detail": "production a05ca7d8 (revision.txt), trunk main a05ca7d8",
         "failing": false
       },
       "verify": {
-        "state": "verifying",
-        "detail": "Verify production (1 job, run 52280899428) on the served d1fde672: still running",
+        "state": "verified",
+        "detail": "Verify production (1 job, run 52300609851) on the served a05ca7d8",
         "job": "Verify production",
-        "run": "https://github.com/korczis/waveglass/actions/runs/52280899428",
+        "run": "https://github.com/korczis/waveglass/actions/runs/52300609851",
         "failing": false
       }
     },
