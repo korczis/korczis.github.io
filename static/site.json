@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-28T03:01:53Z",
-  "index": "2026-12-28T03:07:33Z"
+  "snapshot": "2026-12-28T12:01:07Z",
+  "index": "2026-12-28T12:06:56Z"
  },
  "pages": [
   {
@@ -7023,8 +7023,8 @@
     "Tomáš Korčák: projekty",
     "korczis",
     "waveglass",
-    "weapon",
     "korczis.github.io",
+    "weapon",
     "grand-finale",
     "homenet-public",
     "algoglyph",
@@ -8876,7 +8876,7 @@
    "url": "https://korczis.github.io/cs/work/korczis-github-io/",
    "lang": "cs",
    "title": "korczis.github.io: Web, JavaScript, 2024–2026 · Tomáš Korčák",
-   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 27. prosince 2026.",
+   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 28. prosince 2026.",
    "type": "project",
    "category": "web",
    "og_image": "https://korczis.github.io/og/cs-work-korczis-github-io.png",
@@ -16771,8 +16771,8 @@
     "Tomas Korcak projects",
     "korczis",
     "waveglass",
-    "weapon",
     "korczis.github.io",
+    "weapon",
     "grand-finale",
     "homenet-public",
     "algoglyph",
@@ -21412,8 +21412,29 @@
    "gitlab": null,
    "site": "https://korczis.github.io/waveglass/",
    "created": "2026-12-13T20:59:22Z",
-   "active": "2026-12-28T02:48:09Z",
-   "last_commit": "2026-12-28T02:29:11Z",
+   "active": "2026-12-28T11:51:54Z",
+   "last_commit": "2026-12-28T11:00:12Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "korczis.github.io",
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "language": "JavaScript",
+   "category": "web",
+   "page": "https://korczis.github.io/work/korczis-github-io/",
+   "pages": {
+    "en": "https://korczis.github.io/work/korczis-github-io/",
+    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
+   },
+   "github": "https://github.com/korczis/korczis.github.io",
+   "gitlab": null,
+   "site": null,
+   "created": "2024-12-24T16:48:15Z",
+   "active": "2026-12-28T06:57:54Z",
+   "last_commit": "2026-12-28T03:09:49Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -21435,27 +21456,6 @@
    "created": "2026-12-25T14:14:42Z",
    "active": "2026-12-27T22:53:45Z",
    "last_commit": "2026-12-27T22:53:44Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "korczis.github.io",
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "language": "JavaScript",
-   "category": "web",
-   "page": "https://korczis.github.io/work/korczis-github-io/",
-   "pages": {
-    "en": "https://korczis.github.io/work/korczis-github-io/",
-    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
-   },
-   "github": "https://github.com/korczis/korczis.github.io",
-   "gitlab": null,
-   "site": null,
-   "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-27T19:10:29Z",
-   "last_commit": "2026-12-27T19:07:25Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -25905,8 +25905,8 @@
    },
    "path": "native/Cargo.toml",
    "line": 20,
-   "commit": "ac36f88a4ba7891a6a7d8e636fa234f42de4ce5b",
-   "proof": "https://github.com/korczis/waveglass/blob/ac36f88a4ba7891a6a7d8e636fa234f42de4ce5b/native/Cargo.toml#L20"
+   "commit": "d1fde67279303cb3c27ffbb300753cd4e3d490de",
+   "proof": "https://github.com/korczis/waveglass/blob/d1fde67279303cb3c27ffbb300753cd4e3d490de/native/Cargo.toml#L20"
   },
   {
    "id": "grand-finale-library-algoglyph",

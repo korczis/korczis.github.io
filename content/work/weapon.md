@@ -3,7 +3,7 @@
 title = "weapon"
 description = "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to."
 template = "work.html"
-weight = 2
+weight = 3
 updated = "2026-12-27T22:53:44Z"
 
 [taxonomies]

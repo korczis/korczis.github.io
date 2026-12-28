@@ -3,7 +3,7 @@
 title = "weapon"
 description = "weapon: projekt z kategorie Bezpečnost a OSINT, hlavní jazyk Rust, poslední commit 27. prosince 2026."
 template = "work.html"
-weight = 2
+weight = 3
 updated = "2026-12-27T22:53:44Z"
 
 [taxonomies]
