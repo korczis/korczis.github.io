@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-27T18:58:38Z",
-  "index": "2026-12-27T19:04:22Z"
+  "snapshot": "2026-12-28T03:01:53Z",
+  "index": "2026-12-28T03:07:33Z"
  },
  "pages": [
   {
@@ -21399,6 +21399,69 @@
  ],
  "repositories": [
   {
+   "name": "waveglass",
+   "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+   "language": "JavaScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/waveglass/",
+   "pages": {
+    "en": "https://korczis.github.io/work/waveglass/",
+    "cs": "https://korczis.github.io/cs/work/waveglass/"
+   },
+   "github": "https://github.com/korczis/waveglass",
+   "gitlab": null,
+   "site": "https://korczis.github.io/waveglass/",
+   "created": "2026-12-13T20:59:22Z",
+   "active": "2026-12-28T02:48:09Z",
+   "last_commit": "2026-12-28T02:29:11Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "weapon",
+   "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+   "language": "Rust",
+   "category": "security",
+   "page": "https://korczis.github.io/work/weapon/",
+   "pages": {
+    "en": "https://korczis.github.io/work/weapon/",
+    "cs": "https://korczis.github.io/cs/work/weapon/"
+   },
+   "github": "https://github.com/korczis/weapon",
+   "gitlab": null,
+   "site": "https://korczis.github.io/weapon/",
+   "created": "2026-12-25T14:14:42Z",
+   "active": "2026-12-27T22:53:45Z",
+   "last_commit": "2026-12-27T22:53:44Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "korczis.github.io",
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "language": "JavaScript",
+   "category": "web",
+   "page": "https://korczis.github.io/work/korczis-github-io/",
+   "pages": {
+    "en": "https://korczis.github.io/work/korczis-github-io/",
+    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
+   },
+   "github": "https://github.com/korczis/korczis.github.io",
+   "gitlab": null,
+   "site": null,
+   "created": "2024-12-24T16:48:15Z",
+   "active": "2026-12-27T19:10:29Z",
+   "last_commit": "2026-12-27T19:07:25Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
    "name": "prismatic-boxer",
    "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
    "language": "TypeScript",
@@ -21420,27 +21483,6 @@
    "supervised": true
   },
   {
-   "name": "waveglass",
-   "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-   "language": "JavaScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/waveglass/",
-   "pages": {
-    "en": "https://korczis.github.io/work/waveglass/",
-    "cs": "https://korczis.github.io/cs/work/waveglass/"
-   },
-   "github": "https://github.com/korczis/waveglass",
-   "gitlab": null,
-   "site": "https://korczis.github.io/waveglass/",
-   "created": "2026-12-13T20:59:22Z",
-   "active": "2026-12-27T18:40:01Z",
-   "last_commit": "2026-12-27T18:59:04Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
    "name": "algoglyph",
    "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
    "language": "TypeScript",
@@ -21456,48 +21498,6 @@
    "created": "2026-11-11T18:09:38Z",
    "active": "2026-12-27T16:36:07Z",
    "last_commit": "2026-12-27T08:32:31Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "weapon",
-   "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
-   "language": "Rust",
-   "category": "security",
-   "page": "https://korczis.github.io/work/weapon/",
-   "pages": {
-    "en": "https://korczis.github.io/work/weapon/",
-    "cs": "https://korczis.github.io/cs/work/weapon/"
-   },
-   "github": "https://github.com/korczis/weapon",
-   "gitlab": null,
-   "site": "https://korczis.github.io/weapon/",
-   "created": "2026-12-25T14:14:42Z",
-   "active": "2026-12-27T16:35:47Z",
-   "last_commit": "2026-12-27T16:09:03Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "korczis.github.io",
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "language": "JavaScript",
-   "category": "web",
-   "page": "https://korczis.github.io/work/korczis-github-io/",
-   "pages": {
-    "en": "https://korczis.github.io/work/korczis-github-io/",
-    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
-   },
-   "github": "https://github.com/korczis/korczis.github.io",
-   "gitlab": null,
-   "site": null,
-   "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-27T14:02:10Z",
-   "last_commit": "2026-12-27T14:00:20Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -25905,8 +25905,8 @@
    },
    "path": "native/Cargo.toml",
    "line": 20,
-   "commit": "0274b5b39fcd699a67e0acc49eaa28cde644227d",
-   "proof": "https://github.com/korczis/waveglass/blob/0274b5b39fcd699a67e0acc49eaa28cde644227d/native/Cargo.toml#L20"
+   "commit": "ac36f88a4ba7891a6a7d8e636fa234f42de4ce5b",
+   "proof": "https://github.com/korczis/waveglass/blob/ac36f88a4ba7891a6a7d8e636fa234f42de4ce5b/native/Cargo.toml#L20"
   },
   {
    "id": "grand-finale-library-algoglyph",

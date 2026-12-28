@@ -4,7 +4,7 @@ title = "weapon"
 description = "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to."
 template = "work.html"
 weight = 2
-updated = "2026-12-27T16:09:03Z"
+updated = "2026-12-27T22:53:44Z"
 
 [taxonomies]
 tags = ["Security and OSINT", "Rust", "JavaScript", "HTML"]
@@ -17,7 +17,7 @@ og_description = "Penetration testing tool in Rust: drives masscan, a software r
 og_image = "og/work-weapon.png"
 schema = "project"
 keywords = ["weapon", "Security and OSINT", "Rust", "JavaScript", "HTML", "ceh", "ethical-hacking", "mcp", "openapi", "purple-team", "rhai", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["rust", "javascript", "html", "lean", "css", "shell", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "github-pages", "repository", "commit", "open-source"]
+terms = ["rust", "javascript", "html", "css", "lean", "shell", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "github-pages", "repository", "commit", "open-source"]
 related_work = []
 
 [[extra.viz]]
@@ -29,9 +29,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**weapon** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [Rust](@/glossary/rust.md) (70.6 %), with [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md) and [Lean](@/glossary/lean.md).
+**weapon** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [Rust](@/glossary/rust.md) (69.7 %), with [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md) and [CSS](@/glossary/css.md).
 
-The [repository](@/glossary/repository.md) was created on 25 December 2026; its latest [commit](@/glossary/commit.md) is from 27 December 2026. It reads “<span data-verbatim>feat(site): deepen the grey and dark cases to full papers (\#37)</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 25 December 2026; its latest [commit](@/glossary/commit.md) is from 27 December 2026. It reads “<span data-verbatim>Merge pull request \#40 from korczis/feature/use-case-papers</span>”. That places it among the projects active in the last 12 months.
 
 It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/weapon/>.
 

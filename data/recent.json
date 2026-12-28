@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-recent/v2",
- "generated_at": "2026-12-27T19:04:23Z",
+ "generated_at": "2026-12-28T03:07:33Z",
  "window_days": 1461,
  "periods": [
   {
@@ -18,7 +18,7 @@
  ],
  "archive": 159,
  "rule": "every original repository of data/index.json; a repository is recent when its default branch has a commit in the window, archive otherwise; host activity dates are ignored",
- "asked": 5,
+ "asked": 3,
  "repos": [
   {
    "name": "waveglass",
@@ -27,185 +27,185 @@
    "category": "science",
    "language": "JavaScript",
    "created_at": "2026-12-13T20:59:22Z",
-   "pushed_at": "2026-12-27T18:40:01Z",
-   "last_commit": "2026-12-27T18:59:04Z",
-   "last_message": "Merge pull request #119 from korczis/fix/map-survives-no-tiles",
+   "pushed_at": "2026-12-28T02:48:09Z",
+   "last_commit": "2026-12-28T02:29:11Z",
+   "last_message": "Merge pull request #150 from korczis/fix/a-port-in-use-is-passed-over",
    "commits": [
     {
-     "at": "2026-12-27T18:59:04Z",
-     "message": "Merge pull request #119 from korczis/fix/map-survives-no-tiles",
-     "url": "https://github.com/korczis/waveglass/commit/0274b5b39fcd699a67e0acc49eaa28cde644227d"
+     "at": "2026-12-28T02:29:11Z",
+     "message": "Merge pull request #150 from korczis/fix/a-port-in-use-is-passed-over",
+     "url": "https://github.com/korczis/waveglass/commit/ac36f88a4ba7891a6a7d8e636fa234f42de4ce5b"
     },
     {
-     "at": "2026-12-27T18:40:01Z",
-     "message": "Merge pull request #133 from korczis/fix/the-running-radio-says-its-switches",
-     "url": "https://github.com/korczis/waveglass/commit/d681f0d364b134cfb0391174904cd170fb57d144"
+     "at": "2026-12-28T02:02:57Z",
+     "message": "Merge pull request #149 from korczis/fix/a-lone-mark-is-a-finger-wide",
+     "url": "https://github.com/korczis/waveglass/commit/efd12b275bc68fca5fed81945b77eadcbefc6b8a"
     },
     {
-     "at": "2026-12-27T18:00:18Z",
-     "message": "merge: the branch as it stands on GitHub (7743a664)",
-     "url": "https://github.com/korczis/waveglass/commit/7c4d3165fa40f0d82d277907a6db78a6b9d58747"
+     "at": "2026-12-28T01:42:33Z",
+     "message": "fix(tests): a program one test starts keeps no port another only tried",
+     "url": "https://github.com/korczis/waveglass/commit/a5554426a3c3b94ccb7f0b7a3f83ac0698087340"
     },
     {
-     "at": "2026-12-27T17:59:54Z",
-     "message": "merge: origin/main (8ac8cf8c), with the aircraft heard through a loss",
-     "url": "https://github.com/korczis/waveglass/commit/158279c0bd6b706f57194ad6f6523c2f59feb90c"
+     "at": "2026-12-28T01:38:33Z",
+     "message": "fix(pages): a source's mark that stands alone is a finger wide, and the list of radios depends on no race",
+     "url": "https://github.com/korczis/waveglass/commit/762d3f269c56dada57f16b2d1cc146a7db07c216"
     },
     {
-     "at": "2026-12-27T17:59:15Z",
-     "message": "Merge pull request #114 from korczis/fix/squelch-in-the-link",
-     "url": "https://github.com/korczis/waveglass/commit/8ac8cf8c1e19c6ab06268695ed29ac3199322778"
+     "at": "2026-12-28T01:06:27Z",
+     "message": "Merge pull request #146 from korczis/fix/one-radio-asks-who-is-here",
+     "url": "https://github.com/korczis/waveglass/commit/def4ce9597cd8c817721d33264c9e1bebe8a482d"
     },
     {
-     "at": "2026-12-27T17:59:06Z",
-     "message": "Merge pull request #136 from korczis/fix/language-switch",
-     "url": "https://github.com/korczis/waveglass/commit/609257d2de196f80fb7b7fc72f57de62bb58d950"
+     "at": "2026-12-28T00:42:45Z",
+     "message": "merge: main (921b75e5)",
+     "url": "https://github.com/korczis/waveglass/commit/fd74eeee0a3f8a2a0a64b3183758d2b51f9c5dc8"
     },
     {
-     "at": "2026-12-27T17:57:59Z",
-     "message": "test(radio): the switches are said directly, without a look at what is plugged in",
-     "url": "https://github.com/korczis/waveglass/commit/f65240dd8ca6b083f8de17653796d4f168500b0c"
+     "at": "2026-12-28T00:41:41Z",
+     "message": "Merge pull request #144 from korczis/feature/radio-jobs-and-scan",
+     "url": "https://github.com/korczis/waveglass/commit/921b75e555209e85d3ec8f8de6170d390498e270"
     },
     {
-     "at": "2026-12-27T16:56:33Z",
-     "message": "Merge pull request #137 from korczis/fix/aircraft-heard-through-loss",
-     "url": "https://github.com/korczis/waveglass/commit/554ed18453e7830c397c865f8c0b97e959684966"
+     "at": "2026-12-28T00:19:39Z",
+     "message": "merge: #144 (6e3a54e8) into the switch of one radio's program",
+     "url": "https://github.com/korczis/waveglass/commit/c49a27353584099dddf915d3d8e1c4edb566c997"
     },
     {
-     "at": "2026-12-27T16:04:01Z",
-     "message": "fix(ui): the menu of languages is said to be open and shown in one go",
-     "url": "https://github.com/korczis/waveglass/commit/50945c3de23f1f71b737b4c9bf45b9ddc58d4a85"
+     "at": "2026-12-28T00:12:02Z",
+     "message": "Merge pull request #145 from korczis/fix/cb-is-heard-as-cb",
+     "url": "https://github.com/korczis/waveglass/commit/cf2cf9b6d10c79db4522cbb00fb1f9d1347dc5e1"
     },
     {
-     "at": "2026-12-27T15:07:09Z",
-     "message": "merge: main into fix/squelch-in-the-link",
-     "url": "https://github.com/korczis/waveglass/commit/49a6f5b2da90317b7c99e4fea773202a39b7963b"
+     "at": "2026-12-28T00:11:32Z",
+     "message": "Merge pull request #147 from korczis/fix/a-return-closes-no-list",
+     "url": "https://github.com/korczis/waveglass/commit/b4160c625735d11827769fd4138262c29d123cee"
     },
     {
-     "at": "2026-12-27T14:48:04Z",
-     "message": "fix(i18n): the memory a waiting second takes is named by its placeholders",
-     "url": "https://github.com/korczis/waveglass/commit/99158bc3bf47aff1186c955358343882a91b7519"
+     "at": "2026-12-28T00:10:00Z",
+     "message": "fix(server): the layers are read in every folder, and a job asks where a protocol is read without the radio",
+     "url": "https://github.com/korczis/waveglass/commit/fd737ec81a90eb8bb2b713407dca0ef98493e9a4"
     },
     {
-     "at": "2026-12-27T14:05:59Z",
-     "message": "docs(readme): the existence table names the page that holds the switch",
-     "url": "https://github.com/korczis/waveglass/commit/d97b741519224af1403794db85379047dc31c2f3"
+     "at": "2026-12-28T00:09:49Z",
+     "message": "merge: the receiver of CB (5acf517d) into radios with jobs (6e3a54e8)",
+     "url": "https://github.com/korczis/waveglass/commit/53f6ae137bef8d7147d51f2696f46be1a14d8918"
     },
     {
-     "at": "2026-12-27T13:52:35Z",
-     "message": "fix(front): a tuning does not wait for the programs that a status starts",
-     "url": "https://github.com/korczis/waveglass/commit/6eb778e61b9428555a3c95cb0d655bba410c886e"
+     "at": "2026-12-27T23:51:58Z",
+     "message": "test(scan): the link of a find is followed in a page of its own, so what ran before it is counted",
+     "url": "https://github.com/korczis/waveglass/commit/6e3a54e83a877b5881be732a68b956dad9151603"
     },
     {
-     "at": "2026-12-27T13:06:54Z",
-     "message": "test(ui): the keyboard opens the menu of languages, then Tab and Enter lead on",
-     "url": "https://github.com/korczis/waveglass/commit/e9176017a23d7671afbbb62c5aee91f0657142f6"
+     "at": "2026-12-27T23:38:07Z",
+     "message": "fix(radios): the last radio that comes back by itself closes no list its reader opened",
+     "url": "https://github.com/korczis/waveglass/commit/89167ea3fbd7d40dff528d49033bb0b147f88c5f"
     },
     {
-     "at": "2026-12-27T12:57:01Z",
-     "message": "fix(i18n): what a driver's check says is held to its Czech, as the rest of the server is",
-     "url": "https://github.com/korczis/waveglass/commit/405da28dffaf750065d9290be98ea0cfbbcabb57"
+     "at": "2026-12-27T23:32:06Z",
+     "message": "test(e2e): the modes and what a band does are read from the registry, CB's receiver among them",
+     "url": "https://github.com/korczis/waveglass/commit/5acf517d5680c18b3bb36ee7cb9e97b5fb03aeed"
     },
     {
-     "at": "2026-12-27T12:52:56Z",
-     "message": "Merge remote-tracking branch 'origin/main' into fix/the-running-radio-says-its-switches",
-     "url": "https://github.com/korczis/waveglass/commit/ed8a5057756da8bffbba8f524912b95ea800ded3"
+     "at": "2026-12-27T23:19:02Z",
+     "message": "test(scan): the list of finds is narrowed in the browser, and a find leads to its band's page",
+     "url": "https://github.com/korczis/waveglass/commit/6d0aa739494810ef9c25a1b017006855fd8011d5"
     },
     {
-     "at": "2026-12-27T12:45:25Z",
-     "message": "fix(ui): Escape closes the menu of languages and gives the focus back",
-     "url": "https://github.com/korczis/waveglass/commit/9c4de35244f206751d80c51e3bfdcaffdf42ca98"
+     "at": "2026-12-27T23:11:23Z",
+     "message": "merge: main (c0f3f916)",
+     "url": "https://github.com/korczis/waveglass/commit/b08c3082cd9930affb6877230c23f8d5cd4b4688"
     },
     {
-     "at": "2026-12-27T12:38:05Z",
-     "message": "Merge branch 'main' into fix/map-survives-no-tiles",
-     "url": "https://github.com/korczis/waveglass/commit/7743a664c92fd4c53261812d61d6175bfabe627a"
+     "at": "2026-12-27T22:51:51Z",
+     "message": "test(profiles): the suites of the radio and the server count the shipped receivers too",
+     "url": "https://github.com/korczis/waveglass/commit/32b329efd5f5f0d93702b2780a709a37b26402ec"
     },
     {
-     "at": "2026-12-27T12:33:32Z",
-     "message": "merge: main (#132) into the switch of languages",
-     "url": "https://github.com/korczis/waveglass/commit/581e3018a097f8cdb005eed17abea7bbefe7e6a3"
+     "at": "2026-12-27T22:51:46Z",
+     "message": "test(server): a decode job has the time its two devices need to be heard",
+     "url": "https://github.com/korczis/waveglass/commit/e334dfaa8f972b0f612ea29ad7ef9bb55bbf26a2"
     },
     {
-     "at": "2026-12-27T12:26:36Z",
-     "message": "merge: main at #132",
-     "url": "https://github.com/korczis/waveglass/commit/f71947e29c81c67ee5e27a418f10edc8a8cc25ff"
+     "at": "2026-12-27T22:42:01Z",
+     "message": "fix(ui): on a phone a find's band has its own line, under the frequency and its question",
+     "url": "https://github.com/korczis/waveglass/commit/f7af5ab9993d7646c5655aedf8e2fc7b66d1a68f"
     },
     {
-     "at": "2026-12-27T12:25:15Z",
-     "message": "Merge pull request #132 from korczis/fix/production-check-has-time",
-     "url": "https://github.com/korczis/waveglass/commit/83e2225fa3502977843872a5f11a7d97ba483b08"
+     "at": "2026-12-27T22:36:40Z",
+     "message": "Merge pull request #117 from korczis/feature/radio-by-type",
+     "url": "https://github.com/korczis/waveglass/commit/c0f3f9161ad653f99fb7e1ef493febdea5484e0e"
     },
     {
-     "at": "2026-12-27T12:16:11Z",
-     "message": "merge: main into the switch of languages",
-     "url": "https://github.com/korczis/waveglass/commit/8d0900dc94b09e7f0c861c585c97800bb37a96c8"
+     "at": "2026-12-27T22:35:14Z",
+     "message": "docs(radio): one radio's program and the antenna's voltage, in the guide and in both languages",
+     "url": "https://github.com/korczis/waveglass/commit/49c9e62fca4350762bdbfd6bd877c9139079a2fc"
     },
     {
-     "at": "2026-12-27T12:15:52Z",
-     "message": "merge: main at #131",
-     "url": "https://github.com/korczis/waveglass/commit/88bf35494a0875e5c7e2018719833dc41fa8094d"
+     "at": "2026-12-27T22:35:03Z",
+     "message": "merge: #144 with #117 and main (d05e4d6c) into the switch of one radio's program",
+     "url": "https://github.com/korczis/waveglass/commit/740c53f8044a3fe0816e0606ec3189747f344f1d"
     },
     {
-     "at": "2026-12-27T12:13:06Z",
-     "message": "Merge pull request #131 from korczis/fix/no-press-is-lost",
-     "url": "https://github.com/korczis/waveglass/commit/07694fe8829c5c09ff6a6e3f6145de098c6d8db4"
+     "at": "2026-12-27T22:34:54Z",
+     "message": "fix(radios): a radio is kept only with a driver this server can open it with",
+     "url": "https://github.com/korczis/waveglass/commit/155509584b3068eb75894a143c29c054a75e0c0e"
     },
     {
-     "at": "2026-12-27T12:12:57Z",
-     "message": "Merge pull request #130 from korczis/fix/a-restart-reads-no-old-samples",
-     "url": "https://github.com/korczis/waveglass/commit/80bd0f2fc59d59785e9b7e3d522114592deec1e8"
+     "at": "2026-12-27T22:32:35Z",
+     "message": "test(profiles): what counts the shipped receivers derives it, now that CB has its own",
+     "url": "https://github.com/korczis/waveglass/commit/2aa13d9aac27d55febf240435a644d6734448f27"
     },
     {
-     "at": "2026-12-27T12:12:50Z",
-     "message": "Merge pull request #128 from korczis/fix/no-link-powers-the-antenna",
-     "url": "https://github.com/korczis/waveglass/commit/f02ede2799cdd63e7e9f8e154620052859e47483"
+     "at": "2026-12-27T22:25:00Z",
+     "message": "fix(bands): src/app.js as it was resolved, without the marks of the merge",
+     "url": "https://github.com/korczis/waveglass/commit/38f92989f9fb513c76d67351dcfcfbb1f3e84896"
     },
     {
-     "at": "2026-12-27T12:12:40Z",
-     "message": "Merge pull request #120 from korczis/feature/modules",
-     "url": "https://github.com/korczis/waveglass/commit/cac1ae8c942f4daec639e0778805c10f5518aa6f"
+     "at": "2026-12-27T22:24:33Z",
+     "message": "fix(radio): one radio's program turns the antenna's voltage on only when it was started to",
+     "url": "https://github.com/korczis/waveglass/commit/44d3b2da0dfe18065043ac52dd2bc4cf8dca1618"
     },
     {
-     "at": "2026-12-27T11:35:31Z",
-     "message": "fix(ui): the switch of languages is one button with a menu, the same on the site and in the radio",
-     "url": "https://github.com/korczis/waveglass/commit/65076b9eacb084b7beeb554955d5f07a54adc80e"
+     "at": "2026-12-27T22:24:23Z",
+     "message": "fix(bands): the receiver of CB comes with the dial, and NFM stands in where it is missing",
+     "url": "https://github.com/korczis/waveglass/commit/b8be3fdd9bc4439a5e67894ff8635218c238ef2a"
     },
     {
-     "at": "2026-12-27T11:11:56Z",
-     "message": "fix(ci): the check of production has the time it takes",
-     "url": "https://github.com/korczis/waveglass/commit/9debc57810df19b905ec698fbf1506dc53fa578d"
+     "at": "2026-12-27T22:19:45Z",
+     "message": "fix(bands): a radio without the receiver of CB says what it hears CB with",
+     "url": "https://github.com/korczis/waveglass/commit/5e9fc73983de3061287f1bdaa1adef29b33feb32"
     },
     {
-     "at": "2026-12-27T10:02:50Z",
-     "message": "test(e2e): a link that tunes nothing starts where its radio stands",
-     "url": "https://github.com/korczis/waveglass/commit/1cdd9e5c16a37bac7b7f7fd47eca29270a9312b6"
+     "at": "2026-12-27T22:19:06Z",
+     "message": "merge: #117 (22515db5)",
+     "url": "https://github.com/korczis/waveglass/commit/d05e4d6c2da123501157d8b56d195d9c5bca5a7e"
     }
    ],
    "languages": [
     {
      "name": "JavaScript",
-     "share": 51
+     "share": 52.2
     },
     {
      "name": "Rust",
-     "share": 28.9
+     "share": 29.6
     },
     {
      "name": "Rhai",
-     "share": 10.9
+     "share": 9.1
     },
     {
      "name": "Lean",
-     "share": 4.3
+     "share": 4.9
     },
     {
      "name": "HTML",
-     "share": 3.7
+     "share": 3.2
     },
     {
      "name": "CSS",
-     "share": 0.8
+     "share": 0.7
     }
    ],
    "readme": "A software-defined radio in your browser: spectrum, waterfall, and a WFM, NFM and AM receiver with stereo and RDS, shared by every browser, script and agent on your network.",
@@ -236,10 +236,45 @@
    "category": "security",
    "language": "Rust",
    "created_at": "2026-12-25T14:14:42Z",
-   "pushed_at": "2026-12-27T16:35:47Z",
-   "last_commit": "2026-12-27T16:09:03Z",
-   "last_message": "feat(site): deepen the grey and dark cases to full papers (#37)",
+   "pushed_at": "2026-12-27T22:53:45Z",
+   "last_commit": "2026-12-27T22:53:44Z",
+   "last_message": "Merge pull request #40 from korczis/feature/use-case-papers",
    "commits": [
+    {
+     "at": "2026-12-27T22:53:44Z",
+     "message": "Merge pull request #40 from korczis/feature/use-case-papers",
+     "url": "https://github.com/korczis/weapon/commit/a7d9c1f2810c12989f23aaf9a96918ebd131bd57"
+    },
+    {
+     "at": "2026-12-27T22:41:53Z",
+     "message": "Merge origin/main into feature/use-case-papers",
+     "url": "https://github.com/korczis/weapon/commit/4cc7a2721e3092213f8e5bc592726bdaeaa385af"
+    },
+    {
+     "at": "2026-12-27T22:25:11Z",
+     "message": "Merge pull request #39 from korczis/feature/services-menu",
+     "url": "https://github.com/korczis/weapon/commit/8b72c00b961f439605fb228ea8133a06c5bd6e39"
+    },
+    {
+     "at": "2026-12-27T22:13:53Z",
+     "message": "feat(site): make every use case a full research paper",
+     "url": "https://github.com/korczis/weapon/commit/f2e734fe4508ae52665d4031a209909bb7cfbe6f"
+    },
+    {
+     "at": "2026-12-27T22:13:53Z",
+     "message": "test(papers): keep the papers' measurements as scripts CI runs again",
+     "url": "https://github.com/korczis/weapon/commit/1de52245779d6dfe8e3839c713e123a4c0d593ae"
+    },
+    {
+     "at": "2026-12-27T22:13:53Z",
+     "message": "fix(audit): write a record and its line break at once",
+     "url": "https://github.com/korczis/weapon/commit/30f44caebb6ea2a7905306374e90d8ae837740fa"
+    },
+    {
+     "at": "2026-12-27T22:13:32Z",
+     "message": "feat(site): a services dropdown in the navbar and a page per service",
+     "url": "https://github.com/korczis/weapon/commit/00ab118b688699df8e0a5e7cab8794adcd1e7917"
+    },
     {
      "at": "2026-12-27T16:09:03Z",
      "message": "feat(site): deepen the grey and dark cases to full papers (#37)",
@@ -354,62 +389,27 @@
      "at": "2026-12-27T01:58:02Z",
      "message": "fix(rhai): a stopped run is refused in one place",
      "url": "https://github.com/korczis/weapon/commit/5c05e89447ff23f95ba4be55e40bd67d93b381f0"
-    },
-    {
-     "at": "2026-12-27T01:58:00Z",
-     "message": "test(site): the look check's own errors run; the coverage gate names the files",
-     "url": "https://github.com/korczis/weapon/commit/c1d81a6fdc3d553b6b6045c6713b470d57d180d5"
-    },
-    {
-     "at": "2026-12-27T01:49:24Z",
-     "message": "feat: scans, joined servers and libraries from HTTP, MCP and Rhai, out of one list",
-     "url": "https://github.com/korczis/weapon/commit/f24a5aac3188ced32aae802cd89b31999207158e"
-    },
-    {
-     "at": "2026-12-27T01:41:00Z",
-     "message": "test(site): the search and the look command count in the coverage",
-     "url": "https://github.com/korczis/weapon/commit/28f2711c26fb2d76297652cd9fe9c8e2ffadc48a"
-    },
-    {
-     "at": "2026-12-27T01:07:50Z",
-     "message": "Merge remote-tracking branch 'origin/main' into feature/operations-look",
-     "url": "https://github.com/korczis/weapon/commit/7c9757b895ee2feba5a180cc8abdb9c03cfdc448"
-    },
-    {
-     "at": "2026-12-27T01:07:46Z",
-     "message": "docs(site): the lead claims only what is reachable; wider reading column; tests wait longer on a loaded host",
-     "url": "https://github.com/korczis/weapon/commit/9a8820fd3f8f9467a3232bf59b42e4b931b78b20"
-    },
-    {
-     "at": "2026-12-27T01:07:36Z",
-     "message": "Merge pull request #24 from korczis/feature/one-federation-path",
-     "url": "https://github.com/korczis/weapon/commit/0f21293411a35f3de7551390c7dcdd14d0dc5081"
-    },
-    {
-     "at": "2026-12-27T00:57:28Z",
-     "message": "fix(live): one way for a script to end with its session; name uncovered lines; find waveglass where it was built",
-     "url": "https://github.com/korczis/weapon/commit/f41067564343cc2c8f5ed2b9f708d16c0010f1e7"
     }
    ],
    "languages": [
     {
      "name": "Rust",
-     "share": 70.6
+     "share": 69.7
     },
     {
      "name": "JavaScript",
-     "share": 13.3
+     "share": 13.7
     },
     {
      "name": "HTML",
-     "share": 9.9
-    },
-    {
-     "name": "Lean",
-     "share": 2.2
+     "share": 10.5
     },
     {
      "name": "CSS",
+     "share": 2.1
+    },
+    {
+     "name": "Lean",
      "share": 2.1
     },
     {
@@ -445,10 +445,15 @@
    "category": "web",
    "language": "JavaScript",
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-27T14:02:10Z",
-   "last_commit": "2026-12-27T14:00:20Z",
+   "pushed_at": "2026-12-27T19:10:29Z",
+   "last_commit": "2026-12-27T19:07:25Z",
    "last_message": "chore(data): refresh the snapshot and the index",
    "commits": [
+    {
+     "at": "2026-12-27T19:07:25Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/104f7a43235240e81cabdbbd4b9d806302dad9f2"
+    },
     {
      "at": "2026-12-27T14:00:20Z",
      "message": "chore(data): refresh the snapshot and the index",
@@ -593,11 +598,6 @@
      "at": "2026-12-25T11:37:17Z",
      "message": "feat(blog): every post shows a picture drawn from its own text, linked both ways",
      "url": "https://github.com/korczis/korczis.github.io/commit/48f3e471e59ba50516d62c4b160be5c82cbdee7c"
-    },
-    {
-     "at": "2026-12-24T19:48:22Z",
-     "message": "Merge pull request #121 from korczis/feature/pour-feliciter",
-     "url": "https://github.com/korczis/korczis.github.io/commit/7d58d9d48d5db8e8a0c3851d2ff45ce7e35eb349"
     }
    ],
    "languages": [

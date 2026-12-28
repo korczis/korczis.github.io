@@ -3101,18 +3101,6 @@
           "skill": "llm-agents"
         },
         {
-          "name": "weapon",
-          "title": "weapon",
-          "score": 3.6,
-          "slug": "weapon",
-          "url": "https://github.com/korczis/weapon",
-          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
-          "category": "security",
-          "site": "https://korczis.github.io/weapon/",
-          "pushed": "2026-12-27",
-          "skill": "llm-agents"
-        },
-        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "score": 3.5,
@@ -3122,6 +3110,18 @@
           "category": "ai",
           "site": "https://majordomus.dev",
           "pushed": "2026-12-26",
+          "skill": "llm-agents"
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "score": 3.2,
+          "slug": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "category": "security",
+          "site": "https://korczis.github.io/weapon/",
+          "pushed": "2026-12-27",
           "skill": "llm-agents"
         },
         {
@@ -3209,18 +3209,6 @@
           "skill": "decision-support"
         },
         {
-          "name": "prismatic-boxer",
-          "title": "Prismatic BoxER",
-          "score": 2.3,
-          "slug": "prismatic-boxer",
-          "url": "https://github.com/korczis/prismatic-boxer",
-          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
-          "category": "science",
-          "site": "https://korczis.github.io/prismatic-boxer/",
-          "pushed": "2026-12-27",
-          "skill": "llm-agents"
-        },
-        {
           "name": "waveglass",
           "title": "waveglass",
           "score": 2.3,
@@ -3229,6 +3217,18 @@
           "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
           "category": "science",
           "site": "https://korczis.github.io/waveglass/",
+          "pushed": "2026-12-28",
+          "skill": "llm-agents"
+        },
+        {
+          "name": "prismatic-boxer",
+          "title": "Prismatic BoxER",
+          "score": 2.3,
+          "slug": "prismatic-boxer",
+          "url": "https://github.com/korczis/prismatic-boxer",
+          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+          "category": "science",
+          "site": "https://korczis.github.io/prismatic-boxer/",
           "pushed": "2026-12-27",
           "skill": "llm-agents"
         },
@@ -3519,7 +3519,7 @@
         {
           "id": "mcp",
           "name": "MCP",
-          "n": 13,
+          "n": 12,
           "declared": true
         },
         {
@@ -3623,18 +3623,6 @@
           "skill": "policy-as-code"
         },
         {
-          "name": "weapon",
-          "title": "weapon",
-          "score": 3.6,
-          "slug": "weapon",
-          "url": "https://github.com/korczis/weapon",
-          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
-          "category": "security",
-          "site": "https://korczis.github.io/weapon/",
-          "pushed": "2026-12-27",
-          "skill": "llm-agents"
-        },
-        {
           "name": "kompendium-epistemicke-anihilace",
           "title": "Kompendium",
           "score": 3.6,
@@ -3645,6 +3633,18 @@
           "site": "https://korczis.github.io/kompendium-epistemicke-anihilace/",
           "pushed": "2026-12-15",
           "skill": "policy-as-code"
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "score": 3.2,
+          "slug": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "category": "security",
+          "site": "https://korczis.github.io/weapon/",
+          "pushed": "2026-12-27",
+          "skill": "llm-agents"
         },
         {
           "name": "data-atlas",
@@ -3719,18 +3719,6 @@
           "skill": "audit-trail"
         },
         {
-          "name": "prismatic-boxer",
-          "title": "Prismatic BoxER",
-          "score": 2.3,
-          "slug": "prismatic-boxer",
-          "url": "https://github.com/korczis/prismatic-boxer",
-          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
-          "category": "science",
-          "site": "https://korczis.github.io/prismatic-boxer/",
-          "pushed": "2026-12-27",
-          "skill": "llm-agents"
-        },
-        {
           "name": "waveglass",
           "title": "waveglass",
           "score": 2.3,
@@ -3739,6 +3727,18 @@
           "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
           "category": "science",
           "site": "https://korczis.github.io/waveglass/",
+          "pushed": "2026-12-28",
+          "skill": "llm-agents"
+        },
+        {
+          "name": "prismatic-boxer",
+          "title": "Prismatic BoxER",
+          "score": 2.3,
+          "slug": "prismatic-boxer",
+          "url": "https://github.com/korczis/prismatic-boxer",
+          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+          "category": "science",
+          "site": "https://korczis.github.io/prismatic-boxer/",
           "pushed": "2026-12-27",
           "skill": "llm-agents"
         },
@@ -3848,12 +3848,12 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 34
+          "n": 33
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 31
+          "n": 30
         },
         {
           "id": "flowbite-pro",
@@ -3883,7 +3883,7 @@
         {
           "id": "shell",
           "name": "Shell",
-          "n": 24
+          "n": 23
         },
         {
           "id": "python",
@@ -3896,13 +3896,13 @@
           "n": 15
         },
         {
-          "id": "openapi",
-          "name": "OpenAPI",
-          "n": 13
-        },
-        {
           "id": "axe-core",
           "name": "axe-core",
+          "n": 12
+        },
+        {
+          "id": "openapi",
+          "name": "OpenAPI",
           "n": 12
         },
         {
@@ -3913,7 +3913,7 @@
         {
           "id": "css",
           "name": "CSS",
-          "n": 9
+          "n": 8
         },
         {
           "id": "rhai",
@@ -6524,17 +6524,6 @@
           "pushed": "2026-12-19"
         },
         {
-          "name": "weapon",
-          "title": "weapon",
-          "score": 3.6,
-          "slug": "weapon",
-          "url": "https://github.com/korczis/weapon",
-          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
-          "category": "security",
-          "site": "https://korczis.github.io/weapon/",
-          "pushed": "2026-12-27"
-        },
-        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "score": 3.5,
@@ -6544,6 +6533,17 @@
           "category": "ai",
           "site": "https://majordomus.dev",
           "pushed": "2026-12-26"
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "score": 3.2,
+          "slug": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "category": "security",
+          "site": "https://korczis.github.io/weapon/",
+          "pushed": "2026-12-27"
         },
         {
           "name": "osint-case-ratcliffe-moscow-2026",
@@ -6568,17 +6568,6 @@
           "pushed": "2026-12-13"
         },
         {
-          "name": "prismatic-boxer",
-          "title": "Prismatic BoxER",
-          "score": 2.3,
-          "slug": "prismatic-boxer",
-          "url": "https://github.com/korczis/prismatic-boxer",
-          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
-          "category": "science",
-          "site": "https://korczis.github.io/prismatic-boxer/",
-          "pushed": "2026-12-27"
-        },
-        {
           "name": "waveglass",
           "title": "waveglass",
           "score": 2.3,
@@ -6587,6 +6576,17 @@
           "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
           "category": "science",
           "site": "https://korczis.github.io/waveglass/",
+          "pushed": "2026-12-28"
+        },
+        {
+          "name": "prismatic-boxer",
+          "title": "Prismatic BoxER",
+          "score": 2.3,
+          "slug": "prismatic-boxer",
+          "url": "https://github.com/korczis/prismatic-boxer",
+          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+          "category": "science",
+          "site": "https://korczis.github.io/prismatic-boxer/",
           "pushed": "2026-12-27"
         },
         {
@@ -8080,17 +8080,6 @@
           "pushed": "2026-12-27"
         },
         {
-          "name": "weapon",
-          "title": "weapon",
-          "score": 2,
-          "slug": "weapon",
-          "url": "https://github.com/korczis/weapon",
-          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
-          "category": "security",
-          "site": "https://korczis.github.io/weapon/",
-          "pushed": "2026-12-27"
-        },
-        {
           "name": "crisis-map",
           "title": "Crisis map",
           "score": 2,
@@ -8116,23 +8105,23 @@
       "engagements": [],
       "technologies": [
         {
-          "id": "javascript",
-          "name": "JavaScript",
-          "n": 14
-        },
-        {
           "id": "github-pages",
           "name": "GitHub Pages",
           "n": 13
         },
         {
-          "id": "html",
-          "name": "HTML",
+          "id": "javascript",
+          "name": "JavaScript",
           "n": 13
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
+          "n": 12
+        },
+        {
+          "id": "html",
+          "name": "HTML",
           "n": 12
         },
         {
@@ -8161,24 +8150,14 @@
           "n": 9
         },
         {
-          "id": "shell",
-          "name": "Shell",
-          "n": 9
-        },
-        {
           "id": "axe-core",
           "name": "axe-core",
           "n": 8
         },
         {
-          "id": "mcp",
-          "name": "MCP",
-          "n": 7
-        },
-        {
-          "id": "openapi",
-          "name": "OpenAPI",
-          "n": 7
+          "id": "shell",
+          "name": "Shell",
+          "n": 8
         },
         {
           "id": "zola",
@@ -8186,14 +8165,24 @@
           "n": 7
         },
         {
-          "id": "css",
-          "name": "CSS",
+          "id": "mcp",
+          "name": "MCP",
+          "n": 6
+        },
+        {
+          "id": "openapi",
+          "name": "OpenAPI",
           "n": 6
         },
         {
           "id": "python",
           "name": "Python",
           "n": 6
+        },
+        {
+          "id": "css",
+          "name": "CSS",
+          "n": 5
         }
       ]
     },
