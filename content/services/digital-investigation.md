@@ -32,7 +32,7 @@ It draws on these skills: [OSINT investigation](@/skills/osint-investigation.md)
 
 It is built with [Elixir](@/glossary/elixir.md), [Broadway](@/glossary/broadway.md), [Playwright](@/glossary/playwright.md), [PostgreSQL](@/glossary/postgresql.md), [Meilisearch](@/glossary/meilisearch.md) and [Cytoscape.js](@/glossary/cytoscape-js.md).
 
-The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Node.js](@/glossary/nodejs.md), [Alpine.js](@/glossary/alpine-js.md), [GitHub Actions](@/glossary/github-actions.md), [CSS](@/glossary/css.md) and [GitHub Pages](@/glossary/github-pages.md).
+The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Node.js](@/glossary/nodejs.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Alpine.js](@/glossary/alpine-js.md), [GitHub Actions](@/glossary/github-actions.md), [Shell](@/glossary/shell.md) and [Python](@/glossary/python.md).
 
 26 public repositories show its skills.
 

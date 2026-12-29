@@ -13,7 +13,7 @@ skill = "policy-as-code"
 og_title = "Policy as code: skills"
 og_image = "og/skill-policy-as-code.png"
 schema = "skill"
-terms = ["skill", "policy-as-code", "github-pages", "javascript", "flowbite-pro", "html", "tailwind-css", "github-actions", "playwright", "alpine-js", "apache-echarts", "axe-core"]
+terms = ["skill", "policy-as-code", "javascript", "flowbite-pro", "github-pages", "html", "tailwind-css", "alpine-js", "github-actions", "playwright", "apache-echarts", "axe-core"]
 keywords = ["Policy as code", "Governed AI-assisted software delivery", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -31,7 +31,7 @@ The concept behind it: [Policy as code](@/glossary/policy-as-code.md).
 
 Services that draw on it: [Governed AI-assisted software delivery](@/services/ai-engineering-governance.md).
 
-Practised with: [GitHub Pages](@/glossary/github-pages.md), [JavaScript](@/glossary/javascript.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [HTML](@/glossary/html.md), [Tailwind CSS](@/glossary/tailwind-css.md), [GitHub Actions](@/glossary/github-actions.md), [Playwright](@/glossary/playwright.md) and [Alpine.js](@/glossary/alpine-js.md).
+Practised with: [JavaScript](@/glossary/javascript.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Pages](@/glossary/github-pages.md), [HTML](@/glossary/html.md), [Tailwind CSS](@/glossary/tailwind-css.md), [Alpine.js](@/glossary/alpine-js.md), [GitHub Actions](@/glossary/github-actions.md) and [Playwright](@/glossary/playwright.md).
 
 Public work whose own words show it: [majordomus-reel](https://github.com/korczis/majordomus-reel), [prismatic-site](https://github.com/korczis/prismatic-site), [sig](https://github.com/korczis/sig) and [u-tygra](https://github.com/korczis/u-tygra).
 

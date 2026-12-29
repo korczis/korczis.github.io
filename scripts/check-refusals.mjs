@@ -64,6 +64,20 @@ const CASES = [
     gate: ['scripts/check-glossary.mjs', '--strict', '--recent', '{unknown}'],
     expect: ['✗ Unheardof (data/recent.json', 'glossary: 1 finding(s), FAIL'],
   },
+  // "44 003 příspěvků" is one number: its last group is no count of three. A true three is one.
+  {
+    id: 'numerals-grouped-number',
+    gate: ['scripts/check-numerals.mjs'],
+    site: { 'cs/index.html': (html) => html.replace('</main>', '<p>44\u00a0003 příspěvků</p></main>') },
+    status: 0,
+    expect: ['every count agrees with its word'],
+  },
+  {
+    id: 'numerals-disagree',
+    gate: ['scripts/check-numerals.mjs'],
+    site: { 'cs/index.html': (html) => html.replace('</main>', '<p>3 příspěvků</p></main>') },
+    expect: ['3 příspěvků', 'disagree with the word after them'],
+  },
   {
     id: 'landing-latest',
     gate: ['scripts/check-landing.mjs'],

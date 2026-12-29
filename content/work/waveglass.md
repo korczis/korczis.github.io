@@ -3,11 +3,11 @@
 title = "waveglass"
 description = "A software-defined radio in the browser: WFM, NFM and AM you can hear."
 template = "work.html"
-weight = 2
-updated = "2026-12-28T13:02:55Z"
+weight = 1
+updated = "2026-12-29T21:24:56Z"
 
 [taxonomies]
-tags = ["Science and visualisation", "JavaScript", "Rust", "Rhai"]
+tags = ["Science and visualisation", "JavaScript", "Rust", "Lean"]
 
 [extra]
 repo = "waveglass"
@@ -16,8 +16,8 @@ og_title = "waveglass: A software-defined radio in the browser: WFM, NFM and AM 
 og_description = "A software-defined radio in the browser: WFM, NFM and AM you can hear. Live site. Source on GitHub. Supervised by Majordomus."
 og_image = "og/work-waveglass.png"
 schema = "project"
-keywords = ["waveglass", "Science and visualisation", "JavaScript", "Rust", "Rhai", "echarts", "fm-radio", "hackrf", "mcp", "sdr", "soapysdr", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["javascript", "rust", "rhai", "lean", "html", "css", "python", "webassembly", "apache-echarts", "flowbite-pro", "numpy", "software-defined-radio", "web-audio", "web-workers", "mcp", "webmcp", "openapi", "tailwind-css", "alpine-js", "playwright", "axe-core", "systemd", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
+keywords = ["waveglass", "Science and visualisation", "JavaScript", "Rust", "Lean", "echarts", "fm-radio", "hackrf", "mcp", "sdr", "soapysdr", "2026", "GitHub", "Tomas Korcak", "korczis"]
+terms = ["javascript", "rust", "lean", "rhai", "html", "css", "python", "webassembly", "apache-echarts", "flowbite-pro", "numpy", "software-defined-radio", "web-audio", "web-workers", "mcp", "webmcp", "openapi", "tailwind-css", "alpine-js", "playwright", "axe-core", "systemd", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "oscilla", "prismatic-majordomus"]
 
 [[extra.viz]]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**waveglass** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (50.8 %), with [Rust](@/glossary/rust.md), [Rhai](@/glossary/rhai.md) and [Lean](@/glossary/lean.md).
+**waveglass** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (52.6 %), with [Rust](@/glossary/rust.md), [Lean](@/glossary/lean.md) and [Rhai](@/glossary/rhai.md).
 
-The [repository](@/glossary/repository.md) was created on 13 December 2026; its latest [commit](@/glossary/commit.md) is from 28 December 2026. It reads “<span data-verbatim>Merge pull request \#166 from korczis/fix/a-refusal-is-waited-for</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 13 December 2026; its latest [commit](@/glossary/commit.md) is from 29 December 2026. It reads “<span data-verbatim>Merge pull request \#175 from korczis/feature/every-voice-band</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [Python](@/glossary/python.md), [WebAssembly](@/glossary/webassembly.md), [Apache ECharts](@/glossary/apache-echarts.md) and [Flowbite Pro](@/glossary/flowbite-pro.md).
 

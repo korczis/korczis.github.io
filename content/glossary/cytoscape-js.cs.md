@@ -16,7 +16,7 @@ kind = "technology"
 definition = "Knihovna pro kreslení a analýzu grafů (sítí uzlů a hran) v prohlížeči."
 aliases = ["Cytoscape"]
 reference = { title = "js.cytoscape.org", url = "https://js.cytoscape.org/" }
-pages = ["projects/knowledge.cs.md", "projects/security.cs.md", "services/digital-investigation.cs.md", "skills/knowledge-graph.cs.md", "skills/registry-intelligence.cs.md", "stack.cs.md", "work/homenet-public.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/majordomus-reel.cs.md", "work/masscan.cs.md", "work/prismatic-majordomus.cs.md", "work/weapon.cs.md"]
+pages = ["projects/knowledge.cs.md", "projects/security.cs.md", "services/digital-investigation.cs.md", "skills/knowledge-graph.cs.md", "stack.cs.md", "work/homenet-public.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/majordomus-reel.cs.md", "work/masscan.cs.md", "work/prismatic-majordomus.cs.md", "work/weapon.cs.md"]
 related = ["flowbite-pro", "alpine-js", "apache-echarts", "javascript", "repository", "github-pages", "html", "commit"]
 og_title = "Cytoscape.js: slovník"
 og_image = "og/cs-glossary-cytoscape-js.png"
@@ -44,7 +44,7 @@ Cytoscape.js je součástí 7 mých veřejných repozitářů, od roku 2014 do 2
 
 K čemu to sloužilo: [Bezpečnost a OSINT](@/projects/security.cs.md) (2), [Inženýrství AI](@/projects/ai.cs.md) (1), [Znalosti](@/projects/knowledge.cs.md) (1) a [Média a umění](@/projects/media.cs.md) (1).
 
-Naposledy: [korczis.github.io](@/work/korczis-github-io.cs.md); [homenet](@/work/homenet-public.cs.md): DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP; [weapon](@/work/weapon.cs.md): Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.
+Naposledy: [korczis.github.io](@/work/korczis-github-io.cs.md); [weapon](@/work/weapon.cs.md): Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby; [homenet](@/work/homenet-public.cs.md): DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.
 
 6 z těchto projektů běží jako živé weby.
 
