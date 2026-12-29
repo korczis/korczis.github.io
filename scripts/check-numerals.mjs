@@ -52,6 +52,8 @@ const COUNT = /(?<![\p{L}\p{N}.,:/+\-–])(\d+)(?![\p{N}.,:/+%\-–]\p{N}|\+|%|\
 function scan(text, lang) {
   const out = [];
   for (const m of text.matchAll(COUNT)) {
+    // The last group of a larger number ("44 003 příspěvků") is no count of its own.
+    if (m[1].length === 3 && /\p{N} $/u.test(text.slice(0, m.index))) continue;
     const n = Number(m[1]);
     const word = m[2];
     const before = text.slice(Math.max(0, m.index - 24), m.index).trim().split(' ').pop()?.toLowerCase() ?? '';

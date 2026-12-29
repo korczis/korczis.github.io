@@ -17,7 +17,7 @@ definition = "The Model Context Protocol: an open protocol through which AI appl
 aliases = ["model-context-protocol", "Model Context Protocol"]
 reference = { title = "modelcontextprotocol.io", url = "https://modelcontextprotocol.io/" }
 pages = ["_index.md", "blog/agents-that-leave-records.md", "blog/every-flag-of-masscan-typed.md", "hire.md", "interfaces.md", "projects/ai.md", "projects/data.md", "projects/security.md", "projects/systems.md", "services/ai-engineering-governance.md", "services/decision-support-ai.md", "skills/geospatial-analysis.md", "skills/interactive-visualisation.md", "skills/knowledge-graph.md", "skills/llm-agents.md", "work/algoglyph.md", "work/crisis-map.md", "work/data-atlas.md", "work/homenet-public.md", "work/masscan.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md", "work/waveglass.md", "work/znojemska-trzni-ochrana.md"]
-related = ["javascript", "rust", "html", "repository", "flowbite-pro", "github-pages", "github-actions", "openapi"]
+related = ["javascript", "rust", "html", "repository", "flowbite-pro", "github-pages", "openapi", "github-actions"]
 og_title = "MCP: glossary"
 og_image = "og/glossary-mcp.png"
 keywords = ["MCP", "Technology", "Glossary", "Tomas Korcak"]
@@ -44,7 +44,7 @@ MCP is part of 11 of my public repositories, from 2014 to 2026.
 
 What it was for: [AI engineering](@/projects/ai.md) (3), [Science and visualisation](@/projects/science.md) (3), [Data and GIS](@/projects/data.md) (2) and [Security and OSINT](@/projects/security.md) (2).
 
-Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [waveglass](@/work/waveglass.md): Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools; [weapon](@/work/weapon.md): Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.
+Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [waveglass](@/work/waveglass.md): Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools; [weapon](@/work/weapon.md): Drives masscan, a software radio and your own scripts from one place, over a command line, an HTTP API with Swagger UI, and MCP tools. Its scan command starts only inside the scope agreed with the client and written in a file; scripts you run through it are not checked against that scope. The site has written-up use cases and the services offered.
 
 11 of these projects run as live sites.
 

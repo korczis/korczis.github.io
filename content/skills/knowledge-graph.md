@@ -13,7 +13,7 @@ skill = "knowledge-graph"
 og_title = "Knowledge graph: skills"
 og_image = "og/skill-knowledge-graph.png"
 schema = "skill"
-terms = ["skill", "knowledge-graph", "javascript", "alpine-js", "flowbite-pro", "github-actions", "html", "mcp", "openapi", "playwright", "rust", "shell"]
+terms = ["skill", "knowledge-graph", "alpine-js", "flowbite-pro", "javascript", "cytoscape-js", "github-actions", "html", "mcp", "openapi", "playwright", "rust"]
 keywords = ["Knowledge graph", "Digital investigation and OSINT dossiers", "Interactive data products and simulators", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -31,7 +31,7 @@ The concept behind it: [Knowledge graph](@/glossary/knowledge-graph.md).
 
 Services that draw on it: [Digital investigation and OSINT dossiers](@/services/digital-investigation.md) and [Interactive data products and simulators](@/services/interactive-data-products.md).
 
-Practised with: [JavaScript](@/glossary/javascript.md), [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [HTML](@/glossary/html.md), [MCP](@/glossary/mcp.md), [OpenAPI](@/glossary/openapi.md) and [Playwright](@/glossary/playwright.md).
+Practised with: [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [JavaScript](@/glossary/javascript.md), [Cytoscape.js](@/glossary/cytoscape-js.md), [GitHub Actions](@/glossary/github-actions.md), [HTML](@/glossary/html.md), [MCP](@/glossary/mcp.md) and [OpenAPI](@/glossary/openapi.md).
 
 Public work whose own words show it: [masscan](https://github.com/korczis/masscan) and [weapon](https://github.com/korczis/weapon).
 

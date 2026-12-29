@@ -3,9 +3,9 @@
  "encoder": "pngquant 16 --speed 1 --strip --nofs",
  "images": {
   "about": {
-   "svg": "f7b5629e8378e7fe",
-   "png": "ba90f47891fda058",
-   "by": "pngquant 4.0.3"
+   "svg": "8462a61b87ca0911",
+   "png": "579f2c5cb7a1316e",
+   "by": "pngquant 3.0.3"
   },
   "blog": {
    "svg": "488fb387a44b5bab",
@@ -248,9 +248,9 @@
    "by": "pngquant 4.0.3"
   },
   "cs-about": {
-   "svg": "f8991828098fba10",
-   "png": "b081519faa2b9519",
-   "by": "pngquant 4.0.3"
+   "svg": "2fe1d215aa895d64",
+   "png": "e333007c52eb15d4",
+   "by": "pngquant 3.0.3"
   },
   "cs-blog": {
    "svg": "e0ce7260890e900d",
@@ -1938,9 +1938,9 @@
    "by": "pngquant 3.0.3"
   },
   "cs-hire": {
-   "svg": "c8275049a650ab10",
-   "png": "2440c0ec09550195",
-   "by": "pngquant 4.0.3"
+   "svg": "6d1de7f67cb2f6c0",
+   "png": "8ac6f1985900a946",
+   "by": "pngquant 3.0.3"
   },
   "cs-hire-machines": {
    "svg": "307e0a15a08c3a81",
@@ -1948,9 +1948,9 @@
    "by": "pngquant 3.0.3"
   },
   "cs-home": {
-   "svg": "7cdf4be58865ad0f",
-   "png": "8ca967c1292aa7a8",
-   "by": "pngquant 4.0.3"
+   "svg": "10647cd614d0b32c",
+   "png": "9ecc30e9cbf4d22b",
+   "by": "pngquant 3.0.3"
   },
   "cs-interfaces": {
    "svg": "91a627baee9fa9cc",
@@ -1958,8 +1958,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-pf": {
-   "svg": "817a9344847fc226",
-   "png": "85604805aa501e71",
+   "svg": "d5babc79ffb33453",
+   "png": "3aa1e3e258346797",
    "by": "pngquant 3.0.3"
   },
   "cs-production": {
@@ -1968,9 +1968,9 @@
    "by": "pngquant 3.0.3"
   },
   "cs-projects": {
-   "svg": "0ce012c7060054d6",
-   "png": "e61b26a189e3ed18",
-   "by": "pngquant 4.0.3"
+   "svg": "b020c79056d18a86",
+   "png": "6e447676a7d7e3a4",
+   "by": "pngquant 3.0.3"
   },
   "cs-quality": {
    "svg": "7f9bb5843c2654a8",
@@ -3903,9 +3903,9 @@
    "by": "pngquant 3.0.3"
   },
   "cs-work-weapon": {
-   "svg": "c6373a1f447eb06a",
-   "png": "5fcf63358aa8fd9d",
-   "by": "pngquant 4.0.3"
+   "svg": "e1d79af3c866928e",
+   "png": "08d3bf8b5e0af36f",
+   "by": "pngquant 3.0.3"
   },
   "cs-work-web-spa": {
    "svg": "6699605a48716ad4",
@@ -5388,9 +5388,9 @@
    "by": "pngquant 3.0.3"
   },
   "hire": {
-   "svg": "ec438ba46303d25f",
-   "png": "bd901fa742f2f97f",
-   "by": "pngquant 4.0.3"
+   "svg": "5006c8805b58e160",
+   "png": "01c305a1d24575e0",
+   "by": "pngquant 3.0.3"
   },
   "hire-machines": {
    "svg": "0c6f11f5972a9a05",
@@ -5398,9 +5398,9 @@
    "by": "pngquant 3.0.3"
   },
   "home": {
-   "svg": "e5bbb40f3948d6ba",
-   "png": "6c5c7f479e5f5507",
-   "by": "pngquant 4.0.3"
+   "svg": "e998eeb53c1da349",
+   "png": "fb5527ced6e28739",
+   "by": "pngquant 3.0.3"
   },
   "interfaces": {
    "svg": "80beda1eafad6ec0",
@@ -5408,8 +5408,8 @@
    "by": "pngquant 3.0.3"
   },
   "pf": {
-   "svg": "e91748a1611333ef",
-   "png": "ffb3a1cca65e16f3",
+   "svg": "593c39d48308ae61",
+   "png": "08bfe343e91bd864",
    "by": "pngquant 3.0.3"
   },
   "production": {
@@ -5418,9 +5418,9 @@
    "by": "pngquant 3.0.3"
   },
   "projects": {
-   "svg": "f1994a5e57eda10a",
-   "png": "d1dce25ae1e9bc65",
-   "by": "pngquant 4.0.3"
+   "svg": "c6266534ef302581",
+   "png": "14158f8f84aaad87",
+   "by": "pngquant 3.0.3"
   },
   "quality": {
    "svg": "aefd6ebf5e44ef09",
@@ -7353,9 +7353,9 @@
    "by": "pngquant 3.0.3"
   },
   "work-weapon": {
-   "svg": "aaca547f321da8fd",
-   "png": "d2f0d14cdd3376e6",
-   "by": "pngquant 4.0.3"
+   "svg": "3297fa80a17a1cbe",
+   "png": "fb4b43bb2c526b05",
+   "by": "pngquant 3.0.3"
   },
   "work-web-spa": {
    "svg": "3d3670e1a25189bc",

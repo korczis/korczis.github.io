@@ -122,7 +122,7 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-29T21:23:59Z",
+  "snapshot": "2026-12-29T21:50:32Z",
   "index": "2026-12-29T21:29:44Z"
  },
  "pages": [
@@ -6132,10 +6132,10 @@
    "og_image": "https://korczis.github.io/og/cs-category-security.png",
    "keywords": [
     "Bezpečnost a OSINT",
+    "weapon",
     "masscan surfaces",
     "Prismatic site",
     "Grand Finale",
-    "weapon",
     "osint-case-ratcliffe-moscow-2026",
     "magic",
     "zlown",
@@ -11094,7 +11094,7 @@
    "url": "https://korczis.github.io/cs/work/weapon/",
    "lang": "cs",
    "title": "weapon: Bezpečnost a OSINT, Rust, 2026 · Tomáš Korčák",
-   "description": "weapon: projekt z kategorie Bezpečnost a OSINT, hlavní jazyk Rust, poslední commit 29. prosince 2026.",
+   "description": "Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP.",
    "type": "project",
    "category": "security",
    "og_image": "https://korczis.github.io/og/cs-work-weapon.png",
@@ -15880,10 +15880,10 @@
    "og_image": "https://korczis.github.io/og/category-security.png",
    "keywords": [
     "Security and OSINT",
+    "weapon",
     "masscan surfaces",
     "Prismatic site",
     "Grand Finale",
-    "weapon",
     "osint-case-ratcliffe-moscow-2026",
     "magic",
     "zlown",
@@ -20842,7 +20842,7 @@
    "url": "https://korczis.github.io/work/weapon/",
    "lang": "en",
    "title": "weapon: Security and OSINT in Rust, 2026 · Tomas Korcak",
-   "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+   "description": "A penetration testing tool in Rust whose scan command stays inside the agreed scope.",
    "type": "project",
    "category": "security",
    "og_image": "https://korczis.github.io/og/work-weapon.png",
@@ -21214,6 +21214,21 @@
     "React",
     "ECharts",
     "MCP"
+   ]
+  },
+  {
+   "name": "weapon",
+   "repo": "https://github.com/korczis/weapon",
+   "url": "https://korczis.github.io/projects/?project=weapon",
+   "site": "https://korczis.github.io/weapon/",
+   "category": "security",
+   "tagline": "A penetration testing tool in Rust whose scan command stays inside the agreed scope.",
+   "stack": [
+    "Rust",
+    "Rhai",
+    "Cytoscape.js",
+    "Alpine.js",
+    "Flowbite Pro"
    ]
   },
   {

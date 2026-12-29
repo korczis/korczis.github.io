@@ -39,6 +39,11 @@
       "repos": 23
     },
     {
+      "id": "flowbite-pro",
+      "name": "Flowbite Pro",
+      "repos": 22
+    },
+    {
       "id": "playwright",
       "name": "Playwright",
       "repos": 22
@@ -49,14 +54,9 @@
       "repos": 22
     },
     {
-      "id": "flowbite-pro",
-      "name": "Flowbite Pro",
-      "repos": 21
-    },
-    {
       "id": "alpine-js",
       "name": "Alpine.js",
-      "repos": 16
+      "repos": 17
     },
     {
       "id": "apache-echarts",
@@ -1163,8 +1163,8 @@
           "site": "https://korczis.github.io/weapon/",
           "category": "security",
           "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
-          "summary": null,
-          "summary_cs": null,
+          "summary": "Drives masscan, a software radio and your own scripts from one place, over a command line, an HTTP API with Swagger UI, and MCP tools. Its scan command starts only inside the scope agreed with the client and written in a file; scripts you run through it are not checked against that scope. The site has written-up use cases and the services offered.",
+          "summary_cs": "Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.",
           "created": "2026-12-25",
           "pushed": "2026-12-29",
           "primary": false,
@@ -1180,9 +1180,12 @@
             "CSS",
             "Lean",
             "Shell",
+            "Rhai",
+            "Cytoscape.js",
+            "Alpine.js",
+            "Flowbite Pro",
             "MCP",
-            "OpenAPI",
-            "Rhai"
+            "OpenAPI"
           ]
         },
         {
@@ -7305,8 +7308,8 @@
           "site": "https://korczis.github.io/weapon/",
           "category": "security",
           "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
-          "summary": null,
-          "summary_cs": null,
+          "summary": "Drives masscan, a software radio and your own scripts from one place, over a command line, an HTTP API with Swagger UI, and MCP tools. Its scan command starts only inside the scope agreed with the client and written in a file; scripts you run through it are not checked against that scope. The site has written-up use cases and the services offered.",
+          "summary_cs": "Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.",
           "created": "2026-12-25",
           "pushed": "2026-12-29",
           "primary": true,
@@ -7314,6 +7317,7 @@
           "via": [
             "primary",
             "code",
+            "stack",
             "topic"
           ],
           "supervised": true,
@@ -7324,9 +7328,12 @@
             "CSS",
             "Lean",
             "Shell",
+            "Rhai",
+            "Cytoscape.js",
+            "Alpine.js",
+            "Flowbite Pro",
             "MCP",
-            "OpenAPI",
-            "Rhai"
+            "OpenAPI"
           ]
         },
         {
@@ -9444,8 +9451,8 @@
           "site": "https://korczis.github.io/weapon/",
           "category": "security",
           "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
-          "summary": null,
-          "summary_cs": null,
+          "summary": "Drives masscan, a software radio and your own scripts from one place, over a command line, an HTTP API with Swagger UI, and MCP tools. Its scan command starts only inside the scope agreed with the client and written in a file; scripts you run through it are not checked against that scope. The site has written-up use cases and the services offered.",
+          "summary_cs": "Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.",
           "created": "2026-12-25",
           "pushed": "2026-12-29",
           "primary": false,
@@ -9461,9 +9468,12 @@
             "CSS",
             "Lean",
             "Shell",
+            "Rhai",
+            "Cytoscape.js",
+            "Alpine.js",
+            "Flowbite Pro",
             "MCP",
-            "OpenAPI",
-            "Rhai"
+            "OpenAPI"
           ]
         },
         {
@@ -11104,8 +11114,8 @@
           "site": "https://korczis.github.io/weapon/",
           "category": "security",
           "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
-          "summary": null,
-          "summary_cs": null,
+          "summary": "Drives masscan, a software radio and your own scripts from one place, over a command line, an HTTP API with Swagger UI, and MCP tools. Its scan command starts only inside the scope agreed with the client and written in a file; scripts you run through it are not checked against that scope. The site has written-up use cases and the services offered.",
+          "summary_cs": "Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.",
           "created": "2026-12-25",
           "pushed": "2026-12-29",
           "primary": false,
@@ -11121,9 +11131,12 @@
             "CSS",
             "Lean",
             "Shell",
+            "Rhai",
+            "Cytoscape.js",
+            "Alpine.js",
+            "Flowbite Pro",
             "MCP",
-            "OpenAPI",
-            "Rhai"
+            "OpenAPI"
           ]
         },
         {
@@ -12623,8 +12636,8 @@
           "site": "https://korczis.github.io/weapon/",
           "category": "security",
           "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
-          "summary": null,
-          "summary_cs": null,
+          "summary": "Drives masscan, a software radio and your own scripts from one place, over a command line, an HTTP API with Swagger UI, and MCP tools. Its scan command starts only inside the scope agreed with the client and written in a file; scripts you run through it are not checked against that scope. The site has written-up use cases and the services offered.",
+          "summary_cs": "Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.",
           "created": "2026-12-25",
           "pushed": "2026-12-29",
           "primary": false,
@@ -12640,9 +12653,12 @@
             "CSS",
             "Lean",
             "Shell",
+            "Rhai",
+            "Cytoscape.js",
+            "Alpine.js",
+            "Flowbite Pro",
             "MCP",
-            "OpenAPI",
-            "Rhai"
+            "OpenAPI"
           ]
         },
         {
@@ -15986,10 +16002,10 @@
       "name": "Flowbite Pro",
       "kind": "technology",
       "counts": {
-        "repos": 21,
+        "repos": 22,
         "primary": 0,
-        "sites": 19,
-        "work": 21,
+        "sites": 20,
+        "work": 22,
         "engagements": 1
       },
       "first": 2014,
@@ -16004,11 +16020,11 @@
           "n": 4
         },
         {
-          "key": "ai",
-          "n": 3
+          "key": "security",
+          "n": 4
         },
         {
-          "key": "security",
+          "key": "ai",
           "n": 3
         },
         {
@@ -16166,6 +16182,40 @@
             "systemd",
             "GitHub Actions",
             "GitHub Pages"
+          ]
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "work": true,
+          "slug": "weapon",
+          "site": "https://korczis.github.io/weapon/",
+          "category": "security",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "summary": "Drives masscan, a software radio and your own scripts from one place, over a command line, an HTTP API with Swagger UI, and MCP tools. Its scan command starts only inside the scope agreed with the client and written in a file; scripts you run through it are not checked against that scope. The site has written-up use cases and the services offered.",
+          "summary_cs": "Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.",
+          "created": "2026-12-25",
+          "pushed": "2026-12-29",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Lean",
+            "Shell",
+            "Rhai",
+            "Cytoscape.js",
+            "Alpine.js",
+            "Flowbite Pro",
+            "MCP",
+            "OpenAPI"
           ]
         },
         {
@@ -17892,10 +17942,10 @@
       "name": "Alpine.js",
       "kind": "technology",
       "counts": {
-        "repos": 16,
+        "repos": 17,
         "primary": 0,
-        "sites": 15,
-        "work": 16,
+        "sites": 16,
+        "work": 17,
         "engagements": 1
       },
       "first": 2014,
@@ -17906,11 +17956,11 @@
           "n": 4
         },
         {
-          "key": "ai",
-          "n": 3
+          "key": "security",
+          "n": 4
         },
         {
-          "key": "security",
+          "key": "ai",
           "n": 3
         },
         {
@@ -18067,6 +18117,40 @@
             "systemd",
             "GitHub Actions",
             "GitHub Pages"
+          ]
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "work": true,
+          "slug": "weapon",
+          "site": "https://korczis.github.io/weapon/",
+          "category": "security",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "summary": "Drives masscan, a software radio and your own scripts from one place, over a command line, an HTTP API with Swagger UI, and MCP tools. Its scan command starts only inside the scope agreed with the client and written in a file; scripts you run through it are not checked against that scope. The site has written-up use cases and the services offered.",
+          "summary_cs": "Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.",
+          "created": "2026-12-25",
+          "pushed": "2026-12-29",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Lean",
+            "Shell",
+            "Rhai",
+            "Cytoscape.js",
+            "Alpine.js",
+            "Flowbite Pro",
+            "MCP",
+            "OpenAPI"
           ]
         },
         {
@@ -18610,15 +18694,19 @@
       "name": "Cytoscape.js",
       "kind": "technology",
       "counts": {
-        "repos": 6,
+        "repos": 7,
         "primary": 0,
-        "sites": 5,
-        "work": 6,
+        "sites": 6,
+        "work": 7,
         "engagements": 0
       },
       "first": 2014,
       "last": 2026,
       "categories": [
+        {
+          "key": "security",
+          "n": 2
+        },
         {
           "key": "ai",
           "n": 1
@@ -18629,10 +18717,6 @@
         },
         {
           "key": "media",
-          "n": 1
-        },
-        {
-          "key": "security",
           "n": 1
         },
         {
@@ -18683,6 +18767,40 @@
             "Playwright",
             "axe-core",
             "GitHub Actions"
+          ]
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "work": true,
+          "slug": "weapon",
+          "site": "https://korczis.github.io/weapon/",
+          "category": "security",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "summary": "Drives masscan, a software radio and your own scripts from one place, over a command line, an HTTP API with Swagger UI, and MCP tools. Its scan command starts only inside the scope agreed with the client and written in a file; scripts you run through it are not checked against that scope. The site has written-up use cases and the services offered.",
+          "summary_cs": "Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.",
+          "created": "2026-12-25",
+          "pushed": "2026-12-29",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Lean",
+            "Shell",
+            "Rhai",
+            "Cytoscape.js",
+            "Alpine.js",
+            "Flowbite Pro",
+            "MCP",
+            "OpenAPI"
           ]
         },
         {
@@ -20953,8 +21071,8 @@
           "site": "https://korczis.github.io/weapon/",
           "category": "security",
           "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
-          "summary": null,
-          "summary_cs": null,
+          "summary": "Drives masscan, a software radio and your own scripts from one place, over a command line, an HTTP API with Swagger UI, and MCP tools. Its scan command starts only inside the scope agreed with the client and written in a file; scripts you run through it are not checked against that scope. The site has written-up use cases and the services offered.",
+          "summary_cs": "Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.",
           "created": "2026-12-25",
           "pushed": "2026-12-29",
           "primary": false,
@@ -20970,9 +21088,12 @@
             "CSS",
             "Lean",
             "Shell",
+            "Rhai",
+            "Cytoscape.js",
+            "Alpine.js",
+            "Flowbite Pro",
             "MCP",
-            "OpenAPI",
-            "Rhai"
+            "OpenAPI"
           ]
         },
         {
@@ -21398,8 +21519,8 @@
           "site": "https://korczis.github.io/weapon/",
           "category": "security",
           "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
-          "summary": null,
-          "summary_cs": null,
+          "summary": "Drives masscan, a software radio and your own scripts from one place, over a command line, an HTTP API with Swagger UI, and MCP tools. Its scan command starts only inside the scope agreed with the client and written in a file; scripts you run through it are not checked against that scope. The site has written-up use cases and the services offered.",
+          "summary_cs": "Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.",
           "created": "2026-12-25",
           "pushed": "2026-12-29",
           "primary": false,
@@ -21415,9 +21536,12 @@
             "CSS",
             "Lean",
             "Shell",
+            "Rhai",
+            "Cytoscape.js",
+            "Alpine.js",
+            "Flowbite Pro",
             "MCP",
-            "OpenAPI",
-            "Rhai"
+            "OpenAPI"
           ]
         },
         {
@@ -24368,13 +24492,14 @@
           "site": "https://korczis.github.io/weapon/",
           "category": "security",
           "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
-          "summary": null,
-          "summary_cs": null,
+          "summary": "Drives masscan, a software radio and your own scripts from one place, over a command line, an HTTP API with Swagger UI, and MCP tools. Its scan command starts only inside the scope agreed with the client and written in a file; scripts you run through it are not checked against that scope. The site has written-up use cases and the services offered.",
+          "summary_cs": "Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.",
           "created": "2026-12-25",
           "pushed": "2026-12-29",
           "primary": false,
           "share": null,
           "via": [
+            "stack",
             "topic"
           ],
           "supervised": true,
@@ -24385,9 +24510,12 @@
             "CSS",
             "Lean",
             "Shell",
+            "Rhai",
+            "Cytoscape.js",
+            "Alpine.js",
+            "Flowbite Pro",
             "MCP",
-            "OpenAPI",
-            "Rhai"
+            "OpenAPI"
           ]
         },
         {
@@ -30038,8 +30166,8 @@
           "site": "https://korczis.github.io/weapon/",
           "category": "security",
           "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
-          "summary": null,
-          "summary_cs": null,
+          "summary": "Drives masscan, a software radio and your own scripts from one place, over a command line, an HTTP API with Swagger UI, and MCP tools. Its scan command starts only inside the scope agreed with the client and written in a file; scripts you run through it are not checked against that scope. The site has written-up use cases and the services offered.",
+          "summary_cs": "Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.",
           "created": "2026-12-25",
           "pushed": "2026-12-29",
           "primary": false,
@@ -30055,9 +30183,12 @@
             "CSS",
             "Lean",
             "Shell",
+            "Rhai",
+            "Cytoscape.js",
+            "Alpine.js",
+            "Flowbite Pro",
             "MCP",
-            "OpenAPI",
-            "Rhai"
+            "OpenAPI"
           ]
         },
         {

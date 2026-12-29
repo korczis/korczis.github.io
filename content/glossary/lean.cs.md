@@ -17,7 +17,7 @@ definition = "Funkcionální jazyk a asistent důkazů: programy i matematické 
 aliases = ["Lean 4"]
 reference = { title = "Lean documentation", url = "https://lean-lang.org/documentation/" }
 pages = ["blog/a-proof-with-a-hole-is-a-goal.cs.md", "services/digital-forensics.cs.md", "skills/interactive-visualisation.cs.md", "work/algoglyph.cs.md", "work/grand-finale.cs.md", "work/waveglass.cs.md", "work/weapon.cs.md"]
-related = ["rust", "html", "javascript", "commit", "github-pages", "open-source", "repository", "rhai"]
+related = ["rust", "html", "javascript", "rhai", "alpine-js", "commit", "flowbite-pro", "github-pages"]
 og_title = "Lean: slovník"
 og_image = "og/cs-glossary-lean.png"
 keywords = ["Lean", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
@@ -44,7 +44,7 @@ Lean jsem psal ve 4 veřejných repozitářích, od roku 2026 do 2026.
 
 K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (2) a [Bezpečnost a OSINT](@/projects/security.cs.md) (2).
 
-Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP; [weapon](@/work/weapon.cs.md).
+Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP; [weapon](@/work/weapon.cs.md): Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.
 
 4 z těchto projektů běží jako živé weby.
 

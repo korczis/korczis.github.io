@@ -68,6 +68,13 @@
    "colour": "#22d3ee"
   },
   {
+   "repo": "weapon",
+   "name": "weapon",
+   "category": "security",
+   "url": "https://korczis.github.io/weapon/",
+   "colour": "#fb7185"
+  },
+  {
    "repo": "masscan",
    "name": "masscan surfaces",
    "category": "security",
@@ -158,49 +165,49 @@
     "path": "pf/wide-en.png",
     "width": 2400,
     "height": 1260,
-    "bytes": 98096,
+    "bytes": 102483,
     "drawn": {
      "width": 1200,
      "height": 630
     },
-    "svg": "f1c214fc4f0a79da",
-    "png": "bf139fca5e7b8843"
+    "svg": "5018c230d13521f0",
+    "png": "6b0dc196b0a92b6c"
    },
    "square": {
     "path": "pf/square-en.png",
     "width": 2160,
     "height": 2160,
-    "bytes": 114624,
+    "bytes": 120038,
     "drawn": {
      "width": 1080,
      "height": 1080
     },
-    "svg": "0e5573736dddf7b1",
-    "png": "d1eb7811a720a527"
+    "svg": "c6a3f3afd23c614f",
+    "png": "601baf5206ff9631"
    },
    "story": {
     "path": "pf/story-en.png",
     "width": 2160,
     "height": 3840,
-    "bytes": 153106,
+    "bytes": 162325,
     "drawn": {
      "width": 1080,
      "height": 1920
     },
-    "svg": "e592e663d83f9de8",
-    "png": "c460212571525b7b"
+    "svg": "d7ab553f29c8a57c",
+    "png": "7493597b3f53c15e"
    },
    "wallpaper": {
     "path": "pf/wallpaper-en.png",
     "width": 3840,
     "height": 2160,
-    "bytes": 169181,
+    "bytes": 178843,
     "drawn": {
      "width": 1920,
      "height": 1080
     },
-    "svg": "4276268d08da2fd3",
-    "png": "4d85a81307fdbe81"
+    "svg": "6b57d3ea86b582b7",
+    "png": "9ad0ebd740046d6a"
    }
   },
   "cs": {
@@ -208,49 +215,49 @@
     "path": "pf/wide-cs.png",
     "width": 2400,
     "height": 1260,
-    "bytes": 99998,
+    "bytes": 105252,
     "drawn": {
      "width": 1200,
      "height": 630
     },
-    "svg": "9b77e52c1185433e",
-    "png": "1ebe73610a0a21b6"
+    "svg": "f96aadf137919973",
+    "png": "e84044e48aa3b36e"
    },
    "square": {
     "path": "pf/square-cs.png",
     "width": 2160,
     "height": 2160,
-    "bytes": 115620,
+    "bytes": 122374,
     "drawn": {
      "width": 1080,
      "height": 1080
     },
-    "svg": "728cd19ec21e61d2",
-    "png": "1299f2f603cf6575"
+    "svg": "f5822ea0376dce82",
+    "png": "757eeb433c699119"
    },
    "story": {
     "path": "pf/story-cs.png",
     "width": 2160,
     "height": 3840,
-    "bytes": 155594,
+    "bytes": 165427,
     "drawn": {
      "width": 1080,
      "height": 1920
     },
-    "svg": "6a58cf1b1cd70bcd",
-    "png": "4e2ad06ba60dfd54"
+    "svg": "a1c63a69f630124a",
+    "png": "10d7d2fe8f387a94"
    },
    "wallpaper": {
     "path": "pf/wallpaper-cs.png",
     "width": 3840,
     "height": 2160,
-    "bytes": 171599,
+    "bytes": 181818,
     "drawn": {
      "width": 1920,
      "height": 1080
     },
-    "svg": "b87771d1f6d23853",
-    "png": "fb4613a9279d8e35"
+    "svg": "18062147e66c30a2",
+    "png": "dee673049d88c3c5"
    }
   }
  }

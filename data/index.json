@@ -3617,7 +3617,7 @@
    "site": "https://korczis.github.io/weapon/",
    "supervised": true,
    "category": "security",
-   "curated": false
+   "curated": true
   },
   {
    "name": "web-spa",
@@ -5231,6 +5231,70 @@
   ],
   "technologies": [
    {
+    "name": "Flowbite Pro",
+    "projects": 7,
+    "evidence": [
+     {
+      "name": "Prismatic BoxER",
+      "repo": "prismatic-boxer"
+     },
+     {
+      "name": "algoglyph",
+      "repo": "algoglyph"
+     },
+     {
+      "name": "waveglass",
+      "repo": "waveglass"
+     },
+     {
+      "name": "Kompendium",
+      "repo": "kompendium-epistemicke-anihilace"
+     },
+     {
+      "name": "weapon",
+      "repo": "weapon"
+     },
+     {
+      "name": "Prismatic site",
+      "repo": "prismatic-site"
+     },
+     {
+      "name": "U Tygra",
+      "repo": "u-tygra"
+     }
+    ]
+   },
+   {
+    "name": "Alpine.js",
+    "projects": 6,
+    "evidence": [
+     {
+      "name": "Prismatic BoxER",
+      "repo": "prismatic-boxer"
+     },
+     {
+      "name": "algoglyph",
+      "repo": "algoglyph"
+     },
+     {
+      "name": "Kompendium",
+      "repo": "kompendium-epistemicke-anihilace"
+     },
+     {
+      "name": "weapon",
+      "repo": "weapon"
+     },
+     {
+      "name": "Prismatic site",
+      "repo": "prismatic-site"
+     },
+     {
+      "name": "U Tygra",
+      "repo": "u-tygra"
+     }
+    ]
+   },
+   {
     "name": "Apache ECharts",
     "projects": 6,
     "evidence": [
@@ -5257,62 +5321,6 @@
      {
       "name": "Prismatic Pocket",
       "repo": "prismatic-flipperzero"
-     }
-    ]
-   },
-   {
-    "name": "Flowbite Pro",
-    "projects": 6,
-    "evidence": [
-     {
-      "name": "Prismatic BoxER",
-      "repo": "prismatic-boxer"
-     },
-     {
-      "name": "algoglyph",
-      "repo": "algoglyph"
-     },
-     {
-      "name": "waveglass",
-      "repo": "waveglass"
-     },
-     {
-      "name": "Kompendium",
-      "repo": "kompendium-epistemicke-anihilace"
-     },
-     {
-      "name": "Prismatic site",
-      "repo": "prismatic-site"
-     },
-     {
-      "name": "U Tygra",
-      "repo": "u-tygra"
-     }
-    ]
-   },
-   {
-    "name": "Alpine.js",
-    "projects": 5,
-    "evidence": [
-     {
-      "name": "Prismatic BoxER",
-      "repo": "prismatic-boxer"
-     },
-     {
-      "name": "algoglyph",
-      "repo": "algoglyph"
-     },
-     {
-      "name": "Kompendium",
-      "repo": "kompendium-epistemicke-anihilace"
-     },
-     {
-      "name": "Prismatic site",
-      "repo": "prismatic-site"
-     },
-     {
-      "name": "U Tygra",
-      "repo": "u-tygra"
      }
     ]
    },
@@ -5391,23 +5399,13 @@
     ]
    },
    {
-    "name": "p5.js",
-    "projects": 2,
-    "evidence": [
-     {
-      "name": "Prismatic BoxER",
-      "repo": "prismatic-boxer"
-     },
-     {
-      "name": "algoglyph",
-      "repo": "algoglyph"
-     }
-    ]
-   },
-   {
     "name": "Rhai",
-    "projects": 2,
+    "projects": 3,
     "evidence": [
+     {
+      "name": "weapon",
+      "repo": "weapon"
+     },
      {
       "name": "SIG",
       "repo": "sig"
@@ -5420,11 +5418,29 @@
    },
    {
     "name": "Cytoscape.js",
-    "projects": 1,
+    "projects": 2,
     "evidence": [
      {
       "name": "Kompendium",
       "repo": "kompendium-epistemicke-anihilace"
+     },
+     {
+      "name": "weapon",
+      "repo": "weapon"
+     }
+    ]
+   },
+   {
+    "name": "p5.js",
+    "projects": 2,
+    "evidence": [
+     {
+      "name": "Prismatic BoxER",
+      "repo": "prismatic-boxer"
+     },
+     {
+      "name": "algoglyph",
+      "repo": "algoglyph"
      }
     ]
    },
@@ -5688,7 +5704,7 @@
    "site": "https://korczis.github.io/weapon/",
    "supervised": true,
    "category": "security",
-   "curated": false
+   "curated": true
   },
   {
    "name": "waveglass",
