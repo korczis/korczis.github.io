@@ -44,7 +44,7 @@ Tailwind CSS je součástí 24 mých veřejných repozitářů, od roku 2024 do 
 
 K čemu to sloužilo: [Média a umění](@/projects/media.cs.md) (4), [Věda a vizualizace](@/projects/science.cs.md) (4), [Nástroje](@/projects/tools.cs.md) (4) a [Web](@/projects/web.cs.md) (3).
 
-Naposledy: [astronomists](@/work/astronomists.cs.md); [korczis.github.io](@/work/korczis-github-io.cs.md); [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.
+Naposledy: [korczis.github.io](@/work/korczis-github-io.cs.md); [astronomists](@/work/astronomists.cs.md); [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.
 
 19 z těchto projektů běží jako živé weby.
 

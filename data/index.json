@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-index/v1",
- "generated_at": "2026-12-29T04:50:14Z",
+ "generated_at": "2026-12-29T13:51:18Z",
  "rule": "original = the owner wrote at least half of the listed commits; a fork is listed only when the catalogue names its upstream, judged by the commits it adds; other forks and mirrors are counted, not listed",
  "counts": {
   "github": 460,
@@ -18,7 +18,7 @@
  "dropped": [],
  "supervision": {
   "marker": ".ai/manifest.yaml",
-  "measured_at": "2026-12-29T04:50:14Z",
+  "measured_at": "2026-12-29T13:51:18Z",
   "kept": 0
  },
  "all_repos": [
@@ -1687,7 +1687,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-28T22:56:49Z",
+   "pushed_at": "2026-12-29T04:55:53Z",
    "archived": false,
    "share": 0.86,
    "hosts": {
@@ -5593,7 +5593,7 @@
  "recent": {
   "size": 100,
   "from": "2019-02-06T06:42:19Z",
-  "to": "2026-12-28T22:56:49Z",
+  "to": "2026-12-29T04:55:53Z",
   "mix": {
    "web": {
     "JavaScript": 3,
@@ -5685,7 +5685,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-28T22:56:49Z",
+   "pushed_at": "2026-12-29T04:55:53Z",
    "archived": false,
    "share": 0.86,
    "hosts": {
