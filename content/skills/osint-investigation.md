@@ -13,7 +13,7 @@ skill = "osint-investigation"
 og_title = "OSINT investigation: skills"
 og_image = "og/skill-osint-investigation.png"
 schema = "skill"
-terms = ["skill", "osint", "html", "javascript", "flowbite-pro", "playwright", "python", "shell", "tailwind-css", "alpine-js", "github-actions", "github-pages"]
+terms = ["skill", "osint", "html", "javascript", "flowbite-pro", "alpine-js", "playwright", "python", "shell", "tailwind-css", "github-actions", "github-pages"]
 keywords = ["OSINT investigation", "Digital investigation and OSINT dossiers", "Reputation intelligence and adverse-media monitoring", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -31,7 +31,7 @@ The concept behind it: [OSINT](@/glossary/osint.md).
 
 Services that draw on it: [Digital investigation and OSINT dossiers](@/services/digital-investigation.md) and [Reputation intelligence and adverse-media monitoring](@/services/reputation-intelligence.md).
 
-Practised with: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Playwright](@/glossary/playwright.md), [Python](@/glossary/python.md), [Shell](@/glossary/shell.md), [Tailwind CSS](@/glossary/tailwind-css.md) and [Alpine.js](@/glossary/alpine-js.md).
+Practised with: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Alpine.js](@/glossary/alpine-js.md), [Playwright](@/glossary/playwright.md), [Python](@/glossary/python.md), [Shell](@/glossary/shell.md) and [Tailwind CSS](@/glossary/tailwind-css.md).
 
 Public work whose own words show it: [osint-case-ratcliffe-moscow-2026](https://github.com/korczis/osint-case-ratcliffe-moscow-2026), [data-atlas](https://github.com/korczis/data-atlas), [crisis-map](https://github.com/korczis/crisis-map) and [weapon](https://github.com/korczis/weapon).
 

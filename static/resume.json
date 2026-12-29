@@ -321,18 +321,6 @@
    ]
   },
   {
-   "name": "Apache ECharts",
-   "url": "https://korczis.github.io/glossary/apache-echarts/",
-   "keywords": [
-    "Prismatic BoxER",
-    "algoglyph",
-    "waveglass",
-    "Kompendium",
-    "Prismatic site",
-    "Prismatic Pocket"
-   ]
-  },
-  {
    "name": "Flowbite Pro",
    "url": "https://korczis.github.io/glossary/flowbite-pro/",
    "keywords": [
@@ -340,6 +328,7 @@
     "algoglyph",
     "waveglass",
     "Kompendium",
+    "weapon",
     "Prismatic site",
     "U Tygra"
    ]
@@ -351,8 +340,21 @@
     "Prismatic BoxER",
     "algoglyph",
     "Kompendium",
+    "weapon",
     "Prismatic site",
     "U Tygra"
+   ]
+  },
+  {
+   "name": "Apache ECharts",
+   "url": "https://korczis.github.io/glossary/apache-echarts/",
+   "keywords": [
+    "Prismatic BoxER",
+    "algoglyph",
+    "waveglass",
+    "Kompendium",
+    "Prismatic site",
+    "Prismatic Pocket"
    ]
   },
   {
@@ -388,19 +390,20 @@
    ]
   },
   {
+   "name": "Rhai",
+   "url": "https://korczis.github.io/glossary/rhai/",
+   "keywords": [
+    "weapon",
+    "SIG",
+    "Grand Finale"
+   ]
+  },
+  {
    "name": "p5.js",
    "url": "https://korczis.github.io/glossary/p5-js/",
    "keywords": [
     "Prismatic BoxER",
     "algoglyph"
-   ]
-  },
-  {
-   "name": "Rhai",
-   "url": "https://korczis.github.io/glossary/rhai/",
-   "keywords": [
-    "SIG",
-    "Grand Finale"
    ]
   },
   {
@@ -616,6 +619,18 @@
    ]
   },
   {
+   "name": "weapon",
+   "description": "Drives masscan, a software radio and your own scripts from one place, over a command line, an HTTP API with Swagger UI, and MCP tools. Its scan command starts only inside the scope agreed with the client and written in a file; scripts you run through it are not checked against that scope. The site has written-up use cases and the services offered.",
+   "url": "https://korczis.github.io/weapon/",
+   "keywords": [
+    "Rust",
+    "Rhai",
+    "Cytoscape.js",
+    "Alpine.js",
+    "Flowbite Pro"
+   ]
+  },
+  {
    "name": "masscan surfaces",
    "description": "A fork of Robert Graham's masscan that scans as the original does. One contract, checked against masscan's C source, gives every option and function a typed HTTP API with Swagger UI, MCP tools, WebMCP tools in the browser, GraphQL with GraphiQL, a web page and a command line, in one process that systemd can keep running. The operator sets the network and the rate, long scans are jobs with events, and each operation has its tests, example, benchmark and page.",
    "url": "https://korczis.github.io/masscan/",
@@ -757,6 +772,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-29T13:51:18Z"
+  "lastModified": "2026-12-29T21:12:31Z"
  }
 }

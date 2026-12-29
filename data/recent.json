@@ -645,7 +645,7 @@
     "github": "https://github.com/korczis/weapon"
    },
    "site": "https://korczis.github.io/weapon/",
-   "curated": false,
+   "curated": true,
    "stars": 0,
    "supervised": true
   },

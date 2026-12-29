@@ -32,7 +32,7 @@ It draws on these skills: [Due diligence](@/skills/due-diligence.md), [Registry 
 
 It is built with [Elixir](@/glossary/elixir.md), [Phoenix](@/glossary/phoenix.md), [PostgreSQL](@/glossary/postgresql.md), [Meilisearch](@/glossary/meilisearch.md) and [Playwright](@/glossary/playwright.md).
 
-The technologies behind it, measured from the work that shows those skills: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Python](@/glossary/python.md), [Alpine.js](@/glossary/alpine-js.md), [GitHub Actions](@/glossary/github-actions.md), [Tailwind CSS](@/glossary/tailwind-css.md) and [CSS](@/glossary/css.md).
+The technologies behind it, measured from the work that shows those skills: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Alpine.js](@/glossary/alpine-js.md), [Python](@/glossary/python.md), [GitHub Actions](@/glossary/github-actions.md), [Tailwind CSS](@/glossary/tailwind-css.md) and [CSS](@/glossary/css.md).
 
 6 public repositories show its skills.
 

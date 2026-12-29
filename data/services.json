@@ -22,7 +22,7 @@
         {
           "id": "phoenix",
           "name": "Phoenix",
-          "n": 1,
+          "n": 0,
           "declared": true
         },
         {
@@ -173,17 +173,17 @@
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
+          "n": 9
+        },
+        {
+          "id": "alpine-js",
+          "name": "Alpine.js",
           "n": 8
         },
         {
           "id": "python",
           "name": "Python",
           "n": 8
-        },
-        {
-          "id": "alpine-js",
-          "name": "Alpine.js",
-          "n": 7
         },
         {
           "id": "github-actions",
@@ -764,7 +764,7 @@
         {
           "id": "cytoscape-js",
           "name": "Cytoscape.js",
-          "n": 1,
+          "n": 2,
           "declared": true
         }
       ],
@@ -1134,19 +1134,19 @@
           "n": 16
         },
         {
+          "id": "flowbite-pro",
+          "name": "Flowbite Pro",
+          "n": 13
+        },
+        {
           "id": "nodejs",
           "name": "Node.js",
           "n": 13
         },
         {
-          "id": "flowbite-pro",
-          "name": "Flowbite Pro",
-          "n": 11
-        },
-        {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 10
+          "n": 12
         },
         {
           "id": "github-actions",
@@ -1884,12 +1884,17 @@
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 11
+          "n": 12
         },
         {
           "id": "tailwind-css",
           "name": "Tailwind CSS",
           "n": 11
+        },
+        {
+          "id": "alpine-js",
+          "name": "Alpine.js",
+          "n": 10
         },
         {
           "id": "playwright",
@@ -1905,11 +1910,6 @@
           "id": "shell",
           "name": "Shell",
           "n": 10
-        },
-        {
-          "id": "alpine-js",
-          "name": "Alpine.js",
-          "n": 9
         },
         {
           "id": "github-actions",
@@ -2321,7 +2321,7 @@
         {
           "id": "phoenix",
           "name": "Phoenix",
-          "n": 1,
+          "n": 0,
           "declared": true
         },
         {
@@ -2456,12 +2456,12 @@
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 6
+          "n": 7
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 6
+          "n": 7
         },
         {
           "id": "github-actions",
@@ -3101,6 +3101,18 @@
           "skill": "llm-agents"
         },
         {
+          "name": "weapon",
+          "title": "weapon",
+          "score": 3.6,
+          "slug": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "category": "security",
+          "site": "https://korczis.github.io/weapon/",
+          "pushed": "2026-12-27",
+          "skill": "llm-agents"
+        },
+        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "score": 3.5,
@@ -3110,18 +3122,6 @@
           "category": "ai",
           "site": "https://majordomus.dev",
           "pushed": "2026-12-26",
-          "skill": "llm-agents"
-        },
-        {
-          "name": "weapon",
-          "title": "weapon",
-          "score": 3.2,
-          "slug": "weapon",
-          "url": "https://github.com/korczis/weapon",
-          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
-          "category": "security",
-          "site": "https://korczis.github.io/weapon/",
-          "pushed": "2026-12-27",
           "skill": "llm-agents"
         },
         {
@@ -3351,12 +3351,12 @@
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 20
+          "n": 21
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 19
+          "n": 20
         },
         {
           "id": "github-actions",
@@ -3623,6 +3623,18 @@
           "skill": "policy-as-code"
         },
         {
+          "name": "weapon",
+          "title": "weapon",
+          "score": 3.6,
+          "slug": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "category": "security",
+          "site": "https://korczis.github.io/weapon/",
+          "pushed": "2026-12-27",
+          "skill": "llm-agents"
+        },
+        {
           "name": "kompendium-epistemicke-anihilace",
           "title": "Kompendium",
           "score": 3.6,
@@ -3633,18 +3645,6 @@
           "site": "https://korczis.github.io/kompendium-epistemicke-anihilace/",
           "pushed": "2026-12-15",
           "skill": "policy-as-code"
-        },
-        {
-          "name": "weapon",
-          "title": "weapon",
-          "score": 3.2,
-          "slug": "weapon",
-          "url": "https://github.com/korczis/weapon",
-          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
-          "category": "security",
-          "site": "https://korczis.github.io/weapon/",
-          "pushed": "2026-12-27",
-          "skill": "llm-agents"
         },
         {
           "name": "data-atlas",
@@ -3858,17 +3858,17 @@
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 27
+          "n": 28
+        },
+        {
+          "id": "alpine-js",
+          "name": "Alpine.js",
+          "n": 26
         },
         {
           "id": "github-pages",
           "name": "GitHub Pages",
           "n": 26
-        },
-        {
-          "id": "alpine-js",
-          "name": "Alpine.js",
-          "n": 25
         },
         {
           "id": "playwright",
@@ -5495,6 +5495,11 @@
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
+          "n": 7
+        },
+        {
+          "id": "alpine-js",
+          "name": "Alpine.js",
           "n": 6
         },
         {
@@ -5516,11 +5521,6 @@
           "id": "tailwind-css",
           "name": "Tailwind CSS",
           "n": 6
-        },
-        {
-          "id": "alpine-js",
-          "name": "Alpine.js",
-          "n": 5
         },
         {
           "id": "github-actions",
@@ -6524,6 +6524,17 @@
           "pushed": "2026-12-19"
         },
         {
+          "name": "weapon",
+          "title": "weapon",
+          "score": 3.6,
+          "slug": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "category": "security",
+          "site": "https://korczis.github.io/weapon/",
+          "pushed": "2026-12-27"
+        },
+        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "score": 3.5,
@@ -6533,17 +6544,6 @@
           "category": "ai",
           "site": "https://majordomus.dev",
           "pushed": "2026-12-26"
-        },
-        {
-          "name": "weapon",
-          "title": "weapon",
-          "score": 3.2,
-          "slug": "weapon",
-          "url": "https://github.com/korczis/weapon",
-          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
-          "category": "security",
-          "site": "https://korczis.github.io/weapon/",
-          "pushed": "2026-12-27"
         },
         {
           "name": "osint-case-ratcliffe-moscow-2026",
@@ -6632,19 +6632,19 @@
       ],
       "technologies": [
         {
-          "id": "javascript",
-          "name": "JavaScript",
-          "n": 9
-        },
-        {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 8
+          "n": 9
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 8
+          "n": 9
+        },
+        {
+          "id": "javascript",
+          "name": "JavaScript",
+          "n": 9
         },
         {
           "id": "github-actions",
@@ -6990,8 +6990,18 @@
       "engagements": [],
       "technologies": [
         {
+          "id": "alpine-js",
+          "name": "Alpine.js",
+          "n": 2
+        },
+        {
           "id": "css",
           "name": "CSS",
+          "n": 2
+        },
+        {
+          "id": "flowbite-pro",
+          "name": "Flowbite Pro",
           "n": 2
         },
         {
@@ -7015,13 +7025,13 @@
           "n": 2
         },
         {
-          "id": "alpine-js",
-          "name": "Alpine.js",
+          "id": "axe-core",
+          "name": "axe-core",
           "n": 1
         },
         {
-          "id": "axe-core",
-          "name": "axe-core",
+          "id": "cytoscape-js",
+          "name": "Cytoscape.js",
           "n": 1
         },
         {
@@ -7032,11 +7042,6 @@
         {
           "id": "elixir",
           "name": "Elixir",
-          "n": 1
-        },
-        {
-          "id": "flowbite-pro",
-          "name": "Flowbite Pro",
           "n": 1
         },
         {
@@ -7062,11 +7067,6 @@
         {
           "id": "nominatim",
           "name": "Nominatim",
-          "n": 1
-        },
-        {
-          "id": "phoenix",
-          "name": "Phoenix",
           "n": 1
         }
       ]

@@ -33,7 +33,7 @@ Reputační zpravodajství a monitoring negativních zpráv ve zkratce: definova
 
 Je postavená na: [Elixir](@/glossary/elixir.cs.md), [Broadway](@/glossary/broadway.cs.md), [Ollama](@/glossary/ollama.cs.md), [Claude API](@/glossary/claude-api.cs.md) a [Phoenix](@/glossary/phoenix.cs.md).
 
-Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md), [Playwright](@/glossary/playwright.cs.md), [Python](@/glossary/python.cs.md), [Shell](@/glossary/shell.cs.md) a [Alpine.js](@/glossary/alpine-js.cs.md).
+Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Playwright](@/glossary/playwright.cs.md), [Python](@/glossary/python.cs.md) a [Shell](@/glossary/shell.cs.md).
 
 Její dovednosti dokládá 11 veřejných repozitářů.
 

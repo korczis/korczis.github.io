@@ -321,18 +321,6 @@
    ]
   },
   {
-   "name": "Apache ECharts",
-   "url": "https://korczis.github.io/cs/glossary/apache-echarts/",
-   "keywords": [
-    "Prismatic BoxER",
-    "algoglyph",
-    "waveglass",
-    "Kompendium",
-    "Prismatic site",
-    "Prismatic Pocket"
-   ]
-  },
-  {
    "name": "Flowbite Pro",
    "url": "https://korczis.github.io/cs/glossary/flowbite-pro/",
    "keywords": [
@@ -340,6 +328,7 @@
     "algoglyph",
     "waveglass",
     "Kompendium",
+    "weapon",
     "Prismatic site",
     "U Tygra"
    ]
@@ -351,8 +340,21 @@
     "Prismatic BoxER",
     "algoglyph",
     "Kompendium",
+    "weapon",
     "Prismatic site",
     "U Tygra"
+   ]
+  },
+  {
+   "name": "Apache ECharts",
+   "url": "https://korczis.github.io/cs/glossary/apache-echarts/",
+   "keywords": [
+    "Prismatic BoxER",
+    "algoglyph",
+    "waveglass",
+    "Kompendium",
+    "Prismatic site",
+    "Prismatic Pocket"
    ]
   },
   {
@@ -388,19 +390,20 @@
    ]
   },
   {
+   "name": "Rhai",
+   "url": "https://korczis.github.io/cs/glossary/rhai/",
+   "keywords": [
+    "weapon",
+    "SIG",
+    "Grand Finale"
+   ]
+  },
+  {
    "name": "p5.js",
    "url": "https://korczis.github.io/cs/glossary/p5-js/",
    "keywords": [
     "Prismatic BoxER",
     "algoglyph"
-   ]
-  },
-  {
-   "name": "Rhai",
-   "url": "https://korczis.github.io/cs/glossary/rhai/",
-   "keywords": [
-    "SIG",
-    "Grand Finale"
    ]
   },
   {
@@ -616,6 +619,18 @@
    ]
   },
   {
+   "name": "weapon",
+   "description": "Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.",
+   "url": "https://korczis.github.io/weapon/",
+   "keywords": [
+    "Rust",
+    "Rhai",
+    "Cytoscape.js",
+    "Alpine.js",
+    "Flowbite Pro"
+   ]
+  },
+  {
    "name": "masscan surfaces",
    "description": "Fork programu masscan Roberta Grahama, který skenuje stejně jako originál. Jeden kontrakt, ověřovaný proti zdrojovému kódu masscanu v C, dává každé volbě a funkci typované HTTP API se Swagger UI, nástroje MCP, nástroje WebMCP v prohlížeči, GraphQL s GraphiQL, webovou stránku a příkazovou řádku, vše v jednom procesu, o který se může starat systemd. Síť a rychlost určuje provozovatel, dlouhé skeny jsou úlohy s událostmi a každá operace má své testy, příklad, benchmark a stránku.",
    "url": "https://korczis.github.io/masscan/",
@@ -757,6 +772,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/cs/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-29T13:51:18Z"
+  "lastModified": "2026-12-29T21:12:31Z"
  }
 }

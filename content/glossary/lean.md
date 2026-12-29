@@ -17,7 +17,7 @@ definition = "A functional language and proof assistant: programs and the mathem
 aliases = ["Lean 4"]
 reference = { title = "Lean documentation", url = "https://lean-lang.org/documentation/" }
 pages = ["blog/a-proof-with-a-hole-is-a-goal.md", "services/digital-forensics.md", "work/algoglyph.md", "work/grand-finale.md", "work/waveglass.md", "work/weapon.md"]
-related = ["rust", "commit", "html", "javascript", "open-source", "repository", "rhai", "audit-trail"]
+related = ["rhai", "rust", "commit", "html", "javascript", "open-source", "repository", "alpine-js"]
 og_title = "Lean: glossary"
 og_image = "og/glossary-lean.png"
 keywords = ["Lean", "Programming language", "Glossary", "Tomas Korcak"]

@@ -208,7 +208,7 @@ const CASES = [
   {
     id: 'discoverability-project-sitemap',
     gate: ['scripts/check-discoverability.mjs', '--check'],
-    site: { 'robots.txt': (t) => t.replace(/^Sitemap: \S+\/algoglyph\/sitemap\.xml$/m, '') },
+    site: { 'robots.txt': (t) => t.replace(/^Sitemap: https:\/\/[^/\s]+\/\S+\/sitemap\.xml$/gm, '') },
     expect: ['✗ robots: robots.txt names the project sitemaps none'],
   },
   {

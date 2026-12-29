@@ -13,7 +13,7 @@ skill = "registry-intelligence"
 og_title = "Rejstříkové zpravodajství: dovednosti"
 og_image = "og/cs-skill-registry-intelligence.png"
 schema = "skill"
-terms = ["skill", "public-registry", "css", "html", "javascript", "mcp", "openapi", "alpine-js", "axe-core", "ecto", "elixir", "flowbite-pro"]
+terms = ["skill", "public-registry", "alpine-js", "css", "flowbite-pro", "html", "javascript", "mcp", "openapi", "axe-core", "cytoscape-js", "ecto"]
 keywords = ["Rejstříkové zpravodajství", "Due diligence firem a protistran", "Digitální vyšetřování a OSINT dossier", "Monitoring insolvencí, sporů a změn v rejstřících", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -31,7 +31,7 @@ Pojem, na kterém stojí: [Veřejný rejstřík](@/glossary/public-registry.cs.m
 
 Služby, které z ní čerpají: [Due diligence firem a protistran](@/services/due-diligence.cs.md), [Digitální vyšetřování a OSINT dossier](@/services/digital-investigation.cs.md) a [Monitoring insolvencí, sporů a změn v rejstřících](@/services/continuous-monitoring.cs.md).
 
-Praktikovaná s: [CSS](@/glossary/css.cs.md), [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [MCP](@/glossary/mcp.cs.md), [OpenAPI](@/glossary/openapi.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [axe-core](@/glossary/axe-core.cs.md) a [Ecto](@/glossary/ecto.cs.md).
+Praktikovaná s: [Alpine.js](@/glossary/alpine-js.cs.md), [CSS](@/glossary/css.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [MCP](@/glossary/mcp.cs.md), [OpenAPI](@/glossary/openapi.cs.md) a [axe-core](@/glossary/axe-core.cs.md).
 
 Veřejná práce, jejíž vlastní slova ji dokládají: [crisis-map](https://github.com/korczis/crisis-map) a [weapon](https://github.com/korczis/weapon).
 

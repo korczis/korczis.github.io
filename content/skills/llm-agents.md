@@ -13,7 +13,7 @@ skill = "llm-agents"
 og_title = "LLM agents: skills"
 og_image = "og/skill-llm-agents.png"
 schema = "skill"
-terms = ["skill", "ai-agent", "javascript", "alpine-js", "flowbite-pro", "github-actions", "github-pages", "html", "playwright", "mcp", "openapi", "rust"]
+terms = ["skill", "ai-agent", "alpine-js", "flowbite-pro", "javascript", "github-actions", "github-pages", "html", "playwright", "mcp", "openapi", "rust"]
 keywords = ["LLM agents", "Decision support and AI agents for analysts", "Governed AI-assisted software delivery", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -31,9 +31,9 @@ The concept behind it: [AI agent](@/glossary/ai-agent.md).
 
 Services that draw on it: [Decision support and AI agents for analysts](@/services/decision-support-ai.md) and [Governed AI-assisted software delivery](@/services/ai-engineering-governance.md).
 
-Practised with: [JavaScript](@/glossary/javascript.md), [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [GitHub Pages](@/glossary/github-pages.md), [HTML](@/glossary/html.md), [Playwright](@/glossary/playwright.md) and [MCP](@/glossary/mcp.md).
+Practised with: [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [JavaScript](@/glossary/javascript.md), [GitHub Actions](@/glossary/github-actions.md), [GitHub Pages](@/glossary/github-pages.md), [HTML](@/glossary/html.md), [Playwright](@/glossary/playwright.md) and [MCP](@/glossary/mcp.md).
 
-Public work whose own words show it: [masscan](https://github.com/korczis/masscan), [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus), [weapon](https://github.com/korczis/weapon) and [osint-case-ratcliffe-moscow-2026](https://github.com/korczis/osint-case-ratcliffe-moscow-2026).
+Public work whose own words show it: [masscan](https://github.com/korczis/masscan), [weapon](https://github.com/korczis/weapon), [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus) and [osint-case-ratcliffe-moscow-2026](https://github.com/korczis/osint-case-ratcliffe-moscow-2026).
 
 It was applied in client work in Real-estate developer; the use cases below give the principle and the intent, without names or numbers.
 

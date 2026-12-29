@@ -33,7 +33,7 @@ It draws on these skills: [Narrative and reputation analysis](@/skills/narrative
 
 It is built with [Elixir](@/glossary/elixir.md), [Broadway](@/glossary/broadway.md), [Ollama](@/glossary/ollama.md), [Claude API](@/glossary/claude-api.md) and [Phoenix](@/glossary/phoenix.md).
 
-The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Tailwind CSS](@/glossary/tailwind-css.md), [Playwright](@/glossary/playwright.md), [Python](@/glossary/python.md), [Shell](@/glossary/shell.md) and [Alpine.js](@/glossary/alpine-js.md).
+The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Tailwind CSS](@/glossary/tailwind-css.md), [Alpine.js](@/glossary/alpine-js.md), [Playwright](@/glossary/playwright.md), [Python](@/glossary/python.md) and [Shell](@/glossary/shell.md).
 
 11 public repositories show its skills.
 
