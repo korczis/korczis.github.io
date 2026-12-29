@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-index/v1",
- "generated_at": "2026-12-28T22:51:57Z",
+ "generated_at": "2026-12-29T04:50:14Z",
  "rule": "original = the owner wrote at least half of the listed commits; a fork is listed only when the catalogue names its upstream, judged by the commits it adds; other forks and mirrors are counted, not listed",
  "counts": {
   "github": 460,
@@ -18,7 +18,7 @@
  "dropped": [],
  "supervision": {
   "marker": ".ai/manifest.yaml",
-  "measured_at": "2026-12-28T22:51:57Z",
+  "measured_at": "2026-12-29T04:50:14Z",
   "kept": 0
  },
  "all_repos": [
@@ -1687,7 +1687,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-28T12:11:57Z",
+   "pushed_at": "2026-12-28T22:56:49Z",
    "archived": false,
    "share": 0.86,
    "hosts": {
@@ -4574,9 +4574,9 @@
   }
  ],
  "by_category": {
+  "web": 16,
   "tools": 61,
   "science": 14,
-  "web": 16,
   "security": 9,
   "systems": 18,
   "ai": 6,
@@ -4587,6 +4587,12 @@
   "learning": 21
  },
  "categories": {
+  "web": {
+   "repos": 16,
+   "sites": 2,
+   "top_language": "JavaScript",
+   "since": "2014"
+  },
   "tools": {
    "repos": 61,
    "sites": 4,
@@ -4596,12 +4602,6 @@
   "science": {
    "repos": 14,
    "sites": 5,
-   "top_language": "JavaScript",
-   "since": "2014"
-  },
-  "web": {
-   "repos": 16,
-   "sites": 2,
    "top_language": "JavaScript",
    "since": "2014"
   },
@@ -4867,12 +4867,12 @@
     "repos": 50,
     "evidence": [
      {
-      "name": "waveglass",
-      "url": "https://github.com/korczis/waveglass"
-     },
-     {
       "name": "korczis.github.io",
       "url": "https://github.com/korczis/korczis.github.io"
+     },
+     {
+      "name": "waveglass",
+      "url": "https://github.com/korczis/waveglass"
      },
      {
       "name": "homenet-public",
@@ -5593,8 +5593,13 @@
  "recent": {
   "size": 100,
   "from": "2019-02-06T06:42:19Z",
-  "to": "2026-12-28T16:49:34Z",
+  "to": "2026-12-28T22:56:49Z",
   "mix": {
+   "web": {
+    "JavaScript": 3,
+    "CSS": 3,
+    "HTML": 2
+   },
    "tools": {
     "Python": 2,
     "Elixir": 8,
@@ -5610,11 +5615,6 @@
     "JavaScript": 3,
     "TypeScript": 2,
     "Elixir": 1
-   },
-   "web": {
-    "JavaScript": 3,
-    "CSS": 3,
-    "HTML": 2
    },
    "security": {
     "Rust": 2,
@@ -5664,6 +5664,39 @@
  },
  "repos": [
   {
+   "name": "korczis.github.io",
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "language": "JavaScript",
+   "topics": [
+    "accessibility",
+    "ai-agents",
+    "alpinejs",
+    "chartjs",
+    "cytoscape",
+    "echarts",
+    "flowbite",
+    "github-pages",
+    "majordomus",
+    "p5js",
+    "personal-website",
+    "portfolio",
+    "tailwindcss",
+    "zola"
+   ],
+   "stars": 0,
+   "created_at": "2024-12-24T16:48:15Z",
+   "pushed_at": "2026-12-28T22:56:49Z",
+   "archived": false,
+   "share": 0.86,
+   "hosts": {
+    "github": "https://github.com/korczis/korczis.github.io"
+   },
+   "site": null,
+   "supervised": true,
+   "category": "web",
+   "curated": false
+  },
+  {
    "name": "astronomists",
    "description": null,
    "language": "Python",
@@ -5707,39 +5740,6 @@
    "supervised": true,
    "category": "science",
    "curated": true
-  },
-  {
-   "name": "korczis.github.io",
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "language": "JavaScript",
-   "topics": [
-    "accessibility",
-    "ai-agents",
-    "alpinejs",
-    "chartjs",
-    "cytoscape",
-    "echarts",
-    "flowbite",
-    "github-pages",
-    "majordomus",
-    "p5js",
-    "personal-website",
-    "portfolio",
-    "tailwindcss",
-    "zola"
-   ],
-   "stars": 0,
-   "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-28T12:11:57Z",
-   "archived": false,
-   "share": 0.86,
-   "hosts": {
-    "github": "https://github.com/korczis/korczis.github.io"
-   },
-   "site": null,
-   "supervised": true,
-   "category": "web",
-   "curated": false
   },
   {
    "name": "weapon",

@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-28T22:46:14Z",
-  "index": "2026-12-28T22:51:57Z"
+  "snapshot": "2026-12-29T04:44:31Z",
+  "index": "2026-12-29T04:50:14Z"
  },
  "pages": [
   {
@@ -7022,8 +7022,8 @@
    "keywords": [
     "Tomáš Korčák: projekty",
     "korczis",
-    "waveglass",
     "korczis.github.io",
+    "waveglass",
     "weapon",
     "grand-finale",
     "homenet-public",
@@ -16770,8 +16770,8 @@
    "keywords": [
     "Tomas Korcak projects",
     "korczis",
-    "waveglass",
     "korczis.github.io",
+    "waveglass",
     "weapon",
     "grand-finale",
     "homenet-public",
@@ -21399,6 +21399,27 @@
  ],
  "repositories": [
   {
+   "name": "korczis.github.io",
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "language": "JavaScript",
+   "category": "web",
+   "page": "https://korczis.github.io/work/korczis-github-io/",
+   "pages": {
+    "en": "https://korczis.github.io/work/korczis-github-io/",
+    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
+   },
+   "github": "https://github.com/korczis/korczis.github.io",
+   "gitlab": null,
+   "site": null,
+   "created": "2024-12-24T16:48:15Z",
+   "active": "2026-12-28T22:56:49Z",
+   "last_commit": "2026-12-28T22:54:24Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
    "name": "astronomists",
    "description": null,
    "language": "Python",
@@ -21435,27 +21456,6 @@
    "created": "2026-12-13T20:59:22Z",
    "active": "2026-12-28T13:21:20Z",
    "last_commit": "2026-12-28T13:02:55Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "korczis.github.io",
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "language": "JavaScript",
-   "category": "web",
-   "page": "https://korczis.github.io/work/korczis-github-io/",
-   "pages": {
-    "en": "https://korczis.github.io/work/korczis-github-io/",
-    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
-   },
-   "github": "https://github.com/korczis/korczis.github.io",
-   "gitlab": null,
-   "site": null,
-   "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-28T12:11:57Z",
-   "last_commit": "2026-12-28T12:09:31Z",
    "period": 12,
    "archive": false,
    "stars": 0,

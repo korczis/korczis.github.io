@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-recent/v2",
- "generated_at": "2026-12-28T22:51:57Z",
+ "generated_at": "2026-12-29T04:50:14Z",
  "window_days": 1461,
  "periods": [
   {
@@ -18,8 +18,219 @@
  ],
  "archive": 159,
  "rule": "every original repository of data/index.json; a repository is recent when its default branch has a commit in the window, archive otherwise; host activity dates are ignored",
- "asked": 3,
+ "asked": 1,
  "repos": [
+  {
+   "name": "korczis.github.io",
+   "period": 12,
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "category": "web",
+   "language": "JavaScript",
+   "created_at": "2024-12-24T16:48:15Z",
+   "pushed_at": "2026-12-28T22:56:49Z",
+   "last_commit": "2026-12-28T22:54:24Z",
+   "last_message": "chore(data): refresh the snapshot and the index",
+   "commits": [
+    {
+     "at": "2026-12-28T22:54:24Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/9e6aea214691c44d8caca2304a829ea9c46fc3a4"
+    },
+    {
+     "at": "2026-12-28T12:09:31Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/81f6a9e659996601797ca12295eb5f620c753b0d"
+    },
+    {
+     "at": "2026-12-28T03:09:49Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/c673b7759e704c476fe7e64e3448b32e92a3ef65"
+    },
+    {
+     "at": "2026-12-27T19:07:25Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/104f7a43235240e81cabdbbd4b9d806302dad9f2"
+    },
+    {
+     "at": "2026-12-27T14:00:20Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/1d4ee2ab86dcf2d0640212c519e12ef3fa07b71e"
+    },
+    {
+     "at": "2026-12-27T06:16:08Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/f9d073fc5ea89e75ed977e9d147f459edaed717c"
+    },
+    {
+     "at": "2026-12-27T00:05:53Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/86439b577f9a8884b30a1db48408ff5725e0c58b"
+    },
+    {
+     "at": "2026-12-26T16:26:28Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/50adbefe95e5507f047d2cc019d7f45730487c82"
+    },
+    {
+     "at": "2026-12-26T09:06:23Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/590781fe719a71e3224658e8afaf2633c98fb631"
+    },
+    {
+     "at": "2026-12-25T21:19:35Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/a8d72317e88d7df6431ef6cd425d7aeb1010c49f"
+    },
+    {
+     "at": "2026-12-25T19:19:55Z",
+     "message": "Merge pull request #126 from korczis/feature/nette-benchmark-runtimes",
+     "url": "https://github.com/korczis/korczis.github.io/commit/6e1993c394d64f8a5abe29c08d0bfbb06a4ea5dc"
+    },
+    {
+     "at": "2026-12-25T17:44:07Z",
+     "message": "chore(derive): the interface list knows the new owner decision",
+     "url": "https://github.com/korczis/korczis.github.io/commit/ba20570a8644237486f1da2e1c96361ccf37748b"
+    },
+    {
+     "at": "2026-12-25T17:35:28Z",
+     "message": "feat(projects): nette-benchmark names Rust, Elixir and its academy",
+     "url": "https://github.com/korczis/korczis.github.io/commit/9a4a573e42ee9acfef2ab3750b06e9b84dc63602"
+    },
+    {
+     "at": "2026-12-25T16:53:39Z",
+     "message": "Merge pull request #123 from korczis/feature/post-pictures",
+     "url": "https://github.com/korczis/korczis.github.io/commit/e5d1d8470deee6ab6c5d4b922dc1235a2e8ddfde"
+    },
+    {
+     "at": "2026-12-25T16:15:25Z",
+     "message": "refactor(audit): the median text size has no branch a page can never reach",
+     "url": "https://github.com/korczis/korczis.github.io/commit/ce6965778816541f347d3d7496576f699f6fccba"
+    },
+    {
+     "at": "2026-12-25T15:22:21Z",
+     "message": "chore: bring master's refresh fix into the pictures",
+     "url": "https://github.com/korczis/korczis.github.io/commit/3bf6dcea7bf90d1aa7e51988e7da5487bcab9f41"
+    },
+    {
+     "at": "2026-12-25T15:17:15Z",
+     "message": "Merge pull request #124 from korczis/fix/refresh-lands-with-an-unknown-language",
+     "url": "https://github.com/korczis/korczis.github.io/commit/b0e68a422dd2fb03ac05ddba0de5cd09397f7c90"
+    },
+    {
+     "at": "2026-12-25T13:35:14Z",
+     "message": "chore: bring master's data refresh into the pictures",
+     "url": "https://github.com/korczis/korczis.github.io/commit/e05719403daf31e286743ecccfc91bca06ff59a9"
+    },
+    {
+     "at": "2026-12-25T13:29:15Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/5dbf2c727917e64a2b966c9b189a90d7949f1b90"
+    },
+    {
+     "at": "2026-12-25T13:18:47Z",
+     "message": "docs(data): list each file once after the merge",
+     "url": "https://github.com/korczis/korczis.github.io/commit/684c713aee197534e89ff590cd38d395c42a7d6a"
+    },
+    {
+     "at": "2026-12-25T13:15:18Z",
+     "message": "chore: bring master into the pictures and the reviewed fixes",
+     "url": "https://github.com/korczis/korczis.github.io/commit/c309a02c00fd554279a5538ee2f61d71fb550496"
+    },
+    {
+     "at": "2026-12-25T13:11:53Z",
+     "message": "fix(refresh): a new repository's unknown language no longer stops the data",
+     "url": "https://github.com/korczis/korczis.github.io/commit/cd31c98f96782fd96dbcde18ca1c1884df9b0c6e"
+    },
+    {
+     "at": "2026-12-25T13:09:25Z",
+     "message": "chore(data): cards, site data and gates for the reviewed pages",
+     "url": "https://github.com/korczis/korczis.github.io/commit/e0f3ed1b94203019c560c51b310e80d775e372e1"
+    },
+    {
+     "at": "2026-12-25T13:04:47Z",
+     "message": "Merge pull request #122 from korczis/feature/nette-benchmark",
+     "url": "https://github.com/korczis/korczis.github.io/commit/ba56d75fd88aeda9e79654dc7206a8ae00938295"
+    },
+    {
+     "at": "2026-12-25T13:00:58Z",
+     "message": "Merge branch 'feature/post-pictures' into fix/independent-review",
+     "url": "https://github.com/korczis/korczis.github.io/commit/c82e248041ec234a36aec7d3f1f0063a48a5fcd9"
+    },
+    {
+     "at": "2026-12-25T12:42:05Z",
+     "message": "refactor(blog): one way to measure the drawing, the one a test runs",
+     "url": "https://github.com/korczis/korczis.github.io/commit/27a19c0f3e0652f8e93b1ea0375d99b61c59805d"
+    },
+    {
+     "at": "2026-12-25T12:18:15Z",
+     "message": "docs(knowledge): what green gates missed, what makes a local run lie, how a stack lands",
+     "url": "https://github.com/korczis/korczis.github.io/commit/bc101378dc47bfce9f9f9c4577fc8488a77d1669"
+    },
+    {
+     "at": "2026-12-25T12:09:17Z",
+     "message": "feat(seo): every page description ends as a sentence",
+     "url": "https://github.com/korczis/korczis.github.io/commit/577fc578c165d0f662e661fa847d71dc0a1c9753"
+    },
+    {
+     "at": "2026-12-25T12:00:59Z",
+     "message": "fix(landing): a card says its production in words; a README prints whole",
+     "url": "https://github.com/korczis/korczis.github.io/commit/6ce642a2d45fd6da562fa9cea248399235a62c5c"
+    },
+    {
+     "at": "2026-12-25T11:57:21Z",
+     "message": "fix(nda): a protected name is found in every form a reader can get it",
+     "url": "https://github.com/korczis/korczis.github.io/commit/b0bc0a2b14ec530f9657cfdfe6c03ea9fcd2f1eb"
+    }
+   ],
+   "languages": [
+    {
+     "name": "JavaScript",
+     "share": 70.2
+    },
+    {
+     "name": "HTML",
+     "share": 27.7
+    },
+    {
+     "name": "Shell",
+     "share": 0.9
+    },
+    {
+     "name": "CSS",
+     "share": 0.8
+    },
+    {
+     "name": "TypeScript",
+     "share": 0.5
+    }
+   ],
+   "readme": "What GitHub reads: the workflows, the shared setup action, Dependabot and the commit-lint list.",
+   "readme_shared": false,
+   "description_shared": false,
+   "topics": [
+    "accessibility",
+    "ai-agents",
+    "alpinejs",
+    "chartjs",
+    "cytoscape",
+    "echarts",
+    "flowbite",
+    "github-pages",
+    "majordomus",
+    "p5js",
+    "personal-website",
+    "portfolio",
+    "tailwindcss",
+    "zola"
+   ],
+   "hosts": {
+    "github": "https://github.com/korczis/korczis.github.io"
+   },
+   "site": null,
+   "curated": false,
+   "stars": 0,
+   "supervised": true
+  },
   {
    "name": "waveglass",
    "period": 12,
@@ -226,217 +437,6 @@
    },
    "site": "https://korczis.github.io/waveglass/",
    "curated": true,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "korczis.github.io",
-   "period": 12,
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "category": "web",
-   "language": "JavaScript",
-   "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-28T12:11:57Z",
-   "last_commit": "2026-12-28T12:09:31Z",
-   "last_message": "chore(data): refresh the snapshot and the index",
-   "commits": [
-    {
-     "at": "2026-12-28T12:09:31Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/81f6a9e659996601797ca12295eb5f620c753b0d"
-    },
-    {
-     "at": "2026-12-28T03:09:49Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/c673b7759e704c476fe7e64e3448b32e92a3ef65"
-    },
-    {
-     "at": "2026-12-27T19:07:25Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/104f7a43235240e81cabdbbd4b9d806302dad9f2"
-    },
-    {
-     "at": "2026-12-27T14:00:20Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/1d4ee2ab86dcf2d0640212c519e12ef3fa07b71e"
-    },
-    {
-     "at": "2026-12-27T06:16:08Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/f9d073fc5ea89e75ed977e9d147f459edaed717c"
-    },
-    {
-     "at": "2026-12-27T00:05:53Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/86439b577f9a8884b30a1db48408ff5725e0c58b"
-    },
-    {
-     "at": "2026-12-26T16:26:28Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/50adbefe95e5507f047d2cc019d7f45730487c82"
-    },
-    {
-     "at": "2026-12-26T09:06:23Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/590781fe719a71e3224658e8afaf2633c98fb631"
-    },
-    {
-     "at": "2026-12-25T21:19:35Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/a8d72317e88d7df6431ef6cd425d7aeb1010c49f"
-    },
-    {
-     "at": "2026-12-25T19:19:55Z",
-     "message": "Merge pull request #126 from korczis/feature/nette-benchmark-runtimes",
-     "url": "https://github.com/korczis/korczis.github.io/commit/6e1993c394d64f8a5abe29c08d0bfbb06a4ea5dc"
-    },
-    {
-     "at": "2026-12-25T17:44:07Z",
-     "message": "chore(derive): the interface list knows the new owner decision",
-     "url": "https://github.com/korczis/korczis.github.io/commit/ba20570a8644237486f1da2e1c96361ccf37748b"
-    },
-    {
-     "at": "2026-12-25T17:35:28Z",
-     "message": "feat(projects): nette-benchmark names Rust, Elixir and its academy",
-     "url": "https://github.com/korczis/korczis.github.io/commit/9a4a573e42ee9acfef2ab3750b06e9b84dc63602"
-    },
-    {
-     "at": "2026-12-25T16:53:39Z",
-     "message": "Merge pull request #123 from korczis/feature/post-pictures",
-     "url": "https://github.com/korczis/korczis.github.io/commit/e5d1d8470deee6ab6c5d4b922dc1235a2e8ddfde"
-    },
-    {
-     "at": "2026-12-25T16:15:25Z",
-     "message": "refactor(audit): the median text size has no branch a page can never reach",
-     "url": "https://github.com/korczis/korczis.github.io/commit/ce6965778816541f347d3d7496576f699f6fccba"
-    },
-    {
-     "at": "2026-12-25T15:22:21Z",
-     "message": "chore: bring master's refresh fix into the pictures",
-     "url": "https://github.com/korczis/korczis.github.io/commit/3bf6dcea7bf90d1aa7e51988e7da5487bcab9f41"
-    },
-    {
-     "at": "2026-12-25T15:17:15Z",
-     "message": "Merge pull request #124 from korczis/fix/refresh-lands-with-an-unknown-language",
-     "url": "https://github.com/korczis/korczis.github.io/commit/b0e68a422dd2fb03ac05ddba0de5cd09397f7c90"
-    },
-    {
-     "at": "2026-12-25T13:35:14Z",
-     "message": "chore: bring master's data refresh into the pictures",
-     "url": "https://github.com/korczis/korczis.github.io/commit/e05719403daf31e286743ecccfc91bca06ff59a9"
-    },
-    {
-     "at": "2026-12-25T13:29:15Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/5dbf2c727917e64a2b966c9b189a90d7949f1b90"
-    },
-    {
-     "at": "2026-12-25T13:18:47Z",
-     "message": "docs(data): list each file once after the merge",
-     "url": "https://github.com/korczis/korczis.github.io/commit/684c713aee197534e89ff590cd38d395c42a7d6a"
-    },
-    {
-     "at": "2026-12-25T13:15:18Z",
-     "message": "chore: bring master into the pictures and the reviewed fixes",
-     "url": "https://github.com/korczis/korczis.github.io/commit/c309a02c00fd554279a5538ee2f61d71fb550496"
-    },
-    {
-     "at": "2026-12-25T13:11:53Z",
-     "message": "fix(refresh): a new repository's unknown language no longer stops the data",
-     "url": "https://github.com/korczis/korczis.github.io/commit/cd31c98f96782fd96dbcde18ca1c1884df9b0c6e"
-    },
-    {
-     "at": "2026-12-25T13:09:25Z",
-     "message": "chore(data): cards, site data and gates for the reviewed pages",
-     "url": "https://github.com/korczis/korczis.github.io/commit/e0f3ed1b94203019c560c51b310e80d775e372e1"
-    },
-    {
-     "at": "2026-12-25T13:04:47Z",
-     "message": "Merge pull request #122 from korczis/feature/nette-benchmark",
-     "url": "https://github.com/korczis/korczis.github.io/commit/ba56d75fd88aeda9e79654dc7206a8ae00938295"
-    },
-    {
-     "at": "2026-12-25T13:00:58Z",
-     "message": "Merge branch 'feature/post-pictures' into fix/independent-review",
-     "url": "https://github.com/korczis/korczis.github.io/commit/c82e248041ec234a36aec7d3f1f0063a48a5fcd9"
-    },
-    {
-     "at": "2026-12-25T12:42:05Z",
-     "message": "refactor(blog): one way to measure the drawing, the one a test runs",
-     "url": "https://github.com/korczis/korczis.github.io/commit/27a19c0f3e0652f8e93b1ea0375d99b61c59805d"
-    },
-    {
-     "at": "2026-12-25T12:18:15Z",
-     "message": "docs(knowledge): what green gates missed, what makes a local run lie, how a stack lands",
-     "url": "https://github.com/korczis/korczis.github.io/commit/bc101378dc47bfce9f9f9c4577fc8488a77d1669"
-    },
-    {
-     "at": "2026-12-25T12:09:17Z",
-     "message": "feat(seo): every page description ends as a sentence",
-     "url": "https://github.com/korczis/korczis.github.io/commit/577fc578c165d0f662e661fa847d71dc0a1c9753"
-    },
-    {
-     "at": "2026-12-25T12:00:59Z",
-     "message": "fix(landing): a card says its production in words; a README prints whole",
-     "url": "https://github.com/korczis/korczis.github.io/commit/6ce642a2d45fd6da562fa9cea248399235a62c5c"
-    },
-    {
-     "at": "2026-12-25T11:57:21Z",
-     "message": "fix(nda): a protected name is found in every form a reader can get it",
-     "url": "https://github.com/korczis/korczis.github.io/commit/b0bc0a2b14ec530f9657cfdfe6c03ea9fcd2f1eb"
-    },
-    {
-     "at": "2026-12-25T11:50:52Z",
-     "message": "docs(blog): the property nobody waited for, a post on the check behind the pictures",
-     "url": "https://github.com/korczis/korczis.github.io/commit/a2d560c19765323f89ab517b67d29ae47467b542"
-    }
-   ],
-   "languages": [
-    {
-     "name": "JavaScript",
-     "share": 70.2
-    },
-    {
-     "name": "HTML",
-     "share": 27.7
-    },
-    {
-     "name": "Shell",
-     "share": 0.9
-    },
-    {
-     "name": "CSS",
-     "share": 0.8
-    },
-    {
-     "name": "TypeScript",
-     "share": 0.5
-    }
-   ],
-   "readme": "What GitHub reads: the workflows, the shared setup action, Dependabot and the commit-lint list.",
-   "readme_shared": false,
-   "description_shared": false,
-   "topics": [
-    "accessibility",
-    "ai-agents",
-    "alpinejs",
-    "chartjs",
-    "cytoscape",
-    "echarts",
-    "flowbite",
-    "github-pages",
-    "majordomus",
-    "p5js",
-    "personal-website",
-    "portfolio",
-    "tailwindcss",
-    "zola"
-   ],
-   "hosts": {
-    "github": "https://github.com/korczis/korczis.github.io"
-   },
-   "site": null,
-   "curated": false,
    "stars": 0,
    "supervised": true
   },
