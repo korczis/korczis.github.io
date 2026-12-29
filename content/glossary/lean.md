@@ -16,8 +16,8 @@ kind = "language"
 definition = "A functional language and proof assistant: programs and the mathematical proofs that they are correct, checked by the machine."
 aliases = ["Lean 4"]
 reference = { title = "Lean documentation", url = "https://lean-lang.org/documentation/" }
-pages = ["blog/a-proof-with-a-hole-is-a-goal.md", "services/digital-forensics.md", "work/algoglyph.md", "work/grand-finale.md", "work/waveglass.md", "work/weapon.md"]
-related = ["rust", "commit", "html", "javascript", "open-source", "repository", "rhai", "audit-trail"]
+pages = ["blog/a-proof-with-a-hole-is-a-goal.md", "services/digital-forensics.md", "skills/interactive-visualisation.md", "work/algoglyph.md", "work/grand-finale.md", "work/waveglass.md", "work/weapon.md"]
+related = ["rust", "html", "javascript", "commit", "github-pages", "open-source", "repository", "rhai"]
 og_title = "Lean: glossary"
 og_image = "og/glossary-lean.png"
 keywords = ["Lean", "Programming language", "Glossary", "Tomas Korcak"]
@@ -44,7 +44,7 @@ I have written Lean in 4 public repositories, from 2026 to 2026.
 
 What it was for: [Science and visualisation](@/projects/science.md) (2) and [Security and OSINT](@/projects/security.md) (2).
 
-Most recently: [waveglass](@/work/waveglass.md): Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools; [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Grand Finale](@/work/grand-finale.md): A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.
+Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [waveglass](@/work/waveglass.md): Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools; [weapon](@/work/weapon.md): Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.
 
 4 of these projects run as live sites.
 

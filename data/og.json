@@ -2502,6 +2502,11 @@
    "png": "e77e7025c9b85716",
    "by": "pngquant 3.0.3"
   },
+  "cs-tag-lean": {
+   "svg": "c43ed867790bd88f",
+   "png": "c1433247c4032ed5",
+   "by": "pngquant 4.0.3"
+  },
   "cs-tag-llm": {
    "svg": "fab48843806c5d0a",
    "png": "6b24377d1e10143b",
@@ -2671,11 +2676,6 @@
    "svg": "165d17452f56e583",
    "png": "660c83c621150516",
    "by": "pngquant 3.0.3"
-  },
-  "cs-tag-rhai": {
-   "svg": "a7b2a2f49b8bbc35",
-   "png": "636e73fd8f789d74",
-   "by": "pngquant 4.0.3"
   },
   "cs-tag-ruby": {
    "svg": "8d025b6f6baf20a0",
@@ -3903,8 +3903,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-work-weapon": {
-   "svg": "42cc2ada8c4ceac0",
-   "png": "f6c43920ce47e778",
+   "svg": "c6373a1f447eb06a",
+   "png": "5fcf63358aa8fd9d",
    "by": "pngquant 4.0.3"
   },
   "cs-work-web-spa": {
@@ -5967,6 +5967,11 @@
    "png": "00c8ec556ae8a0bd",
    "by": "pngquant 3.0.3"
   },
+  "tag-lean": {
+   "svg": "20e9c360fd9db483",
+   "png": "68fea97db9870bbe",
+   "by": "pngquant 4.0.3"
+  },
   "tag-learning-and-experiments": {
    "svg": "8054192c728c8a91",
    "png": "1f7dfe367263abb5",
@@ -6136,11 +6141,6 @@
    "svg": "0a0b68b0216c756a",
    "png": "edfe8cca6c3d786d",
    "by": "pngquant 3.0.3"
-  },
-  "tag-rhai": {
-   "svg": "afa9474f66951e09",
-   "png": "760e189bc6feb4de",
-   "by": "pngquant 4.0.3"
   },
   "tag-ruby": {
    "svg": "c906e71a6a78c004",

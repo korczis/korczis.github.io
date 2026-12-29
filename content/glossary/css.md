@@ -44,7 +44,7 @@ I have written CSS in 31 public repositories, from 2014 to 2026; in 4 of them it
 
 What it was for: [Web](@/projects/web.md) (10), [Tools](@/projects/tools.md) (7), [Data and GIS](@/projects/data.md) (5) and [Security and OSINT](@/projects/security.md) (3).
 
-Most recently: [astronomists](@/work/astronomists.md); [weapon](@/work/weapon.md): Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to; [Oscilla](@/work/oscilla.md): Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.
+Most recently: [weapon](@/work/weapon.md): Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to; [astronomists](@/work/astronomists.md); [Oscilla](@/work/oscilla.md): Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.
 
 13 of these projects run as live sites.
 

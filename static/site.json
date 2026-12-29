@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-29T13:45:16Z",
-  "index": "2026-12-29T13:51:18Z"
+  "snapshot": "2026-12-29T21:23:59Z",
+  "index": "2026-12-29T21:29:44Z"
  },
  "pages": [
   {
@@ -7022,12 +7022,12 @@
    "keywords": [
     "Tomáš Korčák: projekty",
     "korczis",
-    "korczis.github.io",
     "waveglass",
     "weapon",
+    "algoglyph",
+    "korczis.github.io",
     "grand-finale",
     "homenet-public",
-    "algoglyph",
     "nette-benchmark",
     "oscilla"
    ]
@@ -11077,7 +11077,7 @@
     "Věda a vizualizace",
     "JavaScript",
     "Rust",
-    "Rhai",
+    "Lean",
     "echarts",
     "fm-radio",
     "hackrf",
@@ -11094,7 +11094,7 @@
    "url": "https://korczis.github.io/cs/work/weapon/",
    "lang": "cs",
    "title": "weapon: Bezpečnost a OSINT, Rust, 2026 · Tomáš Korčák",
-   "description": "weapon: projekt z kategorie Bezpečnost a OSINT, hlavní jazyk Rust, poslední commit 27. prosince 2026.",
+   "description": "weapon: projekt z kategorie Bezpečnost a OSINT, hlavní jazyk Rust, poslední commit 29. prosince 2026.",
    "type": "project",
    "category": "security",
    "og_image": "https://korczis.github.io/og/cs-work-weapon.png",
@@ -16770,12 +16770,12 @@
    "keywords": [
     "Tomas Korcak projects",
     "korczis",
-    "korczis.github.io",
     "waveglass",
     "weapon",
+    "algoglyph",
+    "korczis.github.io",
     "grand-finale",
     "homenet-public",
-    "algoglyph",
     "nette-benchmark",
     "oscilla"
    ]
@@ -20825,7 +20825,7 @@
     "Science and visualisation",
     "JavaScript",
     "Rust",
-    "Rhai",
+    "Lean",
     "echarts",
     "fm-radio",
     "hackrf",
@@ -21399,6 +21399,69 @@
  ],
  "repositories": [
   {
+   "name": "weapon",
+   "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+   "language": "Rust",
+   "category": "security",
+   "page": "https://korczis.github.io/work/weapon/",
+   "pages": {
+    "en": "https://korczis.github.io/work/weapon/",
+    "cs": "https://korczis.github.io/cs/work/weapon/"
+   },
+   "github": "https://github.com/korczis/weapon",
+   "gitlab": null,
+   "site": "https://korczis.github.io/weapon/",
+   "created": "2026-12-25T14:14:42Z",
+   "active": "2026-12-29T21:22:56Z",
+   "last_commit": "2026-12-29T20:48:43Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "waveglass",
+   "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+   "language": "JavaScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/waveglass/",
+   "pages": {
+    "en": "https://korczis.github.io/work/waveglass/",
+    "cs": "https://korczis.github.io/cs/work/waveglass/"
+   },
+   "github": "https://github.com/korczis/waveglass",
+   "gitlab": null,
+   "site": "https://korczis.github.io/waveglass/",
+   "created": "2026-12-13T20:59:22Z",
+   "active": "2026-12-29T21:20:57Z",
+   "last_commit": "2026-12-29T21:24:56Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "algoglyph",
+   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+   "language": "TypeScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/algoglyph/",
+   "pages": {
+    "en": "https://korczis.github.io/work/algoglyph/",
+    "cs": "https://korczis.github.io/cs/work/algoglyph/"
+   },
+   "github": "https://github.com/korczis/algoglyph",
+   "gitlab": null,
+   "site": "https://korczis.github.io/algoglyph/",
+   "created": "2026-11-11T18:09:38Z",
+   "active": "2026-12-29T17:21:03Z",
+   "last_commit": "2026-12-29T17:21:03Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
    "name": "korczis.github.io",
    "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
    "language": "JavaScript",
@@ -21412,8 +21475,8 @@
    "gitlab": null,
    "site": null,
    "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-29T04:55:53Z",
-   "last_commit": "2026-12-29T04:53:04Z",
+   "active": "2026-12-29T13:56:33Z",
+   "last_commit": "2026-12-29T13:53:59Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -21441,48 +21504,6 @@
    "supervised": false
   },
   {
-   "name": "waveglass",
-   "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-   "language": "JavaScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/waveglass/",
-   "pages": {
-    "en": "https://korczis.github.io/work/waveglass/",
-    "cs": "https://korczis.github.io/cs/work/waveglass/"
-   },
-   "github": "https://github.com/korczis/waveglass",
-   "gitlab": null,
-   "site": "https://korczis.github.io/waveglass/",
-   "created": "2026-12-13T20:59:22Z",
-   "active": "2026-12-28T13:21:20Z",
-   "last_commit": "2026-12-28T13:02:55Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "weapon",
-   "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
-   "language": "Rust",
-   "category": "security",
-   "page": "https://korczis.github.io/work/weapon/",
-   "pages": {
-    "en": "https://korczis.github.io/work/weapon/",
-    "cs": "https://korczis.github.io/cs/work/weapon/"
-   },
-   "github": "https://github.com/korczis/weapon",
-   "gitlab": null,
-   "site": "https://korczis.github.io/weapon/",
-   "created": "2026-12-25T14:14:42Z",
-   "active": "2026-12-27T22:53:45Z",
-   "last_commit": "2026-12-27T22:53:44Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
    "name": "prismatic-boxer",
    "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
    "language": "TypeScript",
@@ -21501,27 +21522,6 @@
    "period": 12,
    "archive": false,
    "stars": 1,
-   "supervised": true
-  },
-  {
-   "name": "algoglyph",
-   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-   "language": "TypeScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/algoglyph/",
-   "pages": {
-    "en": "https://korczis.github.io/work/algoglyph/",
-    "cs": "https://korczis.github.io/cs/work/algoglyph/"
-   },
-   "github": "https://github.com/korczis/algoglyph",
-   "gitlab": null,
-   "site": "https://korczis.github.io/algoglyph/",
-   "created": "2026-11-11T18:09:38Z",
-   "active": "2026-12-27T16:36:07Z",
-   "last_commit": "2026-12-27T08:32:31Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
    "supervised": true
   },
   {
@@ -25905,8 +25905,8 @@
    },
    "path": "native/Cargo.toml",
    "line": 20,
-   "commit": "a05ca7d8f0bf679d4b701c995af1231368589b36",
-   "proof": "https://github.com/korczis/waveglass/blob/a05ca7d8f0bf679d4b701c995af1231368589b36/native/Cargo.toml#L20"
+   "commit": "ac09b18089d71216317398b55c1e87a7e45126f0",
+   "proof": "https://github.com/korczis/waveglass/blob/ac09b18089d71216317398b55c1e87a7e45126f0/native/Cargo.toml#L20"
   },
   {
    "id": "grand-finale-library-algoglyph",
@@ -25989,8 +25989,8 @@
    },
    "path": "crates/algoglyph-kernels/Cargo.toml",
    "line": 102,
-   "commit": "5ce83b51e391befcdcc33b94d9f8be87d8c6c217",
-   "proof": "https://github.com/korczis/algoglyph/blob/5ce83b51e391befcdcc33b94d9f8be87d8c6c217/crates/algoglyph-kernels/Cargo.toml#L102"
+   "commit": "6989140fd0547f5a8f96642592db2f15d9ee405f",
+   "proof": "https://github.com/korczis/algoglyph/blob/6989140fd0547f5a8f96642592db2f15d9ee405f/crates/algoglyph-kernels/Cargo.toml#L102"
   }
  ],
  "counts": {

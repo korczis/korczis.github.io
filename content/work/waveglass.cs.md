@@ -3,11 +3,11 @@
 title = "waveglass"
 description = "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči."
 template = "work.html"
-weight = 2
-updated = "2026-12-28T13:02:55Z"
+weight = 1
+updated = "2026-12-29T21:24:56Z"
 
 [taxonomies]
-tags = ["Věda a vizualizace", "JavaScript", "Rust", "Rhai"]
+tags = ["Věda a vizualizace", "JavaScript", "Rust", "Lean"]
 
 [extra]
 repo = "waveglass"
@@ -16,8 +16,8 @@ og_title = "waveglass: Softwarově definované rádio v prohlížeči: WFM, NFM 
 og_description = "Softwarově definované rádio v prohlížeči: WFM, NFM a AM, které uslyšíte. Živý web. Zdrojový kód: GitHub. Pod dohledem Majordomu."
 og_image = "og/cs-work-waveglass.png"
 schema = "project"
-keywords = ["waveglass", "Věda a vizualizace", "JavaScript", "Rust", "Rhai", "echarts", "fm-radio", "hackrf", "mcp", "sdr", "soapysdr", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["javascript", "rust", "rhai", "lean", "html", "css", "python", "webassembly", "apache-echarts", "flowbite-pro", "numpy", "software-defined-radio", "web-audio", "web-workers", "mcp", "webmcp", "openapi", "tailwind-css", "alpine-js", "playwright", "axe-core", "systemd", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
+keywords = ["waveglass", "Věda a vizualizace", "JavaScript", "Rust", "Lean", "echarts", "fm-radio", "hackrf", "mcp", "sdr", "soapysdr", "2026", "GitHub", "Tomáš Korčák", "korczis"]
+terms = ["javascript", "rust", "lean", "rhai", "html", "css", "python", "webassembly", "apache-echarts", "flowbite-pro", "numpy", "software-defined-radio", "web-audio", "web-workers", "mcp", "webmcp", "openapi", "tailwind-css", "alpine-js", "playwright", "axe-core", "systemd", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "oscilla", "prismatic-majordomus"]
 
 [[extra.viz]]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**waveglass** je projekt z kategorie [Věda a vizualizace](@/projects/science.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (50,8 %), dále [Rust](@/glossary/rust.cs.md), [Rhai](@/glossary/rhai.cs.md) a [Lean](@/glossary/lean.cs.md).
+**waveglass** je projekt z kategorie [Věda a vizualizace](@/projects/science.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (52,6 %), dále [Rust](@/glossary/rust.cs.md), [Lean](@/glossary/lean.cs.md) a [Rhai](@/glossary/rhai.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 13. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 28. prosince 2026. Zní „<span data-verbatim>Merge pull request \#166 from korczis/fix/a-refusal-is-waited-for</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 13. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 29. prosince 2026. Zní „<span data-verbatim>Merge pull request \#175 from korczis/feature/every-voice-band</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [Python](@/glossary/python.cs.md), [WebAssembly](@/glossary/webassembly.cs.md), [Apache ECharts](@/glossary/apache-echarts.cs.md) a [Flowbite Pro](@/glossary/flowbite-pro.cs.md).
 
