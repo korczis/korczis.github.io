@@ -94,7 +94,8 @@ const OTHER = 'b'.repeat(40);
 for (const [name, over, code] of [
   ['tagged on the served commit', {}, 0],
   ['a data landing keeps the version of an earlier commit', { 'version.json': live({ level: 'none' }), 'ls-remote': ok(`${OTHER}\tx`) }, 0],
-  ['no version.json', { 'version.json': { status: 22, stdout: '' } }, 10],
+  ['no version.json', { 'version.json': { status: 22, stdout: '', stderr: 'curl: (22) The requested URL returned error: 404' } }, 10],
+  ['the reader is rate-limited', { 'version.json': { status: 22, stdout: '', stderr: 'curl: (22) The requested URL returned error: 429' } }, 12],
   ['production is down', { 'version.json': { status: 28, stdout: '' } }, 12],
   ['a page instead of JSON', { 'version.json': ok('<html>') }, 12],
   ['an unreleased build', { 'version.json': live({ version: null, revision: null }) }, 10],
