@@ -4,7 +4,7 @@ title = "Média a umění"
 description = "Díla z kódu: promo video renderované od začátku do konce, hudební blog a pár digitálních artefaktů."
 template = "category.html"
 weight = 5
-updated = "2026-12-21T19:48:37Z"
+updated = "2026-12-30T15:52:30Z"
 
 [taxonomies]
 tags = ["Média a umění", "Majordomus reel", "Sonic Playground", "Catharsis as a Service", "openttd-prismatic-bridge"]

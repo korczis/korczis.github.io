@@ -18,8 +18,8 @@ how = "One states what should run, and controllers keep comparing it with what d
 limits = "It is a large system to run and secure, and a small application rarely needs it. Without stated limits one container can starve the rest. It restarts what crashed, which can hide a fault for months."
 aliases = ["k8s", "kubectl", "kube-aws"]
 reference = { title = "Kubernetes documentation", url = "https://kubernetes.io/docs/concepts/overview/" }
-pages = ["skills/data-room.md", "skills/insolvency-monitoring.md", "skills/m-and-a-screening.md", "skills/risk-scoring.md", "work/apollon.md", "work/cluster-kubernetes.md", "work/cluster.md", "work/k8s-orbis-pictus.md", "_index.md"]
-related = ["dockerfile", "alpine-js", "claude-api", "commit", "fastapi", "flowbite-pro", "github-actions", "html"]
+pages = ["skills/data-room.md", "skills/entity-resolution.md", "skills/insolvency-monitoring.md", "skills/m-and-a-screening.md", "skills/risk-scoring.md", "work/apollon.md", "work/cluster-kubernetes.md", "work/cluster.md", "work/k8s-orbis-pictus.md", "_index.md"]
+related = ["dockerfile", "alpine-js", "claude-api", "fastapi", "flowbite-pro", "github-actions", "html", "javascript"]
 og_title = "Kubernetes: what it is, and its use in 4 projects"
 og_description = "A system that runs containers across a cluster: scheduling, scaling, networking and rollouts declared as resources. Appears beside Dockerfile and Alpine.js."
 og_image = "og/glossary-kubernetes.png"

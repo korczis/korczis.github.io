@@ -3,7 +3,7 @@
 title = "Nette benchmark"
 description = "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům."
 template = "work.html"
-weight = 7
+weight = 10
 updated = "2026-12-25T17:45:28Z"
 
 [taxonomies]

@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-30T09:43:56Z",
-  "index": "2026-12-30T09:49:45Z"
+  "snapshot": "2026-12-30T17:51:29Z",
+  "index": "2026-12-30T17:57:15Z"
  },
  "pages": [
   {
@@ -2470,7 +2470,7 @@
   {
    "url": "https://korczis.github.io/cs/glossary/css/",
    "lang": "cs",
-   "title": "CSS: definice, zdroje a 31 projektů · Tomáš Korčák",
+   "title": "CSS: definice, zdroje a 30 projektů · Tomáš Korčák",
    "description": "Stylový jazyk webu: rozvržení, barvy a typografie HTML. Výklad, zdroj a souvislosti ve slovníku.",
    "type": "term",
    "category": null,
@@ -5373,7 +5373,7 @@
   {
    "url": "https://korczis.github.io/cs/glossary/shell/",
    "lang": "cs",
-   "title": "Shell: definice, zdroje a 45 projektů · Tomáš Korčák",
+   "title": "Shell: definice, zdroje a 44 projektů · Tomáš Korčák",
    "description": "Skripty pro unixovou příkazovou řádku (bash, zsh), lepidlo, které instaluje, staví a nasazuje.",
    "type": "term",
    "category": null,
@@ -7287,14 +7287,14 @@
    "keywords": [
     "Tomáš Korčák: projekty",
     "korczis",
-    "korczis.github.io",
     "waveglass",
-    "znojemska-trzni-ochrana",
+    "sonic-playground",
+    "u-tygra",
     "algoglyph",
-    "grand-finale",
+    "znojemska-trzni-ochrana",
+    "korczis.github.io",
     "homenet-public",
-    "nette-benchmark",
-    "oscilla"
+    "prismatic-majordomus"
    ]
   },
   {
@@ -11358,7 +11358,7 @@
   {
    "url": "https://korczis.github.io/cs/work/weapon/",
    "lang": "cs",
-   "title": "weapon: Bezpečnost a OSINT, Rust, 2026 · Tomáš Korčák",
+   "title": "weapon: Bezpečnost a OSINT, JavaScript, 2026 · Tomáš Korčák",
    "description": "Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP.",
    "type": "project",
    "category": "security",
@@ -11366,8 +11366,8 @@
    "keywords": [
     "weapon",
     "Bezpečnost a OSINT",
-    "Rust",
     "JavaScript",
+    "Rust",
     "HTML",
     "ceh",
     "ethical-hacking",
@@ -12305,7 +12305,7 @@
   {
    "url": "https://korczis.github.io/glossary/css/",
    "lang": "en",
-   "title": "CSS: definition, sources and 31 projects · Tomas Korcak",
+   "title": "CSS: definition, sources and 30 projects · Tomas Korcak",
    "description": "The style language of the web: layout, colour and typography of HTML. Defined, sourced and linked in the glossary.",
    "type": "term",
    "category": null,
@@ -15187,7 +15187,7 @@
   {
    "url": "https://korczis.github.io/glossary/shell/",
    "lang": "en",
-   "title": "Shell: definition, sources and 45 projects · Tomas Korcak",
+   "title": "Shell: definition, sources and 44 projects · Tomas Korcak",
    "description": "Scripts for the Unix command line (bash, zsh), the glue that installs, builds and deploys.",
    "type": "term",
    "category": null,
@@ -17096,14 +17096,14 @@
    "keywords": [
     "Tomas Korcak projects",
     "korczis",
-    "korczis.github.io",
     "waveglass",
-    "znojemska-trzni-ochrana",
+    "sonic-playground",
+    "u-tygra",
     "algoglyph",
-    "grand-finale",
+    "znojemska-trzni-ochrana",
+    "korczis.github.io",
     "homenet-public",
-    "nette-benchmark",
-    "oscilla"
+    "prismatic-majordomus"
    ]
   },
   {
@@ -21167,7 +21167,7 @@
   {
    "url": "https://korczis.github.io/work/weapon/",
    "lang": "en",
-   "title": "weapon: Security and OSINT in Rust, 2026 · Tomas Korcak",
+   "title": "weapon: Security and OSINT in JavaScript, 2026 · Tomas Korcak",
    "description": "A penetration testing tool in Rust whose scan command stays inside the agreed scope.",
    "type": "project",
    "category": "security",
@@ -21175,8 +21175,8 @@
    "keywords": [
     "weapon",
     "Security and OSINT",
-    "Rust",
     "JavaScript",
+    "Rust",
     "HTML",
     "ceh",
     "ethical-hacking",
@@ -21740,6 +21740,27 @@
  ],
  "repositories": [
   {
+   "name": "prismatic-majordomus",
+   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+   "language": "Rust",
+   "category": "ai",
+   "page": "https://korczis.github.io/work/prismatic-majordomus/",
+   "pages": {
+    "en": "https://korczis.github.io/work/prismatic-majordomus/",
+    "cs": "https://korczis.github.io/cs/work/prismatic-majordomus/"
+   },
+   "github": "https://github.com/korczis/prismatic-majordomus",
+   "gitlab": null,
+   "site": "https://majordomus.dev",
+   "created": "2026-09-03T20:24:57Z",
+   "active": "2026-12-30T17:30:53Z",
+   "last_commit": "2026-12-30T06:01:31Z",
+   "period": 12,
+   "archive": false,
+   "stars": 1,
+   "supervised": true
+  },
+  {
    "name": "waveglass",
    "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
    "language": "JavaScript",
@@ -21753,8 +21774,29 @@
    "gitlab": null,
    "site": "https://korczis.github.io/waveglass/",
    "created": "2026-12-13T20:59:22Z",
-   "active": "2026-12-30T09:32:09Z",
-   "last_commit": "2026-12-30T09:03:53Z",
+   "active": "2026-12-30T17:00:09Z",
+   "last_commit": "2026-12-30T16:49:25Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "sonic-playground",
+   "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+   "language": "JavaScript",
+   "category": "media",
+   "page": "https://korczis.github.io/work/sonic-playground/",
+   "pages": {
+    "en": "https://korczis.github.io/work/sonic-playground/",
+    "cs": "https://korczis.github.io/cs/work/sonic-playground/"
+   },
+   "github": "https://github.com/korczis/sonic-playground",
+   "gitlab": null,
+   "site": "https://korczis.github.io/sonic-playground/",
+   "created": "2026-11-12T00:48:36Z",
+   "active": "2026-12-30T15:52:30Z",
+   "last_commit": "2026-12-30T15:52:30Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -21774,8 +21816,8 @@
    "gitlab": null,
    "site": "https://korczis.github.io/algoglyph/",
    "created": "2026-11-11T18:09:38Z",
-   "active": "2026-12-30T09:19:21Z",
-   "last_commit": "2026-12-30T06:59:53Z",
+   "active": "2026-12-30T14:51:30Z",
+   "last_commit": "2026-12-30T13:55:43Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -21795,12 +21837,75 @@
    "gitlab": null,
    "site": null,
    "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-30T09:15:31Z",
-   "last_commit": "2026-12-30T09:15:29Z",
+   "active": "2026-12-30T14:51:27Z",
+   "last_commit": "2026-12-30T13:25:55Z",
    "period": 12,
    "archive": false,
    "stars": 0,
    "supervised": true
+  },
+  {
+   "name": "u-tygra",
+   "description": null,
+   "language": "JavaScript",
+   "category": "web",
+   "page": "https://korczis.github.io/work/u-tygra/",
+   "pages": {
+    "en": "https://korczis.github.io/work/u-tygra/",
+    "cs": "https://korczis.github.io/cs/work/u-tygra/"
+   },
+   "github": "https://github.com/korczis/u-tygra",
+   "gitlab": "https://gitlab.com/korczis/u-tygra",
+   "site": "https://korczis.github.io/u-tygra/",
+   "created": "2024-12-27T03:22:04Z",
+   "active": "2026-12-30T14:21:14Z",
+   "last_commit": "2026-12-30T14:21:12Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "znojemska-trzni-ochrana",
+   "description": "Znojemská tržní ochrana: fiktivní adventní ceník, 7× bordel a 7× klid. Zola + Flowbite, JSON API, MCP, Playwright.",
+   "language": "JavaScript",
+   "category": "ai",
+   "page": "https://korczis.github.io/work/znojemska-trzni-ochrana/",
+   "pages": {
+    "en": "https://korczis.github.io/work/znojemska-trzni-ochrana/",
+    "cs": "https://korczis.github.io/cs/work/znojemska-trzni-ochrana/"
+   },
+   "github": "https://github.com/korczis/znojemska-trzni-ochrana",
+   "gitlab": null,
+   "site": "https://korczis.github.io/znojemska-trzni-ochrana/",
+   "created": "2026-12-10T21:46:41Z",
+   "active": "2026-12-30T13:44:21Z",
+   "last_commit": "2026-12-30T13:44:20Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "homenet-public",
+   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+   "language": "JavaScript",
+   "category": "systems",
+   "page": "https://korczis.github.io/work/homenet-public/",
+   "pages": {
+    "en": "https://korczis.github.io/work/homenet-public/",
+    "cs": "https://korczis.github.io/cs/work/homenet-public/"
+   },
+   "github": "https://github.com/korczis/homenet-public",
+   "gitlab": null,
+   "site": "https://korczis.github.io/homenet-public/",
+   "created": "2026-12-13T16:00:05Z",
+   "active": "2026-12-30T13:11:58Z",
+   "last_commit": "2026-12-30T13:11:57Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": false
   },
   {
    "name": "oscilla",
@@ -21821,48 +21926,6 @@
    "period": 12,
    "archive": false,
    "stars": 2,
-   "supervised": true
-  },
-  {
-   "name": "znojemska-trzni-ochrana",
-   "description": "Znojemská tržní ochrana: fiktivní adventní ceník, 7× bordel a 7× klid. Zola + Flowbite, JSON API, MCP, Playwright.",
-   "language": "JavaScript",
-   "category": "ai",
-   "page": "https://korczis.github.io/work/znojemska-trzni-ochrana/",
-   "pages": {
-    "en": "https://korczis.github.io/work/znojemska-trzni-ochrana/",
-    "cs": "https://korczis.github.io/cs/work/znojemska-trzni-ochrana/"
-   },
-   "github": "https://github.com/korczis/znojemska-trzni-ochrana",
-   "gitlab": null,
-   "site": "https://korczis.github.io/znojemska-trzni-ochrana/",
-   "created": "2026-12-10T21:46:41Z",
-   "active": "2026-12-30T07:49:57Z",
-   "last_commit": "2026-12-30T07:49:57Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "prismatic-majordomus",
-   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-   "language": "Rust",
-   "category": "ai",
-   "page": "https://korczis.github.io/work/prismatic-majordomus/",
-   "pages": {
-    "en": "https://korczis.github.io/work/prismatic-majordomus/",
-    "cs": "https://korczis.github.io/cs/work/prismatic-majordomus/"
-   },
-   "github": "https://github.com/korczis/prismatic-majordomus",
-   "gitlab": null,
-   "site": "https://majordomus.dev",
-   "created": "2026-09-03T20:24:57Z",
-   "active": "2026-12-30T06:33:58Z",
-   "last_commit": "2026-12-25T04:06:51Z",
-   "period": 12,
-   "archive": false,
-   "stars": 1,
    "supervised": true
   },
   {
@@ -21927,27 +21990,6 @@
    "archive": false,
    "stars": 0,
    "supervised": true
-  },
-  {
-   "name": "homenet-public",
-   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-   "language": "JavaScript",
-   "category": "systems",
-   "page": "https://korczis.github.io/work/homenet-public/",
-   "pages": {
-    "en": "https://korczis.github.io/work/homenet-public/",
-    "cs": "https://korczis.github.io/cs/work/homenet-public/"
-   },
-   "github": "https://github.com/korczis/homenet-public",
-   "gitlab": null,
-   "site": "https://korczis.github.io/homenet-public/",
-   "created": "2026-12-13T16:00:05Z",
-   "active": "2026-12-27T11:50:36Z",
-   "last_commit": "2026-12-27T11:50:35Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
   },
   {
    "name": "nette-benchmark",
@@ -22076,27 +22118,6 @@
    "supervised": true
   },
   {
-   "name": "sonic-playground",
-   "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-   "language": "JavaScript",
-   "category": "media",
-   "page": "https://korczis.github.io/work/sonic-playground/",
-   "pages": {
-    "en": "https://korczis.github.io/work/sonic-playground/",
-    "cs": "https://korczis.github.io/cs/work/sonic-playground/"
-   },
-   "github": "https://github.com/korczis/sonic-playground",
-   "gitlab": null,
-   "site": "https://korczis.github.io/sonic-playground/",
-   "created": "2026-11-12T00:48:36Z",
-   "active": "2026-12-16T21:43:06Z",
-   "last_commit": "2026-12-16T21:28:25Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
    "name": "prismatic-site",
    "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
    "language": "JavaScript",
@@ -22175,27 +22196,6 @@
    "created": "2026-08-27T17:47:05Z",
    "active": "2026-12-15T15:58:51Z",
    "last_commit": "2026-12-15T15:58:51Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "u-tygra",
-   "description": null,
-   "language": "JavaScript",
-   "category": "web",
-   "page": "https://korczis.github.io/work/u-tygra/",
-   "pages": {
-    "en": "https://korczis.github.io/work/u-tygra/",
-    "cs": "https://korczis.github.io/cs/work/u-tygra/"
-   },
-   "github": "https://github.com/korczis/u-tygra",
-   "gitlab": "https://gitlab.com/korczis/u-tygra",
-   "site": "https://korczis.github.io/u-tygra/",
-   "created": "2024-12-27T03:22:04Z",
-   "active": "2026-12-14T20:46:08Z",
-   "last_commit": "2026-12-14T20:46:06Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -26087,6 +26087,27 @@
    "supervised": false
   },
   {
+   "name": "weapon",
+   "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Its scan command stays inside the agreed scope.",
+   "language": "JavaScript",
+   "category": "security",
+   "page": "https://korczis.github.io/work/weapon/",
+   "pages": {
+    "en": "https://korczis.github.io/work/weapon/",
+    "cs": "https://korczis.github.io/cs/work/weapon/"
+   },
+   "github": "https://github.com/korczis/weapon",
+   "gitlab": null,
+   "site": "https://korczis.github.io/weapon/",
+   "created": "2026-12-25T14:14:42Z",
+   "active": "2026-12-30T17:21:59Z",
+   "last_commit": "2026-12-30T17:06:43Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
    "name": "masscan",
    "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
    "language": "C",
@@ -26100,8 +26121,8 @@
    "gitlab": "https://gitlab.com/korczis/masscan",
    "site": "https://korczis.github.io/masscan/",
    "created": "2014-09-26T00:05:33Z",
-   "active": "2026-12-30T08:48:40Z",
-   "last_commit": "2026-12-30T02:25:16Z",
+   "active": "2026-12-30T17:13:20Z",
+   "last_commit": "2026-12-30T10:14:31Z",
    "period": 12,
    "archive": false,
    "stars": 1,
@@ -26121,29 +26142,8 @@
    "gitlab": null,
    "site": "https://korczis.github.io/kompendium-epistemicke-anihilace/",
    "created": "2026-11-09T22:04:50Z",
-   "active": "2026-12-30T08:47:47Z",
-   "last_commit": "2026-12-15T15:35:48Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "weapon",
-   "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Its scan command stays inside the agreed scope.",
-   "language": "Rust",
-   "category": "security",
-   "page": "https://korczis.github.io/work/weapon/",
-   "pages": {
-    "en": "https://korczis.github.io/work/weapon/",
-    "cs": "https://korczis.github.io/cs/work/weapon/"
-   },
-   "github": "https://github.com/korczis/weapon",
-   "gitlab": null,
-   "site": "https://korczis.github.io/weapon/",
-   "created": "2026-12-25T14:14:42Z",
-   "active": "2026-12-30T08:36:06Z",
-   "last_commit": "2026-12-30T06:50:33Z",
+   "active": "2026-12-30T10:08:58Z",
+   "last_commit": "2026-12-30T10:08:57Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -26246,8 +26246,8 @@
    },
    "path": "native/Cargo.toml",
    "line": 20,
-   "commit": "22530fe3f19fec97a34eac24de5efacbfc6c4f42",
-   "proof": "https://github.com/korczis/waveglass/blob/22530fe3f19fec97a34eac24de5efacbfc6c4f42/native/Cargo.toml#L20"
+   "commit": "b608881700f8e984469ba04127ec83ca3ca87dd0",
+   "proof": "https://github.com/korczis/waveglass/blob/b608881700f8e984469ba04127ec83ca3ca87dd0/native/Cargo.toml#L20"
   },
   {
    "id": "grand-finale-library-algoglyph",
@@ -26330,8 +26330,8 @@
    },
    "path": "crates/algoglyph-kernels/Cargo.toml",
    "line": 102,
-   "commit": "a1251787fb77e1acf617a2998c53bed93d024882",
-   "proof": "https://github.com/korczis/algoglyph/blob/a1251787fb77e1acf617a2998c53bed93d024882/crates/algoglyph-kernels/Cargo.toml#L102"
+   "commit": "5d77c0fbdfab10b8b5b168faf73197222cade38c",
+   "proof": "https://github.com/korczis/algoglyph/blob/5d77c0fbdfab10b8b5b168faf73197222cade38c/crates/algoglyph-kernels/Cargo.toml#L102"
   }
  ],
  "counts": {

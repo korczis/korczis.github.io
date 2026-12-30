@@ -1,8 +1,8 @@
 {
   "schema": "korczis-hub-quality/v1",
   "about": "The quality ratchet of the site (scripts/quality.mjs, rule project.quality-ratchet): each metric's bar is the best value written; the gate fails when a hard metric falls below it. Written by node scripts/quality.mjs --write, never by hand.",
-  "measured_at": "2026-12-30T12:13:41.083Z",
-  "commit": "36c4354fac3295d42a41850a8bd3ba38512f3668",
+  "measured_at": "2026-12-30T17:58:44.729Z",
+  "commit": "e5b2ba6c225ed5f4d7a81eca696d1f090e624805",
   "metrics": [
     {
       "id": "dossiers.count",
@@ -136,7 +136,7 @@
     "dossiers.coverage": 1,
     "dossiers.fresh": 1,
     "dossiers.high": 0.2804,
-    "links.mean": 28.66,
+    "links.mean": 28.68,
     "links.min": 13,
     "links.orphans": 0,
     "glossary.evidenced": 0.8288,
@@ -960,6 +960,26 @@
         "dossiers.fresh": 0.9907,
         "dossiers.high": 0.2804,
         "links.mean": 28.66,
+        "links.min": 13,
+        "links.orphans": 0,
+        "glossary.evidenced": 0.8288,
+        "live.answering": 1,
+        "seo.jsonld": 1,
+        "og.present": 1,
+        "og.own": 1,
+        "i18n.parity": 1,
+        "pages.total": 1336
+      }
+    },
+    {
+      "at": "2026-12-30T17:58:44.729Z",
+      "commit": "e5b2ba6c225ed5f4d7a81eca696d1f090e624805",
+      "values": {
+        "dossiers.count": 214,
+        "dossiers.coverage": 1,
+        "dossiers.fresh": 0.9766,
+        "dossiers.high": 0.2804,
+        "links.mean": 28.68,
         "links.min": 13,
         "links.orphans": 0,
         "glossary.evidenced": 0.8288,

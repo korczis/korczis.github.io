@@ -3,8 +3,8 @@
 title = "U Tygra"
 description = "A pub website with live beer lists, TV signage and a staff admin panel (Czech)."
 template = "work.html"
-weight = 21
-updated = "2026-12-14T20:46:06Z"
+weight = 3
+updated = "2026-12-30T14:21:12Z"
 
 [taxonomies]
 tags = ["Web", "JavaScript", "HTML", "TypeScript"]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**U Tygra** is a project in [Web](@/projects/web.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (52.6 %), with [HTML](@/glossary/html.md), [TypeScript](@/glossary/typescript.md) and [Shell](@/glossary/shell.md).
+**U Tygra** is a project in [Web](@/projects/web.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (52.7 %), with [HTML](@/glossary/html.md), [TypeScript](@/glossary/typescript.md) and [Shell](@/glossary/shell.md).
 
-The [repository](@/glossary/repository.md) was created on 27 December 2024; its latest [commit](@/glossary/commit.md) is from 14 December 2026. It reads “<span data-verbatim>Merge pull request \#6 from korczis/chore/majordomus-update-20261214</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 27 December 2024; its latest [commit](@/glossary/commit.md) is from 30 December 2026. It reads “<span data-verbatim>Merge pull request \#7 from korczis/fix/mesh-declares-keys-only</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [Zola](@/glossary/zola.md), [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Firebase](@/glossary/firebase.md) and [Playwright](@/glossary/playwright.md).
 

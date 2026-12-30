@@ -10,7 +10,7 @@ tags = ["Glossary", "Programming language"]
 
 [extra]
 schema = "term"
-seo_title = "CSS: definition, sources and 31 projects · Tomas Korcak"
+seo_title = "CSS: definition, sources and 30 projects · Tomas Korcak"
 term = "css"
 kind = "language"
 definition = "The style language of the web: layout, colour and typography of HTML."
@@ -20,7 +20,7 @@ aliases = []
 reference = { title = "MDN Web Docs: CSS", url = "https://developer.mozilla.org/en-US/docs/Web/CSS" }
 pages = ["projects/web.md", "skills/change-monitoring.md", "skills/due-diligence.md", "skills/narrative-analysis.md", "skills/registry-intelligence.md", "skills/web-automation.md", "work/annasabatova-cz.md", "work/apollocrawler-com.md", "work/astronomists.md", "work/astudo.md", "work/bubbler.md", "work/catharsis-as-a-service.md", "work/craftsmen.md", "work/crisis-map.md", "work/csv2psql.md", "work/czech-stats.md", "work/dj-schnapps.md", "work/gooddata-graphql.md", "work/gooddata-rails-app.md", "work/grand-finale.md", "work/homenet-public.md", "work/hydra.md", "work/kanec.md", "work/korczis-com.md", "work/korczis-github-com.md", "work/korczis-github-io.md", "work/korczis-gitlab-io.md", "work/lethe-it.md", "work/majordomus-reel.md", "work/masscan.md", "work/maze-rs.md", "work/maze.md", "work/microcrawler-couchapp.md", "work/microscratch.md", "work/nestravenkam.md", "work/oscilla.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/pavian-eu.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/prismatic-site.md", "work/prismatic.md", "work/rest-hello-world-benchmark.md", "work/solr-core-minimal.md", "work/sonic-playground.md", "work/test-elixir.md", "work/the-psycho.md", "work/tosh.md", "work/u-tygra.md", "work/vomaste-cz.md", "work/waveglass.md", "work/weapon.md", "work/znojemska-trzni-ochrana.md"]
 related = ["javascript", "repository", "commit", "open-source", "html", "shell", "github-pages", "tailwind-css"]
-og_title = "CSS: what it is, and its use in 31 projects"
+og_title = "CSS: what it is, and its use in 30 projects"
 og_description = "The style language of the web: layout, colour and typography of HTML. Appears beside JavaScript, Repository and Commit."
 og_image = "og/glossary-css.png"
 keywords = ["CSS", "Programming language", "Glossary", "Tomas Korcak"]
@@ -43,12 +43,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-I have written CSS in 31 public repositories, from 2014 to 2026; in 4 of them it is the main language.
+I have written CSS in 30 public repositories, from 2014 to 2026; in 4 of them it is the main language.
 
-What it was for: [Web](@/projects/web.md) (10), [Tools](@/projects/tools.md) (7), [Data and GIS](@/projects/data.md) (5) and [Security and OSINT](@/projects/security.md) (3).
+What it was for: [Web](@/projects/web.md) (10), [Tools](@/projects/tools.md) (7), [Data and GIS](@/projects/data.md) (5) and [Media and art](@/projects/media.md) (2).
 
-Most recently: [Oscilla](@/work/oscilla.md): Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty; [vomaste.cz](@/work/vomaste-cz.md); [weapon](@/work/weapon.md): Drives masscan, a software radio and your own scripts from one place, over a command line, an HTTP API with Swagger UI, and MCP tools. Its scan command starts only inside the scope agreed with the client and written in a file; scripts you run through it are not checked against that scope. The site has written-up use cases and the services offered.
+Most recently: [Oscilla](@/work/oscilla.md): Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty; [U Tygra](@/work/u-tygra.md): A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production; [vomaste.cz](@/work/vomaste-cz.md).
 
-13 of these projects run as live sites.
+12 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses CSS: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links CSS to the repositories and to the other languages and technologies they use together.

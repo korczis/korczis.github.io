@@ -10,7 +10,7 @@ tags = ["Glossary", "Programming language"]
 
 [extra]
 schema = "term"
-seo_title = "Shell: definition, sources and 45 projects · Tomas Korcak"
+seo_title = "Shell: definition, sources and 44 projects · Tomas Korcak"
 term = "shell"
 kind = "language"
 definition = "Scripts for the Unix command line (bash, zsh), the glue that installs, builds and deploys."
@@ -18,9 +18,9 @@ how = "Each line starts programs and joins the output of one to the input of the
 limits = "A variable without quotes is split at spaces, which is how a script deletes the wrong file. A failure in the middle is ignored unless the script says otherwise. Versions differ between systems, and beyond a page a real language is safer."
 aliases = ["Bash", "bash"]
 reference = { title = "GNU Bash manual", url = "https://www.gnu.org/software/bash/manual/" }
-pages = ["blog/an-installer-that-runs-what-it-installs.md", "blog/three-programs-called-awk.md", "projects/data.md", "projects/learning.md", "projects/systems.md", "projects/tools.md", "services/_index.md", "skills/_index.md", "skills/ai-transformation.md", "skills/audit-trail.md", "skills/compliance-mapping.md", "skills/decision-support.md", "skills/due-diligence.md", "skills/geospatial-analysis.md", "skills/orchestration.md", "skills/osint-investigation.md", "skills/policy-as-code.md", "skills/web-automation.md", "work/algorithms-ruby.md", "work/apollo-box.md", "work/apollocrawler-com.md", "work/astronomists.md", "work/aws-lambda-docker.md", "work/bcnode-extra-scripts.md", "work/bcnode-old.md", "work/catharsis-as-a-service.md", "work/cluster-kubernetes.md", "work/comtesse.md", "work/corvidae.md", "work/craftsmen.md", "work/crisis-map.md", "work/csv2psql.md", "work/data-atlas.md", "work/dj-schnapps.md", "work/docker-dstk.md", "work/docker-gooddata-ruby.md", "work/docks.md", "work/el-magico-cache.md", "work/gh-exec-3000.md", "work/gooddata-fs.md", "work/gooddata-graphql.md", "work/grache-test.md", "work/grand-finale.md", "work/happ.md", "work/haskell-world.md", "work/home.md", "work/homenet-public.md", "work/hydra.md", "work/jetel.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/lethe-it.md", "work/majordomus-reel.md", "work/malina.md", "work/masscan.md", "work/maze-rs.md", "work/maze.md", "work/microcrawler-couchapp.md", "work/microcrawler-elixir.md", "work/microcrawler-js.md", "work/microcrawler.md", "work/minervaeye.md", "work/openttd-prismatic-bridge.md", "work/oscilla.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/prismatic-flipperzero.md", "work/prismatic-majordomus.md", "work/prismatic-site.md", "work/prismatic.md", "work/server-ansible.md", "work/server-archlinux.md", "work/server-atomic.md", "work/server-nixos.md", "work/sig.md", "work/simple-geocoder.md", "work/skull-elixir.md", "work/skull.md", "work/sonic-playground.md", "work/u-tygra.md", "work/vomaste-cz.md", "work/weapon.md", "work/zdeny-docker.md", "work/zeman-ucet.md", "work/zlown.md", "work/znojemska-trzni-ochrana.md", "_index.md"]
-related = ["repository", "open-source", "commit", "javascript", "html", "github-actions", "flowbite-pro", "github-pages"]
-og_title = "Shell: what it is, and its use in 45 projects"
+pages = ["blog/an-installer-that-runs-what-it-installs.md", "blog/three-programs-called-awk.md", "projects/data.md", "projects/learning.md", "projects/systems.md", "projects/tools.md", "services/_index.md", "skills/_index.md", "skills/ai-transformation.md", "skills/audit-trail.md", "skills/compliance-mapping.md", "skills/decision-support.md", "skills/due-diligence.md", "skills/geospatial-analysis.md", "skills/orchestration.md", "skills/osint-investigation.md", "skills/web-automation.md", "work/algorithms-ruby.md", "work/apollo-box.md", "work/apollocrawler-com.md", "work/astronomists.md", "work/aws-lambda-docker.md", "work/bcnode-extra-scripts.md", "work/bcnode-old.md", "work/catharsis-as-a-service.md", "work/cluster-kubernetes.md", "work/comtesse.md", "work/corvidae.md", "work/craftsmen.md", "work/crisis-map.md", "work/csv2psql.md", "work/data-atlas.md", "work/dj-schnapps.md", "work/docker-dstk.md", "work/docker-gooddata-ruby.md", "work/docks.md", "work/el-magico-cache.md", "work/gh-exec-3000.md", "work/gooddata-fs.md", "work/gooddata-graphql.md", "work/grache-test.md", "work/grand-finale.md", "work/happ.md", "work/haskell-world.md", "work/home.md", "work/homenet-public.md", "work/hydra.md", "work/jetel.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/lethe-it.md", "work/majordomus-reel.md", "work/malina.md", "work/masscan.md", "work/maze-rs.md", "work/maze.md", "work/microcrawler-couchapp.md", "work/microcrawler-elixir.md", "work/microcrawler-js.md", "work/microcrawler.md", "work/minervaeye.md", "work/openttd-prismatic-bridge.md", "work/oscilla.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/prismatic-flipperzero.md", "work/prismatic-majordomus.md", "work/prismatic-site.md", "work/prismatic.md", "work/server-ansible.md", "work/server-archlinux.md", "work/server-atomic.md", "work/server-nixos.md", "work/sig.md", "work/simple-geocoder.md", "work/skull-elixir.md", "work/skull.md", "work/sonic-playground.md", "work/u-tygra.md", "work/vomaste-cz.md", "work/weapon.md", "work/zdeny-docker.md", "work/zeman-ucet.md", "work/zlown.md", "work/znojemska-trzni-ochrana.md", "_index.md"]
+related = ["repository", "open-source", "commit", "javascript", "html", "github-actions", "css", "flowbite-pro"]
+og_title = "Shell: what it is, and its use in 44 projects"
 og_description = "Scripts for the Unix command line (bash, zsh), the glue that installs, builds and deploys. Appears beside Repository, Open source and Commit."
 og_image = "og/glossary-shell.png"
 keywords = ["Shell", "Programming language", "Glossary", "Tomas Korcak"]
@@ -43,13 +43,13 @@ span = 3
 height = "md"
 tone = "night"
 +++
-I have written Shell in 45 public repositories, from 2013 to 2026; in 13 of them it is the main language.
+I have written Shell in 44 public repositories, from 2013 to 2026; in 13 of them it is the main language.
 
 What it was for: [Systems and infrastructure](@/projects/systems.md) (10), [Tools](@/projects/tools.md) (10), [Data and GIS](@/projects/data.md) (5) and [Media and art](@/projects/media.md) (5).
 
-Most recently: [Kompendium](@/work/kompendium-epistemicke-anihilace.md): A book, a website and a wiki: mechanisms, detection signatures, defence and recovery, cross-linked into a graph you can explore; [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [vomaste.cz](@/work/vomaste-cz.md).
+Most recently: [Kompendium](@/work/kompendium-epistemicke-anihilace.md): A book, a website and a wiki: mechanisms, detection signatures, defence and recovery, cross-linked into a graph you can explore; [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [Sonic Playground](@/work/sonic-playground.md): A hand-picked music blog built with Phoenix and Elixir on the Kita theme.
 
-13 of these projects run as live sites.
+12 of these projects run as live sites.
 
 I also used it in client work under confidentiality agreements. Roles: Architect, Lead engineer, AI engineer and Data engineer. What was solved: LLM agents, Decision support, AI transformation and Audit trail. The use cases below give the principle and the intent of that work; no client, person, date or number is named.
 

@@ -263,7 +263,7 @@
    "terms": 0,
    "others": 0,
    "newest": {
-    "file": "work/znojemska-trzni-ochrana.md",
+    "file": "work/homenet-public.md",
     "day": "2026-12-30"
    },
    "with": [
@@ -367,7 +367,7 @@
    "others": 1,
    "newest": {
     "file": "projects/media.md",
-    "day": "2026-12-21"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -715,7 +715,7 @@
     "flowbite-pro",
     "github-actions",
     "github-pages",
-    "playwright"
+    "dockerfile"
    ]
   },
   "Data integration": {
@@ -924,8 +924,8 @@
    "terms": 0,
    "others": 0,
    "newest": {
-    "file": "work/crisis-map.md",
-    "day": "2026-12-16"
+    "file": "work/kompendium-epistemicke-anihilace.md",
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -2162,7 +2162,7 @@
    "others": 1,
    "newest": {
     "file": "projects/media.md",
-    "day": "2026-12-21"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -2259,7 +2259,7 @@
    "others": 1,
    "newest": {
     "file": "projects/media.md",
-    "day": "2026-12-21"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -2863,8 +2863,8 @@
    "terms": 0,
    "others": 0,
    "newest": {
-    "file": "work/sonic-playground.md",
-    "day": "2026-12-16"
+    "file": "work/kompendium-epistemicke-anihilace.md",
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -3546,7 +3546,7 @@
    "terms": 0,
    "others": 0,
    "newest": {
-    "file": "work/vomaste-cz.md",
+    "file": "work/prismatic-majordomus.md",
     "day": "2026-12-30"
    },
    "with": [
@@ -3638,8 +3638,8 @@
     "html",
     "flowbite-pro",
     "github-actions",
-    "playwright",
-    "dockerfile"
+    "dockerfile",
+    "playwright"
    ]
   },
   "Smarty": {
@@ -3681,7 +3681,7 @@
    "others": 1,
    "newest": {
     "file": "projects/media.md",
-    "day": "2026-12-21"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -3829,7 +3829,7 @@
    "others": 1,
    "newest": {
     "file": "projects/systems.md",
-    "day": "2026-12-27"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -4614,7 +4614,7 @@
    "others": 1,
    "newest": {
     "file": "projects/systems.md",
-    "day": "2026-12-27"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -4725,7 +4725,7 @@
    "others": 1,
    "newest": {
     "file": "projects/systems.md",
-    "day": "2026-12-27"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -4803,7 +4803,7 @@
    "others": 1,
    "newest": {
     "file": "projects/systems.md",
-    "day": "2026-12-27"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -5151,7 +5151,7 @@
    "others": 1,
    "newest": {
     "file": "projects/media.md",
-    "day": "2026-12-21"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -5264,7 +5264,7 @@
    "others": 1,
    "newest": {
     "file": "projects/systems.md",
-    "day": "2026-12-27"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -5820,7 +5820,7 @@
    "terms": 0,
    "others": 0,
    "newest": {
-    "file": "work/znojemska-trzni-ochrana.cs.md",
+    "file": "work/homenet-public.cs.md",
     "day": "2026-12-30"
    },
    "with": [
@@ -5892,7 +5892,7 @@
    "others": 1,
    "newest": {
     "file": "projects/media.cs.md",
-    "day": "2026-12-21"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -6104,7 +6104,7 @@
     "flowbite-pro",
     "github-actions",
     "github-pages",
-    "playwright"
+    "dockerfile"
    ]
   },
   "Dockerfile": {
@@ -6194,8 +6194,8 @@
     "html",
     "flowbite-pro",
     "github-actions",
-    "playwright",
-    "dockerfile"
+    "dockerfile",
+    "playwright"
    ]
   },
   "Due diligence": {
@@ -6281,8 +6281,8 @@
    "terms": 0,
    "others": 0,
    "newest": {
-    "file": "work/crisis-map.cs.md",
-    "day": "2026-12-16"
+    "file": "work/kompendium-epistemicke-anihilace.cs.md",
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -7332,7 +7332,7 @@
    "others": 1,
    "newest": {
     "file": "projects/media.cs.md",
-    "day": "2026-12-21"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -7500,7 +7500,7 @@
    "others": 1,
    "newest": {
     "file": "projects/media.cs.md",
-    "day": "2026-12-21"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -8195,8 +8195,8 @@
    "terms": 0,
    "others": 0,
    "newest": {
-    "file": "work/sonic-playground.cs.md",
-    "day": "2026-12-16"
+    "file": "work/kompendium-epistemicke-anihilace.cs.md",
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -8689,7 +8689,7 @@
    "terms": 0,
    "others": 0,
    "newest": {
-    "file": "work/vomaste-cz.cs.md",
+    "file": "work/prismatic-majordomus.cs.md",
     "day": "2026-12-30"
    },
    "with": [
@@ -8924,7 +8924,7 @@
    "others": 1,
    "newest": {
     "file": "projects/media.cs.md",
-    "day": "2026-12-21"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -9072,7 +9072,7 @@
    "others": 1,
    "newest": {
     "file": "projects/systems.cs.md",
-    "day": "2026-12-27"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -10035,7 +10035,7 @@
    "others": 1,
    "newest": {
     "file": "projects/systems.cs.md",
-    "day": "2026-12-27"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -10146,7 +10146,7 @@
    "others": 1,
    "newest": {
     "file": "projects/systems.cs.md",
-    "day": "2026-12-27"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -10224,7 +10224,7 @@
    "others": 1,
    "newest": {
     "file": "projects/systems.cs.md",
-    "day": "2026-12-27"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -10572,7 +10572,7 @@
    "others": 1,
    "newest": {
     "file": "projects/media.cs.md",
-    "day": "2026-12-21"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -10685,7 +10685,7 @@
    "others": 1,
    "newest": {
     "file": "projects/systems.cs.md",
-    "day": "2026-12-27"
+    "day": "2026-12-30"
    },
    "with": [
     {

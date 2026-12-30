@@ -18,10 +18,10 @@ how = "Požadavek nese celou konverzaci, pokyny a nástroje, které smí model p
 limits = "Služba si mezi požadavky nic nepamatuje. Model se může mýlit a znít jistě, takže výsledky potřebují kontrolu mimo něj. Platí limity na požadavky i tokeny a program musí zvládnout, když má počkat."
 aliases = ["claude-code", "Claude"]
 reference = { title = "Claude API documentation", url = "https://docs.anthropic.com/" }
-pages = ["services/ai-engineering-governance.cs.md", "services/decision-support-ai.cs.md", "services/reputation-intelligence.cs.md", "skills/ai-transformation.cs.md", "skills/data-room.cs.md", "skills/document-extraction.cs.md", "skills/due-diligence.cs.md", "skills/insolvency-monitoring.cs.md", "skills/m-and-a-screening.cs.md", "skills/media-forensics.cs.md", "skills/risk-scoring.cs.md", "_index.cs.md"]
-related = ["dockerfile", "skill", "alpine-js", "fastapi", "github-actions", "html", "javascript", "flowbite-pro"]
+pages = ["services/ai-engineering-governance.cs.md", "services/decision-support-ai.cs.md", "services/reputation-intelligence.cs.md", "skills/ai-transformation.cs.md", "skills/data-room.cs.md", "skills/document-extraction.cs.md", "skills/due-diligence.cs.md", "skills/entity-resolution.cs.md", "skills/insolvency-monitoring.cs.md", "skills/m-and-a-screening.cs.md", "skills/media-forensics.cs.md", "skills/orchestration.cs.md", "skills/risk-scoring.cs.md", "_index.cs.md"]
+related = ["skill", "alpine-js", "dockerfile", "github-actions", "html", "javascript", "fastapi", "flowbite-pro"]
 og_title = "Claude API: co to je a použití v 1 projektu"
-og_description = "API společnosti Anthropic k modelům Claude: zprávy, používání nástrojů a agenti, kteří čtou, uvažují a jednají. Objevuje se vedle: Dockerfile a Dovednost."
+og_description = "API společnosti Anthropic k modelům Claude: zprávy, používání nástrojů a agenti, kteří čtou, uvažují a jednají. Objevuje se vedle: Dovednost a Alpine.js."
 og_image = "og/cs-glossary-claude-api.png"
 keywords = ["Claude API", "Technologie", "Slovník", "Tomáš Korčák"]
 

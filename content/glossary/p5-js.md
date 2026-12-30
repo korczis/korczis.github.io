@@ -18,8 +18,8 @@ how = "Setup runs once and draw runs for every frame. Drawing functions use a cu
 limits = "Ease is paid for in speed: many moving points run faster in WebGL or in plain canvas code. A sketch that draws forever drains a battery, so it should stop when it is out of view or when the reader asks for less motion."
 aliases = ["p5js"]
 reference = { title = "p5js.org", url = "https://p5js.org/" }
-pages = ["projects/science.md", "services/interactive-data-products.md", "stack.md", "work/algoglyph.md", "work/astronomists.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/majordomus-reel.md", "work/masscan.md", "work/nette-benchmark.md", "work/oscilla.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sonic-playground.md"]
-related = ["flowbite-pro", "apache-echarts", "github-pages", "javascript", "repository", "alpine-js", "commit", "html"]
+pages = ["projects/science.md", "services/interactive-data-products.md", "skills/interactive-visualisation.md", "stack.md", "work/algoglyph.md", "work/astronomists.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/majordomus-reel.md", "work/masscan.md", "work/nette-benchmark.md", "work/oscilla.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sonic-playground.md"]
+related = ["flowbite-pro", "apache-echarts", "github-pages", "javascript", "alpine-js", "html", "repository", "commit"]
 og_title = "p5.js: what it is, and its use in 11 projects"
 og_description = "A creative-coding library descended from Processing, for drawing and simulation in the browser. Appears beside Flowbite Pro, Apache ECharts and GitHub Pages."
 og_image = "og/glossary-p5-js.png"

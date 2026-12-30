@@ -4,7 +4,7 @@ title = "Znalosti"
 description = "Znalostní báze, které si ověříte: propojené taxonomie se zdroji, stavěné jako knihy, weby a grafy."
 template = "category.html"
 weight = 3
-updated = "2026-12-30T08:47:47Z"
+updated = "2026-12-30T10:08:58Z"
 
 [taxonomies]
 tags = ["Znalosti", "Kompendium", "Prismatic Pocket", "ReadingPhoneNumbersInRealTime", "MinervaEye"]

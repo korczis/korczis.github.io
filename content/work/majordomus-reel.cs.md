@@ -3,7 +3,7 @@
 title = "Majordomus reel"
 description = "Promo video renderované celé z kódu. Aktivní za posledních 12 měsíců; média a umění."
 template = "work.html"
-weight = 18
+weight = 19
 updated = "2026-12-15T15:35:36Z"
 
 [taxonomies]

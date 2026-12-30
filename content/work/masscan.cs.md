@@ -3,8 +3,8 @@
 title = "masscan surfaces"
 description = "Fork programu masscan Roberta Grahama, který skenuje stejně jako originál."
 template = "work.html"
-weight = 210
-updated = "2026-12-30T02:25:16Z"
+weight = 209
+updated = "2026-12-30T10:14:31Z"
 
 [taxonomies]
 tags = ["Bezpečnost a OSINT", "JavaScript", "Rust"]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**masscan surfaces** je projekt z kategorie [Bezpečnost a OSINT](@/projects/security.cs.md). Jeho kód je napsaný hlavně v jazyce [C](@/glossary/c.cs.md) (63,4 %), dále [JavaScript](@/glossary/javascript.cs.md), [Rust](@/glossary/rust.cs.md) a [Shell](@/glossary/shell.cs.md).
+**masscan surfaces** je projekt z kategorie [Bezpečnost a OSINT](@/projects/security.cs.md). Jeho kód je napsaný hlavně v jazyce [C](@/glossary/c.cs.md) (58,3 %), dále [JavaScript](@/glossary/javascript.cs.md), [Rust](@/glossary/rust.cs.md) a [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 26. září 2014; poslední [commit](@/glossary/commit.cs.md) je z 30. prosince 2026. Zní „<span data-verbatim>Merge pull request \#5 from korczis/feature/starts-beside-another</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 26. září 2014; poslední [commit](@/glossary/commit.cs.md) je z 30. prosince 2026. Zní „<span data-verbatim>Merge pull request \#12 from korczis/feature/every-fact-leads</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je to [fork](@/glossary/fork.cs.md) projektu [robertdavidgraham/masscan](https://github.com/robertdavidgraham/masscan); původní projekt napsali jeho autoři. Za práci se tu počítá jen to, co přidal tento fork.
 

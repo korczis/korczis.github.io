@@ -18,10 +18,10 @@ how = "The model is given a goal, the instructions kept in the repository and to
 limits = "It can misjudge a task and describe unfinished work as done, so tests and a reader decide. In a long session older details are summarised and may be lost; what must last belongs in a file. Commands act on the real machine."
 aliases = []
 reference = { title = "Claude Code documentation", url = "https://docs.anthropic.com/en/docs/claude-code/overview" }
-pages = ["skills/media-forensics.md", "skills/narrative-analysis.md", "work/osint-case-ratcliffe-moscow-2026.md"]
-related = ["alpine-js", "axe-core", "css", "flowbite-pro", "github-actions", "github-pages", "html", "javascript"]
+pages = ["skills/media-forensics.md", "skills/narrative-analysis.md", "skills/orchestration.md", "work/osint-case-ratcliffe-moscow-2026.md"]
+related = ["alpine-js", "flowbite-pro", "github-actions", "html", "javascript", "skill", "axe-core", "claude-api"]
 og_title = "Claude Code: what it is, and its use in 4 projects"
-og_description = "Anthropic's agentic coding tool: it reads a repository, edits files and runs commands from the terminal or the IDE. Appears beside Alpine.js, axe-core and CSS."
+og_description = "Anthropic's agentic coding tool: it reads a repository, edits files and runs commands from the terminal or the IDE. Appears beside Alpine.js and Flowbite Pro."
 og_image = "og/glossary-claude-code.png"
 keywords = ["Claude Code", "Technology", "Glossary", "Tomas Korcak"]
 

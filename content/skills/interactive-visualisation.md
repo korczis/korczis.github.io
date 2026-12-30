@@ -13,7 +13,7 @@ skill = "interactive-visualisation"
 og_title = "Interactive visualisation: skills"
 og_image = "og/skill-interactive-visualisation.png"
 schema = "skill"
-terms = ["skill", "data-visualisation", "javascript", "alpine-js", "flowbite-pro", "github-actions", "github-pages", "html", "playwright", "apache-echarts", "rust", "tailwind-css"]
+terms = ["skill", "data-visualisation", "javascript", "alpine-js", "flowbite-pro", "github-actions", "github-pages", "html", "playwright", "apache-echarts", "p5-js", "rust"]
 keywords = ["Interactive visualisation", "Interactive data products and simulators", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -33,6 +33,6 @@ Services that draw on it: [Interactive data products and simulators](@/services/
 
 Practised with: [JavaScript](@/glossary/javascript.md), [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [GitHub Pages](@/glossary/github-pages.md), [HTML](@/glossary/html.md), [Playwright](@/glossary/playwright.md) and [Apache ECharts](@/glossary/apache-echarts.md).
 
-Public work whose own words show it: [algoglyph](https://github.com/korczis/algoglyph), [masscan](https://github.com/korczis/masscan), [waveglass](https://github.com/korczis/waveglass) and [nette-benchmark](https://github.com/korczis/nette-benchmark).
+Public work whose own words show it: [algoglyph](https://github.com/korczis/algoglyph), [nette-benchmark](https://github.com/korczis/nette-benchmark), [korczis.github.io](https://github.com/korczis/korczis.github.io) and [gooddata-graphql](https://github.com/korczis/gooddata-graphql).
 
 How to read this page: the definition is the experience vocabulary's; the services, technologies, public [repositories](@/glossary/repository.md) and use cases are derived and each links to its page.

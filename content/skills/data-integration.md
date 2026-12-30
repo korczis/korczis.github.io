@@ -13,7 +13,7 @@ skill = "data-integration"
 og_title = "Data integration: skills"
 og_image = "og/skill-data-integration.png"
 schema = "skill"
-terms = ["skill", "data-integration", "javascript", "nodejs", "html", "alpine-js", "cheerio", "flowbite-pro", "github-actions", "playwright", "apache-echarts", "dockerfile"]
+terms = ["skill", "data-integration", "javascript", "nodejs", "html", "alpine-js", "cheerio", "flowbite-pro", "github-actions", "playwright", "dockerfile", "github-pages"]
 keywords = ["Data integration", "Interactive data products and simulators", "Tomas Korcak"]
 
 [[extra.viz]]

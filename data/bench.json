@@ -1,83 +1,83 @@
 {
   "schema": "korczis-hub-bench/v1",
-  "measured_at": "2026-12-30T12:13:21.491Z",
+  "measured_at": "2026-12-30T17:58:50.048Z",
   "benches": [
     {
       "id": "post_figure",
-      "budget": 2,
-      "code": "scripts/lib/post-art.mjs",
-      "ms": 0.202,
-      "share": 10
-    },
-    {
-      "id": "post_cover",
       "budget": 2,
       "code": "scripts/lib/post-art.mjs",
       "ms": 0.264,
       "share": 13
     },
     {
+      "id": "post_cover",
+      "budget": 2,
+      "code": "scripts/lib/post-art.mjs",
+      "ms": 0.34,
+      "share": 17
+    },
+    {
       "id": "post_card",
       "budget": 2,
       "code": "scripts/lib/post-art.mjs",
-      "ms": 0.353,
+      "ms": 0.36,
       "share": 18
     },
     {
       "id": "feed",
       "budget": 5,
       "code": "scripts/lib/posts.mjs",
-      "ms": 0.101,
-      "share": 2
+      "ms": 0.154,
+      "share": 3
     },
     {
       "id": "property",
       "budget": 50,
       "code": "scripts/lib/demos.mjs",
-      "ms": 7.67,
-      "share": 15
+      "ms": 9.07,
+      "share": 18
     },
     {
       "id": "ratchet",
       "budget": 50,
       "code": "scripts/lib/demos.mjs",
-      "ms": 20.7,
-      "share": 41
+      "ms": 25.7,
+      "share": 51
     },
     {
       "id": "tags",
       "budget": 100,
       "code": "scripts/lib/tags.mjs",
-      "ms": 23.7,
-      "share": 24
+      "ms": 25.6,
+      "share": 26
     },
     {
       "id": "depth_page",
       "budget": 20,
       "code": "crates/page-depth/src/lib.rs",
-      "ms": 5.31,
-      "share": 27
+      "ms": 5.77,
+      "share": 29
     },
     {
       "id": "project_order",
       "budget": 20,
       "code": "crates/project-order/src/lib.rs",
-      "ms": 0.498,
-      "share": 2
+      "ms": 0.618,
+      "share": 3
     },
     {
       "id": "social_card",
       "budget": 100,
       "code": "crates/social-card/src/lib.rs",
-      "ms": 31.4,
-      "share": 31
+      "ms": 31.6,
+      "share": 32
     },
     {
       "id": "release_version",
       "budget": 20,
       "code": "crates/release-version/src/lib.rs",
-      "ms": 0.457,
-      "share": 2
+      "ms": 0.568,
+      "share": 3
     }
   ]
 }

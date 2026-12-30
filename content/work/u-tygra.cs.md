@@ -3,8 +3,8 @@
 title = "U Tygra"
 description = "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál."
 template = "work.html"
-weight = 21
-updated = "2026-12-14T20:46:06Z"
+weight = 3
+updated = "2026-12-30T14:21:12Z"
 
 [taxonomies]
 tags = ["Web", "JavaScript", "HTML", "TypeScript"]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**U Tygra** je projekt z kategorie [Web](@/projects/web.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (52,6 %), dále [HTML](@/glossary/html.cs.md), [TypeScript](@/glossary/typescript.cs.md) a [Shell](@/glossary/shell.cs.md).
+**U Tygra** je projekt z kategorie [Web](@/projects/web.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (52,7 %), dále [HTML](@/glossary/html.cs.md), [TypeScript](@/glossary/typescript.cs.md) a [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 27. prosince 2024; poslední [commit](@/glossary/commit.cs.md) je z 14. prosince 2026. Zní „<span data-verbatim>Merge pull request \#6 from korczis/chore/majordomus-update-20261214</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 27. prosince 2024; poslední [commit](@/glossary/commit.cs.md) je z 30. prosince 2026. Zní „<span data-verbatim>Merge pull request \#7 from korczis/fix/mesh-declares-keys-only</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [Zola](@/glossary/zola.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [Firebase](@/glossary/firebase.cs.md) a [Playwright](@/glossary/playwright.cs.md).
 

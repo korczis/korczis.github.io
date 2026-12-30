@@ -18,10 +18,10 @@ how = "Model dostane cíl, pokyny uložené v repozitáři a nástroje na čten�
 limits = "Může úlohu posoudit špatně a nedokončenou práci označit za hotovou, takže rozhodují testy a čtenář. V dlouhé relaci se starší podrobnosti shrnují a mohou zmizet; co má vydržet, patří do souboru. Příkazy působí na skutečném stroji."
 aliases = []
 reference = { title = "Claude Code documentation", url = "https://docs.anthropic.com/en/docs/claude-code/overview" }
-pages = ["skills/media-forensics.cs.md", "skills/narrative-analysis.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md"]
-related = ["alpine-js", "axe-core", "css", "flowbite-pro", "github-actions", "github-pages", "html", "javascript"]
+pages = ["skills/media-forensics.cs.md", "skills/narrative-analysis.cs.md", "skills/orchestration.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md"]
+related = ["alpine-js", "flowbite-pro", "github-actions", "html", "javascript", "skill", "axe-core", "claude-api"]
 og_title = "Claude Code: co to je a použití v 4 projektech"
-og_description = "Agentní nástroj Anthropicu pro programování: čte repozitář, upravuje soubory a spouští příkazy z terminálu nebo IDE. Objevuje se vedle: Alpine.js a axe-core."
+og_description = "Agentní nástroj Anthropicu pro programování: čte repozitář, upravuje soubory a spouští příkazy z terminálu nebo IDE. Objevuje se vedle: Alpine.js."
 og_image = "og/cs-glossary-claude-code.png"
 keywords = ["Claude Code", "Technologie", "Slovník", "Tomáš Korčák"]
 

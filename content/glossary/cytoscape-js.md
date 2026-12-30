@@ -18,10 +18,10 @@ how = "Nodes and edges are elements with data, styled by a notation close to CSS
 limits = "A canvas means nothing to a screen reader, so the same content is needed as a list. Thousands of elements with labels slow it down. The built-in layouts are not made for layered flowcharts; ELK computes those."
 aliases = ["Cytoscape"]
 reference = { title = "js.cytoscape.org", url = "https://js.cytoscape.org/" }
-pages = ["projects/knowledge.md", "projects/security.md", "services/digital-investigation.md", "skills/orchestration.md", "stack.md", "work/grand-finale.md", "work/homenet-public.md", "work/kompendium-epistemicke-anihilace.md", "work/majordomus-reel.md", "work/masscan.md", "work/prismatic-majordomus.md", "work/waveglass.md", "work/weapon.md"]
-related = ["flowbite-pro", "alpine-js", "apache-echarts", "github-pages", "javascript", "repository", "html", "tailwind-css"]
+pages = ["projects/knowledge.md", "projects/security.md", "services/digital-investigation.md", "stack.md", "work/grand-finale.md", "work/homenet-public.md", "work/kompendium-epistemicke-anihilace.md", "work/majordomus-reel.md", "work/masscan.md", "work/prismatic-majordomus.md", "work/waveglass.md", "work/weapon.md"]
+related = ["flowbite-pro", "apache-echarts", "repository", "alpine-js", "github-pages", "javascript", "commit", "html"]
 og_title = "Cytoscape.js: what it is, and its use in 9 projects"
-og_description = "A library for drawing and analysing graphs (networks of nodes and edges) in the browser. Appears beside Flowbite Pro, Alpine.js and Apache ECharts."
+og_description = "A library for drawing and analysing graphs (networks of nodes and edges) in the browser. Appears beside Flowbite Pro, Apache ECharts and Repository."
 og_image = "og/glossary-cytoscape-js.png"
 keywords = ["Cytoscape.js", "Technology", "Glossary", "Tomas Korcak"]
 
@@ -47,7 +47,7 @@ Cytoscape.js is part of 9 of my public repositories, from 2014 to 2026.
 
 What it was for: [Security and OSINT](@/projects/security.md) (3), [AI engineering](@/projects/ai.md) (1), [Knowledge](@/projects/knowledge.md) (1) and [Media and art](@/projects/media.md) (1).
 
-Most recently: [Kompendium](@/work/kompendium-epistemicke-anihilace.md): A book, a website and a wiki: mechanisms, detection signatures, defence and recovery, cross-linked into a graph you can explore; [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [masscan surfaces](@/work/masscan.md): A fork of Robert Graham's masscan that scans as the original does. One contract, checked against masscan's C source, gives every option and function a typed HTTP API with Swagger UI, MCP tools, WebMCP tools in the browser, GraphQL with GraphiQL, a web page and a command line, in one process that systemd can keep running. The operator sets the network and the rate, long scans are jobs with events, and each operation has its tests, example, benchmark and page.
+Most recently: [homenet](@/work/homenet-public.md): DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP; [Kompendium](@/work/kompendium-epistemicke-anihilace.md): A book, a website and a wiki: mechanisms, detection signatures, defence and recovery, cross-linked into a graph you can explore; [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.
 
 8 of these projects run as live sites.
 

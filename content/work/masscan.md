@@ -3,8 +3,8 @@
 title = "masscan surfaces"
 description = "The masscan port scanner, every function typed over HTTP, MCP, WebMCP and GraphQL."
 template = "work.html"
-weight = 210
-updated = "2026-12-30T02:25:16Z"
+weight = 209
+updated = "2026-12-30T10:14:31Z"
 
 [taxonomies]
 tags = ["Security and OSINT", "JavaScript", "Rust"]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**masscan surfaces** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [C](@/glossary/c.md) (63.4 %), with [JavaScript](@/glossary/javascript.md), [Rust](@/glossary/rust.md) and [Shell](@/glossary/shell.md).
+**masscan surfaces** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [C](@/glossary/c.md) (58.3 %), with [JavaScript](@/glossary/javascript.md), [Rust](@/glossary/rust.md) and [Shell](@/glossary/shell.md).
 
-The [repository](@/glossary/repository.md) was created on 26 September 2014; its latest [commit](@/glossary/commit.md) is from 30 December 2026. It reads “<span data-verbatim>Merge pull request \#5 from korczis/feature/starts-beside-another</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 26 September 2014; its latest [commit](@/glossary/commit.md) is from 30 December 2026. It reads “<span data-verbatim>Merge pull request \#12 from korczis/feature/every-fact-leads</span>”. That places it among the projects active in the last 12 months.
 
 It is a [fork](@/glossary/fork.md) of [robertdavidgraham/masscan](https://github.com/robertdavidgraham/masscan), whose authors wrote the project it extends. Only what this fork adds counts as work here.
 

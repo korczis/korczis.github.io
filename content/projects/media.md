@@ -4,7 +4,7 @@ title = "Media and art"
 description = "Work made from code: a promo reel rendered end to end, a music blog, and a digital artifact or two."
 template = "category.html"
 weight = 5
-updated = "2026-12-21T19:48:37Z"
+updated = "2026-12-30T15:52:30Z"
 
 [taxonomies]
 tags = ["Media and art", "Majordomus reel", "Sonic Playground", "Catharsis as a Service", "openttd-prismatic-bridge"]

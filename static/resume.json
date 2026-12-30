@@ -121,8 +121,8 @@
    "url": "https://korczis.github.io/glossary/javascript/",
    "keywords": [
     "waveglass",
-    "korczis.github.io",
-    "oscilla"
+    "sonic-playground",
+    "korczis.github.io"
    ]
   },
   {
@@ -772,6 +772,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-30T09:49:45Z"
+  "lastModified": "2026-12-30T17:57:15Z"
  }
 }

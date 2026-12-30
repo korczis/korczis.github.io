@@ -1,12 +1,12 @@
 {
   "schema": "korczis-hub-production/v1",
-  "measured_at": "2026-12-30T09:50:06.196Z",
+  "measured_at": "2026-12-30T17:57:37.594Z",
   "max_gaps": 1,
   "totals": {
     "live": 22,
     "deploy": {
-      "current": 21,
-      "deploying": 1,
+      "current": 18,
+      "deploying": 4,
       "stale": 0,
       "hand": 0,
       "none": 0,
@@ -28,18 +28,18 @@
       "repo": "algoglyph",
       "source": "https://github.com/korczis/algoglyph",
       "trunk": "main",
-      "head": "a1251787fb77e1acf617a2998c53bed93d024882",
-      "served": "a1251787fb77e1acf617a2998c53bed93d024882",
+      "head": "5d77c0fbdfab10b8b5b168faf73197222cade38c",
+      "served": "5d77c0fbdfab10b8b5b168faf73197222cade38c",
       "deploy": {
         "state": "current",
-        "detail": "production a1251787 (revision.txt), trunk main a1251787",
+        "detail": "production 5d77c0fb (revision.txt), trunk main 5d77c0fb",
         "failing": false
       },
       "verify": {
         "state": "failed",
-        "detail": "Verify production (1 job, run 52699167132) on the served a1251787: Verify production / Verify production failure",
+        "detail": "Verify production (1 job, run 52764446058) on the served 5d77c0fb: Verify production / Verify production failure",
         "job": "Verify production",
-        "run": "https://github.com/korczis/algoglyph/actions/runs/52699167132",
+        "run": "https://github.com/korczis/algoglyph/actions/runs/52764446058",
         "failing": true
       }
     },
@@ -49,11 +49,11 @@
       "repo": "prismatic-majordomus",
       "source": "https://github.com/korczis/prismatic-majordomus",
       "trunk": "master",
-      "head": "d523ca7568f2b6f2f1e2db4caceba405ae2fdb7a",
-      "served": "d523ca7568f2b6f2f1e2db4caceba405ae2fdb7a",
+      "head": "aefe563c87e280c8bec562757511904811ae2c96",
+      "served": "aefe563c87e280c8bec562757511904811ae2c96",
       "deploy": {
         "state": "current",
-        "detail": "production d523ca75, trunk master d523ca75",
+        "detail": "production aefe563c, trunk master aefe563c",
         "failing": false
       },
       "verify": {
@@ -133,18 +133,18 @@
       "repo": "waveglass",
       "source": "https://github.com/korczis/waveglass",
       "trunk": "main",
-      "head": "22530fe3f19fec97a34eac24de5efacbfc6c4f42",
-      "served": "9b468cc2c2b69c27924e5f8ee495014d4391bddc",
+      "head": "b608881700f8e984469ba04127ec83ca3ca87dd0",
+      "served": "8e1e28ae40c741516a1db166d7d9376c5dfcf13f",
       "deploy": {
         "state": "deploying",
-        "detail": "production 9b468cc2 (revision.txt), trunk main 22530fe3: 96 commit(s) ahead, undeployed since 2026-12-30T09:03:53Z (0 h)",
+        "detail": "production 8e1e28ae (revision.txt), trunk main b6088817: 29 commit(s) ahead, undeployed since 2026-12-30T16:19:09Z (1 h)",
         "failing": false
       },
       "verify": {
         "state": "verified",
-        "detail": "Verify production (1 job, run 52641930199) on the served 9b468cc2",
+        "detail": "Verify production (2 jobs, run 52751410391) on the served 8e1e28ae",
         "job": "Verify production",
-        "run": "https://github.com/korczis/waveglass/actions/runs/52641930199",
+        "run": "https://github.com/korczis/waveglass/actions/runs/52751410391",
         "failing": false
       }
     },
@@ -196,11 +196,11 @@
       "repo": "sonic-playground",
       "source": "https://github.com/korczis/sonic-playground",
       "trunk": "main",
-      "head": "2e2d571869a94f3af055631753f8dda20dc73ec9",
+      "head": "5ed774348b74077eae04b2ce74c0d6bbb593fe63",
       "served": "2e2d571869a94f3af055631753f8dda20dc73ec9",
       "deploy": {
-        "state": "current",
-        "detail": "production 2e2d5718 (revision.txt), trunk main 2e2d5718",
+        "state": "deploying",
+        "detail": "production 2e2d5718 (revision.txt), trunk main 5ed77434: 2 commit(s) ahead, undeployed since 2026-12-30T15:52:30Z (2 h)",
         "failing": false
       },
       "verify": {
@@ -259,18 +259,18 @@
       "repo": "u-tygra",
       "source": "https://github.com/korczis/u-tygra",
       "trunk": "main",
-      "head": "059a1a5ce07c4ec699f1db7e51db742440910330",
-      "served": "059a1a5ce07c4ec699f1db7e51db742440910330",
+      "head": "7e8ee03ac3e96d21e6b01a27a36a1e860ca8f9c5",
+      "served": "7e8ee03ac3e96d21e6b01a27a36a1e860ca8f9c5",
       "deploy": {
         "state": "current",
-        "detail": "production 059a1a5c (revision.txt), trunk main 059a1a5c",
+        "detail": "production 7e8ee03a (revision.txt), trunk main 7e8ee03a",
         "failing": false
       },
       "verify": {
         "state": "verified",
-        "detail": "verify (1 job, run 49388751618) on the served 059a1a5c",
+        "detail": "verify (1 job, run 52768854134) on the served 7e8ee03a",
         "job": "verify",
-        "run": "https://github.com/korczis/u-tygra/actions/runs/49388751618",
+        "run": "https://github.com/korczis/u-tygra/actions/runs/52768854134",
         "failing": false
       }
     },
@@ -322,18 +322,18 @@
       "repo": "homenet-public",
       "source": "https://github.com/korczis/homenet-public",
       "trunk": "main",
-      "head": "988cbf103df6b65080e9cf586ddd8411ca3b84af",
-      "served": "988cbf103df6b65080e9cf586ddd8411ca3b84af",
+      "head": "95ba7e59cf5255e5b084887b3cdf43953b502f3f",
+      "served": "95ba7e59cf5255e5b084887b3cdf43953b502f3f",
       "deploy": {
         "state": "current",
-        "detail": "production 988cbf10 (revision.txt), trunk main 988cbf10",
+        "detail": "production 95ba7e59 (revision.txt), trunk main 95ba7e59",
         "failing": false
       },
       "verify": {
         "state": "verified",
-        "detail": "Verify production (1 job, run 52104183535) on the served 988cbf10",
+        "detail": "Verify production (1 job, run 52757111164) on the served 95ba7e59",
         "job": "Verify production",
-        "run": "https://github.com/korczis/homenet-public/actions/runs/52104183535",
+        "run": "https://github.com/korczis/homenet-public/actions/runs/52757111164",
         "failing": false
       }
     },
@@ -406,18 +406,18 @@
       "repo": "masscan",
       "source": "https://github.com/korczis/masscan",
       "trunk": "master",
-      "head": "4e8fbeef35c40a549189ddf844334ee63e0cc35b",
-      "served": "4e8fbeef35c40a549189ddf844334ee63e0cc35b",
+      "head": "2e434b2b0b89e75c2f77d1dcbc3d9b0fef2264ca",
+      "served": "4a1adb7143e85199d698ac35afb2bf00eef6d0e9",
       "deploy": {
-        "state": "current",
-        "detail": "production 4e8fbeef (revision.txt), trunk master 4e8fbeef",
+        "state": "deploying",
+        "detail": "production 4a1adb71 (revision.txt), trunk master 2e434b2b: 90 commit(s) ahead, undeployed since 2026-12-30T10:14:31Z (7 h)",
         "failing": false
       },
       "verify": {
         "state": "verified",
-        "detail": "What a reader gets (1 job, run 52662648862) on the served 4e8fbeef",
+        "detail": "What a reader gets (1 job, run 52726750168) on the served 4a1adb71",
         "job": "What a reader gets",
-        "run": "https://github.com/korczis/masscan/actions/runs/52662648862",
+        "run": "https://github.com/korczis/masscan/actions/runs/52726750168",
         "failing": false
       }
     },
@@ -427,18 +427,18 @@
       "repo": "kompendium-epistemicke-anihilace",
       "source": "https://github.com/korczis/kompendium-epistemicke-anihilace",
       "trunk": "main",
-      "head": "b83be7a225320e5e34e77ee791105dda0416f902",
-      "served": "b83be7a225320e5e34e77ee791105dda0416f902",
+      "head": "a87d66961edd3388e78b4dbf62c9f36799de5d72",
+      "served": "a87d66961edd3388e78b4dbf62c9f36799de5d72",
       "deploy": {
         "state": "current",
-        "detail": "production b83be7a2 (revision.txt), trunk main b83be7a2",
+        "detail": "production a87d6696 (revision.txt), trunk main a87d6696",
         "failing": false
       },
       "verify": {
         "state": "verified",
-        "detail": "Verify production (1 job, run 49577979075) on the served b83be7a2",
+        "detail": "Verify production (1 job, run 52727816463) on the served a87d6696",
         "job": "Verify production",
-        "run": "https://github.com/korczis/kompendium-epistemicke-anihilace/actions/runs/49577979075",
+        "run": "https://github.com/korczis/kompendium-epistemicke-anihilace/actions/runs/52727816463",
         "failing": false
       }
     },
@@ -469,18 +469,18 @@
       "repo": "weapon",
       "source": "https://github.com/korczis/weapon",
       "trunk": "main",
-      "head": "76d611fa3cb38a8866761ce3ad4703c30b69bf58",
-      "served": "76d611fa3cb38a8866761ce3ad4703c30b69bf58",
+      "head": "c901726a5b9660d7546aca450a9dd8f63547303b",
+      "served": "e45aeb87dfba9e96328cb070d05946b7aca9ede7",
       "deploy": {
-        "state": "current",
-        "detail": "production 76d611fa, trunk main 76d611fa",
+        "state": "deploying",
+        "detail": "production e45aeb87, trunk main c901726a: 18 commit(s) ahead, undeployed since 2026-12-30T16:33:53Z (1 h)",
         "failing": false
       },
       "verify": {
         "state": "verified",
-        "detail": "Verify production (1 job, run 52697933129) on the served 76d611fa",
+        "detail": "Verify production (1 job, run 52746338563) on the served e45aeb87",
         "job": "Verify production",
-        "run": "https://github.com/korczis/weapon/actions/runs/52697933129",
+        "run": "https://github.com/korczis/weapon/actions/runs/52746338563",
         "failing": false
       }
     }

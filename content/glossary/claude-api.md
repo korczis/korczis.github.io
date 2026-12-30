@@ -18,10 +18,10 @@ how = "A request carries the whole conversation, the instructions and the tools 
 limits = "The service keeps no memory between requests. The model can be wrong and sound sure, so results need a check outside of it. Limits on requests and tokens apply, and a program must handle being told to wait."
 aliases = ["claude-code", "Claude"]
 reference = { title = "Claude API documentation", url = "https://docs.anthropic.com/" }
-pages = ["services/ai-engineering-governance.md", "services/decision-support-ai.md", "services/reputation-intelligence.md", "skills/ai-transformation.md", "skills/data-room.md", "skills/document-extraction.md", "skills/due-diligence.md", "skills/insolvency-monitoring.md", "skills/m-and-a-screening.md", "skills/media-forensics.md", "skills/risk-scoring.md", "_index.md"]
-related = ["dockerfile", "skill", "alpine-js", "fastapi", "github-actions", "html", "javascript", "flowbite-pro"]
+pages = ["services/ai-engineering-governance.md", "services/decision-support-ai.md", "services/reputation-intelligence.md", "skills/ai-transformation.md", "skills/data-room.md", "skills/document-extraction.md", "skills/due-diligence.md", "skills/entity-resolution.md", "skills/insolvency-monitoring.md", "skills/m-and-a-screening.md", "skills/media-forensics.md", "skills/orchestration.md", "skills/risk-scoring.md", "_index.md"]
+related = ["skill", "alpine-js", "dockerfile", "github-actions", "html", "javascript", "fastapi", "flowbite-pro"]
 og_title = "Claude API: what it is, and its use in 1 project"
-og_description = "Anthropic's API to the Claude models: messages, tool use and agents that read, reason and act. Appears beside Dockerfile, Skill and Alpine.js."
+og_description = "Anthropic's API to the Claude models: messages, tool use and agents that read, reason and act. Appears beside Skill, Alpine.js and Dockerfile."
 og_image = "og/glossary-claude-api.png"
 keywords = ["Claude API", "Technology", "Glossary", "Tomas Korcak"]
 

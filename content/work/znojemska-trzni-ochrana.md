@@ -3,8 +3,8 @@
 title = "znojemska-trzni-ochrana"
 description = "znojemska-trzni-ochrana: a project in AI engineering, main language JavaScript, last commit on 30 December 2026."
 template = "work.html"
-weight = 3
-updated = "2026-12-30T07:49:57Z"
+weight = 5
+updated = "2026-12-30T13:44:20Z"
 
 [taxonomies]
 tags = ["AI engineering", "JavaScript", "HTML", "CSS"]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**znojemska-trzni-ochrana** is a project in [AI engineering](@/projects/ai.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (66.3 %), with [HTML](@/glossary/html.md), [CSS](@/glossary/css.md) and [Shell](@/glossary/shell.md).
+**znojemska-trzni-ochrana** is a project in [AI engineering](@/projects/ai.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (66.4 %), with [HTML](@/glossary/html.md), [CSS](@/glossary/css.md) and [Shell](@/glossary/shell.md).
 
-The [repository](@/glossary/repository.md) was created on 10 December 2026; its latest [commit](@/glossary/commit.md) is from 30 December 2026. It reads “<span data-verbatim>Merge pull request \#5 from korczis/fix/anchor-check-own-site</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 10 December 2026; its latest [commit](@/glossary/commit.md) is from 30 December 2026. It reads “<span data-verbatim>Merge pull request \#6 from korczis/fix/mesh-declares-keys-only</span>”. That places it among the projects active in the last 12 months.
 
 It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/znojemska-trzni-ochrana/>.
 
