@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 20 December 2014; its 
 
 Its source is on [GitHub](https://github.com/korczis/lethe.it) and [GitLab](https://gitlab.com/korczis/lethe-it).
 
-Related work in [Tools](@/projects/tools.md): [prismatic](@/work/prismatic.md) (2025), [astronomists](@/work/astronomists.md) (2026), [vomaste.cz](@/work/vomaste-cz.md) (2026) and [csv2psql](@/work/csv2psql.md) (2014–2026).
+Related work in [Tools](@/projects/tools.md): [prismatic](@/work/prismatic.md) (2025), [astronomists](@/work/astronomists.md) (2026), [csv2psql](@/work/csv2psql.md) (2014–2026) and [vomaste.cz](@/work/vomaste-cz.md) (2026).
 
 Its dossier, inferred from its files, relates it to [generator-microscratch](@/work/generator-microscratch.md), [microscratch](@/work/microscratch.md) and [microscratch-react](@/work/microscratch-react.md).
 

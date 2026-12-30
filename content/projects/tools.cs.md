@@ -4,7 +4,7 @@ title = "Nástroje"
 description = "Malé, ostré nástroje pro příkazovou řádku a indexy: převody dat, CSV do SQL, hledání v gistech."
 template = "category.html"
 weight = 11
-updated = "2026-12-28T16:49:34Z"
+updated = "2026-12-30T07:48:32Z"
 
 [taxonomies]
 tags = ["Nástroje", "csv2psql", "json2csv", "astronomists", "kanec"]

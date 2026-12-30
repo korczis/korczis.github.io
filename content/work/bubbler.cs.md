@@ -47,7 +47,7 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/bubbler).
 
-Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [prismatic](@/work/prismatic.cs.md) (2025), [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md) (2022), [astronomists](@/work/astronomists.cs.md) (2026) a [vomaste.cz](@/work/vomaste-cz.cs.md) (2026).
+Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [prismatic](@/work/prismatic.cs.md) (2025), [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md) (2022), [astronomists](@/work/astronomists.cs.md) (2026) a [kanec](@/work/kanec.cs.md) (2019–2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [korczis.github.io](@/work/korczis-github-io.cs.md) a [the-psycho](@/work/the-psycho.cs.md).
 

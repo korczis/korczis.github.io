@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/lethe.it) a [GitLab](https://gitlab.com/korczis/lethe-it).
 
-Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [prismatic](@/work/prismatic.cs.md) (2025), [astronomists](@/work/astronomists.cs.md) (2026), [vomaste.cz](@/work/vomaste-cz.cs.md) (2026) a [csv2psql](@/work/csv2psql.cs.md) (2014–2026).
+Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [prismatic](@/work/prismatic.cs.md) (2025), [astronomists](@/work/astronomists.cs.md) (2026), [csv2psql](@/work/csv2psql.cs.md) (2014–2026) a [vomaste.cz](@/work/vomaste-cz.cs.md) (2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [generator-microscratch](@/work/generator-microscratch.cs.md), [microscratch](@/work/microscratch.cs.md) a [microscratch-react](@/work/microscratch-react.cs.md).
 

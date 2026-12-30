@@ -46,7 +46,7 @@ I have written Python in 21 public repositories, from 2014 to 2026; in 5 of them
 
 What it was for: [Systems and infrastructure](@/projects/systems.md) (5), [Media and art](@/projects/media.md) (4), [Data and GIS](@/projects/data.md) (3) and [Tools](@/projects/tools.md) (3).
 
-Most recently: [waveglass](@/work/waveglass.md): Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools; [astronomists](@/work/astronomists.md); [Catharsis as a Service](@/work/catharsis-as-a-service.md): A Sig Nihl / Prismatic digital artifact.
+Most recently: [Kompendium](@/work/kompendium-epistemicke-anihilace.md): A book, a website and a wiki: mechanisms, detection signatures, defence and recovery, cross-linked into a graph you can explore; [waveglass](@/work/waveglass.md): Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools; [astronomists](@/work/astronomists.md).
 
 10 of these projects run as live sites.
 

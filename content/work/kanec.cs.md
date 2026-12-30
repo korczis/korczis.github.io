@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/kanec) a [GitLab](https://gitlab.com/korczis/kanec).
 
-Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [prismatic](@/work/prismatic.cs.md) (2025), [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md) (2022), [vomaste.cz](@/work/vomaste-cz.cs.md) (2026) a [astronomists](@/work/astronomists.cs.md) (2026).
+Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [prismatic](@/work/prismatic.cs.md) (2025), [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md) (2022), [astronomists](@/work/astronomists.cs.md) (2026) a [csv2psql](@/work/csv2psql.cs.md) (2014–2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Test-Elixir](@/work/test-elixir.cs.md), [dj-schnapps](@/work/dj-schnapps.cs.md) a [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md).
 

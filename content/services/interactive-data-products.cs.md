@@ -34,7 +34,7 @@ Je postavená na: [Apache ECharts](@/glossary/apache-echarts.cs.md), [D3.js](@/g
 
 Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [Playwright](@/glossary/playwright.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md) a [Tailwind CSS](@/glossary/tailwind-css.cs.md).
 
-Její dovednosti dokládá 27 veřejných repozitářů.
+Její dovednosti dokládá 28 veřejných repozitářů.
 
 Byla dodána v klientské práci pod dohodami o mlčenlivosti, v odvětví: Developer nemovitostí a Finanční a investiční skupina, v roli: Architekt, Vedoucí inženýr, Inženýr AI, Datový inženýr, Analytik šetření a Poradce; případy užití popisují princip a záměr, nikdy klienta, osobu, datum ani číslo.
 

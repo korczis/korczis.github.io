@@ -46,7 +46,7 @@ Zola je součástí 15 mých veřejných repozitářů, od roku 2024 do 2026.
 
 K čemu to sloužilo: [Média a umění](@/projects/media.cs.md) (3), [Bezpečnost a OSINT](@/projects/security.cs.md) (3), [Web](@/projects/web.cs.md) (3) a [Inženýrství AI](@/projects/ai.cs.md) (2).
 
-Naposledy: [korczis.github.io](@/work/korczis-github-io.cs.md); [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP; [weapon](@/work/weapon.cs.md): Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.
+Naposledy: [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md): Kniha, web a wiki: mechanismy, detekční signatury, obrana a zotavení, propojené do grafu, který můžete prozkoumat; [korczis.github.io](@/work/korczis-github-io.cs.md); [Majordomus](@/work/prismatic-majordomus.cs.md): Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.
 
 13 z těchto projektů běží jako živé weby.
 

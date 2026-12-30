@@ -18,8 +18,8 @@ how = "The model is given a goal, the instructions kept in the repository and to
 limits = "It can misjudge a task and describe unfinished work as done, so tests and a reader decide. In a long session older details are summarised and may be lost; what must last belongs in a file. Commands act on the real machine."
 aliases = []
 reference = { title = "Claude Code documentation", url = "https://docs.anthropic.com/en/docs/claude-code/overview" }
-pages = ["skills/media-forensics.md", "skills/narrative-analysis.md", "skills/orchestration.md", "work/osint-case-ratcliffe-moscow-2026.md"]
-related = ["alpine-js", "flowbite-pro", "github-actions", "html", "javascript", "skill", "axe-core", "claude-api"]
+pages = ["skills/media-forensics.md", "skills/narrative-analysis.md", "work/osint-case-ratcliffe-moscow-2026.md"]
+related = ["alpine-js", "axe-core", "css", "flowbite-pro", "github-actions", "github-pages", "html", "javascript"]
 og_title = "Claude Code: glossary"
 og_image = "og/glossary-claude-code.png"
 keywords = ["Claude Code", "Technology", "Glossary", "Tomas Korcak"]
@@ -46,7 +46,7 @@ Claude Code is part of 4 of my public repositories, from 2014 to 2026.
 
 What it was for: [AI engineering](@/projects/ai.md) (2) and [Security and OSINT](@/projects/security.md) (2).
 
-Most recently: [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [masscan surfaces](@/work/masscan.md): A fork of Robert Graham's masscan that scans as the original does. One contract, checked against masscan's C source, gives every option and function a typed HTTP API with Swagger UI, MCP tools, WebMCP tools in the browser, GraphQL with GraphiQL, a web page and a command line, in one process that systemd can keep running. The operator sets the network and the rate, long scans are jobs with events, and each operation has its tests, example, benchmark and page; [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md): Open-source intelligence assessment of the CIA Director's unannounced Moscow visit (2026-08-25) — maintained with Claude Code skills; reusable OSINT case toolkit.
+Most recently: [masscan surfaces](@/work/masscan.md): A fork of Robert Graham's masscan that scans as the original does. One contract, checked against masscan's C source, gives every option and function a typed HTTP API with Swagger UI, MCP tools, WebMCP tools in the browser, GraphQL with GraphiQL, a web page and a command line, in one process that systemd can keep running. The operator sets the network and the rate, long scans are jobs with events, and each operation has its tests, example, benchmark and page; [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md): Open-source intelligence assessment of the CIA Director's unannounced Moscow visit (2026-08-25) — maintained with Claude Code skills; reusable OSINT case toolkit.
 
 3 of these projects run as live sites.
 

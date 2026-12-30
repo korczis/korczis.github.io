@@ -18,8 +18,8 @@ how = "Model dostane cíl, pokyny uložené v repozitáři a nástroje na čten�
 limits = "Může úlohu posoudit špatně a nedokončenou práci označit za hotovou, takže rozhodují testy a čtenář. V dlouhé relaci se starší podrobnosti shrnují a mohou zmizet; co má vydržet, patří do souboru. Příkazy působí na skutečném stroji."
 aliases = []
 reference = { title = "Claude Code documentation", url = "https://docs.anthropic.com/en/docs/claude-code/overview" }
-pages = ["skills/media-forensics.cs.md", "skills/narrative-analysis.cs.md", "skills/orchestration.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md"]
-related = ["alpine-js", "flowbite-pro", "github-actions", "html", "javascript", "skill", "axe-core", "claude-api"]
+pages = ["skills/media-forensics.cs.md", "skills/narrative-analysis.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md"]
+related = ["alpine-js", "axe-core", "css", "flowbite-pro", "github-actions", "github-pages", "html", "javascript"]
 og_title = "Claude Code: slovník"
 og_image = "og/cs-glossary-claude-code.png"
 keywords = ["Claude Code", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -46,7 +46,7 @@ Claude Code je součástí 4 mých veřejných repozitářů, od roku 2014 do 20
 
 K čemu to sloužilo: [Inženýrství AI](@/projects/ai.cs.md) (2) a [Bezpečnost a OSINT](@/projects/security.cs.md) (2).
 
-Naposledy: [Majordomus](@/work/prismatic-majordomus.cs.md): Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model; [masscan surfaces](@/work/masscan.cs.md): Fork programu masscan Roberta Grahama, který skenuje stejně jako originál. Jeden kontrakt, ověřovaný proti zdrojovému kódu masscanu v C, dává každé volbě a funkci typované HTTP API se Swagger UI, nástroje MCP, nástroje WebMCP v prohlížeči, GraphQL s GraphiQL, webovou stránku a příkazovou řádku, vše v jednom procesu, o který se může starat systemd. Síť a rychlost určuje provozovatel, dlouhé skeny jsou úlohy s událostmi a každá operace má své testy, příklad, benchmark a stránku; [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md).
+Naposledy: [masscan surfaces](@/work/masscan.cs.md): Fork programu masscan Roberta Grahama, který skenuje stejně jako originál. Jeden kontrakt, ověřovaný proti zdrojovému kódu masscanu v C, dává každé volbě a funkci typované HTTP API se Swagger UI, nástroje MCP, nástroje WebMCP v prohlížeči, GraphQL s GraphiQL, webovou stránku a příkazovou řádku, vše v jednom procesu, o který se může starat systemd. Síť a rychlost určuje provozovatel, dlouhé skeny jsou úlohy s událostmi a každá operace má své testy, příklad, benchmark a stránku; [Majordomus](@/work/prismatic-majordomus.cs.md): Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model; [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md).
 
 3 z těchto projektů běží jako živé weby.
 

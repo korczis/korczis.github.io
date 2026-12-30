@@ -46,7 +46,7 @@ Elixir jsem psal v 42 veřejných repozitářích, od roku 2016 do 2026; v 25 z 
 
 K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (15), [Data a GIS](@/projects/data.cs.md) (6), [Web](@/projects/web.cs.md) (5) a [Učení a experimenty](@/projects/learning.cs.md) (4).
 
-Naposledy: [Nette benchmark](@/work/nette-benchmark.cs.md): Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, akademií interaktivních lekcí, surovými daty a opravou vlastního prvního výsledku; [kanec](@/work/kanec.cs.md); [Crisis map](@/work/crisis-map.cs.md): Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI.
+Naposledy: [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md): Kniha, web a wiki: mechanismy, detekční signatury, obrana a zotavení, propojené do grafu, který můžete prozkoumat; [Nette benchmark](@/work/nette-benchmark.cs.md): Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, akademií interaktivních lekcí, surovými daty a opravou vlastního prvního výsledku; [kanec](@/work/kanec.cs.md).
 
 5 z těchto projektů běží jako živé weby.
 

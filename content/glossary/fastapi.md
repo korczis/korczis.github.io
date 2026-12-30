@@ -18,7 +18,7 @@ how = "The parameters of a function and their types say where each value comes f
 limits = "A blocking call inside an async function stops the whole worker. There is no database layer, administration or accounts; one assembles them. A tutorial project fits one file, a larger one needs its own structure."
 aliases = []
 reference = { title = "FastAPI documentation", url = "https://fastapi.tiangolo.com/" }
-pages = ["skills/ai-transformation.md", "skills/data-room.md", "skills/document-extraction.md", "skills/entity-resolution.md", "skills/insolvency-monitoring.md", "skills/m-and-a-screening.md", "skills/risk-scoring.md", "work/openttd-prismatic-bridge.md", "_index.md"]
+pages = ["skills/ai-transformation.md", "skills/data-room.md", "skills/document-extraction.md", "skills/insolvency-monitoring.md", "skills/m-and-a-screening.md", "skills/risk-scoring.md", "work/openttd-prismatic-bridge.md", "_index.md"]
 related = ["alpine-js", "claude-api", "dockerfile", "flowbite-pro", "html", "javascript", "skill", "github-actions"]
 og_title = "FastAPI: glossary"
 og_image = "og/glossary-fastapi.png"

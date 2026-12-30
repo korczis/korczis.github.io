@@ -3,7 +3,7 @@
 title = "Oscilla"
 description = "A zero-install acoustic laboratory in the browser."
 template = "work.html"
-weight = 7
+weight = 8
 updated = "2026-12-25T16:23:51Z"
 
 [taxonomies]

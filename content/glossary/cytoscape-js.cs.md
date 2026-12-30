@@ -18,8 +18,8 @@ how = "Uzly a hrany jsou prvky s daty, stylované zápisem podobným CSS. Pozice
 limits = "Plátno čtečce obrazovky nic neříká, takže stejný obsah je potřeba i jako seznam. Tisíce prvků s popisky ho zpomalí. Vestavěná rozvržení nejsou pro vrstvené diagramy; ty spočítá ELK."
 aliases = ["Cytoscape"]
 reference = { title = "js.cytoscape.org", url = "https://js.cytoscape.org/" }
-pages = ["projects/knowledge.cs.md", "projects/security.cs.md", "services/digital-investigation.cs.md", "skills/knowledge-graph.cs.md", "stack.cs.md", "work/grand-finale.cs.md", "work/homenet-public.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/majordomus-reel.cs.md", "work/masscan.cs.md", "work/prismatic-majordomus.cs.md", "work/waveglass.cs.md", "work/weapon.cs.md"]
-related = ["flowbite-pro", "alpine-js", "apache-echarts", "github-pages", "javascript", "repository", "html", "commit"]
+pages = ["projects/knowledge.cs.md", "projects/security.cs.md", "services/digital-investigation.cs.md", "skills/orchestration.cs.md", "stack.cs.md", "work/grand-finale.cs.md", "work/homenet-public.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/majordomus-reel.cs.md", "work/masscan.cs.md", "work/prismatic-majordomus.cs.md", "work/waveglass.cs.md", "work/weapon.cs.md"]
+related = ["flowbite-pro", "alpine-js", "apache-echarts", "github-pages", "javascript", "repository", "html", "tailwind-css"]
 og_title = "Cytoscape.js: slovník"
 og_image = "og/cs-glossary-cytoscape-js.png"
 keywords = ["Cytoscape.js", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -46,7 +46,7 @@ Cytoscape.js je součástí 9 mých veřejných repozitářů, od roku 2014 do 2
 
 K čemu to sloužilo: [Bezpečnost a OSINT](@/projects/security.cs.md) (3), [Inženýrství AI](@/projects/ai.cs.md) (1), [Znalosti](@/projects/knowledge.cs.md) (1) a [Média a umění](@/projects/media.cs.md) (1).
 
-Naposledy: [korczis.github.io](@/work/korczis-github-io.cs.md); [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP; [weapon](@/work/weapon.cs.md): Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.
+Naposledy: [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md): Kniha, web a wiki: mechanismy, detekční signatury, obrana a zotavení, propojené do grafu, který můžete prozkoumat; [korczis.github.io](@/work/korczis-github-io.cs.md); [masscan surfaces](@/work/masscan.cs.md): Fork programu masscan Roberta Grahama, který skenuje stejně jako originál. Jeden kontrakt, ověřovaný proti zdrojovému kódu masscanu v C, dává každé volbě a funkci typované HTTP API se Swagger UI, nástroje MCP, nástroje WebMCP v prohlížeči, GraphQL s GraphiQL, webovou stránku a příkazovou řádku, vše v jednom procesu, o který se může starat systemd. Síť a rychlost určuje provozovatel, dlouhé skeny jsou úlohy s událostmi a každá operace má své testy, příklad, benchmark a stránku.
 
 8 z těchto projektů běží jako živé weby.
 

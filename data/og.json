@@ -2763,8 +2763,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-tag-rust": {
-   "svg": "e454e75ca4a1a82b",
-   "png": "64cebc5c7da80f1b",
+   "svg": "84e41fc60986a7a9",
+   "png": "2acf8f86bf4d66c4",
    "by": "pngquant 4.0.3"
   },
   "cs-tag-rustler-test": {
@@ -2793,9 +2793,9 @@
    "by": "pngquant 3.0.3"
   },
   "cs-tag-shell": {
-   "svg": "e0b4cd83ef064d09",
-   "png": "a8a9cf2223ef65b1",
-   "by": "pngquant 3.0.3"
+   "svg": "89058f7c410446ef",
+   "png": "3d36123571f58199",
+   "by": "pngquant 4.0.3"
   },
   "cs-tag-sig": {
    "svg": "4fc8dfeacf960827",
@@ -3423,8 +3423,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-work-korczis-github-io": {
-   "svg": "6fdbc244e47b5157",
-   "png": "61d2bb01dbe873a0",
+   "svg": "b167506dcbf248b7",
+   "png": "79f08e5cfcd739c4",
    "by": "pngquant 4.0.3"
   },
   "cs-work-korczis-gitlab-io": {
@@ -6248,8 +6248,8 @@
    "by": "pngquant 3.0.3"
   },
   "tag-rust": {
-   "svg": "9e2c1f1e4af19d01",
-   "png": "d8de01e2123d3aa3",
+   "svg": "cb74d4ac7a9c2b76",
+   "png": "dd52e510cec7af58",
    "by": "pngquant 4.0.3"
   },
   "tag-rustler-test": {
@@ -6288,9 +6288,9 @@
    "by": "pngquant 3.0.3"
   },
   "tag-shell": {
-   "svg": "251ab3d0e77f1fb1",
-   "png": "2453f1be2a29cc35",
-   "by": "pngquant 3.0.3"
+   "svg": "436e9a2cb5e8e3bd",
+   "png": "e934fd12d969d7d1",
+   "by": "pngquant 4.0.3"
   },
   "tag-sig": {
    "svg": "b7c938076463fd05",
@@ -6893,9 +6893,9 @@
    "by": "pngquant 3.0.3"
   },
   "work-korczis-github-io": {
-   "svg": "26fd28debd05845f",
-   "png": "555394bb69cb5c42",
-   "by": "pngquant 3.0.3"
+   "svg": "4c9d7958a994c970",
+   "png": "b2149d50415b0132",
+   "by": "pngquant 4.0.3"
   },
   "work-korczis-gitlab-io": {
    "svg": "6726314973472a38",
@@ -7438,9 +7438,9 @@
    "by": "pngquant 3.0.3"
   },
   "work-vomaste-cz": {
-   "svg": "0a21a71adddc6012",
-   "png": "64b237c0cf2c37d4",
-   "by": "pngquant 3.0.3"
+   "svg": "aa017cf56f6f4ba4",
+   "png": "1acb6a98970bbdf9",
+   "by": "pngquant 4.0.3"
   },
   "work-wangsta": {
    "svg": "413a17f243d02b83",
@@ -7488,9 +7488,9 @@
    "by": "pngquant 3.0.3"
   },
   "work-znojemska-trzni-ochrana": {
-   "svg": "b636a24419a5588b",
-   "png": "7bce1f001fc92f99",
-   "by": "pngquant 3.0.3"
+   "svg": "cc01e175d6aab914",
+   "png": "aed0f6e0700bcd4e",
+   "by": "pngquant 4.0.3"
   }
  }
 }

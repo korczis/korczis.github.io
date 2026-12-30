@@ -18,8 +18,8 @@ how = "Jeden soubor YAML nebo JSON vypíše adresy, metody, parametry a tvar ka�
 limits = "Ručně psaný popis se od kódu vzdálí, takže je lepší ho z kódu odvodit nebo proti němu testovat. Říká, jak volání vypadá, ne v jakém pořadí volání dávají smysl. Proudová rozhraní popisuje špatně."
 aliases = ["Swagger"]
 reference = { title = "OpenAPI Specification", url = "https://spec.openapis.org/oas/latest.html" }
-pages = ["blog/every-flag-of-masscan-typed.cs.md", "interfaces.cs.md", "projects/security.cs.md", "services/compliance-screening.cs.md", "skills/geospatial-analysis.cs.md", "skills/knowledge-graph.cs.md", "skills/llm-agents.cs.md", "work/crisis-map.cs.md", "work/data-atlas.cs.md", "work/masscan.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/sig.cs.md", "work/waveglass.cs.md", "work/weapon.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
-related = ["mcp", "github-pages", "html", "javascript", "alpine-js", "flowbite-pro", "github-actions", "playwright"]
+pages = ["blog/every-flag-of-masscan-typed.cs.md", "interfaces.cs.md", "projects/security.cs.md", "services/compliance-screening.cs.md", "skills/geospatial-analysis.cs.md", "skills/llm-agents.cs.md", "work/crisis-map.cs.md", "work/data-atlas.cs.md", "work/masscan.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/sig.cs.md", "work/waveglass.cs.md", "work/weapon.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
+related = ["mcp", "github-pages", "html", "javascript", "alpine-js", "flowbite-pro", "repository", "commit"]
 og_title = "OpenAPI: slovník"
 og_image = "og/cs-glossary-openapi.png"
 keywords = ["OpenAPI", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -46,7 +46,7 @@ OpenAPI je součástí 9 mých veřejných repozitářů, od roku 2014 do 2026.
 
 K čemu to sloužilo: [Inženýrství AI](@/projects/ai.cs.md) (3), [Data a GIS](@/projects/data.cs.md) (2), [Věda a vizualizace](@/projects/science.cs.md) (2) a [Bezpečnost a OSINT](@/projects/security.cs.md) (2).
 
-Naposledy: [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP; [weapon](@/work/weapon.cs.md): Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby; [Prismatic BoxER](@/work/prismatic-boxer.cs.md): Tréninkový deník, který se dívá kamerou: rozpoznávání pózy běží v prohlížeči (MediaPipe s jádrem v Rustu a WebAssembly), pojmenuje chyby techniky a z tréninku udělá jeden zápis. Žádný snímek neopustí zařízení.
+Naposledy: [masscan surfaces](@/work/masscan.cs.md): Fork programu masscan Roberta Grahama, který skenuje stejně jako originál. Jeden kontrakt, ověřovaný proti zdrojovému kódu masscanu v C, dává každé volbě a funkci typované HTTP API se Swagger UI, nástroje MCP, nástroje WebMCP v prohlížeči, GraphQL s GraphiQL, webovou stránku a příkazovou řádku, vše v jednom procesu, o který se může starat systemd. Síť a rychlost určuje provozovatel, dlouhé skeny jsou úlohy s událostmi a každá operace má své testy, příklad, benchmark a stránku; [Majordomus](@/work/prismatic-majordomus.cs.md): Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model; [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.
 
 9 z těchto projektů běží jako živé weby.
 

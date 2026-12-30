@@ -13,7 +13,7 @@ skill = "market-intelligence"
 og_title = "Market intelligence: skills"
 og_image = "og/skill-market-intelligence.png"
 schema = "skill"
-terms = ["skill", "market-intelligence", "alpine-js", "flowbite-pro", "github-actions", "html", "javascript", "playwright", "tailwind-css", "apache-echarts", "dockerfile", "github-pages"]
+terms = ["skill", "market-intelligence", "alpine-js", "dockerfile", "flowbite-pro", "github-actions", "html", "javascript", "playwright", "tailwind-css", "apache-echarts", "axum"]
 keywords = ["Market intelligence", "M&A pre-deal screening and analysis", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -31,9 +31,9 @@ The concept behind it: [Market intelligence](@/glossary/market-intelligence.md).
 
 Services that draw on it: [M&A pre-deal screening and analysis](@/services/m-and-a.md).
 
-Practised with: [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Playwright](@/glossary/playwright.md), [Tailwind CSS](@/glossary/tailwind-css.md) and [Apache ECharts](@/glossary/apache-echarts.md).
+Practised with: [Alpine.js](@/glossary/alpine-js.md), [Dockerfile](@/glossary/dockerfile.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Playwright](@/glossary/playwright.md) and [Tailwind CSS](@/glossary/tailwind-css.md).
 
-Public work whose own words show it: [nette-benchmark](https://github.com/korczis/nette-benchmark), [cs-benchmark](https://github.com/korczis/cs-benchmark) and [korczis.github.io](https://github.com/korczis/korczis.github.io).
+Public work whose own words show it: [nette-benchmark](https://github.com/korczis/nette-benchmark) and [cs-benchmark](https://github.com/korczis/cs-benchmark).
 
 It was applied in client work in Real-estate developer; the use cases below give the principle and the intent, without names or numbers.
 

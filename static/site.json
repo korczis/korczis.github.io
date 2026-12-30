@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-29T21:50:32Z",
-  "index": "2026-12-29T21:29:44Z"
+  "snapshot": "2026-12-30T09:43:56Z",
+  "index": "2026-12-30T09:49:45Z"
  },
  "pages": [
   {
@@ -7287,14 +7287,14 @@
    "keywords": [
     "Tomáš Korčák: projekty",
     "korczis",
-    "waveglass",
-    "algoglyph",
     "korczis.github.io",
+    "waveglass",
+    "znojemska-trzni-ochrana",
+    "algoglyph",
     "grand-finale",
     "homenet-public",
     "nette-benchmark",
-    "oscilla",
-    "prismatic-majordomus"
+    "oscilla"
    ]
   },
   {
@@ -9141,7 +9141,7 @@
    "url": "https://korczis.github.io/cs/work/korczis-github-io/",
    "lang": "cs",
    "title": "korczis.github.io: Web, JavaScript, 2024–2026 · Tomáš Korčák",
-   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 29. prosince 2026.",
+   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 30. prosince 2026.",
    "type": "project",
    "category": "web",
    "og_image": "https://korczis.github.io/og/cs-work-korczis-github-io.png",
@@ -9150,7 +9150,7 @@
     "Web",
     "JavaScript",
     "HTML",
-    "Shell",
+    "Rust",
     "accessibility",
     "ai-agents",
     "alpinejs",
@@ -17096,14 +17096,14 @@
    "keywords": [
     "Tomas Korcak projects",
     "korczis",
-    "waveglass",
-    "algoglyph",
     "korczis.github.io",
+    "waveglass",
+    "znojemska-trzni-ochrana",
+    "algoglyph",
     "grand-finale",
     "homenet-public",
     "nette-benchmark",
-    "oscilla",
-    "prismatic-majordomus"
+    "oscilla"
    ]
   },
   {
@@ -18959,7 +18959,7 @@
     "Web",
     "JavaScript",
     "HTML",
-    "Shell",
+    "Rust",
     "accessibility",
     "ai-agents",
     "alpinejs",
@@ -21104,7 +21104,7 @@
    "url": "https://korczis.github.io/work/vomaste-cz/",
    "lang": "en",
    "title": "vomaste.cz: Tools in JavaScript, 2026 · Tomas Korcak",
-   "description": "vomaste.cz: a project in Tools, main language JavaScript, last commit on 14 December 2026.",
+   "description": "vomaste.cz: a project in Tools, main language JavaScript, last commit on 30 December 2026.",
    "type": "project",
    "category": "tools",
    "og_image": "https://korczis.github.io/og/work-vomaste-cz.png",
@@ -21320,7 +21320,7 @@
    "url": "https://korczis.github.io/work/znojemska-trzni-ochrana/",
    "lang": "en",
    "title": "znojemska-trzni-ochrana: AI engineering, 2026 · Tomas Korcak",
-   "description": "znojemska-trzni-ochrana: a project in AI engineering, main language JavaScript, last commit on 15 December 2026.",
+   "description": "znojemska-trzni-ochrana: a project in AI engineering, main language JavaScript, last commit on 30 December 2026.",
    "type": "project",
    "category": "ai",
    "og_image": "https://korczis.github.io/og/work-znojemska-trzni-ochrana.png",
@@ -21753,8 +21753,8 @@
    "gitlab": null,
    "site": "https://korczis.github.io/waveglass/",
    "created": "2026-12-13T20:59:22Z",
-   "active": "2026-12-29T21:20:57Z",
-   "last_commit": "2026-12-29T21:24:56Z",
+   "active": "2026-12-30T09:32:09Z",
+   "last_commit": "2026-12-30T09:03:53Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -21774,8 +21774,8 @@
    "gitlab": null,
    "site": "https://korczis.github.io/algoglyph/",
    "created": "2026-11-11T18:09:38Z",
-   "active": "2026-12-29T17:21:03Z",
-   "last_commit": "2026-12-29T17:21:03Z",
+   "active": "2026-12-30T09:19:21Z",
+   "last_commit": "2026-12-30T06:59:53Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -21795,11 +21795,74 @@
    "gitlab": null,
    "site": null,
    "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-29T13:56:33Z",
-   "last_commit": "2026-12-29T13:53:59Z",
+   "active": "2026-12-30T09:15:31Z",
+   "last_commit": "2026-12-30T09:15:29Z",
    "period": 12,
    "archive": false,
    "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "oscilla",
+   "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
+   "language": "JavaScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/oscilla/",
+   "pages": {
+    "en": "https://korczis.github.io/work/oscilla/",
+    "cs": "https://korczis.github.io/cs/work/oscilla/"
+   },
+   "github": "https://github.com/korczis/oscilla",
+   "gitlab": null,
+   "site": "https://korczis.github.io/oscilla/",
+   "created": "2026-10-01T21:05:33Z",
+   "active": "2026-12-30T08:25:01Z",
+   "last_commit": "2026-12-25T16:23:51Z",
+   "period": 12,
+   "archive": false,
+   "stars": 2,
+   "supervised": true
+  },
+  {
+   "name": "znojemska-trzni-ochrana",
+   "description": "Znojemská tržní ochrana: fiktivní adventní ceník, 7× bordel a 7× klid. Zola + Flowbite, JSON API, MCP, Playwright.",
+   "language": "JavaScript",
+   "category": "ai",
+   "page": "https://korczis.github.io/work/znojemska-trzni-ochrana/",
+   "pages": {
+    "en": "https://korczis.github.io/work/znojemska-trzni-ochrana/",
+    "cs": "https://korczis.github.io/cs/work/znojemska-trzni-ochrana/"
+   },
+   "github": "https://github.com/korczis/znojemska-trzni-ochrana",
+   "gitlab": null,
+   "site": "https://korczis.github.io/znojemska-trzni-ochrana/",
+   "created": "2026-12-10T21:46:41Z",
+   "active": "2026-12-30T07:49:57Z",
+   "last_commit": "2026-12-30T07:49:57Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "prismatic-majordomus",
+   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+   "language": "Rust",
+   "category": "ai",
+   "page": "https://korczis.github.io/work/prismatic-majordomus/",
+   "pages": {
+    "en": "https://korczis.github.io/work/prismatic-majordomus/",
+    "cs": "https://korczis.github.io/cs/work/prismatic-majordomus/"
+   },
+   "github": "https://github.com/korczis/prismatic-majordomus",
+   "gitlab": null,
+   "site": "https://majordomus.dev",
+   "created": "2026-09-03T20:24:57Z",
+   "active": "2026-12-30T06:33:58Z",
+   "last_commit": "2026-12-25T04:06:51Z",
+   "period": 12,
+   "archive": false,
+   "stars": 1,
    "supervised": true
   },
   {
@@ -21885,48 +21948,6 @@
    "archive": false,
    "stars": 0,
    "supervised": false
-  },
-  {
-   "name": "prismatic-majordomus",
-   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-   "language": "Rust",
-   "category": "ai",
-   "page": "https://korczis.github.io/work/prismatic-majordomus/",
-   "pages": {
-    "en": "https://korczis.github.io/work/prismatic-majordomus/",
-    "cs": "https://korczis.github.io/cs/work/prismatic-majordomus/"
-   },
-   "github": "https://github.com/korczis/prismatic-majordomus",
-   "gitlab": null,
-   "site": "https://majordomus.dev",
-   "created": "2026-09-03T20:24:57Z",
-   "active": "2026-12-26T17:57:41Z",
-   "last_commit": "2026-12-25T04:06:51Z",
-   "period": 12,
-   "archive": false,
-   "stars": 1,
-   "supervised": true
-  },
-  {
-   "name": "oscilla",
-   "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
-   "language": "JavaScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/oscilla/",
-   "pages": {
-    "en": "https://korczis.github.io/work/oscilla/",
-    "cs": "https://korczis.github.io/cs/work/oscilla/"
-   },
-   "github": "https://github.com/korczis/oscilla",
-   "gitlab": null,
-   "site": "https://korczis.github.io/oscilla/",
-   "created": "2026-10-01T21:05:33Z",
-   "active": "2026-12-25T19:50:22Z",
-   "last_commit": "2026-12-25T16:23:51Z",
-   "period": 12,
-   "archive": false,
-   "stars": 2,
-   "supervised": true
   },
   {
    "name": "nette-benchmark",
@@ -22137,27 +22158,6 @@
    "archive": false,
    "stars": 0,
    "supervised": false
-  },
-  {
-   "name": "znojemska-trzni-ochrana",
-   "description": "Znojemská tržní ochrana: fiktivní adventní ceník, 7× bordel a 7× klid. Zola + Flowbite, JSON API, MCP, Playwright.",
-   "language": "JavaScript",
-   "category": "ai",
-   "page": "https://korczis.github.io/work/znojemska-trzni-ochrana/",
-   "pages": {
-    "en": "https://korczis.github.io/work/znojemska-trzni-ochrana/",
-    "cs": "https://korczis.github.io/cs/work/znojemska-trzni-ochrana/"
-   },
-   "github": "https://github.com/korczis/znojemska-trzni-ochrana",
-   "gitlab": null,
-   "site": "https://korczis.github.io/znojemska-trzni-ochrana/",
-   "created": "2026-12-10T21:46:41Z",
-   "active": "2026-12-15T21:40:57Z",
-   "last_commit": "2026-12-15T21:40:56Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
   },
   {
    "name": "data-atlas",
@@ -26087,27 +26087,6 @@
    "supervised": false
   },
   {
-   "name": "weapon",
-   "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
-   "language": "Rust",
-   "category": "security",
-   "page": "https://korczis.github.io/work/weapon/",
-   "pages": {
-    "en": "https://korczis.github.io/work/weapon/",
-    "cs": "https://korczis.github.io/cs/work/weapon/"
-   },
-   "github": "https://github.com/korczis/weapon",
-   "gitlab": null,
-   "site": "https://korczis.github.io/weapon/",
-   "created": "2026-12-25T14:14:42Z",
-   "active": "2026-12-29T21:22:56Z",
-   "last_commit": "2026-12-29T20:48:43Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
    "name": "masscan",
    "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
    "language": "C",
@@ -26121,12 +26100,75 @@
    "gitlab": "https://gitlab.com/korczis/masscan",
    "site": "https://korczis.github.io/masscan/",
    "created": "2014-09-26T00:05:33Z",
-   "active": "2026-12-19T22:46:22Z",
-   "last_commit": "2026-12-19T10:37:06Z",
+   "active": "2026-12-30T08:48:40Z",
+   "last_commit": "2026-12-30T02:25:16Z",
    "period": 12,
    "archive": false,
    "stars": 1,
    "supervised": true
+  },
+  {
+   "name": "kompendium-epistemicke-anihilace",
+   "description": "Kompendium epistemické a kognitivní anihilace: defenzivní taxonomie epistemické a kognitivní manipulace (CZ). Kniha, web na GitHub Pages, wiki.",
+   "language": "Elixir",
+   "category": "knowledge",
+   "page": "https://korczis.github.io/work/kompendium-epistemicke-anihilace/",
+   "pages": {
+    "en": "https://korczis.github.io/work/kompendium-epistemicke-anihilace/",
+    "cs": "https://korczis.github.io/cs/work/kompendium-epistemicke-anihilace/"
+   },
+   "github": "https://github.com/korczis/kompendium-epistemicke-anihilace",
+   "gitlab": null,
+   "site": "https://korczis.github.io/kompendium-epistemicke-anihilace/",
+   "created": "2026-11-09T22:04:50Z",
+   "active": "2026-12-30T08:47:47Z",
+   "last_commit": "2026-12-15T15:35:48Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "weapon",
+   "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Its scan command stays inside the agreed scope.",
+   "language": "Rust",
+   "category": "security",
+   "page": "https://korczis.github.io/work/weapon/",
+   "pages": {
+    "en": "https://korczis.github.io/work/weapon/",
+    "cs": "https://korczis.github.io/cs/work/weapon/"
+   },
+   "github": "https://github.com/korczis/weapon",
+   "gitlab": null,
+   "site": "https://korczis.github.io/weapon/",
+   "created": "2026-12-25T14:14:42Z",
+   "active": "2026-12-30T08:36:06Z",
+   "last_commit": "2026-12-30T06:50:33Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "vomaste.cz",
+   "description": null,
+   "language": "JavaScript",
+   "category": "tools",
+   "page": "https://korczis.github.io/work/vomaste-cz/",
+   "pages": {
+    "en": "https://korczis.github.io/work/vomaste-cz/",
+    "cs": "https://korczis.github.io/cs/work/vomaste-cz/"
+   },
+   "github": "https://github.com/korczis/vomaste.cz",
+   "gitlab": null,
+   "site": "https://korczis.github.io/vomaste.cz/",
+   "created": "2026-07-21T08:54:25Z",
+   "active": "2026-12-30T07:48:32Z",
+   "last_commit": "2026-12-30T07:48:32Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": false
   },
   {
    "name": "osint-case-ratcliffe-moscow-2026",
@@ -26150,27 +26192,6 @@
    "supervised": false
   },
   {
-   "name": "kompendium-epistemicke-anihilace",
-   "description": "Kompendium epistemické a kognitivní anihilace: defenzivní taxonomie epistemické a kognitivní manipulace (CZ). Kniha, web na GitHub Pages, wiki.",
-   "language": "Elixir",
-   "category": "knowledge",
-   "page": "https://korczis.github.io/work/kompendium-epistemicke-anihilace/",
-   "pages": {
-    "en": "https://korczis.github.io/work/kompendium-epistemicke-anihilace/",
-    "cs": "https://korczis.github.io/cs/work/kompendium-epistemicke-anihilace/"
-   },
-   "github": "https://github.com/korczis/kompendium-epistemicke-anihilace",
-   "gitlab": null,
-   "site": "https://korczis.github.io/kompendium-epistemicke-anihilace/",
-   "created": "2026-11-09T22:04:50Z",
-   "active": "2026-12-15T19:27:09Z",
-   "last_commit": "2026-12-15T15:35:48Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
    "name": "prismatic-flipperzero",
    "description": "Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a deterministic pack compiler and a portable C core",
    "language": "C",
@@ -26190,27 +26211,6 @@
    "archive": false,
    "stars": 0,
    "supervised": true
-  },
-  {
-   "name": "vomaste.cz",
-   "description": null,
-   "language": "JavaScript",
-   "category": "tools",
-   "page": "https://korczis.github.io/work/vomaste-cz/",
-   "pages": {
-    "en": "https://korczis.github.io/work/vomaste-cz/",
-    "cs": "https://korczis.github.io/cs/work/vomaste-cz/"
-   },
-   "github": "https://github.com/korczis/vomaste.cz",
-   "gitlab": null,
-   "site": "https://korczis.github.io/vomaste.cz/",
-   "created": "2026-07-21T08:54:25Z",
-   "active": "2026-12-14T21:08:41Z",
-   "last_commit": "2026-12-14T21:08:41Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
   },
   {
    "name": "the-psycho",
@@ -26246,8 +26246,8 @@
    },
    "path": "native/Cargo.toml",
    "line": 20,
-   "commit": "ac09b18089d71216317398b55c1e87a7e45126f0",
-   "proof": "https://github.com/korczis/waveglass/blob/ac09b18089d71216317398b55c1e87a7e45126f0/native/Cargo.toml#L20"
+   "commit": "22530fe3f19fec97a34eac24de5efacbfc6c4f42",
+   "proof": "https://github.com/korczis/waveglass/blob/22530fe3f19fec97a34eac24de5efacbfc6c4f42/native/Cargo.toml#L20"
   },
   {
    "id": "grand-finale-library-algoglyph",
@@ -26330,8 +26330,8 @@
    },
    "path": "crates/algoglyph-kernels/Cargo.toml",
    "line": 102,
-   "commit": "6989140fd0547f5a8f96642592db2f15d9ee405f",
-   "proof": "https://github.com/korczis/algoglyph/blob/6989140fd0547f5a8f96642592db2f15d9ee405f/crates/algoglyph-kernels/Cargo.toml#L102"
+   "commit": "a1251787fb77e1acf617a2998c53bed93d024882",
+   "proof": "https://github.com/korczis/algoglyph/blob/a1251787fb77e1acf617a2998c53bed93d024882/crates/algoglyph-kernels/Cargo.toml#L102"
   }
  ],
  "counts": {

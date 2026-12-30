@@ -18,8 +18,8 @@ how = "Router přiřazuje cestám a metodám asynchronní funkce. Každý argume
 limits = "Když funkce nevyhovuje jako handler, hláška překladače je dlouhá a příčinu málokdy pojmenuje. Databázovou vrstvu, šablony ani sezení nepřináší, takže se vybírají zvlášť. Běží jen na Tokiu."
 aliases = ["Axum"]
 reference = { title = "axum documentation", url = "https://docs.rs/axum/latest/axum/" }
-pages = ["work/nette-benchmark.cs.md", "work/weapon.cs.md"]
-related = ["alpine-js", "commit", "flowbite-pro", "github-actions", "github-pages", "html", "javascript", "lean"]
+pages = ["skills/market-intelligence.cs.md", "work/nette-benchmark.cs.md", "work/weapon.cs.md"]
+related = ["alpine-js", "flowbite-pro", "github-actions", "html", "javascript", "playwright", "tailwind-css", "apache-echarts"]
 og_title = "axum: slovník"
 og_image = "og/cs-glossary-axum.png"
 keywords = ["axum", "Technologie", "Slovník", "Tomáš Korčák"]

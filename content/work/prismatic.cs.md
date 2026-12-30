@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/prismatic).
 
-Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [astronomists](@/work/astronomists.cs.md) (2026), [vomaste.cz](@/work/vomaste-cz.cs.md) (2026), [kanec](@/work/kanec.cs.md) (2019–2026) a [csv2psql](@/work/csv2psql.cs.md) (2014–2026).
+Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [astronomists](@/work/astronomists.cs.md) (2026), [kanec](@/work/kanec.cs.md) (2019–2026), [csv2psql](@/work/csv2psql.cs.md) (2014–2026) a [vomaste.cz](@/work/vomaste-cz.cs.md) (2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [prismatic-blog](@/work/prismatic-blog.cs.md) a [Majordomus](@/work/prismatic-majordomus.cs.md).
 

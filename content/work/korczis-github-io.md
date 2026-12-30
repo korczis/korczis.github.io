@@ -3,21 +3,21 @@
 title = "korczis.github.io"
 description = "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus."
 template = "work.html"
-weight = 3
-updated = "2026-12-29T13:53:59Z"
+weight = 1
+updated = "2026-12-30T09:15:29Z"
 
 [taxonomies]
-tags = ["Web", "JavaScript", "HTML", "Shell"]
+tags = ["Web", "JavaScript", "HTML", "Rust"]
 
 [extra]
 repo = "korczis.github.io"
 seo_title = "korczis.github.io: Web in JavaScript, 2024–2026 · Tomas Korcak"
 og_title = "korczis.github.io: Tomas Korcak (korczis): software that proves its work"
-og_description = "Tomas Korcak (korczis): software that proves its work. korczis.github.io: Web in JavaScript, HTML and Shell, 2024–2026, active in the last 12 months."
+og_description = "Tomas Korcak (korczis): software that proves its work. korczis.github.io: Web in JavaScript, HTML and Rust, 2024–2026, active in the last 12 months."
 og_image = "og/work-korczis-github-io.png"
 schema = "project"
-keywords = ["korczis.github.io", "Web", "JavaScript", "HTML", "Shell", "accessibility", "ai-agents", "alpinejs", "chartjs", "cytoscape", "echarts", "2024–2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["javascript", "html", "shell", "css", "typescript", "zola", "tera", "tailwind-css", "flowbite-pro", "alpine-js", "apache-echarts", "d3", "p5-js", "nodejs", "esbuild", "playwright", "axe-core", "github-actions", "github-pages", "static-site-generator", "repository", "commit", "open-source"]
+keywords = ["korczis.github.io", "Web", "JavaScript", "HTML", "Rust", "accessibility", "ai-agents", "alpinejs", "chartjs", "cytoscape", "echarts", "2024–2026", "GitHub", "Tomas Korcak", "korczis"]
+terms = ["javascript", "html", "rust", "shell", "css", "typescript", "zola", "tera", "tailwind-css", "flowbite-pro", "alpine-js", "apache-echarts", "d3", "p5-js", "nodejs", "esbuild", "playwright", "axe-core", "github-actions", "github-pages", "static-site-generator", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "astronomists", "bubbler", "catharsis-as-a-service", "grand-finale", "homenet-public", "kompendium-epistemicke-anihilace", "korczis-com", "korczis-github-com", "korczis.gitlab.io", "majordomus-reel", "masscan", "nette-benchmark", "oscilla", "prismatic-blog", "prismatic-flipperzero", "prismatic-majordomus", "prismatic-site", "sig", "sonic-playground", "u-tygra", "vomaste.cz"]
 
 [[extra.viz]]
@@ -39,13 +39,13 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**korczis.github.io** is a project in [Web](@/projects/web.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (70.2 %), with [HTML](@/glossary/html.md), [Shell](@/glossary/shell.md) and [CSS](@/glossary/css.md).
+**korczis.github.io** is a project in [Web](@/projects/web.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (68.5 %), with [HTML](@/glossary/html.md), [Rust](@/glossary/rust.md) and [Shell](@/glossary/shell.md).
 
-The [repository](@/glossary/repository.md) was created on 24 December 2024; its latest [commit](@/glossary/commit.md) is from 29 December 2026. It reads “<span data-verbatim>chore(data): refresh the snapshot and the index</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 24 December 2024; its latest [commit](@/glossary/commit.md) is from 30 December 2026. It reads “<span data-verbatim>Merge pull request \#133 from korczis/dependabot/npm\_and\_yarn/site-7bd0041fe4</span>”. That places it among the projects active in the last 12 months.
 
 Its source is on [GitHub](https://github.com/korczis/korczis.github.io).
 
-Related work in [Web](@/projects/web.md): [U Tygra](@/work/u-tygra.md) (2024–2026), [nestravenkam](@/work/nestravenkam.md) (2019), [tosh](@/work/tosh.md) (2019) and [korczis-github-com](@/work/korczis-github-com.md) (2014–2015).
+Related work in [Web](@/projects/web.md): [U Tygra](@/work/u-tygra.md) (2024–2026), [Nette benchmark](@/work/nette-benchmark.md) (2026), [nestravenkam](@/work/nestravenkam.md) (2019) and [tosh](@/work/tosh.md) (2019).
 
 Its dossier, inferred from its files, relates it to [algoglyph](@/work/algoglyph.md), [Catharsis as a Service](@/work/catharsis-as-a-service.md), [Grand Finale](@/work/grand-finale.md), [homenet](@/work/homenet-public.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [korczis-github-com](@/work/korczis-github-com.md), [korczis.gitlab.io](@/work/korczis-gitlab-io.md), [Majordomus reel](@/work/majordomus-reel.md), [masscan surfaces](@/work/masscan.md), [Nette benchmark](@/work/nette-benchmark.md), [Oscilla](@/work/oscilla.md), [Prismatic Pocket](@/work/prismatic-flipperzero.md), [Majordomus](@/work/prismatic-majordomus.md), [Prismatic site](@/work/prismatic-site.md), [SIG](@/work/sig.md), [Sonic Playground](@/work/sonic-playground.md) and [U Tygra](@/work/u-tygra.md).
 

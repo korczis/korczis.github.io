@@ -3,8 +3,8 @@
 title = "weapon"
 description = "Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP."
 template = "work.html"
-weight = 208
-updated = "2026-12-29T20:48:43Z"
+weight = 209
+updated = "2026-12-30T06:50:33Z"
 
 [taxonomies]
 tags = ["Bezpečnost a OSINT", "Rust", "JavaScript", "HTML"]
@@ -17,7 +17,7 @@ og_description = "Nástroj pro penetrační testy v Rustu, jehož příkaz scan 
 og_image = "og/cs-work-weapon.png"
 schema = "project"
 keywords = ["weapon", "Bezpečnost a OSINT", "Rust", "JavaScript", "HTML", "ceh", "ethical-hacking", "mcp", "openapi", "purple-team", "rhai", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["rust", "javascript", "html", "css", "lean", "shell", "rhai", "cytoscape-js", "alpine-js", "flowbite-pro", "mcp", "openapi", "axum", "webassembly", "zola", "tailwind-css", "codemirror", "elk", "playwright", "github-actions", "github-pages", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
+terms = ["rust", "javascript", "html", "lean", "css", "shell", "rhai", "cytoscape-js", "alpine-js", "flowbite-pro", "mcp", "openapi", "axum", "webassembly", "zola", "tailwind-css", "codemirror", "elk", "playwright", "github-actions", "github-pages", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "masscan", "prismatic-majordomus", "waveglass"]
 
 [[extra.viz]]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**weapon** je projekt z kategorie [Bezpečnost a OSINT](@/projects/security.cs.md). Jeho kód je napsaný hlavně v jazyce [Rust](@/glossary/rust.cs.md) (70,6 %), dále [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md) a [CSS](@/glossary/css.cs.md).
+**weapon** je projekt z kategorie [Bezpečnost a OSINT](@/projects/security.cs.md). Jeho kód je napsaný hlavně v jazyce [Rust](@/glossary/rust.cs.md) (70,3 %), dále [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md) a [Lean](@/glossary/lean.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 25. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 29. prosince 2026. Zní „<span data-verbatim>Merge pull request \#46 from korczis/fix/graph-redraw-order</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 25. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 30. prosince 2026. Zní „<span data-verbatim>Merge pull request \#65 from korczis/fix/five-texts</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [Rhai](@/glossary/rhai.cs.md), [Cytoscape.js](@/glossary/cytoscape-js.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md) a [Flowbite Pro](@/glossary/flowbite-pro.cs.md).
 

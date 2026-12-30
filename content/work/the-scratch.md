@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 21 July 2017; its late
 
 Its source is on [GitHub](https://github.com/korczis/the-scratch) and [GitLab](https://gitlab.com/korczis/the-scratch).
 
-Related work in [Web](@/projects/web.md): [web-spa](@/work/web-spa.md) (2017), [Nette benchmark](@/work/nette-benchmark.md) (2026), [tosh](@/work/tosh.md) (2019) and [nestravenkam](@/work/nestravenkam.md) (2019).
+Related work in [Web](@/projects/web.md): [web-spa](@/work/web-spa.md) (2017), [Nette benchmark](@/work/nette-benchmark.md) (2026), [tosh](@/work/tosh.md) (2019) and [korczis.github.io](@/work/korczis-github-io.md) (2024–2026).
 
 Its dossier, inferred from its files, relates it to [gauc.ex](@/work/gauc-ex.md), [generator-the-scratch](@/work/generator-the-scratch.md), [microscratch](@/work/microscratch.md) and [tosh](@/work/tosh.md).
 

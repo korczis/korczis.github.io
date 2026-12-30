@@ -8,7 +8,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.md",
-    "day": "2026-12-26"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -263,8 +263,8 @@
    "terms": 0,
    "others": 0,
    "newest": {
-    "file": "work/homenet-public.md",
-    "day": "2026-12-27"
+    "file": "work/znojemska-trzni-ochrana.md",
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -715,7 +715,7 @@
     "flowbite-pro",
     "github-actions",
     "github-pages",
-    "dockerfile"
+    "playwright"
    ]
   },
   "Data integration": {
@@ -1235,7 +1235,7 @@
    "others": 1,
    "newest": {
     "file": "projects/security.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -1320,7 +1320,7 @@
    "others": 0,
    "newest": {
     "file": "work/korczis-github-io.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -1344,7 +1344,7 @@
      "pages": 6
     },
     {
-     "name": "Shell",
+     "name": "Rust",
      "pages": 5
     },
     {
@@ -1360,11 +1360,11 @@
      "pages": 4
     },
     {
-     "name": "Rust",
+     "name": "Security and OSINT",
      "pages": 4
     },
     {
-     "name": "Security and OSINT",
+     "name": "Shell",
      "pages": 4
     },
     {
@@ -1593,7 +1593,7 @@
    "others": 0,
    "newest": {
     "file": "work/algoglyph.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -1622,11 +1622,11 @@
     },
     {
      "name": "Rust",
-     "pages": 12
+     "pages": 13
     },
     {
      "name": "Shell",
-     "pages": 10
+     "pages": 9
     },
     {
      "name": "Media and art",
@@ -1699,7 +1699,7 @@
    "others": 1,
    "newest": {
     "file": "projects/knowledge.md",
-    "day": "2026-12-15"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -1758,7 +1758,7 @@
    "others": 1,
    "newest": {
     "file": "projects/knowledge.md",
-    "day": "2026-12-15"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -1872,7 +1872,7 @@
    "others": 0,
    "newest": {
     "file": "work/waveglass.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -2107,7 +2107,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.md",
-    "day": "2026-12-26"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -2351,7 +2351,7 @@
    "others": 1,
    "newest": {
     "file": "projects/knowledge.md",
-    "day": "2026-12-15"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -2422,7 +2422,7 @@
    "others": 1,
    "newest": {
     "file": "projects/web.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -2585,7 +2585,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -2723,7 +2723,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -2762,7 +2762,7 @@
    "others": 1,
    "newest": {
     "file": "projects/knowledge.md",
-    "day": "2026-12-15"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -2801,7 +2801,7 @@
    "others": 1,
    "newest": {
     "file": "projects/security.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -2974,7 +2974,7 @@
    "others": 1,
    "newest": {
     "file": "projects/knowledge.md",
-    "day": "2026-12-15"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -3149,19 +3149,19 @@
    ]
   },
   "Rust": {
-   "pages": 35,
-   "projects": 27,
+   "pages": 36,
+   "projects": 28,
    "posts": 8,
    "terms": 0,
    "others": 0,
    "newest": {
     "file": "work/algoglyph.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
      "name": "JavaScript",
-     "pages": 12
+     "pages": 13
     },
     {
      "name": "Science and visualisation",
@@ -3176,15 +3176,15 @@
      "pages": 6
     },
     {
+     "name": "HTML",
+     "pages": 5
+    },
+    {
      "name": "Security and OSINT",
      "pages": 5
     },
     {
      "name": "AI engineering",
-     "pages": 4
-    },
-    {
-     "name": "HTML",
      "pages": 4
     },
     {
@@ -3215,8 +3215,8 @@
     "repository",
     "javascript",
     "html",
-    "mcp",
-    "webassembly"
+    "alpine-js",
+    "flowbite-pro"
    ]
   },
   "SCSS": {
@@ -3262,7 +3262,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.md",
-    "day": "2026-12-26"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -3337,7 +3337,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -3408,7 +3408,7 @@
    "others": 1,
    "newest": {
     "file": "projects/security.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -3540,14 +3540,14 @@
    ]
   },
   "Shell": {
-   "pages": 43,
-   "projects": 41,
+   "pages": 42,
+   "projects": 40,
    "posts": 2,
    "terms": 0,
    "others": 0,
    "newest": {
-    "file": "work/korczis-github-io.md",
-    "day": "2026-12-29"
+    "file": "work/vomaste-cz.md",
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -3555,11 +3555,11 @@
      "pages": 12
     },
     {
-     "name": "JavaScript",
-     "pages": 10
+     "name": "Data and GIS",
+     "pages": 9
     },
     {
-     "name": "Data and GIS",
+     "name": "JavaScript",
      "pages": 9
     },
     {
@@ -3579,11 +3579,11 @@
      "pages": 5
     },
     {
-     "name": "HTML",
-     "pages": 5
+     "name": "CSS",
+     "pages": 4
     },
     {
-     "name": "CSS",
+     "name": "HTML",
      "pages": 4
     },
     {
@@ -3605,9 +3605,9 @@
     "open-source",
     "repository",
     "dockerfile",
+    "gis",
     "javascript",
-    "nodejs",
-    "css"
+    "nodejs"
    ]
   },
   "Skills": {
@@ -3638,8 +3638,8 @@
     "html",
     "flowbite-pro",
     "github-actions",
-    "dockerfile",
-    "playwright"
+    "playwright",
+    "dockerfile"
    ]
   },
   "Smarty": {
@@ -4069,7 +4069,7 @@
    "others": 1,
    "newest": {
     "file": "projects/tools.md",
-    "day": "2026-12-28"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -4140,7 +4140,7 @@
    "others": 0,
    "newest": {
     "file": "work/algoglyph.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -4207,7 +4207,7 @@
    "others": 1,
    "newest": {
     "file": "projects/web.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -4246,7 +4246,7 @@
    "others": 1,
    "newest": {
     "file": "projects/web.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -4274,10 +4274,6 @@
      "pages": 2
     },
     {
-     "name": "Shell",
-     "pages": 2
-    },
-    {
      "name": "ApacheConf",
      "pages": 1
     },
@@ -4290,11 +4286,15 @@
      "pages": 1
     },
     {
+     "name": "Rust",
+     "pages": 1
+    },
+    {
      "name": "SCSS",
      "pages": 1
     },
     {
-     "name": "Systems and infrastructure",
+     "name": "Shell",
      "pages": 1
     }
    ],
@@ -4458,7 +4458,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -4536,7 +4536,7 @@
    "others": 1,
    "newest": {
     "file": "projects/tools.md",
-    "day": "2026-12-28"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -4575,7 +4575,7 @@
    "others": 1,
    "newest": {
     "file": "projects/tools.md",
-    "day": "2026-12-28"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -4878,7 +4878,7 @@
    "others": 1,
    "newest": {
     "file": "projects/tools.md",
-    "day": "2026-12-28"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -4917,7 +4917,7 @@
    "others": 1,
    "newest": {
     "file": "projects/tools.md",
-    "day": "2026-12-28"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -4956,7 +4956,7 @@
    "others": 1,
    "newest": {
     "file": "projects/web.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -4995,7 +4995,7 @@
    "others": 1,
    "newest": {
     "file": "projects/web.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -5073,7 +5073,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.md",
-    "day": "2026-12-26"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -5112,7 +5112,7 @@
    "others": 1,
    "newest": {
     "file": "projects/security.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -5342,7 +5342,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -5381,7 +5381,7 @@
    "others": 1,
    "newest": {
     "file": "projects/security.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -5420,7 +5420,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.md",
-    "day": "2026-12-26"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -5689,7 +5689,7 @@
    "others": 1,
    "newest": {
     "file": "projects/security.cs.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -5820,8 +5820,8 @@
    "terms": 0,
    "others": 0,
    "newest": {
-    "file": "work/homenet-public.cs.md",
-    "day": "2026-12-27"
+    "file": "work/znojemska-trzni-ochrana.cs.md",
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -6104,7 +6104,7 @@
     "flowbite-pro",
     "github-actions",
     "github-pages",
-    "dockerfile"
+    "playwright"
    ]
   },
   "Dockerfile": {
@@ -6194,8 +6194,8 @@
     "html",
     "flowbite-pro",
     "github-actions",
-    "dockerfile",
-    "playwright"
+    "playwright",
+    "dockerfile"
    ]
   },
   "Due diligence": {
@@ -6516,7 +6516,7 @@
    "others": 1,
    "newest": {
     "file": "projects/security.cs.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -6601,7 +6601,7 @@
    "others": 0,
    "newest": {
     "file": "work/korczis-github-io.cs.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -6629,7 +6629,7 @@
      "pages": 5
     },
     {
-     "name": "Shell",
+     "name": "Rust",
      "pages": 5
     },
     {
@@ -6645,7 +6645,7 @@
      "pages": 4
     },
     {
-     "name": "Rust",
+     "name": "Shell",
      "pages": 4
     },
     {
@@ -6850,7 +6850,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.cs.md",
-    "day": "2026-12-26"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -6941,7 +6941,7 @@
    "others": 0,
    "newest": {
     "file": "work/algoglyph.cs.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -6970,11 +6970,11 @@
     },
     {
      "name": "Rust",
-     "pages": 12
+     "pages": 13
     },
     {
      "name": "Shell",
-     "pages": 10
+     "pages": 9
     },
     {
      "name": "Média a umění",
@@ -7106,7 +7106,7 @@
    "others": 1,
    "newest": {
     "file": "projects/knowledge.cs.md",
-    "day": "2026-12-15"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -7204,7 +7204,7 @@
    "others": 0,
    "newest": {
     "file": "work/waveglass.cs.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -7277,7 +7277,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.cs.md",
-    "day": "2026-12-26"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -7461,7 +7461,7 @@
    "others": 1,
    "newest": {
     "file": "projects/knowledge.cs.md",
-    "day": "2026-12-15"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -7603,7 +7603,7 @@
    "others": 1,
    "newest": {
     "file": "projects/web.cs.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -7642,7 +7642,7 @@
    "others": 1,
    "newest": {
     "file": "projects/tools.cs.md",
-    "day": "2026-12-28"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -7837,7 +7837,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.cs.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -7975,7 +7975,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.cs.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -8014,7 +8014,7 @@
    "others": 1,
    "newest": {
     "file": "projects/knowledge.cs.md",
-    "day": "2026-12-15"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -8053,7 +8053,7 @@
    "others": 1,
    "newest": {
     "file": "projects/security.cs.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -8338,7 +8338,7 @@
    "others": 1,
    "newest": {
     "file": "projects/knowledge.cs.md",
-    "day": "2026-12-15"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -8481,19 +8481,19 @@
    ]
   },
   "Rust": {
-   "pages": 35,
-   "projects": 27,
+   "pages": 36,
+   "projects": 28,
    "posts": 8,
    "terms": 0,
    "others": 0,
    "newest": {
     "file": "work/algoglyph.cs.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
      "name": "JavaScript",
-     "pages": 12
+     "pages": 13
     },
     {
      "name": "Věda a vizualizace",
@@ -8513,7 +8513,7 @@
     },
     {
      "name": "HTML",
-     "pages": 4
+     "pages": 5
     },
     {
      "name": "Inženýrství AI",
@@ -8547,8 +8547,8 @@
     "repository",
     "javascript",
     "html",
-    "mcp",
-    "webassembly"
+    "alpine-js",
+    "flowbite-pro"
    ]
   },
   "SCSS": {
@@ -8594,7 +8594,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.cs.md",
-    "day": "2026-12-26"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -8683,14 +8683,14 @@
    ]
   },
   "Shell": {
-   "pages": 43,
-   "projects": 41,
+   "pages": 42,
+   "projects": 40,
    "posts": 2,
    "terms": 0,
    "others": 0,
    "newest": {
-    "file": "work/korczis-github-io.cs.md",
-    "day": "2026-12-29"
+    "file": "work/vomaste-cz.cs.md",
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -8698,11 +8698,11 @@
      "pages": 12
     },
     {
-     "name": "JavaScript",
-     "pages": 10
+     "name": "Data a GIS",
+     "pages": 9
     },
     {
-     "name": "Data a GIS",
+     "name": "JavaScript",
      "pages": 9
     },
     {
@@ -8722,11 +8722,11 @@
      "pages": 5
     },
     {
-     "name": "HTML",
-     "pages": 5
+     "name": "CSS",
+     "pages": 4
     },
     {
-     "name": "CSS",
+     "name": "HTML",
      "pages": 4
     },
     {
@@ -8748,9 +8748,9 @@
     "open-source",
     "repository",
     "dockerfile",
+    "gis",
     "javascript",
-    "nodejs",
-    "css"
+    "nodejs"
    ]
   },
   "Sledování insolvencí": {
@@ -9348,7 +9348,7 @@
    "others": 0,
    "newest": {
     "file": "work/algoglyph.cs.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -9415,7 +9415,7 @@
    "others": 1,
    "newest": {
     "file": "projects/web.cs.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -9525,7 +9525,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.cs.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -9596,7 +9596,7 @@
    "others": 1,
    "newest": {
     "file": "projects/web.cs.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -9624,10 +9624,6 @@
      "pages": 2
     },
     {
-     "name": "Shell",
-     "pages": 2
-    },
-    {
      "name": "ApacheConf",
      "pages": 1
     },
@@ -9640,11 +9636,15 @@
      "pages": 1
     },
     {
+     "name": "Rust",
+     "pages": 1
+    },
+    {
      "name": "SCSS",
      "pages": 1
     },
     {
-     "name": "Systémy a infrastruktura",
+     "name": "Shell",
      "pages": 1
     }
    ],
@@ -9737,7 +9737,7 @@
    "others": 1,
    "newest": {
     "file": "projects/knowledge.cs.md",
-    "day": "2026-12-15"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -9879,7 +9879,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.cs.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -9957,7 +9957,7 @@
    "others": 1,
    "newest": {
     "file": "projects/tools.cs.md",
-    "day": "2026-12-28"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -9996,7 +9996,7 @@
    "others": 1,
    "newest": {
     "file": "projects/tools.cs.md",
-    "day": "2026-12-28"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -10299,7 +10299,7 @@
    "others": 1,
    "newest": {
     "file": "projects/tools.cs.md",
-    "day": "2026-12-28"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -10338,7 +10338,7 @@
    "others": 1,
    "newest": {
     "file": "projects/tools.cs.md",
-    "day": "2026-12-28"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -10377,7 +10377,7 @@
    "others": 1,
    "newest": {
     "file": "projects/web.cs.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -10416,7 +10416,7 @@
    "others": 1,
    "newest": {
     "file": "projects/web.cs.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -10494,7 +10494,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.cs.md",
-    "day": "2026-12-26"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -10533,7 +10533,7 @@
    "others": 1,
    "newest": {
     "file": "projects/security.cs.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -10763,7 +10763,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.cs.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -10802,7 +10802,7 @@
    "others": 1,
    "newest": {
     "file": "projects/security.cs.md",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
    },
    "with": [
     {
@@ -10841,7 +10841,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.cs.md",
-    "day": "2026-12-26"
+    "day": "2026-12-30"
    },
    "with": [
     {

@@ -47,7 +47,7 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/astronomists).
 
-Related work in [Tools](@/projects/tools.md): [prismatic](@/work/prismatic.md) (2025), [vomaste.cz](@/work/vomaste-cz.md) (2026), [csv2psql](@/work/csv2psql.md) (2014–2026) and [kanec](@/work/kanec.md) (2019–2026).
+Related work in [Tools](@/projects/tools.md): [prismatic](@/work/prismatic.md) (2025), [csv2psql](@/work/csv2psql.md) (2014–2026), [vomaste.cz](@/work/vomaste-cz.md) (2026) and [kanec](@/work/kanec.md) (2019–2026).
 
 Its dossier, inferred from its files, relates it to [korczis.github.io](@/work/korczis-github-io.md), [U Tygra](@/work/u-tygra.md) and [vomaste.cz](@/work/vomaste-cz.md).
 

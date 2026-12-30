@@ -3,7 +3,7 @@
 title = "Nette benchmark"
 description = "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům."
 template = "work.html"
-weight = 6
+weight = 7
 updated = "2026-12-25T17:45:28Z"
 
 [taxonomies]
@@ -49,7 +49,7 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/nette-benchmark).
 
-Související práce v kategorii [Web](@/projects/web.cs.md): [the-scratch](@/work/the-scratch.cs.md) (2017–2018), [tosh](@/work/tosh.cs.md) (2019), [web-spa](@/work/web-spa.cs.md) (2017) a [korczis.github.io](@/work/korczis-github-io.cs.md) (2024–2026).
+Související práce v kategorii [Web](@/projects/web.cs.md): [the-scratch](@/work/the-scratch.cs.md) (2017–2018), [korczis.github.io](@/work/korczis-github-io.cs.md) (2024–2026), [tosh](@/work/tosh.cs.md) (2019) a [web-spa](@/work/web-spa.cs.md) (2017).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [korczis.github.io](@/work/korczis-github-io.cs.md) a [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md).
 

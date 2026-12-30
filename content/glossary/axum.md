@@ -18,8 +18,8 @@ how = "A router maps paths and methods to asynchronous functions. Each argument 
 limits = "When a function does not fit as a handler, the compiler's message is long and rarely names the cause. It brings no database layer, templates or sessions, so those are chosen separately. It runs only on Tokio."
 aliases = ["Axum"]
 reference = { title = "axum documentation", url = "https://docs.rs/axum/latest/axum/" }
-pages = ["work/nette-benchmark.md", "work/weapon.md"]
-related = ["alpine-js", "commit", "flowbite-pro", "github-actions", "github-pages", "html", "javascript", "lean"]
+pages = ["skills/market-intelligence.md", "work/nette-benchmark.md", "work/weapon.md"]
+related = ["alpine-js", "flowbite-pro", "github-actions", "html", "javascript", "playwright", "tailwind-css", "apache-echarts"]
 og_title = "axum: glossary"
 og_image = "og/glossary-axum.png"
 keywords = ["axum", "Technology", "Glossary", "Tomas Korcak"]

@@ -13,7 +13,7 @@ skill = "interactive-visualisation"
 og_title = "Interactive visualisation: skills"
 og_image = "og/skill-interactive-visualisation.png"
 schema = "skill"
-terms = ["skill", "data-visualisation", "javascript", "alpine-js", "flowbite-pro", "github-actions", "github-pages", "html", "playwright", "mcp", "rust", "tailwind-css"]
+terms = ["skill", "data-visualisation", "javascript", "alpine-js", "flowbite-pro", "github-actions", "github-pages", "html", "playwright", "apache-echarts", "rust", "tailwind-css"]
 keywords = ["Interactive visualisation", "Interactive data products and simulators", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -31,8 +31,8 @@ The concept behind it: [Data visualisation](@/glossary/data-visualisation.md).
 
 Services that draw on it: [Interactive data products and simulators](@/services/interactive-data-products.md).
 
-Practised with: [JavaScript](@/glossary/javascript.md), [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [GitHub Pages](@/glossary/github-pages.md), [HTML](@/glossary/html.md), [Playwright](@/glossary/playwright.md) and [MCP](@/glossary/mcp.md).
+Practised with: [JavaScript](@/glossary/javascript.md), [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [GitHub Pages](@/glossary/github-pages.md), [HTML](@/glossary/html.md), [Playwright](@/glossary/playwright.md) and [Apache ECharts](@/glossary/apache-echarts.md).
 
-Public work whose own words show it: [masscan](https://github.com/korczis/masscan), [nette-benchmark](https://github.com/korczis/nette-benchmark), [algoglyph](https://github.com/korczis/algoglyph) and [gooddata-graphql](https://github.com/korczis/gooddata-graphql).
+Public work whose own words show it: [algoglyph](https://github.com/korczis/algoglyph), [masscan](https://github.com/korczis/masscan), [waveglass](https://github.com/korczis/waveglass) and [nette-benchmark](https://github.com/korczis/nette-benchmark).
 
 How to read this page: the definition is the experience vocabulary's; the services, technologies, public [repositories](@/glossary/repository.md) and use cases are derived and each links to its page.

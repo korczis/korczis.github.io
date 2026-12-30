@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 30 May 2019; its lates
 
 Its source is on [GitHub](https://github.com/korczis/kanec) and [GitLab](https://gitlab.com/korczis/kanec).
 
-Related work in [Tools](@/projects/tools.md): [prismatic](@/work/prismatic.md) (2025), [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.md) (2022), [vomaste.cz](@/work/vomaste-cz.md) (2026) and [astronomists](@/work/astronomists.md) (2026).
+Related work in [Tools](@/projects/tools.md): [prismatic](@/work/prismatic.md) (2025), [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.md) (2022), [astronomists](@/work/astronomists.md) (2026) and [csv2psql](@/work/csv2psql.md) (2014–2026).
 
 Its dossier, inferred from its files, relates it to [Test-Elixir](@/work/test-elixir.md), [dj-schnapps](@/work/dj-schnapps.md) and [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.md).
 

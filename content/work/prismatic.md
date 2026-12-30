@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 24 July 2025; its late
 
 Its source is on [GitHub](https://github.com/korczis/prismatic).
 
-Related work in [Tools](@/projects/tools.md): [astronomists](@/work/astronomists.md) (2026), [vomaste.cz](@/work/vomaste-cz.md) (2026), [kanec](@/work/kanec.md) (2019–2026) and [csv2psql](@/work/csv2psql.md) (2014–2026).
+Related work in [Tools](@/projects/tools.md): [astronomists](@/work/astronomists.md) (2026), [kanec](@/work/kanec.md) (2019–2026), [csv2psql](@/work/csv2psql.md) (2014–2026) and [vomaste.cz](@/work/vomaste-cz.md) (2026).
 
 Its dossier, inferred from its files, relates it to [prismatic-blog](@/work/prismatic-blog.md) and [Majordomus](@/work/prismatic-majordomus.md).
 

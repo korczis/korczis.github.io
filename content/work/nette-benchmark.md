@@ -3,7 +3,7 @@
 title = "Nette benchmark"
 description = "What rendering a page on every request costs, measured instead of argued."
 template = "work.html"
-weight = 6
+weight = 7
 updated = "2026-12-25T17:45:28Z"
 
 [taxonomies]
@@ -49,7 +49,7 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/nette-benchmark).
 
-Related work in [Web](@/projects/web.md): [the-scratch](@/work/the-scratch.md) (2017–2018), [tosh](@/work/tosh.md) (2019), [web-spa](@/work/web-spa.md) (2017) and [korczis.github.io](@/work/korczis-github-io.md) (2024–2026).
+Related work in [Web](@/projects/web.md): [the-scratch](@/work/the-scratch.md) (2017–2018), [korczis.github.io](@/work/korczis-github-io.md) (2024–2026), [tosh](@/work/tosh.md) (2019) and [web-spa](@/work/web-spa.md) (2017).
 
 Its dossier, inferred from its files, relates it to [korczis.github.io](@/work/korczis-github-io.md) and [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.md).
 
