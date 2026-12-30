@@ -200,10 +200,20 @@ jobs:
     timeout-minutes: 15
     permissions:
       contents: write
+    env:
+      MAJORDOMUS_VERSION: v1.5.0
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
       - uses: ./.github/actions/setup
         with:
           zola: 'false'
+      # npm ci wires the hooks, and the tag is pushed through them like any push, never around them:
+      # the pre-push hook refuses a push from a machine without majordomus.
+      - name: Install majordomus
+        run: |
+          curl -fsSL https://majordomus.dev/install.sh | sh -s -- --version "$MAJORDOMUS_VERSION"
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
       - name: Production serves this commit, so its version is tagged
         run: node scripts/version.mjs --tag

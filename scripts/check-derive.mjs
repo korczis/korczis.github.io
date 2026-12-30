@@ -305,13 +305,13 @@ for (const lang of languages()) {
   check('the Monitor checks out what production serves before it judges it', order.every((at, i) => at >= 0 && at > (order[i - 1] ?? -1)), true);
 }
 
-// The majordomus pin (scripts/lib/pins.mjs): one version read from both workflows, refused when
+// The majordomus pin (scripts/lib/pins.mjs): one version read from every workflow that installs it, refused when
 // they differ or one pins none; the real tree agrees with itself.
 const PINS = join(ROOT, 'scripts/fixtures/pins');
 const pinOf = (dir) => { try { return majordomusPin(join(PINS, dir)); } catch (e) { return e.message; } };
 check('the workflows agree on the pin', pinOf('same'), 'v1.5.0');
 check('a differing pin is refused', pinOf('differ'),
-  'MAJORDOMUS_VERSION differs: .github/workflows/ci.yml v1.5.0, .github/workflows/refresh.yml v1.0.1');
+  'MAJORDOMUS_VERSION differs: .github/workflows/ci.yml v1.5.0, .github/workflows/refresh.yml v1.0.1, .github/workflows/pages.yml v1.5.0');
 check('a workflow without a pin is refused', pinOf('missing'), '.github/workflows/refresh.yml: no MAJORDOMUS_VERSION pin');
 check('this tree pins one majordomus', /^v\d+\.\d+\.\d+$/.test(majordomusPin(ROOT)), true);
 

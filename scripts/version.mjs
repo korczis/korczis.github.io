@@ -57,9 +57,9 @@ export function served(run, site = SITE) {
   const answer = (code, line, live = null) => ({ code, line, live });
   const get = (path) => run(['curl', '--http1.1', '-fsS', '-m', '30', `${site}${path}?nocache=${Date.now()}`]);
   const file = get('version.json');
-  // curl's 22 is the server's answer, a page that is not there (over HTTP/2 the same 404 is a 56, which
-  // also means a lost connection); any other failure is no answer.
-  if (file.status === 22) return answer(10, 'not yet: production has no version.json');
+  // Only a 404 says the file is not there (over HTTP/2 curl exits 56 for it, as for a lost connection).
+  // Any other refusal is no answer: GitHub Pages rate-limits a busy address with a 429.
+  if (file.status === 22 && /error: 404\b/.test(file.stderr)) return answer(10, 'not yet: production has no version.json');
   if (file.status !== 0) return answer(12, 'could not tell: production does not answer');
   let live;
   try { live = JSON.parse(file.stdout); } catch { return answer(12, 'could not tell: version.json is no JSON'); }
