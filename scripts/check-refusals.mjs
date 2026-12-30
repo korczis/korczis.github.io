@@ -176,6 +176,12 @@ const CASES = [
     expect: ['about/index.html: names 4 pictures, not 5', 'og/about-1x1.png is declared image/png 600x1200, not image/png 1200x1200'],
   },
   {
+    id: 'og-site-no-build',
+    gate: ['scripts/build-og.mjs', '--check', '--site', '{work}/no-build'],
+    status: 2,
+    expect: ['build-og.mjs: no built site at '],
+  },
+  {
     id: 'work-pages-related',
     gate: ['scripts/check-work-pages.mjs'],
     site: { [page(related)]: (html) => html.replace(/<a href="[^"]*"[^>]*\sdata-related="[^"]*"[^>]*>/, '<a>') },
