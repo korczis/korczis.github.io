@@ -38,6 +38,7 @@ The facts pages are derived from: measured snapshots (never edited by hand) and 
 | `projects.toml` | Curated catalogue of the projects this hub shows |
 | `quality.json` |  |
 | `recent.json` |  |
+| `release-version.rhai` | What a commit raises the version by (rule project.version-is-released) |
 | `role-slugs.json` |  |
 | `routes.json` |  |
 | `screens.json` |  |

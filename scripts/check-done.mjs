@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// Tests of scripts/done.mjs (gate done-lib): each of the three facts missing is "not yet" (10), each
-// answer that cannot be read is "could not tell" (12), and only all three together are done (0).
+// Tests of scripts/done.mjs (gate done-lib): each of the four facts missing is "not yet" (10), each
+// answer that cannot be read is "could not tell" (12), and only all four together are done (0).
 //
 // usage: node --test scripts/check-done.mjs
 import assert from 'node:assert/strict';
@@ -21,14 +21,16 @@ const replay = (over = {}) => (argv) => {
   const answers = {
     'git fetch': { status: 0, stdout: '' }, 'git rev-parse': { status: 0, stdout: `${HEAD}\n` },
     'origin/master': { status: 0, stdout: '' }, curl: { status: 0, stdout: `${LIVE}\n` },
+    'version.json': { status: 0, stdout: JSON.stringify({ version: '1.0.0', level: 'patch', revision: LIVE }) },
+    'io/?nocache': { status: 0, stdout: 'data-version="1.0.0"' }, 'ls-remote': { status: 0, stdout: `${LIVE}\tx` },
     [LIVE.slice(0, 40)]: { status: 0, stdout: '' }, 'runs?head_sha': { status: 0, stdout: '7\n' },
     '/jobs': { status: 0, stdout: 'success\n' }, ...over,
   };
-  const key = ['git fetch', 'git rev-parse', 'curl', 'runs?head_sha', '/jobs', 'origin/master', LIVE].find((k) => line.includes(k));
+  const key = ['git fetch', 'git rev-parse', 'version.json', 'io/?nocache', 'ls-remote', 'curl', 'runs?head_sha', '/jobs', 'origin/master', LIVE].find((k) => line.includes(k));
   return answers[key];
 };
 const cases = [
-  ['all three facts hold', {}, 0],
+  ['all four facts hold', {}, 0],
   ['the fetch fails', { 'git fetch': { status: 128, stdout: '' } }, 12],
   ['the head is no commit', { 'git rev-parse': { status: 128, stdout: '' } }, 12],
   ['git cannot compare with the trunk', { 'origin/master': { status: 128, stdout: '' } }, 12],
@@ -43,6 +45,8 @@ const cases = [
   ['served, verification failed', { '/jobs': { status: 0, stdout: 'failure\n' } }, 10],
   ['served, verification still queued', { '/jobs': { status: 0, stdout: 'queued\n' } }, 10],
   ['served, no run verified it', { 'runs?head_sha': { status: 0, stdout: '' } }, 10],
+  ['verified, not tagged', { 'ls-remote': { status: 0, stdout: '' } }, 10],
+  ['verified, the version cannot be read', { 'version.json': { status: 28, stdout: '' } }, 12],
 ];
 for (const [name, over, code] of cases) test(`${name}: exit ${code}`, () => assert.equal(judge(replay(over), 'HEAD').code, code));
 test('a command that does not exist is an answer, not a crash', () => assert.deepEqual(shell(['no-such-command-here']), { status: null, stdout: '' }));

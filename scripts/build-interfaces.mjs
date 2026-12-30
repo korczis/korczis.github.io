@@ -107,7 +107,7 @@ function openapi() {
       const rel = `${prefix}${entry.name}`;
       const translation = !prefix && languages().some((l) => !isDefault(l) && l === entry.name);
       if (entry.isDirectory() && (entry.name === 'schemas' || entry.name === '.well-known' || translation)) walk(join(dir, entry.name), `${rel}/`);
-      else if (entry.isFile() && (/\.(json|txt)$/.test(entry.name) || rel === '.well-known/api-catalog') && rel !== 'openapi.json') files.push(rel);
+      else if (entry.isFile() && (/\.(json|txt)$/.test(entry.name) || rel === '.well-known/api-catalog') && rel !== 'openapi.json' && rel !== 'version.json') files.push(rel);
     }
   };
   walk('static');
@@ -127,6 +127,8 @@ function openapi() {
     : rel.startsWith('schemas/') ? 'application/schema+json' : rel.endsWith('.json') ? 'application/json' : 'text/plain');
   for (const rel of files) add(rel, readFileSync(join(ROOT, 'static', rel), 'utf8'), typeOf(rel));
   add('sitemap.xml', '', 'application/xml');
+  // Build output, not in the tree (scripts/version.mjs), so it is described here and not read.
+  add('version.json', JSON.stringify({ description: 'The version this build of the site releases, and its commit' }), 'application/json');
   return {
     openapi: '3.1.0',
     info: {

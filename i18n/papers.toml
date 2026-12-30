@@ -195,6 +195,10 @@ cs = "Odvodit profil každého štítku"
 en = "Put the projects in order"
 cs = "Seřadit projekty"
 
+[bench_release_version]
+en = "Tell the version of a landing"
+cs = "Určit verzi nasazení"
+
 [bench_depth_page]
 en = "Measure the depth of a page"
 cs = "Změřit hloubku stránky"

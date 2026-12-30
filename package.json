@@ -1,6 +1,5 @@
 {
   "name": "korczis.github.io",
-  "version": "1.0.0",
   "private": true,
   "description": "Tomas Korcak: personal hub. Projects, live sites and the stack behind them.",
   "license": "MIT",
@@ -18,7 +17,7 @@
     "prepare": "git config core.hooksPath .githooks 2>/dev/null || true",
     "vendor": "node scripts/vendor.mjs",
     "css": "tailwindcss --input styles/app.css --output static/css/app.css --minify",
-    "assets": "npm run --silent vendor && npm run --silent css && npm run --silent core",
+    "assets": "npm run --silent vendor && npm run --silent css && npm run --silent core && node scripts/version.mjs --stamp",
     "link-graph": "node scripts/link-graph.mjs public --site https://korczis.github.io/ --policy data/link-graph.json",
     "data": "node scripts/fetch-github.mjs",
     "llms": "node scripts/build-llms.mjs",

@@ -71,6 +71,7 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `check-seo.mjs` | SEO gate over the built site (rule project.seo-derived) |
 | `check-services.mjs` | Tests of the services model (scripts/lib/services.mjs) on small fixtures |
 | `check-spotlight.mjs` | Tests of the landing's spotlight measurement (scripts/spotlight.mjs) on recorded answers, no network |
+| `check-version.mjs` | Tests of scripts/version.mjs (gate version-lib) |
 | `check-viz-layer.mjs` | Gate for rules project.viz-component-layer and project.viz-ergonomics, static (no browser) |
 | `check-work-pages.mjs` | Every original repository has its own page, complete (rule project.every-repository-page) |
 | `coverage.mjs` | New code is tested (rule project.new-code-tested) |
@@ -97,3 +98,4 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `spotlight.mjs` | The landing's spotlight, measured |
 | `vendor.mjs` | Copies the pinned browser bundles and the Inter font out of node_modules so the site self-hosts them (no CDN) |
 | `verify-all.sh` | Runs locally every gate of the one manifest (scripts/gates.mjs |
+| `version.mjs` | The version of the site (rule project.version-is-released) |

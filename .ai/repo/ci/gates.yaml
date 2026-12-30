@@ -30,7 +30,7 @@ gates:
     at-finish: true
     network: true
     runs: node scripts/done.mjs
-    summary: the head is on master, the build production serves contains it, and Verify production passed on that build
+    summary: the head is on master, the build production serves contains it, and Verify production passed on that build, and the version it shows is tagged on it
 classes:
   - id: everything
     paths: ['**']

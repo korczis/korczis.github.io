@@ -1,9 +1,10 @@
 #!/usr/bin/env node
 // Is this work done? Majordomus asks it when a task finishes (gate done, at-finish, .ai/repo/ci/gates.yaml;
-// rule fleet.done-means-deployed-and-verified). Work is done when three facts hold for the head:
+// rule fleet.done-means-deployed-and-verified). Work is done when four facts hold for the head:
 //   merged     the head is on origin/master
 //   served     the build production serves (revision.txt) contains the head
 //   verified   the job "Verify production" of the Pages run of that build succeeded
+//   released   production shows a version whose tag is on the commit it serves (scripts/version.mjs)
 // A later landing that contains the head counts: containment is asked, not equality.
 //
 // usage: node scripts/done.mjs             exit 0 done, 10 not yet, 12 could not tell
@@ -14,6 +15,7 @@ import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { ROOT } from './lib/derive.mjs';
 import { cliArgs } from './lib/cli.mjs';
+import { served as release } from './version.mjs';
 
 const SELF = join(ROOT, 'scripts/done.mjs');
 export const SITE = 'https://korczis.github.io/revision.txt';
@@ -46,7 +48,9 @@ export function judge(run, head) {
     verdicts.push(...jobs.stdout.split('\n').filter(Boolean));
   }
   if (!verdicts.includes('success')) return answer(10, `not yet: Verify production of ${served.slice(0, 8)} is ${verdicts.join(', ') || 'missing'}`);
-  return answer(0, `done: ${sha.slice(0, 8)} is on master, served by ${served.slice(0, 8)} and verified there`);
+  const tagged = release(run);
+  if (tagged.code !== 0) return answer(tagged.code, tagged.line);
+  return answer(0, `done: ${sha.slice(0, 8)} is on master, served by ${served.slice(0, 8)} and verified there, ${tagged.line}`);
 }
 
 export const shell = ([cmd, ...args]) => {
