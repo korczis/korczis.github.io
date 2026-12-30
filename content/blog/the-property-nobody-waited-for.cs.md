@@ -61,4 +61,6 @@ Bylo by snadné slovo doplnit a jít dál. Kdo tu bude psát další vlastnost, 
 
 Tohle bych udělal dřív, než uvěřím jakémukoli novému druhu testu. Schválně rozbijte věc, kterou hlídá, a podívejte se, jestli zčervená. Test, který jste viděli jen zelený, vám zatím nic neřekl.
 
+Zopakovat si to můžete v [lekci akademie](@/academy/property-that-bites.cs.md): zapněte chybu, vynechejte await a sledujte, jak test projde.
+
 Změna je [commit 48f3e471](https://github.com/korczis/korczis.github.io/commit/48f3e471). Přidává obrázky, jejich kontroly a pravidlo, které je na tomto webu v [Zole](@/glossary/zola.cs.md) drží.

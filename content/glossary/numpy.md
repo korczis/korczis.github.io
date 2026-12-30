@@ -3,7 +3,7 @@
 title = "NumPy"
 description = "The array library under scientific Python: n-dimensional arrays and vectorised maths that run as compiled code."
 template = "term.html"
-weight = 162
+weight = 166
 
 [taxonomies]
 tags = ["Glossary", "Technology"]
@@ -14,10 +14,12 @@ seo_title = "NumPy (technology)"
 term = "numpy"
 kind = "technology"
 definition = "The array library under scientific Python: n-dimensional arrays and vectorised maths that run as compiled code."
+how = "An array is one block of memory with a shape and a type, so an operation runs as a compiled loop over all of it. Slicing makes a view of the same memory, not a copy. Arrays of different shapes are stretched to match by broadcasting."
+limits = "Changing a slice changes the original, which surprises people. Integers have a fixed size and overflow without a warning. The whole array must fit in memory, and it runs on the processor; graphics cards need CuPy, JAX or PyTorch."
 aliases = []
 reference = { title = "NumPy documentation", url = "https://numpy.org/doc/stable/" }
-pages = ["work/apollo-box.md", "work/docker-datasciencetoolbox.md", "work/waveglass.md"]
-related = ["commit", "open-source", "python", "repository", "go", "jq", "nodejs", "pandas"]
+pages = ["work/apollo-box.md", "work/docker-datasciencetoolbox.md"]
+related = ["commit", "go", "jq", "nodejs", "open-source", "pandas", "python", "repository"]
 og_title = "NumPy: glossary"
 og_image = "og/glossary-numpy.png"
 keywords = ["NumPy", "Technology", "Glossary", "Tomas Korcak"]
@@ -40,12 +42,10 @@ span = 3
 height = "md"
 tone = "night"
 +++
-NumPy is part of 3 of my public repositories, from 2014 to 2026.
+NumPy is part of 2 of my public repositories, from 2014 to 2015.
 
-What it was for: [Data and GIS](@/projects/data.md) (1), [Science and visualisation](@/projects/science.md) (1) and [Systems and infrastructure](@/projects/systems.md) (1).
+What it was for: [Data and GIS](@/projects/data.md) (1) and [Systems and infrastructure](@/projects/systems.md) (1).
 
-Most recently: [waveglass](@/work/waveglass.md): Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools; [docker-datasciencetoolbox](@/work/docker-datasciencetoolbox.md): Dockerized http://datasciencetoolbox.org; [apollo-box](@/work/apollo-box.md): All needed data science stuff in one box.
-
-1 of these projects runs as a live site.
+Most recently: [docker-datasciencetoolbox](@/work/docker-datasciencetoolbox.md): Dockerized http://datasciencetoolbox.org; [apollo-box](@/work/apollo-box.md): All needed data science stuff in one box.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses NumPy: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links NumPy to the repositories and to the other languages and technologies they use together.

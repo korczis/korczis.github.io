@@ -14,10 +14,12 @@ seo_title = "PHP (programovací jazyk)"
 term = "php"
 kind = "language"
 definition = "Skriptovací jazyk určený pro web, který na serveru generuje stránky."
+how = "Každý požadavek začne s čistým stavem, spustí soubor a všechno zapomene, takže únik paměti nebo pád poškodí jen jednoho návštěvníka. Přeložený kód zůstává mezi požadavky v paměti. Typy parametrů a výsledků lze uvést a kontrolují se za běhu."
+limits = "Jména a pořadí parametrů starých funkcí nemají řád. Dlouhá spojení a práce na pozadí se do modelu bez dalších nástrojů nehodí. Mnoho rad na webu pochází z verzí se zvyky, které jsou dnes nebezpečné."
 aliases = []
 reference = { title = "php.net", url = "https://www.php.net/" }
 pages = ["projects/web.cs.md", "work/docks.cs.md", "work/nette-benchmark.cs.md"]
-related = ["dockerfile", "repository", "commit", "elixir", "html", "javascript", "nette", "open-source"]
+related = ["dockerfile", "repository", "alpine-js", "commit", "elixir", "flowbite-pro", "html", "javascript"]
 og_title = "PHP: slovník"
 og_image = "og/cs-glossary-php.png"
 keywords = ["PHP", "Programovací jazyk", "Slovník", "Tomáš Korčák"]

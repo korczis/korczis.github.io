@@ -14,6 +14,8 @@ seo_title = "Go (programming language)"
 term = "go"
 kind = "language"
 definition = "A compiled language from Google with goroutines and channels for concurrency, used for network services and command-line tools."
+how = "The word go starts a function beside the others, and the runtime spreads thousands of them over a few threads. Channels hand values between them. A type satisfies an interface simply by having its methods, and a program is built into one file with no other needs."
+limits = "Every error is handled by hand, which makes code long and honest. Two functions writing one variable are not stopped by the compiler; a detector finds them only when it happens. The language is small on purpose, and some miss what it leaves out."
 aliases = ["Golang"]
 reference = { title = "The Go Programming Language", url = "https://go.dev/doc/" }
 pages = ["work/apollo-box.md", "work/docker-datasciencetoolbox.md", "work/rest-hello-world-benchmark.md"]

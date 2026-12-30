@@ -107,6 +107,7 @@ jobs:
       - uses: ./.github/actions/setup
         with:
           browser: 'true'
+          lean: 'true'
       # Every offline gate, from the one list (scripts/gates.mjs); ci: false gates say why they skip.
       # --keep-going: one failing gate (a missing secret) must not hide every other gate's verdict.
       # Every node process of the gates writes V8's coverage there (rule project.new-code-tested).

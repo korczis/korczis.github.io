@@ -11,22 +11,32 @@
     {
       "id": "nodejs",
       "name": "Node.js",
-      "repos": 43
+      "repos": 46
     },
     {
       "id": "github-pages",
       "name": "GitHub Pages",
-      "repos": 27
-    },
-    {
-      "id": "github-actions",
-      "name": "GitHub Actions",
-      "repos": 25
+      "repos": 30
     },
     {
       "id": "tailwind-css",
       "name": "Tailwind CSS",
-      "repos": 24
+      "repos": 29
+    },
+    {
+      "id": "github-actions",
+      "name": "GitHub Actions",
+      "repos": 28
+    },
+    {
+      "id": "flowbite-pro",
+      "name": "Flowbite Pro",
+      "repos": 26
+    },
+    {
+      "id": "playwright",
+      "name": "Playwright",
+      "repos": 25
     },
     {
       "id": "travis-ci",
@@ -39,16 +49,6 @@
       "repos": 23
     },
     {
-      "id": "flowbite-pro",
-      "name": "Flowbite Pro",
-      "repos": 22
-    },
-    {
-      "id": "playwright",
-      "name": "Playwright",
-      "repos": 22
-    },
-    {
       "id": "postgresql",
       "name": "PostgreSQL",
       "repos": 22
@@ -56,21 +56,26 @@
     {
       "id": "alpine-js",
       "name": "Alpine.js",
-      "repos": 17
+      "repos": 21
     },
     {
       "id": "apache-echarts",
       "name": "Apache ECharts",
-      "repos": 14
+      "repos": 16
     },
     {
       "id": "axe-core",
       "name": "axe-core",
-      "repos": 13
+      "repos": 15
     },
     {
       "id": "zola",
       "name": "Zola",
+      "repos": 15
+    },
+    {
+      "id": "mcp",
+      "name": "MCP",
       "repos": 13
     },
     {
@@ -79,8 +84,8 @@
       "repos": 12
     },
     {
-      "id": "mcp",
-      "name": "MCP",
+      "id": "p5-js",
+      "name": "p5.js",
       "repos": 11
     },
     {
@@ -96,11 +101,6 @@
     {
       "id": "openapi",
       "name": "OpenAPI",
-      "repos": 9
-    },
-    {
-      "id": "p5-js",
-      "name": "p5.js",
       "repos": 9
     },
     {
@@ -126,6 +126,11 @@
     {
       "id": "express",
       "name": "Express",
+      "repos": 8
+    },
+    {
+      "id": "webassembly",
+      "name": "WebAssembly",
       "repos": 8
     },
     {
@@ -166,11 +171,6 @@
     {
       "id": "rhai",
       "name": "Rhai",
-      "repos": 7
-    },
-    {
-      "id": "webassembly",
-      "name": "WebAssembly",
       "repos": 7
     },
     {
@@ -339,6 +339,11 @@
       "repos": 4
     },
     {
+      "id": "webmcp",
+      "name": "WebMCP",
+      "repos": 4
+    },
+    {
       "id": "dotnet",
       "name": ".NET",
       "repos": 3
@@ -399,11 +404,6 @@
       "repos": 3
     },
     {
-      "id": "numpy",
-      "name": "NumPy",
-      "repos": 3
-    },
-    {
       "id": "plug",
       "name": "Plug",
       "repos": 3
@@ -456,11 +456,6 @@
     {
       "id": "webgl",
       "name": "WebGL",
-      "repos": 3
-    },
-    {
-      "id": "webmcp",
-      "name": "WebMCP",
       "repos": 3
     },
     {
@@ -576,6 +571,11 @@
     {
       "id": "nokogiri",
       "name": "Nokogiri",
+      "repos": 2
+    },
+    {
+      "id": "numpy",
+      "name": "NumPy",
       "repos": 2
     },
     {
@@ -1054,6 +1054,7 @@
             "WebGL",
             "Three.js",
             "Mermaid",
+            "CodeMirror",
             "Vite",
             "Vitest",
             "Playwright",
@@ -1140,13 +1141,15 @@
             "Flowbite Pro",
             "Software-defined radio",
             "MCP",
-            "NumPy",
             "Web Audio",
             "Web Workers",
             "WebMCP",
             "OpenAPI",
+            "Cytoscape.js",
+            "ELK",
             "Tailwind CSS",
             "Alpine.js",
+            "Zola",
             "Playwright",
             "axe-core",
             "systemd",
@@ -1185,7 +1188,16 @@
             "Alpine.js",
             "Flowbite Pro",
             "MCP",
-            "OpenAPI"
+            "OpenAPI",
+            "axum",
+            "WebAssembly",
+            "Zola",
+            "Tailwind CSS",
+            "CodeMirror",
+            "ELK",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -1251,7 +1263,19 @@
             "Rhai",
             "WebAssembly",
             "Zola",
-            "Majordomus"
+            "Majordomus",
+            "Ed25519",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "ELK",
+            "Apache ECharts",
+            "Playwright",
+            "MCP",
+            "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -1284,6 +1308,7 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Cytoscape.js",
+            "ELK",
             "Mermaid",
             "Vitest",
             "Playwright",
@@ -1369,6 +1394,7 @@
             "JSON Schema",
             "OpenAPI",
             "Rhai",
+            "Ed25519",
             "Tailwind CSS",
             "Flowbite Pro",
             "Alpine.js",
@@ -1407,7 +1433,20 @@
             "Rust",
             "Elixir",
             "Nette",
-            "Dockerfile"
+            "Dockerfile",
+            "axum",
+            "EEx and HEEx",
+            "Node.js",
+            "Lean",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Apache ECharts",
+            "p5.js",
+            "Playwright",
+            "MCP",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -1551,6 +1590,7 @@
             "Alpine.js",
             "Cytoscape.js",
             "Apache ECharts",
+            "p5.js",
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
@@ -1584,9 +1624,14 @@
             "PostgreSQL",
             "GLI",
             "RSpec",
+            "Node.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Playwright",
+            "axe-core",
             "GitHub Actions",
-            "GitHub Pages",
-            "Playwright"
+            "GitHub Pages"
           ]
         },
         {
@@ -1619,7 +1664,12 @@
             "serde",
             "rand",
             "env_logger",
+            "Node.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
             "Playwright",
+            "axe-core",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -2931,7 +2981,8 @@
             "PostgreSQL",
             "webpack",
             "Dockerfile",
-            "Rust"
+            "Rust",
+            "ELK"
           ]
         },
         {
@@ -4060,6 +4111,7 @@
             "WebGL",
             "Three.js",
             "Mermaid",
+            "CodeMirror",
             "Vite",
             "Vitest",
             "Playwright",
@@ -4138,6 +4190,7 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Cytoscape.js",
+            "ELK",
             "Mermaid",
             "Vitest",
             "Playwright",
@@ -4603,9 +4656,14 @@
             "PostgreSQL",
             "GLI",
             "RSpec",
+            "Node.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Playwright",
+            "axe-core",
             "GitHub Actions",
-            "GitHub Pages",
-            "Playwright"
+            "GitHub Pages"
           ]
         },
         {
@@ -5400,7 +5458,8 @@
           "share": 3.5,
           "via": [
             "code",
-            "topic"
+            "topic",
+            "files"
           ],
           "supervised": false,
           "uses": [
@@ -5411,7 +5470,20 @@
             "Rust",
             "Elixir",
             "Nette",
-            "Dockerfile"
+            "Dockerfile",
+            "axum",
+            "EEx and HEEx",
+            "Node.js",
+            "Lean",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Apache ECharts",
+            "p5.js",
+            "Playwright",
+            "MCP",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -6379,7 +6451,8 @@
             "PostgreSQL",
             "webpack",
             "Dockerfile",
-            "Rust"
+            "Rust",
+            "ELK"
           ]
         },
         {
@@ -7241,6 +7314,7 @@
             "WebGL",
             "Three.js",
             "Mermaid",
+            "CodeMirror",
             "Vite",
             "Vitest",
             "Playwright",
@@ -7285,13 +7359,15 @@
             "Flowbite Pro",
             "Software-defined radio",
             "MCP",
-            "NumPy",
             "Web Audio",
             "Web Workers",
             "WebMCP",
             "OpenAPI",
+            "Cytoscape.js",
+            "ELK",
             "Tailwind CSS",
             "Alpine.js",
+            "Zola",
             "Playwright",
             "axe-core",
             "systemd",
@@ -7318,7 +7394,8 @@
             "primary",
             "code",
             "stack",
-            "topic"
+            "topic",
+            "files"
           ],
           "supervised": true,
           "uses": [
@@ -7333,7 +7410,16 @@
             "Alpine.js",
             "Flowbite Pro",
             "MCP",
-            "OpenAPI"
+            "OpenAPI",
+            "axum",
+            "WebAssembly",
+            "Zola",
+            "Tailwind CSS",
+            "CodeMirror",
+            "ELK",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -7355,7 +7441,8 @@
             "primary",
             "code",
             "stack",
-            "topic"
+            "topic",
+            "files"
           ],
           "supervised": true,
           "uses": [
@@ -7366,7 +7453,19 @@
             "Rhai",
             "WebAssembly",
             "Zola",
-            "Majordomus"
+            "Majordomus",
+            "Ed25519",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "ELK",
+            "Apache ECharts",
+            "Playwright",
+            "MCP",
+            "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -7453,6 +7552,7 @@
             "JSON Schema",
             "OpenAPI",
             "Rhai",
+            "Ed25519",
             "Tailwind CSS",
             "Flowbite Pro",
             "Alpine.js",
@@ -7480,7 +7580,8 @@
           "share": 4,
           "via": [
             "code",
-            "topic"
+            "topic",
+            "files"
           ],
           "supervised": false,
           "uses": [
@@ -7491,7 +7592,20 @@
             "Rust",
             "Elixir",
             "Nette",
-            "Dockerfile"
+            "Dockerfile",
+            "axum",
+            "EEx and HEEx",
+            "Node.js",
+            "Lean",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Apache ECharts",
+            "p5.js",
+            "Playwright",
+            "MCP",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -7567,6 +7681,7 @@
             "Alpine.js",
             "Cytoscape.js",
             "Apache ECharts",
+            "p5.js",
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
@@ -7602,7 +7717,12 @@
             "serde",
             "rand",
             "env_logger",
+            "Node.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
             "Playwright",
+            "axe-core",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -8032,7 +8152,8 @@
             "PostgreSQL",
             "webpack",
             "Dockerfile",
-            "Rust"
+            "Rust",
+            "ELK"
           ]
         },
         {
@@ -8629,8 +8750,7 @@
           "primary": false,
           "share": null,
           "via": [
-            "stack",
-            "files"
+            "stack"
           ],
           "supervised": true,
           "uses": [
@@ -8645,13 +8765,15 @@
             "Flowbite Pro",
             "Software-defined radio",
             "MCP",
-            "NumPy",
             "Web Audio",
             "Web Workers",
             "WebMCP",
             "OpenAPI",
+            "Cytoscape.js",
+            "ELK",
             "Tailwind CSS",
             "Alpine.js",
+            "Zola",
             "Playwright",
             "axe-core",
             "systemd",
@@ -9473,7 +9595,16 @@
             "Alpine.js",
             "Flowbite Pro",
             "MCP",
-            "OpenAPI"
+            "OpenAPI",
+            "axum",
+            "WebAssembly",
+            "Zola",
+            "Tailwind CSS",
+            "CodeMirror",
+            "ELK",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -9549,6 +9680,7 @@
             "JSON Schema",
             "OpenAPI",
             "Rhai",
+            "Ed25519",
             "Tailwind CSS",
             "Flowbite Pro",
             "Alpine.js",
@@ -11009,6 +11141,7 @@
             "WebGL",
             "Three.js",
             "Mermaid",
+            "CodeMirror",
             "Vite",
             "Vitest",
             "Playwright",
@@ -11091,13 +11224,15 @@
             "Flowbite Pro",
             "Software-defined radio",
             "MCP",
-            "NumPy",
             "Web Audio",
             "Web Workers",
             "WebMCP",
             "OpenAPI",
+            "Cytoscape.js",
+            "ELK",
             "Tailwind CSS",
             "Alpine.js",
+            "Zola",
             "Playwright",
             "axe-core",
             "systemd",
@@ -11136,7 +11271,16 @@
             "Alpine.js",
             "Flowbite Pro",
             "MCP",
-            "OpenAPI"
+            "OpenAPI",
+            "axum",
+            "WebAssembly",
+            "Zola",
+            "Tailwind CSS",
+            "CodeMirror",
+            "ELK",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -11202,7 +11346,19 @@
             "Rhai",
             "WebAssembly",
             "Zola",
-            "Majordomus"
+            "Majordomus",
+            "Ed25519",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "ELK",
+            "Apache ECharts",
+            "Playwright",
+            "MCP",
+            "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -11240,6 +11396,7 @@
             "JSON Schema",
             "OpenAPI",
             "Rhai",
+            "Ed25519",
             "Tailwind CSS",
             "Flowbite Pro",
             "Alpine.js",
@@ -11277,7 +11434,20 @@
             "Rust",
             "Elixir",
             "Nette",
-            "Dockerfile"
+            "Dockerfile",
+            "axum",
+            "EEx and HEEx",
+            "Node.js",
+            "Lean",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Apache ECharts",
+            "p5.js",
+            "Playwright",
+            "MCP",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -11412,9 +11582,14 @@
             "PostgreSQL",
             "GLI",
             "RSpec",
+            "Node.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Playwright",
+            "axe-core",
             "GitHub Actions",
-            "GitHub Pages",
-            "Playwright"
+            "GitHub Pages"
           ]
         },
         {
@@ -11445,7 +11620,12 @@
             "serde",
             "rand",
             "env_logger",
+            "Node.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
             "Playwright",
+            "axe-core",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -12332,7 +12512,8 @@
             "PostgreSQL",
             "webpack",
             "Dockerfile",
-            "Rust"
+            "Rust",
+            "ELK"
           ]
         },
         {
@@ -12658,7 +12839,16 @@
             "Alpine.js",
             "Flowbite Pro",
             "MCP",
-            "OpenAPI"
+            "OpenAPI",
+            "axum",
+            "WebAssembly",
+            "Zola",
+            "Tailwind CSS",
+            "CodeMirror",
+            "ELK",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -12827,9 +13017,14 @@
             "PostgreSQL",
             "GLI",
             "RSpec",
+            "Node.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Playwright",
+            "axe-core",
             "GitHub Actions",
-            "GitHub Pages",
-            "Playwright"
+            "GitHub Pages"
           ]
         },
         {
@@ -12860,7 +13055,12 @@
             "serde",
             "rand",
             "env_logger",
+            "Node.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
             "Playwright",
+            "axe-core",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -13431,7 +13631,8 @@
             "PostgreSQL",
             "webpack",
             "Dockerfile",
-            "Rust"
+            "Rust",
+            "ELK"
           ]
         },
         {
@@ -13732,6 +13933,7 @@
             "Alpine.js",
             "Cytoscape.js",
             "Apache ECharts",
+            "p5.js",
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
@@ -14884,7 +15086,8 @@
           "primary": false,
           "share": null,
           "via": [
-            "stack"
+            "stack",
+            "files"
           ],
           "supervised": false,
           "uses": [
@@ -14895,7 +15098,20 @@
             "Rust",
             "Elixir",
             "Nette",
-            "Dockerfile"
+            "Dockerfile",
+            "axum",
+            "EEx and HEEx",
+            "Node.js",
+            "Lean",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Apache ECharts",
+            "p5.js",
+            "Playwright",
+            "MCP",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -15500,7 +15716,8 @@
             "PostgreSQL",
             "webpack",
             "Dockerfile",
-            "Rust"
+            "Rust",
+            "ELK"
           ]
         },
         {
@@ -16002,25 +16219,25 @@
       "name": "Flowbite Pro",
       "kind": "technology",
       "counts": {
-        "repos": 22,
+        "repos": 26,
         "primary": 0,
-        "sites": 20,
-        "work": 22,
+        "sites": 24,
+        "work": 26,
         "engagements": 1
       },
       "first": 2014,
       "last": 2026,
       "categories": [
         {
-          "key": "media",
-          "n": 4
-        },
-        {
           "key": "science",
-          "n": 4
+          "n": 5
         },
         {
           "key": "security",
+          "n": 5
+        },
+        {
+          "key": "media",
           "n": 4
         },
         {
@@ -16028,11 +16245,15 @@
           "n": 3
         },
         {
+          "key": "web",
+          "n": 3
+        },
+        {
           "key": "knowledge",
           "n": 2
         },
         {
-          "key": "web",
+          "key": "tools",
           "n": 2
         },
         {
@@ -16041,10 +16262,6 @@
         },
         {
           "key": "systems",
-          "n": 1
-        },
-        {
-          "key": "tools",
           "n": 1
         }
       ],
@@ -16086,6 +16303,7 @@
             "WebGL",
             "Three.js",
             "Mermaid",
+            "CodeMirror",
             "Vite",
             "Vitest",
             "Playwright",
@@ -16170,13 +16388,15 @@
             "Flowbite Pro",
             "Software-defined radio",
             "MCP",
-            "NumPy",
             "Web Audio",
             "Web Workers",
             "WebMCP",
             "OpenAPI",
+            "Cytoscape.js",
+            "ELK",
             "Tailwind CSS",
             "Alpine.js",
+            "Zola",
             "Playwright",
             "axe-core",
             "systemd",
@@ -16200,7 +16420,8 @@
           "primary": false,
           "share": null,
           "via": [
-            "stack"
+            "stack",
+            "files"
           ],
           "supervised": true,
           "uses": [
@@ -16215,7 +16436,16 @@
             "Alpine.js",
             "Flowbite Pro",
             "MCP",
-            "OpenAPI"
+            "OpenAPI",
+            "axum",
+            "WebAssembly",
+            "Zola",
+            "Tailwind CSS",
+            "CodeMirror",
+            "ELK",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -16255,6 +16485,48 @@
           ]
         },
         {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "work": true,
+          "slug": "grand-finale",
+          "site": "https://ifever.dev/en/",
+          "category": "security",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
+          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
+          "created": "2026-12-17",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Lean",
+            "Rhai",
+            "WebAssembly",
+            "Zola",
+            "Majordomus",
+            "Ed25519",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "ELK",
+            "Apache ECharts",
+            "Playwright",
+            "MCP",
+            "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "homenet-public",
           "title": "homenet",
           "url": "https://github.com/korczis/homenet-public",
@@ -16283,6 +16555,7 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Cytoscape.js",
+            "ELK",
             "Mermaid",
             "Vitest",
             "Playwright",
@@ -16369,12 +16642,56 @@
             "JSON Schema",
             "OpenAPI",
             "Rhai",
+            "Ed25519",
             "Tailwind CSS",
             "Flowbite Pro",
             "Alpine.js",
             "Cytoscape.js",
             "Apache ECharts",
             "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "nette-benchmark",
+          "title": "Nette benchmark",
+          "url": "https://github.com/korczis/nette-benchmark",
+          "work": true,
+          "slug": "nette-benchmark",
+          "site": "https://korczis.github.io/nette-benchmark/",
+          "category": "web",
+          "description": "What does rendering a page on every request cost? Nette measured against bare PHP, Rust, Elixir, a response cache and static files on ten machines. Paper, academy, raw data.",
+          "summary": "A subset of this hub reimplemented in the Nette framework and measured against bare PHP, Rust, Elixir, a response cache and static files, on several machines with intervals. With a paper, an academy of interactive lessons, the raw data and the correction of its own first result.",
+          "summary_cs": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, akademií interaktivních lekcí, surovými daty a opravou vlastního prvního výsledku.",
+          "created": "2026-12-24",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Latte",
+            "HTML",
+            "PHP",
+            "Rust",
+            "Elixir",
+            "Nette",
+            "Dockerfile",
+            "axum",
+            "EEx and HEEx",
+            "Node.js",
+            "Lean",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Apache ECharts",
+            "p5.js",
+            "Playwright",
+            "MCP",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -16484,7 +16801,83 @@
             "Alpine.js",
             "Cytoscape.js",
             "Apache ECharts",
+            "p5.js",
             "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "csv2psql",
+          "title": "csv2psql",
+          "url": "https://github.com/korczis/csv2psql",
+          "work": true,
+          "slug": "csv2psql",
+          "site": "https://korczis.github.io/csv2psql/",
+          "category": "tools",
+          "description": "Tool for transforming CSV into SQL statements for insert or update into DB",
+          "summary": "Turns CSV into insert or update statements for PostgreSQL.",
+          "summary_cs": "Převádí CSV na příkazy insert nebo update pro PostgreSQL.",
+          "created": "2014-08-31",
+          "pushed": "2026-12-18",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Ruby",
+            "HTML",
+            "CSS",
+            "PostgreSQL",
+            "GLI",
+            "RSpec",
+            "Node.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "maze-rs",
+          "title": "maze-rs",
+          "url": "https://github.com/korczis/maze-rs",
+          "work": true,
+          "slug": "maze-rs",
+          "site": "https://korczis.github.io/maze-rs/",
+          "category": "science",
+          "description": "Maze for Programmers (Rust)",
+          "summary": "Maze generation algorithms from the book, in Rust.",
+          "summary_cs": "Algoritmy generování bludišť z knihy, v Rustu.",
+          "created": "2016-11-11",
+          "pushed": "2026-12-18",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Rust",
+            "HTML",
+            "CSS",
+            "clap",
+            "serde",
+            "rand",
+            "env_logger",
+            "Node.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Playwright",
+            "axe-core",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -16947,30 +17340,34 @@
       "name": "Tailwind CSS",
       "kind": "technology",
       "counts": {
-        "repos": 24,
+        "repos": 29,
         "primary": 0,
-        "sites": 19,
-        "work": 24,
+        "sites": 24,
+        "work": 29,
         "engagements": 1
       },
-      "first": 2024,
+      "first": 2014,
       "last": 2026,
       "categories": [
+        {
+          "key": "science",
+          "n": 5
+        },
+        {
+          "key": "tools",
+          "n": 5
+        },
         {
           "key": "media",
           "n": 4
         },
         {
-          "key": "science",
-          "n": 4
-        },
-        {
-          "key": "tools",
+          "key": "security",
           "n": 4
         },
         {
           "key": "web",
-          "n": 3
+          "n": 4
         },
         {
           "key": "ai",
@@ -16982,10 +17379,6 @@
         },
         {
           "key": "knowledge",
-          "n": 2
-        },
-        {
-          "key": "security",
           "n": 2
         },
         {
@@ -17030,6 +17423,7 @@
             "WebGL",
             "Three.js",
             "Mermaid",
+            "CodeMirror",
             "Vite",
             "Vitest",
             "Playwright",
@@ -17113,16 +17507,61 @@
             "Flowbite Pro",
             "Software-defined radio",
             "MCP",
-            "NumPy",
             "Web Audio",
             "Web Workers",
             "WebMCP",
             "OpenAPI",
+            "Cytoscape.js",
+            "ELK",
             "Tailwind CSS",
             "Alpine.js",
+            "Zola",
             "Playwright",
             "axe-core",
             "systemd",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "work": true,
+          "slug": "weapon",
+          "site": "https://korczis.github.io/weapon/",
+          "category": "security",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "summary": "Drives masscan, a software radio and your own scripts from one place, over a command line, an HTTP API with Swagger UI, and MCP tools. Its scan command starts only inside the scope agreed with the client and written in a file; scripts you run through it are not checked against that scope. The site has written-up use cases and the services offered.",
+          "summary_cs": "Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.",
+          "created": "2026-12-25",
+          "pushed": "2026-12-29",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Lean",
+            "Shell",
+            "Rhai",
+            "Cytoscape.js",
+            "Alpine.js",
+            "Flowbite Pro",
+            "MCP",
+            "OpenAPI",
+            "axum",
+            "WebAssembly",
+            "Zola",
+            "Tailwind CSS",
+            "CodeMirror",
+            "ELK",
+            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -17164,6 +17603,48 @@
           ]
         },
         {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "work": true,
+          "slug": "grand-finale",
+          "site": "https://ifever.dev/en/",
+          "category": "security",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
+          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
+          "created": "2026-12-17",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Lean",
+            "Rhai",
+            "WebAssembly",
+            "Zola",
+            "Majordomus",
+            "Ed25519",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "ELK",
+            "Apache ECharts",
+            "Playwright",
+            "MCP",
+            "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "homenet-public",
           "title": "homenet",
           "url": "https://github.com/korczis/homenet-public",
@@ -17192,6 +17673,7 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Cytoscape.js",
+            "ELK",
             "Mermaid",
             "Vitest",
             "Playwright",
@@ -17277,12 +17759,56 @@
             "JSON Schema",
             "OpenAPI",
             "Rhai",
+            "Ed25519",
             "Tailwind CSS",
             "Flowbite Pro",
             "Alpine.js",
             "Cytoscape.js",
             "Apache ECharts",
             "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "nette-benchmark",
+          "title": "Nette benchmark",
+          "url": "https://github.com/korczis/nette-benchmark",
+          "work": true,
+          "slug": "nette-benchmark",
+          "site": "https://korczis.github.io/nette-benchmark/",
+          "category": "web",
+          "description": "What does rendering a page on every request cost? Nette measured against bare PHP, Rust, Elixir, a response cache and static files on ten machines. Paper, academy, raw data.",
+          "summary": "A subset of this hub reimplemented in the Nette framework and measured against bare PHP, Rust, Elixir, a response cache and static files, on several machines with intervals. With a paper, an academy of interactive lessons, the raw data and the correction of its own first result.",
+          "summary_cs": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, akademií interaktivních lekcí, surovými daty a opravou vlastního prvního výsledku.",
+          "created": "2026-12-24",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Latte",
+            "HTML",
+            "PHP",
+            "Rust",
+            "Elixir",
+            "Nette",
+            "Dockerfile",
+            "axum",
+            "EEx and HEEx",
+            "Node.js",
+            "Lean",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Apache ECharts",
+            "p5.js",
+            "Playwright",
+            "MCP",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -17355,6 +17881,81 @@
             "Flowbite Pro",
             "pytest",
             "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "csv2psql",
+          "title": "csv2psql",
+          "url": "https://github.com/korczis/csv2psql",
+          "work": true,
+          "slug": "csv2psql",
+          "site": "https://korczis.github.io/csv2psql/",
+          "category": "tools",
+          "description": "Tool for transforming CSV into SQL statements for insert or update into DB",
+          "summary": "Turns CSV into insert or update statements for PostgreSQL.",
+          "summary_cs": "Převádí CSV na příkazy insert nebo update pro PostgreSQL.",
+          "created": "2014-08-31",
+          "pushed": "2026-12-18",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Ruby",
+            "HTML",
+            "CSS",
+            "PostgreSQL",
+            "GLI",
+            "RSpec",
+            "Node.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "maze-rs",
+          "title": "maze-rs",
+          "url": "https://github.com/korczis/maze-rs",
+          "work": true,
+          "slug": "maze-rs",
+          "site": "https://korczis.github.io/maze-rs/",
+          "category": "science",
+          "description": "Maze for Programmers (Rust)",
+          "summary": "Maze generation algorithms from the book, in Rust.",
+          "summary_cs": "Algoritmy generování bludišť z knihy, v Rustu.",
+          "created": "2016-11-11",
+          "pushed": "2026-12-18",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Rust",
+            "HTML",
+            "CSS",
+            "clap",
+            "serde",
+            "rand",
+            "env_logger",
+            "Node.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Playwright",
+            "axe-core",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -17942,10 +18543,10 @@
       "name": "Alpine.js",
       "kind": "technology",
       "counts": {
-        "repos": 17,
+        "repos": 21,
         "primary": 0,
-        "sites": 16,
-        "work": 17,
+        "sites": 20,
+        "work": 21,
         "engagements": 1
       },
       "first": 2014,
@@ -17953,11 +18554,11 @@
       "categories": [
         {
           "key": "science",
-          "n": 4
+          "n": 5
         },
         {
           "key": "security",
-          "n": 4
+          "n": 5
         },
         {
           "key": "ai",
@@ -17965,6 +18566,10 @@
         },
         {
           "key": "web",
+          "n": 3
+        },
+        {
+          "key": "tools",
           "n": 2
         },
         {
@@ -17977,10 +18582,6 @@
         },
         {
           "key": "media",
-          "n": 1
-        },
-        {
-          "key": "tools",
           "n": 1
         }
       ],
@@ -18022,6 +18623,7 @@
             "WebGL",
             "Three.js",
             "Mermaid",
+            "CodeMirror",
             "Vite",
             "Vitest",
             "Playwright",
@@ -18105,13 +18707,15 @@
             "Flowbite Pro",
             "Software-defined radio",
             "MCP",
-            "NumPy",
             "Web Audio",
             "Web Workers",
             "WebMCP",
             "OpenAPI",
+            "Cytoscape.js",
+            "ELK",
             "Tailwind CSS",
             "Alpine.js",
+            "Zola",
             "Playwright",
             "axe-core",
             "systemd",
@@ -18135,7 +18739,8 @@
           "primary": false,
           "share": null,
           "via": [
-            "stack"
+            "stack",
+            "files"
           ],
           "supervised": true,
           "uses": [
@@ -18150,7 +18755,16 @@
             "Alpine.js",
             "Flowbite Pro",
             "MCP",
-            "OpenAPI"
+            "OpenAPI",
+            "axum",
+            "WebAssembly",
+            "Zola",
+            "Tailwind CSS",
+            "CodeMirror",
+            "ELK",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -18185,6 +18799,48 @@
             "Alpine.js",
             "p5.js",
             "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "work": true,
+          "slug": "grand-finale",
+          "site": "https://ifever.dev/en/",
+          "category": "security",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
+          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
+          "created": "2026-12-17",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Lean",
+            "Rhai",
+            "WebAssembly",
+            "Zola",
+            "Majordomus",
+            "Ed25519",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "ELK",
+            "Apache ECharts",
+            "Playwright",
+            "MCP",
+            "WebMCP",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -18268,12 +18924,56 @@
             "JSON Schema",
             "OpenAPI",
             "Rhai",
+            "Ed25519",
             "Tailwind CSS",
             "Flowbite Pro",
             "Alpine.js",
             "Cytoscape.js",
             "Apache ECharts",
             "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "nette-benchmark",
+          "title": "Nette benchmark",
+          "url": "https://github.com/korczis/nette-benchmark",
+          "work": true,
+          "slug": "nette-benchmark",
+          "site": "https://korczis.github.io/nette-benchmark/",
+          "category": "web",
+          "description": "What does rendering a page on every request cost? Nette measured against bare PHP, Rust, Elixir, a response cache and static files on ten machines. Paper, academy, raw data.",
+          "summary": "A subset of this hub reimplemented in the Nette framework and measured against bare PHP, Rust, Elixir, a response cache and static files, on several machines with intervals. With a paper, an academy of interactive lessons, the raw data and the correction of its own first result.",
+          "summary_cs": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, akademií interaktivních lekcí, surovými daty a opravou vlastního prvního výsledku.",
+          "created": "2026-12-24",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Latte",
+            "HTML",
+            "PHP",
+            "Rust",
+            "Elixir",
+            "Nette",
+            "Dockerfile",
+            "axum",
+            "EEx and HEEx",
+            "Node.js",
+            "Lean",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Apache ECharts",
+            "p5.js",
+            "Playwright",
+            "MCP",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -18383,7 +19083,83 @@
             "Alpine.js",
             "Cytoscape.js",
             "Apache ECharts",
+            "p5.js",
             "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "csv2psql",
+          "title": "csv2psql",
+          "url": "https://github.com/korczis/csv2psql",
+          "work": true,
+          "slug": "csv2psql",
+          "site": "https://korczis.github.io/csv2psql/",
+          "category": "tools",
+          "description": "Tool for transforming CSV into SQL statements for insert or update into DB",
+          "summary": "Turns CSV into insert or update statements for PostgreSQL.",
+          "summary_cs": "Převádí CSV na příkazy insert nebo update pro PostgreSQL.",
+          "created": "2014-08-31",
+          "pushed": "2026-12-18",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Ruby",
+            "HTML",
+            "CSS",
+            "PostgreSQL",
+            "GLI",
+            "RSpec",
+            "Node.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "maze-rs",
+          "title": "maze-rs",
+          "url": "https://github.com/korczis/maze-rs",
+          "work": true,
+          "slug": "maze-rs",
+          "site": "https://korczis.github.io/maze-rs/",
+          "category": "science",
+          "description": "Maze for Programmers (Rust)",
+          "summary": "Maze generation algorithms from the book, in Rust.",
+          "summary_cs": "Algoritmy generování bludišť z knihy, v Rustu.",
+          "created": "2016-11-11",
+          "pushed": "2026-12-18",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Rust",
+            "HTML",
+            "CSS",
+            "clap",
+            "serde",
+            "rand",
+            "env_logger",
+            "Node.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Playwright",
+            "axe-core",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -18694,10 +19470,10 @@
       "name": "Cytoscape.js",
       "kind": "technology",
       "counts": {
-        "repos": 7,
+        "repos": 9,
         "primary": 0,
-        "sites": 6,
-        "work": 7,
+        "sites": 8,
+        "work": 9,
         "engagements": 0
       },
       "first": 2014,
@@ -18705,7 +19481,7 @@
       "categories": [
         {
           "key": "security",
-          "n": 2
+          "n": 3
         },
         {
           "key": "ai",
@@ -18717,6 +19493,10 @@
         },
         {
           "key": "media",
+          "n": 1
+        },
+        {
+          "key": "science",
           "n": 1
         },
         {
@@ -18770,6 +19550,53 @@
           ]
         },
         {
+          "name": "waveglass",
+          "title": "waveglass",
+          "url": "https://github.com/korczis/waveglass",
+          "work": true,
+          "slug": "waveglass",
+          "site": "https://korczis.github.io/waveglass/",
+          "category": "science",
+          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
+          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-29",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Rust",
+            "Lean",
+            "Rhai",
+            "HTML",
+            "Python",
+            "WebAssembly",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "Software-defined radio",
+            "MCP",
+            "Web Audio",
+            "Web Workers",
+            "WebMCP",
+            "OpenAPI",
+            "Cytoscape.js",
+            "ELK",
+            "Tailwind CSS",
+            "Alpine.js",
+            "Zola",
+            "Playwright",
+            "axe-core",
+            "systemd",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "weapon",
           "title": "weapon",
           "url": "https://github.com/korczis/weapon",
@@ -18785,7 +19612,8 @@
           "primary": false,
           "share": null,
           "via": [
-            "stack"
+            "stack",
+            "files"
           ],
           "supervised": true,
           "uses": [
@@ -18800,7 +19628,58 @@
             "Alpine.js",
             "Flowbite Pro",
             "MCP",
-            "OpenAPI"
+            "OpenAPI",
+            "axum",
+            "WebAssembly",
+            "Zola",
+            "Tailwind CSS",
+            "CodeMirror",
+            "ELK",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "work": true,
+          "slug": "grand-finale",
+          "site": "https://ifever.dev/en/",
+          "category": "security",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
+          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
+          "created": "2026-12-17",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Lean",
+            "Rhai",
+            "WebAssembly",
+            "Zola",
+            "Majordomus",
+            "Ed25519",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "ELK",
+            "Apache ECharts",
+            "Playwright",
+            "MCP",
+            "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -18832,6 +19711,7 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Cytoscape.js",
+            "ELK",
             "Mermaid",
             "Vitest",
             "Playwright",
@@ -18874,6 +19754,7 @@
             "JSON Schema",
             "OpenAPI",
             "Rhai",
+            "Ed25519",
             "Tailwind CSS",
             "Flowbite Pro",
             "Alpine.js",
@@ -18917,6 +19798,7 @@
             "Alpine.js",
             "Cytoscape.js",
             "Apache ECharts",
+            "p5.js",
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
@@ -19007,10 +19889,10 @@
       "name": "Apache ECharts",
       "kind": "technology",
       "counts": {
-        "repos": 14,
+        "repos": 16,
         "primary": 0,
-        "sites": 13,
-        "work": 14,
+        "sites": 15,
+        "work": 16,
         "engagements": 0
       },
       "first": 2014,
@@ -19025,6 +19907,10 @@
           "n": 3
         },
         {
+          "key": "security",
+          "n": 3
+        },
+        {
           "key": "knowledge",
           "n": 2
         },
@@ -19033,15 +19919,11 @@
           "n": 2
         },
         {
-          "key": "security",
+          "key": "web",
           "n": 2
         },
         {
           "key": "systems",
-          "n": 1
-        },
-        {
-          "key": "web",
           "n": 1
         }
       ],
@@ -19082,6 +19964,7 @@
             "WebGL",
             "Three.js",
             "Mermaid",
+            "CodeMirror",
             "Vite",
             "Vitest",
             "Playwright",
@@ -19167,16 +20050,60 @@
             "Flowbite Pro",
             "Software-defined radio",
             "MCP",
-            "NumPy",
             "Web Audio",
             "Web Workers",
             "WebMCP",
             "OpenAPI",
+            "Cytoscape.js",
+            "ELK",
             "Tailwind CSS",
             "Alpine.js",
+            "Zola",
             "Playwright",
             "axe-core",
             "systemd",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "work": true,
+          "slug": "grand-finale",
+          "site": "https://ifever.dev/en/",
+          "category": "security",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
+          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
+          "created": "2026-12-17",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Lean",
+            "Rhai",
+            "WebAssembly",
+            "Zola",
+            "Majordomus",
+            "Ed25519",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "ELK",
+            "Apache ECharts",
+            "Playwright",
+            "MCP",
+            "WebMCP",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -19211,6 +20138,7 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Cytoscape.js",
+            "ELK",
             "Mermaid",
             "Vitest",
             "Playwright",
@@ -19297,12 +20225,56 @@
             "JSON Schema",
             "OpenAPI",
             "Rhai",
+            "Ed25519",
             "Tailwind CSS",
             "Flowbite Pro",
             "Alpine.js",
             "Cytoscape.js",
             "Apache ECharts",
             "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "nette-benchmark",
+          "title": "Nette benchmark",
+          "url": "https://github.com/korczis/nette-benchmark",
+          "work": true,
+          "slug": "nette-benchmark",
+          "site": "https://korczis.github.io/nette-benchmark/",
+          "category": "web",
+          "description": "What does rendering a page on every request cost? Nette measured against bare PHP, Rust, Elixir, a response cache and static files on ten machines. Paper, academy, raw data.",
+          "summary": "A subset of this hub reimplemented in the Nette framework and measured against bare PHP, Rust, Elixir, a response cache and static files, on several machines with intervals. With a paper, an academy of interactive lessons, the raw data and the correction of its own first result.",
+          "summary_cs": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, akademií interaktivních lekcí, surovými daty a opravou vlastního prvního výsledku.",
+          "created": "2026-12-24",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Latte",
+            "HTML",
+            "PHP",
+            "Rust",
+            "Elixir",
+            "Nette",
+            "Dockerfile",
+            "axum",
+            "EEx and HEEx",
+            "Node.js",
+            "Lean",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Apache ECharts",
+            "p5.js",
+            "Playwright",
+            "MCP",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -19340,6 +20312,7 @@
             "Alpine.js",
             "Cytoscape.js",
             "Apache ECharts",
+            "p5.js",
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
@@ -19709,13 +20682,13 @@
       "name": "p5.js",
       "kind": "technology",
       "counts": {
-        "repos": 9,
+        "repos": 11,
         "primary": 0,
-        "sites": 8,
-        "work": 9,
+        "sites": 10,
+        "work": 11,
         "engagements": 0
       },
-      "first": 2024,
+      "first": 2014,
       "last": 2026,
       "categories": [
         {
@@ -19727,6 +20700,10 @@
           "n": 2
         },
         {
+          "key": "web",
+          "n": 2
+        },
+        {
           "key": "ai",
           "n": 1
         },
@@ -19735,11 +20712,11 @@
           "n": 1
         },
         {
-          "key": "tools",
+          "key": "security",
           "n": 1
         },
         {
-          "key": "web",
+          "key": "tools",
           "n": 1
         }
       ],
@@ -19781,6 +20758,7 @@
             "WebGL",
             "Three.js",
             "Mermaid",
+            "CodeMirror",
             "Vite",
             "Vitest",
             "Playwright",
@@ -19948,12 +20926,56 @@
             "JSON Schema",
             "OpenAPI",
             "Rhai",
+            "Ed25519",
             "Tailwind CSS",
             "Flowbite Pro",
             "Alpine.js",
             "Cytoscape.js",
             "Apache ECharts",
             "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "nette-benchmark",
+          "title": "Nette benchmark",
+          "url": "https://github.com/korczis/nette-benchmark",
+          "work": true,
+          "slug": "nette-benchmark",
+          "site": "https://korczis.github.io/nette-benchmark/",
+          "category": "web",
+          "description": "What does rendering a page on every request cost? Nette measured against bare PHP, Rust, Elixir, a response cache and static files on ten machines. Paper, academy, raw data.",
+          "summary": "A subset of this hub reimplemented in the Nette framework and measured against bare PHP, Rust, Elixir, a response cache and static files, on several machines with intervals. With a paper, an academy of interactive lessons, the raw data and the correction of its own first result.",
+          "summary_cs": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, akademií interaktivních lekcí, surovými daty a opravou vlastního prvního výsledku.",
+          "created": "2026-12-24",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Latte",
+            "HTML",
+            "PHP",
+            "Rust",
+            "Elixir",
+            "Nette",
+            "Dockerfile",
+            "axum",
+            "EEx and HEEx",
+            "Node.js",
+            "Lean",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Apache ECharts",
+            "p5.js",
+            "Playwright",
+            "MCP",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -19990,6 +21012,45 @@
             "esbuild",
             "Playwright",
             "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "masscan",
+          "title": "masscan surfaces",
+          "url": "https://github.com/korczis/masscan",
+          "work": true,
+          "slug": "masscan",
+          "site": "https://korczis.github.io/masscan/",
+          "category": "security",
+          "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
+          "summary": "A fork of Robert Graham's masscan that scans as the original does. One contract, checked against masscan's C source, gives every option and function a typed HTTP API with Swagger UI, MCP tools, WebMCP tools in the browser, GraphQL with GraphiQL, a web page and a command line, in one process that systemd can keep running. The operator sets the network and the rate, long scans are jobs with events, and each operation has its tests, example, benchmark and page.",
+          "summary_cs": "Fork programu masscan Roberta Grahama, který skenuje stejně jako originál. Jeden kontrakt, ověřovaný proti zdrojovému kódu masscanu v C, dává každé volbě a funkci typované HTTP API se Swagger UI, nástroje MCP, nástroje WebMCP v prohlížeči, GraphQL s GraphiQL, webovou stránku a příkazovou řádku, vše v jednom procesu, o který se může starat systemd. Síť a rychlost určuje provozovatel, dlouhé skeny jsou úlohy s událostmi a každá operace má své testy, příklad, benchmark a stránku.",
+          "created": "2014-09-26",
+          "pushed": "2026-12-19",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "C",
+            "JavaScript",
+            "Rust",
+            "MCP",
+            "GraphQL",
+            "OpenAPI",
+            "Claude Code",
+            "WebMCP",
+            "Node.js",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
+            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -20120,10 +21181,10 @@
       "name": "Zola",
       "kind": "technology",
       "counts": {
-        "repos": 13,
+        "repos": 15,
         "primary": 0,
-        "sites": 11,
-        "work": 13,
+        "sites": 13,
+        "work": 15,
         "engagements": 0
       },
       "first": 2024,
@@ -20131,6 +21192,10 @@
       "categories": [
         {
           "key": "media",
+          "n": 3
+        },
+        {
+          "key": "security",
           "n": 3
         },
         {
@@ -20142,15 +21207,15 @@
           "n": 2
         },
         {
-          "key": "security",
-          "n": 2
-        },
-        {
           "key": "tools",
           "n": 2
         },
         {
           "key": "knowledge",
+          "n": 1
+        },
+        {
+          "key": "science",
           "n": 1
         }
       ],
@@ -20194,6 +21259,96 @@
             "Playwright",
             "axe-core",
             "GitHub Actions"
+          ]
+        },
+        {
+          "name": "waveglass",
+          "title": "waveglass",
+          "url": "https://github.com/korczis/waveglass",
+          "work": true,
+          "slug": "waveglass",
+          "site": "https://korczis.github.io/waveglass/",
+          "category": "science",
+          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
+          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-29",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Rust",
+            "Lean",
+            "Rhai",
+            "HTML",
+            "Python",
+            "WebAssembly",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "Software-defined radio",
+            "MCP",
+            "Web Audio",
+            "Web Workers",
+            "WebMCP",
+            "OpenAPI",
+            "Cytoscape.js",
+            "ELK",
+            "Tailwind CSS",
+            "Alpine.js",
+            "Zola",
+            "Playwright",
+            "axe-core",
+            "systemd",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "work": true,
+          "slug": "weapon",
+          "site": "https://korczis.github.io/weapon/",
+          "category": "security",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "summary": "Drives masscan, a software radio and your own scripts from one place, over a command line, an HTTP API with Swagger UI, and MCP tools. Its scan command starts only inside the scope agreed with the client and written in a file; scripts you run through it are not checked against that scope. The site has written-up use cases and the services offered.",
+          "summary_cs": "Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.",
+          "created": "2026-12-25",
+          "pushed": "2026-12-29",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Lean",
+            "Shell",
+            "Rhai",
+            "Cytoscape.js",
+            "Alpine.js",
+            "Flowbite Pro",
+            "MCP",
+            "OpenAPI",
+            "axum",
+            "WebAssembly",
+            "Zola",
+            "Tailwind CSS",
+            "CodeMirror",
+            "ELK",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -20249,7 +21404,8 @@
           "share": null,
           "via": [
             "stack",
-            "topic"
+            "topic",
+            "files"
           ],
           "supervised": true,
           "uses": [
@@ -20260,7 +21416,19 @@
             "Rhai",
             "WebAssembly",
             "Zola",
-            "Majordomus"
+            "Majordomus",
+            "Ed25519",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "ELK",
+            "Apache ECharts",
+            "Playwright",
+            "MCP",
+            "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -20299,6 +21467,7 @@
             "JSON Schema",
             "OpenAPI",
             "Rhai",
+            "Ed25519",
             "Tailwind CSS",
             "Flowbite Pro",
             "Alpine.js",
@@ -20725,6 +21894,7 @@
             "WebGL",
             "Three.js",
             "Mermaid",
+            "CodeMirror",
             "Vite",
             "Vitest",
             "Playwright",
@@ -20803,7 +21973,19 @@
             "Rhai",
             "WebAssembly",
             "Zola",
-            "Majordomus"
+            "Majordomus",
+            "Ed25519",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "ELK",
+            "Apache ECharts",
+            "Playwright",
+            "MCP",
+            "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -21048,13 +22230,15 @@
             "Flowbite Pro",
             "Software-defined radio",
             "MCP",
-            "NumPy",
             "Web Audio",
             "Web Workers",
             "WebMCP",
             "OpenAPI",
+            "Cytoscape.js",
+            "ELK",
             "Tailwind CSS",
             "Alpine.js",
+            "Zola",
             "Playwright",
             "axe-core",
             "systemd",
@@ -21078,7 +22262,8 @@
           "primary": false,
           "share": null,
           "via": [
-            "topic"
+            "topic",
+            "files"
           ],
           "supervised": true,
           "uses": [
@@ -21093,7 +22278,16 @@
             "Alpine.js",
             "Flowbite Pro",
             "MCP",
-            "OpenAPI"
+            "OpenAPI",
+            "axum",
+            "WebAssembly",
+            "Zola",
+            "Tailwind CSS",
+            "CodeMirror",
+            "ELK",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -21174,6 +22368,7 @@
             "JSON Schema",
             "OpenAPI",
             "Rhai",
+            "Ed25519",
             "Tailwind CSS",
             "Flowbite Pro",
             "Alpine.js",
@@ -21219,6 +22414,7 @@
             "Alpine.js",
             "Cytoscape.js",
             "Apache ECharts",
+            "p5.js",
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
@@ -21387,10 +22583,10 @@
       "name": "MCP",
       "kind": "technology",
       "counts": {
-        "repos": 11,
+        "repos": 13,
         "primary": 0,
-        "sites": 11,
-        "work": 11,
+        "sites": 13,
+        "work": 13,
         "engagements": 0
       },
       "first": 2014,
@@ -21405,15 +22601,19 @@
           "n": 3
         },
         {
+          "key": "security",
+          "n": 3
+        },
+        {
           "key": "data",
           "n": 2
         },
         {
-          "key": "security",
-          "n": 2
+          "key": "systems",
+          "n": 1
         },
         {
-          "key": "systems",
+          "key": "web",
           "n": 1
         }
       ],
@@ -21453,6 +22653,7 @@
             "WebGL",
             "Three.js",
             "Mermaid",
+            "CodeMirror",
             "Vite",
             "Vitest",
             "Playwright",
@@ -21496,13 +22697,15 @@
             "Flowbite Pro",
             "Software-defined radio",
             "MCP",
-            "NumPy",
             "Web Audio",
             "Web Workers",
             "WebMCP",
             "OpenAPI",
+            "Cytoscape.js",
+            "ELK",
             "Tailwind CSS",
             "Alpine.js",
+            "Zola",
             "Playwright",
             "axe-core",
             "systemd",
@@ -21526,7 +22729,8 @@
           "primary": false,
           "share": null,
           "via": [
-            "topic"
+            "topic",
+            "files"
           ],
           "supervised": true,
           "uses": [
@@ -21541,7 +22745,58 @@
             "Alpine.js",
             "Flowbite Pro",
             "MCP",
-            "OpenAPI"
+            "OpenAPI",
+            "axum",
+            "WebAssembly",
+            "Zola",
+            "Tailwind CSS",
+            "CodeMirror",
+            "ELK",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "work": true,
+          "slug": "grand-finale",
+          "site": "https://ifever.dev/en/",
+          "category": "security",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
+          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
+          "created": "2026-12-17",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Lean",
+            "Rhai",
+            "WebAssembly",
+            "Zola",
+            "Majordomus",
+            "Ed25519",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "ELK",
+            "Apache ECharts",
+            "Playwright",
+            "MCP",
+            "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -21574,6 +22829,7 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Cytoscape.js",
+            "ELK",
             "Mermaid",
             "Vitest",
             "Playwright",
@@ -21661,12 +22917,56 @@
             "JSON Schema",
             "OpenAPI",
             "Rhai",
+            "Ed25519",
             "Tailwind CSS",
             "Flowbite Pro",
             "Alpine.js",
             "Cytoscape.js",
             "Apache ECharts",
             "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "nette-benchmark",
+          "title": "Nette benchmark",
+          "url": "https://github.com/korczis/nette-benchmark",
+          "work": true,
+          "slug": "nette-benchmark",
+          "site": "https://korczis.github.io/nette-benchmark/",
+          "category": "web",
+          "description": "What does rendering a page on every request cost? Nette measured against bare PHP, Rust, Elixir, a response cache and static files on ten machines. Paper, academy, raw data.",
+          "summary": "A subset of this hub reimplemented in the Nette framework and measured against bare PHP, Rust, Elixir, a response cache and static files, on several machines with intervals. With a paper, an academy of interactive lessons, the raw data and the correction of its own first result.",
+          "summary_cs": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, akademií interaktivních lekcí, surovými daty a opravou vlastního prvního výsledku.",
+          "created": "2026-12-24",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Latte",
+            "HTML",
+            "PHP",
+            "Rust",
+            "Elixir",
+            "Nette",
+            "Dockerfile",
+            "axum",
+            "EEx and HEEx",
+            "Node.js",
+            "Lean",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Apache ECharts",
+            "p5.js",
+            "Playwright",
+            "MCP",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -21706,6 +23006,7 @@
             "Alpine.js",
             "Cytoscape.js",
             "Apache ECharts",
+            "p5.js",
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
@@ -21877,10 +23178,10 @@
       "name": "WebMCP",
       "kind": "technology",
       "counts": {
-        "repos": 3,
+        "repos": 4,
         "primary": 0,
-        "sites": 3,
-        "work": 3,
+        "sites": 4,
+        "work": 4,
         "engagements": 0
       },
       "first": 2014,
@@ -21892,7 +23193,7 @@
         },
         {
           "key": "security",
-          "n": 1
+          "n": 2
         }
       ],
       "repos": [
@@ -21931,6 +23232,7 @@
             "WebGL",
             "Three.js",
             "Mermaid",
+            "CodeMirror",
             "Vite",
             "Vitest",
             "Playwright",
@@ -21973,16 +23275,60 @@
             "Flowbite Pro",
             "Software-defined radio",
             "MCP",
-            "NumPy",
             "Web Audio",
             "Web Workers",
             "WebMCP",
             "OpenAPI",
+            "Cytoscape.js",
+            "ELK",
             "Tailwind CSS",
             "Alpine.js",
+            "Zola",
             "Playwright",
             "axe-core",
             "systemd",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "work": true,
+          "slug": "grand-finale",
+          "site": "https://ifever.dev/en/",
+          "category": "security",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
+          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
+          "created": "2026-12-17",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Lean",
+            "Rhai",
+            "WebAssembly",
+            "Zola",
+            "Majordomus",
+            "Ed25519",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "ELK",
+            "Apache ECharts",
+            "Playwright",
+            "MCP",
+            "WebMCP",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -22021,6 +23367,7 @@
             "Alpine.js",
             "Cytoscape.js",
             "Apache ECharts",
+            "p5.js",
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
@@ -22127,9 +23474,14 @@
             "PostgreSQL",
             "GLI",
             "RSpec",
+            "Node.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Playwright",
+            "axe-core",
             "GitHub Actions",
-            "GitHub Pages",
-            "Playwright"
+            "GitHub Pages"
           ]
         },
         {
@@ -22465,7 +23817,8 @@
             "PostgreSQL",
             "webpack",
             "Dockerfile",
-            "Rust"
+            "Rust",
+            "ELK"
           ]
         },
         {
@@ -22997,13 +24350,15 @@
             "Flowbite Pro",
             "Software-defined radio",
             "MCP",
-            "NumPy",
             "Web Audio",
             "Web Workers",
             "WebMCP",
             "OpenAPI",
+            "Cytoscape.js",
+            "ELK",
             "Tailwind CSS",
             "Alpine.js",
+            "Zola",
             "Playwright",
             "axe-core",
             "systemd",
@@ -23140,10 +24495,10 @@
       "name": "GitHub Pages",
       "kind": "technology",
       "counts": {
-        "repos": 27,
+        "repos": 30,
         "primary": 0,
-        "sites": 25,
-        "work": 27,
+        "sites": 28,
+        "work": 30,
         "engagements": 0
       },
       "first": 2014,
@@ -23151,6 +24506,10 @@
       "categories": [
         {
           "key": "science",
+          "n": 5
+        },
+        {
+          "key": "security",
           "n": 5
         },
         {
@@ -23162,15 +24521,11 @@
           "n": 4
         },
         {
-          "key": "ai",
-          "n": 3
-        },
-        {
-          "key": "security",
-          "n": 3
-        },
-        {
           "key": "web",
+          "n": 4
+        },
+        {
+          "key": "ai",
           "n": 3
         },
         {
@@ -23222,6 +24577,7 @@
             "WebGL",
             "Three.js",
             "Mermaid",
+            "CodeMirror",
             "Vite",
             "Vitest",
             "Playwright",
@@ -23305,16 +24661,61 @@
             "Flowbite Pro",
             "Software-defined radio",
             "MCP",
-            "NumPy",
             "Web Audio",
             "Web Workers",
             "WebMCP",
             "OpenAPI",
+            "Cytoscape.js",
+            "ELK",
             "Tailwind CSS",
             "Alpine.js",
+            "Zola",
             "Playwright",
             "axe-core",
             "systemd",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "work": true,
+          "slug": "weapon",
+          "site": "https://korczis.github.io/weapon/",
+          "category": "security",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "summary": "Drives masscan, a software radio and your own scripts from one place, over a command line, an HTTP API with Swagger UI, and MCP tools. Its scan command starts only inside the scope agreed with the client and written in a file; scripts you run through it are not checked against that scope. The site has written-up use cases and the services offered.",
+          "summary_cs": "Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.",
+          "created": "2026-12-25",
+          "pushed": "2026-12-29",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Lean",
+            "Shell",
+            "Rhai",
+            "Cytoscape.js",
+            "Alpine.js",
+            "Flowbite Pro",
+            "MCP",
+            "OpenAPI",
+            "axum",
+            "WebAssembly",
+            "Zola",
+            "Tailwind CSS",
+            "CodeMirror",
+            "ELK",
+            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -23356,6 +24757,48 @@
           ]
         },
         {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "work": true,
+          "slug": "grand-finale",
+          "site": "https://ifever.dev/en/",
+          "category": "security",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
+          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
+          "created": "2026-12-17",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Lean",
+            "Rhai",
+            "WebAssembly",
+            "Zola",
+            "Majordomus",
+            "Ed25519",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "ELK",
+            "Apache ECharts",
+            "Playwright",
+            "MCP",
+            "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "homenet-public",
           "title": "homenet",
           "url": "https://github.com/korczis/homenet-public",
@@ -23384,6 +24827,7 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Cytoscape.js",
+            "ELK",
             "Mermaid",
             "Vitest",
             "Playwright",
@@ -23470,12 +24914,56 @@
             "JSON Schema",
             "OpenAPI",
             "Rhai",
+            "Ed25519",
             "Tailwind CSS",
             "Flowbite Pro",
             "Alpine.js",
             "Cytoscape.js",
             "Apache ECharts",
             "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "nette-benchmark",
+          "title": "Nette benchmark",
+          "url": "https://github.com/korczis/nette-benchmark",
+          "work": true,
+          "slug": "nette-benchmark",
+          "site": "https://korczis.github.io/nette-benchmark/",
+          "category": "web",
+          "description": "What does rendering a page on every request cost? Nette measured against bare PHP, Rust, Elixir, a response cache and static files on ten machines. Paper, academy, raw data.",
+          "summary": "A subset of this hub reimplemented in the Nette framework and measured against bare PHP, Rust, Elixir, a response cache and static files, on several machines with intervals. With a paper, an academy of interactive lessons, the raw data and the correction of its own first result.",
+          "summary_cs": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, akademií interaktivních lekcí, surovými daty a opravou vlastního prvního výsledku.",
+          "created": "2026-12-24",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Latte",
+            "HTML",
+            "PHP",
+            "Rust",
+            "Elixir",
+            "Nette",
+            "Dockerfile",
+            "axum",
+            "EEx and HEEx",
+            "Node.js",
+            "Lean",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Apache ECharts",
+            "p5.js",
+            "Playwright",
+            "MCP",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -23585,6 +25073,7 @@
             "Alpine.js",
             "Cytoscape.js",
             "Apache ECharts",
+            "p5.js",
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
@@ -23617,9 +25106,14 @@
             "PostgreSQL",
             "GLI",
             "RSpec",
+            "Node.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Playwright",
+            "axe-core",
             "GitHub Actions",
-            "GitHub Pages",
-            "Playwright"
+            "GitHub Pages"
           ]
         },
         {
@@ -23650,7 +25144,12 @@
             "serde",
             "rand",
             "env_logger",
+            "Node.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
             "Playwright",
+            "axe-core",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -24427,6 +25926,7 @@
             "WebGL",
             "Three.js",
             "Mermaid",
+            "CodeMirror",
             "Vite",
             "Vitest",
             "Playwright",
@@ -24454,7 +25954,8 @@
           "primary": false,
           "share": 7.5,
           "via": [
-            "code"
+            "code",
+            "files"
           ],
           "supervised": true,
           "uses": [
@@ -24469,13 +25970,15 @@
             "Flowbite Pro",
             "Software-defined radio",
             "MCP",
-            "NumPy",
             "Web Audio",
             "Web Workers",
             "WebMCP",
             "OpenAPI",
+            "Cytoscape.js",
+            "ELK",
             "Tailwind CSS",
             "Alpine.js",
+            "Zola",
             "Playwright",
             "axe-core",
             "systemd",
@@ -24500,7 +26003,8 @@
           "share": null,
           "via": [
             "stack",
-            "topic"
+            "topic",
+            "files"
           ],
           "supervised": true,
           "uses": [
@@ -24515,7 +26019,16 @@
             "Alpine.js",
             "Flowbite Pro",
             "MCP",
-            "OpenAPI"
+            "OpenAPI",
+            "axum",
+            "WebAssembly",
+            "Zola",
+            "Tailwind CSS",
+            "CodeMirror",
+            "ELK",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -24534,7 +26047,8 @@
           "primary": false,
           "share": null,
           "via": [
-            "stack"
+            "stack",
+            "files"
           ],
           "supervised": true,
           "uses": [
@@ -24545,7 +26059,19 @@
             "Rhai",
             "WebAssembly",
             "Zola",
-            "Majordomus"
+            "Majordomus",
+            "Ed25519",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "ELK",
+            "Apache ECharts",
+            "Playwright",
+            "MCP",
+            "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -24626,6 +26152,7 @@
             "JSON Schema",
             "OpenAPI",
             "Rhai",
+            "Ed25519",
             "Tailwind CSS",
             "Flowbite Pro",
             "Alpine.js",
@@ -25982,10 +27509,10 @@
       "name": "EEx and HEEx",
       "kind": "language",
       "counts": {
-        "repos": 4,
+        "repos": 5,
         "primary": 0,
-        "sites": 0,
-        "work": 4,
+        "sites": 1,
+        "work": 5,
         "engagements": 0
       },
       "first": 2016,
@@ -25997,10 +27524,53 @@
         },
         {
           "key": "web",
-          "n": 1
+          "n": 2
         }
       ],
       "repos": [
+        {
+          "name": "nette-benchmark",
+          "title": "Nette benchmark",
+          "url": "https://github.com/korczis/nette-benchmark",
+          "work": true,
+          "slug": "nette-benchmark",
+          "site": "https://korczis.github.io/nette-benchmark/",
+          "category": "web",
+          "description": "What does rendering a page on every request cost? Nette measured against bare PHP, Rust, Elixir, a response cache and static files on ten machines. Paper, academy, raw data.",
+          "summary": "A subset of this hub reimplemented in the Nette framework and measured against bare PHP, Rust, Elixir, a response cache and static files, on several machines with intervals. With a paper, an academy of interactive lessons, the raw data and the correction of its own first result.",
+          "summary_cs": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, akademií interaktivních lekcí, surovými daty a opravou vlastního prvního výsledku.",
+          "created": "2026-12-24",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Latte",
+            "HTML",
+            "PHP",
+            "Rust",
+            "Elixir",
+            "Nette",
+            "Dockerfile",
+            "axum",
+            "EEx and HEEx",
+            "Node.js",
+            "Lean",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Apache ECharts",
+            "p5.js",
+            "Playwright",
+            "MCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
         {
           "name": "korczis.gitlab.io",
           "title": "korczis.gitlab.io",
@@ -26194,6 +27764,7 @@
             "WebGL",
             "Three.js",
             "Mermaid",
+            "CodeMirror",
             "Vite",
             "Vitest",
             "Playwright",
@@ -26234,6 +27805,7 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Cytoscape.js",
+            "ELK",
             "Mermaid",
             "Vitest",
             "Playwright",
@@ -26277,6 +27849,7 @@
             "JSON Schema",
             "OpenAPI",
             "Rhai",
+            "Ed25519",
             "Tailwind CSS",
             "Flowbite Pro",
             "Alpine.js",
@@ -26582,6 +28155,7 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Cytoscape.js",
+            "ELK",
             "Mermaid",
             "Vitest",
             "Playwright",
@@ -26777,6 +28351,7 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Cytoscape.js",
+            "ELK",
             "Mermaid",
             "Vitest",
             "Playwright",
@@ -26791,10 +28366,10 @@
       "name": "Playwright",
       "kind": "technology",
       "counts": {
-        "repos": 22,
+        "repos": 25,
         "primary": 0,
-        "sites": 21,
-        "work": 22,
+        "sites": 24,
+        "work": 25,
         "engagements": 1
       },
       "first": 2014,
@@ -26806,10 +28381,14 @@
         },
         {
           "key": "security",
-          "n": 3
+          "n": 5
         },
         {
           "key": "tools",
+          "n": 3
+        },
+        {
+          "key": "web",
           "n": 3
         },
         {
@@ -26826,10 +28405,6 @@
         },
         {
           "key": "media",
-          "n": 2
-        },
-        {
-          "key": "web",
           "n": 2
         },
         {
@@ -26873,6 +28448,7 @@
             "WebGL",
             "Three.js",
             "Mermaid",
+            "CodeMirror",
             "Vite",
             "Vitest",
             "Playwright",
@@ -26955,16 +28531,61 @@
             "Flowbite Pro",
             "Software-defined radio",
             "MCP",
-            "NumPy",
             "Web Audio",
             "Web Workers",
             "WebMCP",
             "OpenAPI",
+            "Cytoscape.js",
+            "ELK",
             "Tailwind CSS",
             "Alpine.js",
+            "Zola",
             "Playwright",
             "axe-core",
             "systemd",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "work": true,
+          "slug": "weapon",
+          "site": "https://korczis.github.io/weapon/",
+          "category": "security",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "summary": "Drives masscan, a software radio and your own scripts from one place, over a command line, an HTTP API with Swagger UI, and MCP tools. Its scan command starts only inside the scope agreed with the client and written in a file; scripts you run through it are not checked against that scope. The site has written-up use cases and the services offered.",
+          "summary_cs": "Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.",
+          "created": "2026-12-25",
+          "pushed": "2026-12-29",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Lean",
+            "Shell",
+            "Rhai",
+            "Cytoscape.js",
+            "Alpine.js",
+            "Flowbite Pro",
+            "MCP",
+            "OpenAPI",
+            "axum",
+            "WebAssembly",
+            "Zola",
+            "Tailwind CSS",
+            "CodeMirror",
+            "ELK",
+            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -27006,6 +28627,48 @@
           ]
         },
         {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "work": true,
+          "slug": "grand-finale",
+          "site": "https://ifever.dev/en/",
+          "category": "security",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
+          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
+          "created": "2026-12-17",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Lean",
+            "Rhai",
+            "WebAssembly",
+            "Zola",
+            "Majordomus",
+            "Ed25519",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "ELK",
+            "Apache ECharts",
+            "Playwright",
+            "MCP",
+            "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "homenet-public",
           "title": "homenet",
           "url": "https://github.com/korczis/homenet-public",
@@ -27034,6 +28697,7 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Cytoscape.js",
+            "ELK",
             "Mermaid",
             "Vitest",
             "Playwright",
@@ -27082,6 +28746,49 @@
             "OpenAPI",
             "MCP",
             "GitHub Actions"
+          ]
+        },
+        {
+          "name": "nette-benchmark",
+          "title": "Nette benchmark",
+          "url": "https://github.com/korczis/nette-benchmark",
+          "work": true,
+          "slug": "nette-benchmark",
+          "site": "https://korczis.github.io/nette-benchmark/",
+          "category": "web",
+          "description": "What does rendering a page on every request cost? Nette measured against bare PHP, Rust, Elixir, a response cache and static files on ten machines. Paper, academy, raw data.",
+          "summary": "A subset of this hub reimplemented in the Nette framework and measured against bare PHP, Rust, Elixir, a response cache and static files, on several machines with intervals. With a paper, an academy of interactive lessons, the raw data and the correction of its own first result.",
+          "summary_cs": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, akademií interaktivních lekcí, surovými daty a opravou vlastního prvního výsledku.",
+          "created": "2026-12-24",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Latte",
+            "HTML",
+            "PHP",
+            "Rust",
+            "Elixir",
+            "Nette",
+            "Dockerfile",
+            "axum",
+            "EEx and HEEx",
+            "Node.js",
+            "Lean",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Apache ECharts",
+            "p5.js",
+            "Playwright",
+            "MCP",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -27189,6 +28896,7 @@
             "Alpine.js",
             "Cytoscape.js",
             "Apache ECharts",
+            "p5.js",
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
@@ -27221,9 +28929,14 @@
             "PostgreSQL",
             "GLI",
             "RSpec",
+            "Node.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Playwright",
+            "axe-core",
             "GitHub Actions",
-            "GitHub Pages",
-            "Playwright"
+            "GitHub Pages"
           ]
         },
         {
@@ -27254,7 +28967,12 @@
             "serde",
             "rand",
             "env_logger",
+            "Node.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
             "Playwright",
+            "axe-core",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -27872,10 +29590,10 @@
       "name": "GitHub Actions",
       "kind": "technology",
       "counts": {
-        "repos": 25,
+        "repos": 28,
         "primary": 0,
-        "sites": 21,
-        "work": 25,
+        "sites": 24,
+        "work": 28,
         "engagements": 1
       },
       "first": 2014,
@@ -27883,6 +29601,10 @@
       "categories": [
         {
           "key": "science",
+          "n": 5
+        },
+        {
+          "key": "security",
           "n": 5
         },
         {
@@ -27898,15 +29620,11 @@
           "n": 3
         },
         {
-          "key": "security",
+          "key": "web",
           "n": 3
         },
         {
           "key": "systems",
-          "n": 2
-        },
-        {
-          "key": "web",
           "n": 2
         },
         {
@@ -27954,6 +29672,7 @@
             "WebGL",
             "Three.js",
             "Mermaid",
+            "CodeMirror",
             "Vite",
             "Vitest",
             "Playwright",
@@ -28036,16 +29755,61 @@
             "Flowbite Pro",
             "Software-defined radio",
             "MCP",
-            "NumPy",
             "Web Audio",
             "Web Workers",
             "WebMCP",
             "OpenAPI",
+            "Cytoscape.js",
+            "ELK",
             "Tailwind CSS",
             "Alpine.js",
+            "Zola",
             "Playwright",
             "axe-core",
             "systemd",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "work": true,
+          "slug": "weapon",
+          "site": "https://korczis.github.io/weapon/",
+          "category": "security",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "summary": "Drives masscan, a software radio and your own scripts from one place, over a command line, an HTTP API with Swagger UI, and MCP tools. Its scan command starts only inside the scope agreed with the client and written in a file; scripts you run through it are not checked against that scope. The site has written-up use cases and the services offered.",
+          "summary_cs": "Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.",
+          "created": "2026-12-25",
+          "pushed": "2026-12-29",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Lean",
+            "Shell",
+            "Rhai",
+            "Cytoscape.js",
+            "Alpine.js",
+            "Flowbite Pro",
+            "MCP",
+            "OpenAPI",
+            "axum",
+            "WebAssembly",
+            "Zola",
+            "Tailwind CSS",
+            "CodeMirror",
+            "ELK",
+            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -28087,6 +29851,48 @@
           ]
         },
         {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "work": true,
+          "slug": "grand-finale",
+          "site": "https://ifever.dev/en/",
+          "category": "security",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
+          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
+          "created": "2026-12-17",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Lean",
+            "Rhai",
+            "WebAssembly",
+            "Zola",
+            "Majordomus",
+            "Ed25519",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "ELK",
+            "Apache ECharts",
+            "Playwright",
+            "MCP",
+            "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "homenet-public",
           "title": "homenet",
           "url": "https://github.com/korczis/homenet-public",
@@ -28115,6 +29921,7 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Cytoscape.js",
+            "ELK",
             "Mermaid",
             "Vitest",
             "Playwright",
@@ -28200,12 +30007,56 @@
             "JSON Schema",
             "OpenAPI",
             "Rhai",
+            "Ed25519",
             "Tailwind CSS",
             "Flowbite Pro",
             "Alpine.js",
             "Cytoscape.js",
             "Apache ECharts",
             "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "nette-benchmark",
+          "title": "Nette benchmark",
+          "url": "https://github.com/korczis/nette-benchmark",
+          "work": true,
+          "slug": "nette-benchmark",
+          "site": "https://korczis.github.io/nette-benchmark/",
+          "category": "web",
+          "description": "What does rendering a page on every request cost? Nette measured against bare PHP, Rust, Elixir, a response cache and static files on ten machines. Paper, academy, raw data.",
+          "summary": "A subset of this hub reimplemented in the Nette framework and measured against bare PHP, Rust, Elixir, a response cache and static files, on several machines with intervals. With a paper, an academy of interactive lessons, the raw data and the correction of its own first result.",
+          "summary_cs": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, akademií interaktivních lekcí, surovými daty a opravou vlastního prvního výsledku.",
+          "created": "2026-12-24",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Latte",
+            "HTML",
+            "PHP",
+            "Rust",
+            "Elixir",
+            "Nette",
+            "Dockerfile",
+            "axum",
+            "EEx and HEEx",
+            "Node.js",
+            "Lean",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Apache ECharts",
+            "p5.js",
+            "Playwright",
+            "MCP",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -28315,6 +30166,7 @@
             "Alpine.js",
             "Cytoscape.js",
             "Apache ECharts",
+            "p5.js",
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
@@ -28347,9 +30199,14 @@
             "PostgreSQL",
             "GLI",
             "RSpec",
+            "Node.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Playwright",
+            "axe-core",
             "GitHub Actions",
-            "GitHub Pages",
-            "Playwright"
+            "GitHub Pages"
           ]
         },
         {
@@ -28380,7 +30237,12 @@
             "serde",
             "rand",
             "env_logger",
+            "Node.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
             "Playwright",
+            "axe-core",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -29586,7 +31448,8 @@
             "PostgreSQL",
             "webpack",
             "Dockerfile",
-            "Rust"
+            "Rust",
+            "ELK"
           ]
         },
         {
@@ -30046,10 +31909,10 @@
       "name": "Lean",
       "kind": "language",
       "counts": {
-        "repos": 4,
+        "repos": 5,
         "primary": 0,
-        "sites": 4,
-        "work": 4,
+        "sites": 5,
+        "work": 5,
         "engagements": 0
       },
       "first": 2026,
@@ -30062,6 +31925,10 @@
         {
           "key": "security",
           "n": 2
+        },
+        {
+          "key": "web",
+          "n": 1
         }
       ],
       "repos": [
@@ -30101,6 +31968,7 @@
             "WebGL",
             "Three.js",
             "Mermaid",
+            "CodeMirror",
             "Vite",
             "Vitest",
             "Playwright",
@@ -30128,7 +31996,8 @@
           "primary": false,
           "share": 7.9,
           "via": [
-            "code"
+            "code",
+            "files"
           ],
           "supervised": true,
           "uses": [
@@ -30143,13 +32012,15 @@
             "Flowbite Pro",
             "Software-defined radio",
             "MCP",
-            "NumPy",
             "Web Audio",
             "Web Workers",
             "WebMCP",
             "OpenAPI",
+            "Cytoscape.js",
+            "ELK",
             "Tailwind CSS",
             "Alpine.js",
+            "Zola",
             "Playwright",
             "axe-core",
             "systemd",
@@ -30173,7 +32044,8 @@
           "primary": false,
           "share": 1.9,
           "via": [
-            "code"
+            "code",
+            "files"
           ],
           "supervised": true,
           "uses": [
@@ -30188,7 +32060,16 @@
             "Alpine.js",
             "Flowbite Pro",
             "MCP",
-            "OpenAPI"
+            "OpenAPI",
+            "axum",
+            "WebAssembly",
+            "Zola",
+            "Tailwind CSS",
+            "CodeMirror",
+            "ELK",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -30207,7 +32088,8 @@
           "primary": false,
           "share": 5.7,
           "via": [
-            "code"
+            "code",
+            "files"
           ],
           "supervised": true,
           "uses": [
@@ -30218,7 +32100,62 @@
             "Rhai",
             "WebAssembly",
             "Zola",
-            "Majordomus"
+            "Majordomus",
+            "Ed25519",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "ELK",
+            "Apache ECharts",
+            "Playwright",
+            "MCP",
+            "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "nette-benchmark",
+          "title": "Nette benchmark",
+          "url": "https://github.com/korczis/nette-benchmark",
+          "work": true,
+          "slug": "nette-benchmark",
+          "site": "https://korczis.github.io/nette-benchmark/",
+          "category": "web",
+          "description": "What does rendering a page on every request cost? Nette measured against bare PHP, Rust, Elixir, a response cache and static files on ten machines. Paper, academy, raw data.",
+          "summary": "A subset of this hub reimplemented in the Nette framework and measured against bare PHP, Rust, Elixir, a response cache and static files, on several machines with intervals. With a paper, an academy of interactive lessons, the raw data and the correction of its own first result.",
+          "summary_cs": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, akademií interaktivních lekcí, surovými daty a opravou vlastního prvního výsledku.",
+          "created": "2026-12-24",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Latte",
+            "HTML",
+            "PHP",
+            "Rust",
+            "Elixir",
+            "Nette",
+            "Dockerfile",
+            "axum",
+            "EEx and HEEx",
+            "Node.js",
+            "Lean",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Apache ECharts",
+            "p5.js",
+            "Playwright",
+            "MCP",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         }
       ],
@@ -30644,7 +32581,8 @@
           "via": [
             "code",
             "stack",
-            "topic"
+            "topic",
+            "files"
           ],
           "supervised": false,
           "uses": [
@@ -30655,7 +32593,20 @@
             "Rust",
             "Elixir",
             "Nette",
-            "Dockerfile"
+            "Dockerfile",
+            "axum",
+            "EEx and HEEx",
+            "Node.js",
+            "Lean",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Apache ECharts",
+            "p5.js",
+            "Playwright",
+            "MCP",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -30797,10 +32748,10 @@
       "name": "Node.js",
       "kind": "technology",
       "counts": {
-        "repos": 43,
+        "repos": 46,
         "primary": 0,
-        "sites": 7,
-        "work": 43,
+        "sites": 10,
+        "work": 46,
         "engagements": 0
       },
       "first": 2013,
@@ -30812,7 +32763,11 @@
         },
         {
           "key": "tools",
-          "n": 6
+          "n": 7
+        },
+        {
+          "key": "web",
+          "n": 5
         },
         {
           "key": "learning",
@@ -30820,10 +32775,6 @@
         },
         {
           "key": "security",
-          "n": 4
-        },
-        {
-          "key": "web",
           "n": 4
         },
         {
@@ -30837,6 +32788,10 @@
         {
           "key": "ai",
           "n": 2
+        },
+        {
+          "key": "science",
+          "n": 1
         }
       ],
       "repos": [
@@ -30881,6 +32836,49 @@
           ]
         },
         {
+          "name": "nette-benchmark",
+          "title": "Nette benchmark",
+          "url": "https://github.com/korczis/nette-benchmark",
+          "work": true,
+          "slug": "nette-benchmark",
+          "site": "https://korczis.github.io/nette-benchmark/",
+          "category": "web",
+          "description": "What does rendering a page on every request cost? Nette measured against bare PHP, Rust, Elixir, a response cache and static files on ten machines. Paper, academy, raw data.",
+          "summary": "A subset of this hub reimplemented in the Nette framework and measured against bare PHP, Rust, Elixir, a response cache and static files, on several machines with intervals. With a paper, an academy of interactive lessons, the raw data and the correction of its own first result.",
+          "summary_cs": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, akademií interaktivních lekcí, surovými daty a opravou vlastního prvního výsledku.",
+          "created": "2026-12-24",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Latte",
+            "HTML",
+            "PHP",
+            "Rust",
+            "Elixir",
+            "Nette",
+            "Dockerfile",
+            "axum",
+            "EEx and HEEx",
+            "Node.js",
+            "Lean",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Apache ECharts",
+            "p5.js",
+            "Playwright",
+            "MCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "masscan",
           "title": "masscan surfaces",
           "url": "https://github.com/korczis/masscan",
@@ -30913,7 +32911,83 @@
             "Alpine.js",
             "Cytoscape.js",
             "Apache ECharts",
+            "p5.js",
             "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "csv2psql",
+          "title": "csv2psql",
+          "url": "https://github.com/korczis/csv2psql",
+          "work": true,
+          "slug": "csv2psql",
+          "site": "https://korczis.github.io/csv2psql/",
+          "category": "tools",
+          "description": "Tool for transforming CSV into SQL statements for insert or update into DB",
+          "summary": "Turns CSV into insert or update statements for PostgreSQL.",
+          "summary_cs": "Převádí CSV na příkazy insert nebo update pro PostgreSQL.",
+          "created": "2014-08-31",
+          "pushed": "2026-12-18",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Ruby",
+            "HTML",
+            "CSS",
+            "PostgreSQL",
+            "GLI",
+            "RSpec",
+            "Node.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "maze-rs",
+          "title": "maze-rs",
+          "url": "https://github.com/korczis/maze-rs",
+          "work": true,
+          "slug": "maze-rs",
+          "site": "https://korczis.github.io/maze-rs/",
+          "category": "science",
+          "description": "Maze for Programmers (Rust)",
+          "summary": "Maze generation algorithms from the book, in Rust.",
+          "summary_cs": "Algoritmy generování bludišť z knihy, v Rustu.",
+          "created": "2016-11-11",
+          "pushed": "2026-12-18",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Rust",
+            "HTML",
+            "CSS",
+            "clap",
+            "serde",
+            "rand",
+            "env_logger",
+            "Node.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Playwright",
+            "axe-core",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -33403,7 +35477,8 @@
             "PostgreSQL",
             "webpack",
             "Dockerfile",
-            "Rust"
+            "Rust",
+            "ELK"
           ]
         },
         {
@@ -35095,7 +37170,8 @@
             "PostgreSQL",
             "webpack",
             "Dockerfile",
-            "Rust"
+            "Rust",
+            "ELK"
           ]
         },
         {
@@ -35708,6 +37784,7 @@
             "Alpine.js",
             "Cytoscape.js",
             "Apache ECharts",
+            "p5.js",
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
@@ -39041,9 +41118,14 @@
             "PostgreSQL",
             "GLI",
             "RSpec",
+            "Node.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Playwright",
+            "axe-core",
             "GitHub Actions",
-            "GitHub Pages",
-            "Playwright"
+            "GitHub Pages"
           ]
         },
         {
@@ -39190,9 +41272,14 @@
             "PostgreSQL",
             "GLI",
             "RSpec",
+            "Node.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Playwright",
+            "axe-core",
             "GitHub Actions",
-            "GitHub Pages",
-            "Playwright"
+            "GitHub Pages"
           ]
         },
         {
@@ -39363,7 +41450,12 @@
             "serde",
             "rand",
             "env_logger",
+            "Node.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
             "Playwright",
+            "axe-core",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -39561,7 +41653,12 @@
             "serde",
             "rand",
             "env_logger",
+            "Node.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
             "Playwright",
+            "axe-core",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -40425,6 +42522,7 @@
             "JSON Schema",
             "OpenAPI",
             "Rhai",
+            "Ed25519",
             "Tailwind CSS",
             "Flowbite Pro",
             "Alpine.js",
@@ -41208,6 +43306,7 @@
             "JSON Schema",
             "OpenAPI",
             "Rhai",
+            "Ed25519",
             "Tailwind CSS",
             "Flowbite Pro",
             "Alpine.js",
@@ -41571,18 +43670,18 @@
       "name": "axe-core",
       "kind": "technology",
       "counts": {
-        "repos": 13,
+        "repos": 15,
         "primary": 0,
-        "sites": 12,
-        "work": 13,
+        "sites": 14,
+        "work": 15,
         "engagements": 0
       },
-      "first": 2024,
+      "first": 2014,
       "last": 2026,
       "categories": [
         {
           "key": "science",
-          "n": 4
+          "n": 5
         },
         {
           "key": "ai",
@@ -41606,6 +43705,10 @@
         },
         {
           "key": "media",
+          "n": 1
+        },
+        {
+          "key": "tools",
           "n": 1
         }
       ],
@@ -41645,6 +43748,7 @@
             "WebGL",
             "Three.js",
             "Mermaid",
+            "CodeMirror",
             "Vite",
             "Vitest",
             "Playwright",
@@ -41727,13 +43831,15 @@
             "Flowbite Pro",
             "Software-defined radio",
             "MCP",
-            "NumPy",
             "Web Audio",
             "Web Workers",
             "WebMCP",
             "OpenAPI",
+            "Cytoscape.js",
+            "ELK",
             "Tailwind CSS",
             "Alpine.js",
+            "Zola",
             "Playwright",
             "axe-core",
             "systemd",
@@ -41814,6 +43920,81 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "csv2psql",
+          "title": "csv2psql",
+          "url": "https://github.com/korczis/csv2psql",
+          "work": true,
+          "slug": "csv2psql",
+          "site": "https://korczis.github.io/csv2psql/",
+          "category": "tools",
+          "description": "Tool for transforming CSV into SQL statements for insert or update into DB",
+          "summary": "Turns CSV into insert or update statements for PostgreSQL.",
+          "summary_cs": "Převádí CSV na příkazy insert nebo update pro PostgreSQL.",
+          "created": "2014-08-31",
+          "pushed": "2026-12-18",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Ruby",
+            "HTML",
+            "CSS",
+            "PostgreSQL",
+            "GLI",
+            "RSpec",
+            "Node.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "maze-rs",
+          "title": "maze-rs",
+          "url": "https://github.com/korczis/maze-rs",
+          "work": true,
+          "slug": "maze-rs",
+          "site": "https://korczis.github.io/maze-rs/",
+          "category": "science",
+          "description": "Maze for Programmers (Rust)",
+          "summary": "Maze generation algorithms from the book, in Rust.",
+          "summary_cs": "Algoritmy generování bludišť z knihy, v Rustu.",
+          "created": "2016-11-11",
+          "pushed": "2026-12-18",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Rust",
+            "HTML",
+            "CSS",
+            "clap",
+            "serde",
+            "rand",
+            "env_logger",
+            "Node.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
             "Playwright",
             "axe-core",
             "GitHub Actions",
@@ -43304,7 +45485,12 @@
             "serde",
             "rand",
             "env_logger",
+            "Node.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
             "Playwright",
+            "axe-core",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -44447,6 +46633,7 @@
             "WebGL",
             "Three.js",
             "Mermaid",
+            "CodeMirror",
             "Vite",
             "Vitest",
             "Playwright",
@@ -44487,6 +46674,7 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Cytoscape.js",
+            "ELK",
             "Mermaid",
             "Vitest",
             "Playwright",
@@ -44913,21 +47101,17 @@
       "name": "NumPy",
       "kind": "technology",
       "counts": {
-        "repos": 3,
+        "repos": 2,
         "primary": 0,
-        "sites": 1,
-        "work": 3,
+        "sites": 0,
+        "work": 2,
         "engagements": 0
       },
       "first": 2014,
-      "last": 2026,
+      "last": 2015,
       "categories": [
         {
           "key": "data",
-          "n": 1
-        },
-        {
-          "key": "science",
           "n": 1
         },
         {
@@ -44936,51 +47120,6 @@
         }
       ],
       "repos": [
-        {
-          "name": "waveglass",
-          "title": "waveglass",
-          "url": "https://github.com/korczis/waveglass",
-          "work": true,
-          "slug": "waveglass",
-          "site": "https://korczis.github.io/waveglass/",
-          "category": "science",
-          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
-          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-29",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Rust",
-            "Lean",
-            "Rhai",
-            "HTML",
-            "Python",
-            "WebAssembly",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "Software-defined radio",
-            "MCP",
-            "NumPy",
-            "Web Audio",
-            "Web Workers",
-            "WebMCP",
-            "OpenAPI",
-            "Tailwind CSS",
-            "Alpine.js",
-            "Playwright",
-            "axe-core",
-            "systemd",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
         {
           "name": "docker-datasciencetoolbox",
           "title": "docker-datasciencetoolbox",
@@ -46071,6 +48210,7 @@
             "JSON Schema",
             "OpenAPI",
             "Rhai",
+            "Ed25519",
             "Tailwind CSS",
             "Flowbite Pro",
             "Alpine.js",
@@ -46360,6 +48500,7 @@
             "WebGL",
             "Three.js",
             "Mermaid",
+            "CodeMirror",
             "Vite",
             "Vitest",
             "Playwright",
@@ -48231,13 +50372,15 @@
             "Flowbite Pro",
             "Software-defined radio",
             "MCP",
-            "NumPy",
             "Web Audio",
             "Web Workers",
             "WebMCP",
             "OpenAPI",
+            "Cytoscape.js",
+            "ELK",
             "Tailwind CSS",
             "Alpine.js",
+            "Zola",
             "Playwright",
             "axe-core",
             "systemd",
@@ -48780,10 +50923,10 @@
       "name": "WebAssembly",
       "kind": "technology",
       "counts": {
-        "repos": 7,
+        "repos": 8,
         "primary": 0,
-        "sites": 7,
-        "work": 7,
+        "sites": 8,
+        "work": 8,
         "engagements": 0
       },
       "first": 2026,
@@ -48798,11 +50941,11 @@
           "n": 2
         },
         {
-          "key": "knowledge",
-          "n": 1
+          "key": "security",
+          "n": 2
         },
         {
-          "key": "security",
+          "key": "knowledge",
           "n": 1
         }
       ],
@@ -48842,6 +50985,7 @@
             "WebGL",
             "Three.js",
             "Mermaid",
+            "CodeMirror",
             "Vite",
             "Vitest",
             "Playwright",
@@ -48885,16 +51029,61 @@
             "Flowbite Pro",
             "Software-defined radio",
             "MCP",
-            "NumPy",
             "Web Audio",
             "Web Workers",
             "WebMCP",
             "OpenAPI",
+            "Cytoscape.js",
+            "ELK",
             "Tailwind CSS",
             "Alpine.js",
+            "Zola",
             "Playwright",
             "axe-core",
             "systemd",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "work": true,
+          "slug": "weapon",
+          "site": "https://korczis.github.io/weapon/",
+          "category": "security",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "summary": "Drives masscan, a software radio and your own scripts from one place, over a command line, an HTTP API with Swagger UI, and MCP tools. Its scan command starts only inside the scope agreed with the client and written in a file; scripts you run through it are not checked against that scope. The site has written-up use cases and the services offered.",
+          "summary_cs": "Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.",
+          "created": "2026-12-25",
+          "pushed": "2026-12-29",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Lean",
+            "Shell",
+            "Rhai",
+            "Cytoscape.js",
+            "Alpine.js",
+            "Flowbite Pro",
+            "MCP",
+            "OpenAPI",
+            "axum",
+            "WebAssembly",
+            "Zola",
+            "Tailwind CSS",
+            "CodeMirror",
+            "ELK",
+            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -48915,7 +51104,8 @@
           "primary": false,
           "share": null,
           "via": [
-            "stack"
+            "stack",
+            "files"
           ],
           "supervised": true,
           "uses": [
@@ -48926,7 +51116,19 @@
             "Rhai",
             "WebAssembly",
             "Zola",
-            "Majordomus"
+            "Majordomus",
+            "Ed25519",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "ELK",
+            "Apache ECharts",
+            "Playwright",
+            "MCP",
+            "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -49008,6 +51210,7 @@
             "JSON Schema",
             "OpenAPI",
             "Rhai",
+            "Ed25519",
             "Tailwind CSS",
             "Flowbite Pro",
             "Alpine.js",
@@ -49755,6 +51958,7 @@
             "WebGL",
             "Three.js",
             "Mermaid",
+            "CodeMirror",
             "Vite",
             "Vitest",
             "Playwright",
@@ -50136,6 +52340,7 @@
             "WebGL",
             "Three.js",
             "Mermaid",
+            "CodeMirror",
             "Vite",
             "Vitest",
             "Playwright",
@@ -50382,13 +52587,15 @@
             "Flowbite Pro",
             "Software-defined radio",
             "MCP",
-            "NumPy",
             "Web Audio",
             "Web Workers",
             "WebMCP",
             "OpenAPI",
+            "Cytoscape.js",
+            "ELK",
             "Tailwind CSS",
             "Alpine.js",
+            "Zola",
             "Playwright",
             "axe-core",
             "systemd",
@@ -51221,7 +53428,12 @@
             "serde",
             "rand",
             "env_logger",
+            "Node.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
             "Playwright",
+            "axe-core",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -51303,13 +53515,15 @@
             "Flowbite Pro",
             "Software-defined radio",
             "MCP",
-            "NumPy",
             "Web Audio",
             "Web Workers",
             "WebMCP",
             "OpenAPI",
+            "Cytoscape.js",
+            "ELK",
             "Tailwind CSS",
             "Alpine.js",
+            "Zola",
             "Playwright",
             "axe-core",
             "systemd",
@@ -51868,6 +54082,7 @@
             "JSON Schema",
             "OpenAPI",
             "Rhai",
+            "Ed25519",
             "Tailwind CSS",
             "Flowbite Pro",
             "Alpine.js",
@@ -51911,6 +54126,7 @@
             "Alpine.js",
             "Cytoscape.js",
             "Apache ECharts",
+            "p5.js",
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
@@ -52096,6 +54312,7 @@
             "JSON Schema",
             "OpenAPI",
             "Rhai",
+            "Ed25519",
             "Tailwind CSS",
             "Flowbite Pro",
             "Alpine.js",
@@ -52262,7 +54479,8 @@
           "share": null,
           "via": [
             "stack",
-            "topic"
+            "topic",
+            "files"
           ],
           "supervised": false,
           "uses": [
@@ -52273,7 +54491,20 @@
             "Rust",
             "Elixir",
             "Nette",
-            "Dockerfile"
+            "Dockerfile",
+            "axum",
+            "EEx and HEEx",
+            "Node.js",
+            "Lean",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Apache ECharts",
+            "p5.js",
+            "Playwright",
+            "MCP",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         }
       ],
@@ -52314,7 +54545,8 @@
           "primary": false,
           "share": 27.8,
           "via": [
-            "code"
+            "code",
+            "files"
           ],
           "supervised": false,
           "uses": [
@@ -52325,7 +54557,598 @@
             "Rust",
             "Elixir",
             "Nette",
-            "Dockerfile"
+            "Dockerfile",
+            "axum",
+            "EEx and HEEx",
+            "Node.js",
+            "Lean",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Apache ECharts",
+            "p5.js",
+            "Playwright",
+            "MCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        }
+      ],
+      "engagements": []
+    },
+    "elk": {
+      "name": "ELK",
+      "kind": "technology",
+      "counts": {
+        "repos": 5,
+        "primary": 0,
+        "sites": 4,
+        "work": 5,
+        "engagements": 0
+      },
+      "first": 2019,
+      "last": 2026,
+      "categories": [
+        {
+          "key": "security",
+          "n": 2
+        },
+        {
+          "key": "science",
+          "n": 1
+        },
+        {
+          "key": "systems",
+          "n": 1
+        },
+        {
+          "key": "web",
+          "n": 1
+        }
+      ],
+      "repos": [
+        {
+          "name": "waveglass",
+          "title": "waveglass",
+          "url": "https://github.com/korczis/waveglass",
+          "work": true,
+          "slug": "waveglass",
+          "site": "https://korczis.github.io/waveglass/",
+          "category": "science",
+          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
+          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-29",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Rust",
+            "Lean",
+            "Rhai",
+            "HTML",
+            "Python",
+            "WebAssembly",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "Software-defined radio",
+            "MCP",
+            "Web Audio",
+            "Web Workers",
+            "WebMCP",
+            "OpenAPI",
+            "Cytoscape.js",
+            "ELK",
+            "Tailwind CSS",
+            "Alpine.js",
+            "Zola",
+            "Playwright",
+            "axe-core",
+            "systemd",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "work": true,
+          "slug": "weapon",
+          "site": "https://korczis.github.io/weapon/",
+          "category": "security",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "summary": "Drives masscan, a software radio and your own scripts from one place, over a command line, an HTTP API with Swagger UI, and MCP tools. Its scan command starts only inside the scope agreed with the client and written in a file; scripts you run through it are not checked against that scope. The site has written-up use cases and the services offered.",
+          "summary_cs": "Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.",
+          "created": "2026-12-25",
+          "pushed": "2026-12-29",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Lean",
+            "Shell",
+            "Rhai",
+            "Cytoscape.js",
+            "Alpine.js",
+            "Flowbite Pro",
+            "MCP",
+            "OpenAPI",
+            "axum",
+            "WebAssembly",
+            "Zola",
+            "Tailwind CSS",
+            "CodeMirror",
+            "ELK",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "work": true,
+          "slug": "grand-finale",
+          "site": "https://ifever.dev/en/",
+          "category": "security",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
+          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
+          "created": "2026-12-17",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Lean",
+            "Rhai",
+            "WebAssembly",
+            "Zola",
+            "Majordomus",
+            "Ed25519",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "ELK",
+            "Apache ECharts",
+            "Playwright",
+            "MCP",
+            "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Cytoscape.js",
+            "ELK",
+            "Mermaid",
+            "Vitest",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "tosh",
+          "title": "tosh",
+          "url": "https://github.com/korczis/tosh",
+          "work": true,
+          "slug": "tosh",
+          "site": null,
+          "category": "web",
+          "description": "Yet Another Web Application Template/Framework",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2019-01-20",
+          "pushed": "2019-01-20",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "Elixir",
+            "JavaScript",
+            "CSS",
+            "HTML",
+            "Phoenix",
+            "Ecto",
+            "PostgreSQL",
+            "webpack",
+            "Dockerfile",
+            "Rust",
+            "ELK"
+          ]
+        }
+      ],
+      "engagements": []
+    },
+    "codemirror": {
+      "name": "CodeMirror",
+      "kind": "technology",
+      "counts": {
+        "repos": 2,
+        "primary": 0,
+        "sites": 2,
+        "work": 2,
+        "engagements": 0
+      },
+      "first": 2026,
+      "last": 2026,
+      "categories": [
+        {
+          "key": "science",
+          "n": 1
+        },
+        {
+          "key": "security",
+          "n": 1
+        }
+      ],
+      "repos": [
+        {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "work": true,
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-12-29",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "Rust",
+            "JavaScript",
+            "Lean",
+            "Rhai",
+            "HTML",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
+            "Tailwind CSS",
+            "WebGL",
+            "Three.js",
+            "Mermaid",
+            "CodeMirror",
+            "Vite",
+            "Vitest",
+            "Playwright",
+            "axe-core",
+            "WebAssembly",
+            "MCP",
+            "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "work": true,
+          "slug": "weapon",
+          "site": "https://korczis.github.io/weapon/",
+          "category": "security",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "summary": "Drives masscan, a software radio and your own scripts from one place, over a command line, an HTTP API with Swagger UI, and MCP tools. Its scan command starts only inside the scope agreed with the client and written in a file; scripts you run through it are not checked against that scope. The site has written-up use cases and the services offered.",
+          "summary_cs": "Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.",
+          "created": "2026-12-25",
+          "pushed": "2026-12-29",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Lean",
+            "Shell",
+            "Rhai",
+            "Cytoscape.js",
+            "Alpine.js",
+            "Flowbite Pro",
+            "MCP",
+            "OpenAPI",
+            "axum",
+            "WebAssembly",
+            "Zola",
+            "Tailwind CSS",
+            "CodeMirror",
+            "ELK",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        }
+      ],
+      "engagements": []
+    },
+    "ed25519": {
+      "name": "Ed25519",
+      "kind": "technology",
+      "counts": {
+        "repos": 2,
+        "primary": 0,
+        "sites": 2,
+        "work": 2,
+        "engagements": 0
+      },
+      "first": 2026,
+      "last": 2026,
+      "categories": [
+        {
+          "key": "ai",
+          "n": 1
+        },
+        {
+          "key": "security",
+          "n": 1
+        }
+      ],
+      "repos": [
+        {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "work": true,
+          "slug": "grand-finale",
+          "site": "https://ifever.dev/en/",
+          "category": "security",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
+          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
+          "created": "2026-12-17",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Lean",
+            "Rhai",
+            "WebAssembly",
+            "Zola",
+            "Majordomus",
+            "Ed25519",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "ELK",
+            "Apache ECharts",
+            "Playwright",
+            "MCP",
+            "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "work": true,
+          "slug": "prismatic-majordomus",
+          "site": "https://majordomus.dev",
+          "category": "ai",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
+          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
+          "created": "2026-09-03",
+          "pushed": "2026-12-26",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "Shell",
+            "JavaScript",
+            "HTML",
+            "MCP",
+            "Zola",
+            "Claude Code",
+            "LLM",
+            "Mermaid",
+            "WebAssembly",
+            "Git",
+            "YAML",
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Ed25519",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        }
+      ],
+      "engagements": []
+    },
+    "axum": {
+      "name": "axum",
+      "kind": "technology",
+      "counts": {
+        "repos": 2,
+        "primary": 0,
+        "sites": 2,
+        "work": 2,
+        "engagements": 0
+      },
+      "first": 2026,
+      "last": 2026,
+      "categories": [
+        {
+          "key": "security",
+          "n": 1
+        },
+        {
+          "key": "web",
+          "n": 1
+        }
+      ],
+      "repos": [
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "work": true,
+          "slug": "weapon",
+          "site": "https://korczis.github.io/weapon/",
+          "category": "security",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "summary": "Drives masscan, a software radio and your own scripts from one place, over a command line, an HTTP API with Swagger UI, and MCP tools. Its scan command starts only inside the scope agreed with the client and written in a file; scripts you run through it are not checked against that scope. The site has written-up use cases and the services offered.",
+          "summary_cs": "Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.",
+          "created": "2026-12-25",
+          "pushed": "2026-12-29",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Lean",
+            "Shell",
+            "Rhai",
+            "Cytoscape.js",
+            "Alpine.js",
+            "Flowbite Pro",
+            "MCP",
+            "OpenAPI",
+            "axum",
+            "WebAssembly",
+            "Zola",
+            "Tailwind CSS",
+            "CodeMirror",
+            "ELK",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "nette-benchmark",
+          "title": "Nette benchmark",
+          "url": "https://github.com/korczis/nette-benchmark",
+          "work": true,
+          "slug": "nette-benchmark",
+          "site": "https://korczis.github.io/nette-benchmark/",
+          "category": "web",
+          "description": "What does rendering a page on every request cost? Nette measured against bare PHP, Rust, Elixir, a response cache and static files on ten machines. Paper, academy, raw data.",
+          "summary": "A subset of this hub reimplemented in the Nette framework and measured against bare PHP, Rust, Elixir, a response cache and static files, on several machines with intervals. With a paper, an academy of interactive lessons, the raw data and the correction of its own first result.",
+          "summary_cs": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, akademií interaktivních lekcí, surovými daty a opravou vlastního prvního výsledku.",
+          "created": "2026-12-24",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Latte",
+            "HTML",
+            "PHP",
+            "Rust",
+            "Elixir",
+            "Nette",
+            "Dockerfile",
+            "axum",
+            "EEx and HEEx",
+            "Node.js",
+            "Lean",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Apache ECharts",
+            "p5.js",
+            "Playwright",
+            "MCP",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         }
       ],

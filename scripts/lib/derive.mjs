@@ -13,6 +13,7 @@ import { dirname, join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse } from 'smol-toml';
 import { loadStrings } from './strings.mjs';
+import { clip } from './clip.mjs';
 
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 export const CONTENT = join(ROOT, 'content');
@@ -114,32 +115,7 @@ export function cadence(workflow = '.github/workflows/refresh.yml') {
   throw new Error(`${workflow}: cannot describe the schedule ${cron}`);
 }
 
-// Text cut to a limit at a word boundary, with an ellipsis; padded when it is too short.
-// With `measure` (a function from text to its width, e.g. pixels at a font size) the limit is a
-// width and the cut is always between words: the longest run of whole words that fits with the
-// ellipsis, without the punctuation it ended on. A first word wider than the limit is the only
-// mid-word cut, and cutAtWord() reports it.
-export function clip(text, max, { min = 0, pad = '', measure = null } = {}) {
-  let out = text;
-  if (measure) {
-    if (measure(out) <= max) return out;
-    const words = out.split(/\s+/);
-    let kept = '';
-    for (const word of words) {
-      const next = kept ? `${kept} ${word}` : word;
-      if (measure(`${next.replace(/[\s,.;:–—-]+$/, '')}…`) > max) break;
-      kept = next;
-    }
-    if (!kept) {
-      kept = words[0];
-      while (kept.length > 1 && measure(`${kept}…`) > max) kept = kept.slice(0, -1);
-    }
-    return `${kept.replace(/[\s,.;:–—-]+$/, '')}…`;
-  }
-  if (out.length > max) out = `${out.slice(0, max - 3).replace(/\s+\S*$/, '')}…`;
-  if (out.length < min && pad) out = `${out} ${pad}`;
-  return out;
-}
+export { clip };
 
 // The longest finished part of a text within max characters: the whole of it, else up to its last
 // sentence end, else up to its last comma, semicolon, colon or dash, closed with a full stop; null

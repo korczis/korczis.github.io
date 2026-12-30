@@ -14,10 +14,12 @@ seo_title = "PHP (programming language)"
 term = "php"
 kind = "language"
 definition = "A scripting language made for the web, run on the server to produce pages."
+how = "Each request starts with a clean state, runs a file and forgets everything, so a leak or a crash harms one visitor only. The compiled code is kept in memory between requests. Types of parameters and results can be declared and are checked at run time."
+limits = "Names and order of parameters in the old functions follow no pattern. Long connections and background work do not fit the model without extra tools. Much advice on the web is from versions with habits that are unsafe today."
 aliases = []
 reference = { title = "php.net", url = "https://www.php.net/" }
 pages = ["projects/web.md", "work/docks.md", "work/nette-benchmark.md"]
-related = ["dockerfile", "repository", "commit", "elixir", "html", "javascript", "nette", "open-source"]
+related = ["dockerfile", "repository", "alpine-js", "commit", "elixir", "flowbite-pro", "html", "javascript"]
 og_title = "PHP: glossary"
 og_image = "og/glossary-php.png"
 keywords = ["PHP", "Programming language", "Glossary", "Tomas Korcak"]

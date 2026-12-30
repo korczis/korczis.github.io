@@ -59,7 +59,8 @@
     "algorithms-ruby",
     "skull-cpp",
     "skull-java",
-    "maze"
+    "maze",
+    "maze-rs"
   ],
   "confidence": "high"
 }

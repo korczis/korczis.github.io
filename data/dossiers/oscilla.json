@@ -4,14 +4,17 @@
   "sources": {
     "github": "https://github.com/korczis/oscilla",
     "gitlab": null,
-    "commit": "bb9d275a81a4cb8ca30c7101624db715df0e995f",
-    "read_at": "2026-12-17",
+    "commit": "16a60af0556d00bcac5dca4ed0ac4bc8372cb822",
+    "read_at": "2026-12-30",
     "read": [
-      "compare 5858f42...bb9d275",
+      "compare bb9d275...16a60af",
       "README.md",
       "package.json",
-      "src/",
-      "top-level tree"
+      "docs/CLAIMS.yaml",
+      "docs/synth.md",
+      "src/js/midi/smf.js",
+      "src/js/studio/midi-file.js",
+      "src/js/ui/kinds/step-ring.js"
     ]
   },
   "provenance": "inferred",
@@ -40,6 +43,14 @@
     {
       "en": "Studio signal graph with undoable edits and click-free live patching; a semi-modular Synth with six polyphonic engines, an XY pad and MIDI, sharing one patch library.",
       "cs": "Signálový graf ve Studiu s vratnými úpravami a úpravami za chodu bez lupanců; semimodulární syntezátor se šesti polyfonními enginy, XY padem a MIDI se sdílenou knihovnou patchů."
+    },
+    {
+      "en": "A drum loop of 1, 2 or 4 bars drawn as a ring and as a grid of steps, two editable views of one clip that the Studio opens too, with swing shown where it sounds.",
+      "cs": "Smyčka bicích o 1, 2 nebo 4 taktech kreslená jako kruh i jako mřížka kroků, dva editovatelné pohledy na jeden klip, který otevře i Studio, se swingem zakresleným tam, kde zní."
+    },
+    {
+      "en": "Offline import and export of Standard MIDI Files (types 0 and 1), which names what a file cannot hold and what an import skipped.",
+      "cs": "Import a export standardních MIDI souborů (typy 0 a 1) bez sítě, který vyjmenuje, co soubor neumí uložit a co import přeskočil."
     },
     {
       "en": "Sonda, an observed-output lens over every workspace, and a session that a reload restores.",

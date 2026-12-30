@@ -27,6 +27,7 @@ import { fileURLToPath } from 'node:url';
 import { forges } from './lib/forge.mjs';
 import { GitLabBudgetError, gitlabClient } from './lib/gitlab.mjs';
 import { identity, pool, readToml } from './lib/derive.mjs';
+import { lastAfter } from './lib/order.mjs';
 import { cliArgs } from './lib/cli.mjs';
 import { plain } from './lib/plain.mjs';
 
@@ -96,7 +97,9 @@ function markShared(repos) {
   }
 }
 function document(repos, now, asked) {
+  // Newest commit first, the projects that stand last after the rest (rule project.projects-ordered).
   repos.sort((a, b) => lastOf(b).localeCompare(lastOf(a)) || a.name.localeCompare(b.name));
+  repos.splice(0, repos.length, ...lastAfter(repos, JSON.parse(readFileSync(join(ROOT, 'data/order.json'), 'utf8')).last));
   markShared(repos);
   return {
     schema: 'korczis-hub-recent/v2',

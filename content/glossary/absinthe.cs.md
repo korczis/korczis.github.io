@@ -14,6 +14,8 @@ seo_title = "Absinthe (technologie)"
 term = "absinthe"
 kind = "technology"
 definition = "Sada nástrojů GraphQL pro Elixir: schéma v kódu Elixiru, které vyhodnocuje dotazy, mutace a odběry."
+how = "Typy a pole se deklarují makry a schéma se zkontroluje už při překladu projektu. Každé pole má resolver a middleware obaluje resolvery oprávněním nebo měřením času. Odběry běží přes kanály Phoenixu."
+limits = "Resolver na každé pole svádí k jednomu dotazu do databáze na řádek, takže seznamy potřebují dávkování přes Dataloader. Klient si může říct o něco velmi drahého, pokud není omezená složitost dotazu. Pro jednoho známého klienta je obyčejné JSON API méně práce."
 aliases = []
 reference = { title = "Absinthe documentation", url = "https://hexdocs.pm/absinthe/" }
 pages = ["work/gooddata-graphql.cs.md", "work/mapoffacts.cs.md", "work/the-scratch.cs.md", "work/zaas.cs.md"]

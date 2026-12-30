@@ -14,10 +14,12 @@ seo_title = "Latte (programovací jazyk)"
 term = "latte"
 kind = "language"
 definition = "Šablonovací jazyk frameworku Nette. Šablony kompiluje do PHP a každou vypsanou hodnotu ošetřuje podle toho, kde v HTML stojí."
+how = "Překladač rozumí HTML, takže ví, zda hodnota stojí v textu, atributu, skriptu nebo adrese, a podle toho ji ošetří. Podmínky a smyčky lze psát jako atributy prvku, kterého se týkají. Výsledkem je uložená třída v PHP."
+limits = "Filtr, který hodnotu vypíše beze změny, ochranu vypne a při kontrole si zaslouží druhý pohled. Mimo PHP se použít nedá. Šablony od uživatelů potřebují režim sandbox, který sám zapnutý není."
 aliases = []
 reference = { title = "Latte documentation", url = "https://latte.nette.org/en/" }
 pages = ["work/nette-benchmark.cs.md"]
-related = ["commit", "dockerfile", "elixir", "github-pages", "html", "javascript", "nette", "open-source"]
+related = ["alpine-js", "apache-echarts", "axum", "commit", "dockerfile", "eex", "elixir", "flowbite-pro"]
 og_title = "Latte: slovník"
 og_image = "og/cs-glossary-latte.png"
 keywords = ["Latte", "Programovací jazyk", "Slovník", "Tomáš Korčák"]

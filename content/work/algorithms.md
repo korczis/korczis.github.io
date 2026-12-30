@@ -3,7 +3,7 @@
 title = "algorithms"
 description = "Algorithms implementation. Archive, 2014; science and visualisation."
 template = "work.html"
-weight = 181
+weight = 174
 updated = "2014-08-23T08:22:39Z"
 
 [taxonomies]
@@ -47,7 +47,7 @@ Its source is on [GitHub](https://github.com/korczis/algorithms) and [GitLab](ht
 
 Related work in [Science and visualisation](@/projects/science.md): [algorithms-ruby](@/work/algorithms-ruby.md) (2015), [big-png](@/work/big-png.md) (2015), [haskell-world](@/work/haskell-world.md) (2016) and [maze-js](@/work/maze-js.md) (2016).
 
-Its dossier, inferred from its files, relates it to [algorithms-ruby](@/work/algorithms-ruby.md), [maze](@/work/maze.md), [skull-cpp](@/work/skull-cpp.md) and [skull-java](@/work/skull-java.md).
+Its dossier, inferred from its files, relates it to [algorithms-ruby](@/work/algorithms-ruby.md), [maze](@/work/maze.md), [maze-rs](@/work/maze-rs.md), [skull-cpp](@/work/skull-cpp.md) and [skull-java](@/work/skull-java.md).
 
 The dossiers of [Rocnikac4](@/work/rocnikac4.md), [algorithms-ruby](@/work/algorithms-ruby.md), [korczis-github-com](@/work/korczis-github-com.md), [maze-rs](@/work/maze-rs.md), [skull-c](@/work/skull-c.md) and [skull-java](@/work/skull-java.md) name it as related.
 

@@ -3,7 +3,7 @@
 title = "Cytoscape.js"
 description = "A library for drawing and analysing graphs (networks of nodes and edges) in the browser."
 template = "term.html"
-weight = 77
+weight = 79
 
 [taxonomies]
 tags = ["Glossary", "Technology"]
@@ -14,10 +14,12 @@ seo_title = "Cytoscape.js (technology)"
 term = "cytoscape-js"
 kind = "technology"
 definition = "A library for drawing and analysing graphs (networks of nodes and edges) in the browser."
+how = "Nodes and edges are elements with data, styled by a notation close to CSS. A layout computes positions, or they are given from outside, and everything is drawn on a canvas. Algorithms such as shortest path or centrality run on the same graph."
+limits = "A canvas means nothing to a screen reader, so the same content is needed as a list. Thousands of elements with labels slow it down. The built-in layouts are not made for layered flowcharts; ELK computes those."
 aliases = ["Cytoscape"]
 reference = { title = "js.cytoscape.org", url = "https://js.cytoscape.org/" }
-pages = ["projects/knowledge.md", "projects/security.md", "services/digital-investigation.md", "skills/knowledge-graph.md", "stack.md", "work/homenet-public.md", "work/kompendium-epistemicke-anihilace.md", "work/majordomus-reel.md", "work/masscan.md", "work/prismatic-majordomus.md", "work/weapon.md"]
-related = ["flowbite-pro", "alpine-js", "apache-echarts", "javascript", "repository", "github-pages", "html", "commit"]
+pages = ["projects/knowledge.md", "projects/security.md", "services/digital-investigation.md", "skills/knowledge-graph.md", "stack.md", "work/grand-finale.md", "work/homenet-public.md", "work/kompendium-epistemicke-anihilace.md", "work/majordomus-reel.md", "work/masscan.md", "work/prismatic-majordomus.md", "work/waveglass.md", "work/weapon.md"]
+related = ["flowbite-pro", "alpine-js", "apache-echarts", "github-pages", "javascript", "repository", "html", "commit"]
 og_title = "Cytoscape.js: glossary"
 og_image = "og/glossary-cytoscape-js.png"
 keywords = ["Cytoscape.js", "Technology", "Glossary", "Tomas Korcak"]
@@ -40,12 +42,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Cytoscape.js is part of 7 of my public repositories, from 2014 to 2026.
+Cytoscape.js is part of 9 of my public repositories, from 2014 to 2026.
 
-What it was for: [Security and OSINT](@/projects/security.md) (2), [AI engineering](@/projects/ai.md) (1), [Knowledge](@/projects/knowledge.md) (1) and [Media and art](@/projects/media.md) (1).
+What it was for: [Security and OSINT](@/projects/security.md) (3), [AI engineering](@/projects/ai.md) (1), [Knowledge](@/projects/knowledge.md) (1) and [Media and art](@/projects/media.md) (1).
 
-Most recently: [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [weapon](@/work/weapon.md): Drives masscan, a software radio and your own scripts from one place, over a command line, an HTTP API with Swagger UI, and MCP tools. Its scan command starts only inside the scope agreed with the client and written in a file; scripts you run through it are not checked against that scope. The site has written-up use cases and the services offered; [homenet](@/work/homenet-public.md): DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.
+Most recently: [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [waveglass](@/work/waveglass.md): Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools; [weapon](@/work/weapon.md): Drives masscan, a software radio and your own scripts from one place, over a command line, an HTTP API with Swagger UI, and MCP tools. Its scan command starts only inside the scope agreed with the client and written in a file; scripts you run through it are not checked against that scope. The site has written-up use cases and the services offered.
 
-6 of these projects run as live sites.
+8 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses Cytoscape.js: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links Cytoscape.js to the repositories and to the other languages and technologies they use together.

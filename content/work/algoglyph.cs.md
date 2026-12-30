@@ -3,7 +3,7 @@
 title = "algoglyph"
 description = "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem."
 template = "work.html"
-weight = 3
+weight = 2
 updated = "2026-12-29T17:21:03Z"
 
 [taxonomies]
@@ -17,8 +17,8 @@ og_description = "Algoritmy a fyzika kreslené jako glyfy. Živý web. algoglyph
 og_image = "og/cs-work-algoglyph.png"
 schema = "project"
 keywords = ["algoglyph", "Věda a vizualizace", "TypeScript", "Rust", "JavaScript", "algorithms", "alpinejs", "creative-coding", "data-visualization", "flowbite", "generative-art", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["typescript", "rust", "javascript", "lean", "rhai", "html", "p5-js", "apache-echarts", "alpine-js", "flowbite-pro", "three-js", "mermaid", "vite", "tailwind-css", "vitest", "playwright", "axe-core", "webassembly", "mcp", "webmcp", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
-related_work = ["homenet-public", "korczis.github.io", "majordomus-reel", "oscilla", "prismatic-boxer", "prismatic-majordomus", "sig", "sonic-playground", "waveglass", "znojemska-trzni-ochrana"]
+terms = ["typescript", "rust", "javascript", "lean", "rhai", "html", "p5-js", "apache-echarts", "alpine-js", "flowbite-pro", "three-js", "mermaid", "codemirror", "vite", "tailwind-css", "vitest", "playwright", "axe-core", "webassembly", "mcp", "webmcp", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["grand-finale", "homenet-public", "korczis.github.io", "majordomus-reel", "maze-rs", "oscilla", "prismatic-boxer", "prismatic-majordomus", "sig", "sonic-playground", "waveglass", "weapon", "znojemska-trzni-ochrana"]
 
 [[extra.viz]]
 id = "architecture"
@@ -55,8 +55,8 @@ Jeho zdrojový kód dokládá, na čem staví: [maze-rs](@/work/maze-rs.cs.md) (
 
 Zdrojový kód těchto projektů dokládá, že na něm staví: [waveglass](@/work/waveglass.cs.md) (knihovna), [Grand Finale](@/work/grand-finale.cs.md) (knihovna), [SIG](@/work/sig.cs.md) (služba za běhu) a [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (data).
 
-Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [homenet](@/work/homenet-public.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [Oscilla](@/work/oscilla.cs.md), [Prismatic BoxER](@/work/prismatic-boxer.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md), [SIG](@/work/sig.cs.md), [Sonic Playground](@/work/sonic-playground.cs.md), [waveglass](@/work/waveglass.cs.md) a [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.cs.md).
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Grand Finale](@/work/grand-finale.cs.md), [homenet](@/work/homenet-public.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [maze-rs](@/work/maze-rs.cs.md), [Oscilla](@/work/oscilla.cs.md), [Prismatic BoxER](@/work/prismatic-boxer.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md), [SIG](@/work/sig.cs.md), [Sonic Playground](@/work/sonic-playground.cs.md), [waveglass](@/work/waveglass.cs.md), [weapon](@/work/weapon.cs.md) a [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.cs.md).
 
-Za související ho označují dossiery projektů [homenet](@/work/homenet-public.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [Majordomus reel](@/work/majordomus-reel.cs.md), [Oscilla](@/work/oscilla.cs.md), [Prismatic BoxER](@/work/prismatic-boxer.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md), [SIG](@/work/sig.cs.md), [Sonic Playground](@/work/sonic-playground.cs.md), [waveglass](@/work/waveglass.cs.md) a [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.cs.md).
+Za související ho označují dossiery projektů [Grand Finale](@/work/grand-finale.cs.md), [homenet](@/work/homenet-public.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [Majordomus reel](@/work/majordomus-reel.cs.md), [maze-rs](@/work/maze-rs.cs.md), [Oscilla](@/work/oscilla.cs.md), [Prismatic BoxER](@/work/prismatic-boxer.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md), [SIG](@/work/sig.cs.md), [Sonic Playground](@/work/sonic-playground.cs.md), [waveglass](@/work/waveglass.cs.md), [weapon](@/work/weapon.cs.md) a [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

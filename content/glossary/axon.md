@@ -14,6 +14,8 @@ seo_title = "Axon (technology)"
 term = "axon"
 kind = "technology"
 definition = "Neural networks for Elixir on Nx: model definition, training loops and inference."
+how = "A model is a data structure that describes its layers, not an object that holds weights. The weights are passed in and returned, as fits a functional language. Nx compiles the whole computation for the processor or the graphics card."
+limits = "The ecosystem of ready models and tutorials is far smaller than Python's. For running known models, Bumblebee on top of it is the shorter way. New research appears for PyTorch first and has to be converted."
 aliases = []
 reference = { title = "Axon on HexDocs", url = "https://hexdocs.pm/axon/Axon.html" }
 pages = ["work/prism.md"]

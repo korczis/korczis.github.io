@@ -14,6 +14,8 @@ seo_title = "ApacheConf (programovací jazyk)"
 term = "apacheconf"
 kind = "language"
 definition = "Konfigurační jazyk webového serveru Apache HTTP: virtuální hosty, přepisovací pravidla a řízení přístupu."
+how = "Direktivy platí pro celý server nebo pro blok: jméno hostitele, složku, vzor adresy. Bloky, které požadavku odpovídají, server složí v pevném pořadí. Soubor .htaccess přidává pravidla pro svou složku a čte se při každém požadavku."
+limits = "Který z několika bloků vyhraje, se ze souboru pozná těžko. Přepisovací pravidla se snadno zacyklí. Čtení .htaccess stojí čas při každém požadavku, takže pravidla patří do hlavní konfigurace, pokud ji smíte upravovat."
 aliases = ["Apache"]
 reference = { title = "Apache HTTP Server documentation", url = "https://httpd.apache.org/docs/current/" }
 pages = ["projects/web.cs.md", "work/pavian-eu.cs.md"]

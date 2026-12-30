@@ -14,6 +14,8 @@ seo_title = "Makefile (programovací jazyk)"
 term = "makefile"
 kind = "language"
 definition = "Jazyk nástroje make: cíle, soubory, na kterých závisí, a příkazy, které je přestaví, když se závislost změní."
+how = "Pravidlo jmenuje cíl, na čem závisí a příkazy, které ho vytvoří. Make porovná časy souborů a spustí jen pravidla, jejichž vstupy jsou novější. S volbou spouští nezávislá pravidla souběžně."
+limits = "Příkazy se musí odsadit tabulátorem, na což se každý jednou chytí. Nezapsaná závislost dá bez varování zastaralý výsledek. Verze na macOS a Linuxu se liší a na pouhý seznam příkazů je přehlednější just."
 aliases = ["Make", "make"]
 reference = { title = "GNU make manual", url = "https://www.gnu.org/software/make/manual/make.html" }
 pages = ["projects/learning.cs.md", "skills/media-forensics.cs.md", "work/bcnode-old.cs.md", "work/charon.cs.md", "work/ctu-cz.cs.md", "work/dj-schnapps.cs.md", "work/el-magico-cache.cs.md", "work/gooddata-fs.cs.md", "work/microcrawler-elixir.cs.md", "work/microcrawler-js.cs.md", "work/pdf-renderer.cs.md", "work/rest-hello-world-benchmark.cs.md", "work/skull-cpp.cs.md", "work/skull-emscripten.cs.md", "work/skull-erlang.cs.md", "work/skull-nodejs.cs.md", "work/sli2dli.cs.md", "work/streamflow.cs.md", "work/u-tygra.cs.md"]

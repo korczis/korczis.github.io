@@ -3,7 +3,7 @@
 title = "serde"
 description = "Framework Rustu pro serializaci a deserializaci datových struktur do JSON, TOML, YAML a dalších formátů."
 template = "term.html"
-weight = 203
+weight = 207
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]
@@ -14,10 +14,12 @@ seo_title = "serde (technologie)"
 term = "serde"
 kind = "technology"
 definition = "Framework Rustu pro serializaci a deserializaci datových struktur do JSON, TOML, YAML a dalších formátů."
+how = "Makro derive při překladu napíše kód, který typ popíše obecnému datovému modelu o 29 druzích. Každý formát je samostatná knihovna, která tomuto modelu rozumí, takže jedna anotace slouží pro JSON, TOML i ostatní, bez zjišťování typů za běhu."
+limits = "Makra prodlužují překlad. Neznámá pole se přeskočí, pokud se to nezakáže, a tím se schová překlep v nastavení. U výčtů bez značky chyba řekne jen to, že nic nesedělo."
 aliases = ["serde_json"]
 reference = { title = "serde", url = "https://serde.rs/" }
 pages = ["work/maze-rs.cs.md", "work/rocksdb-indexer.cs.md", "work/sli2dli.cs.md", "work/wims.cs.md"]
-related = ["commit", "open-source", "repository", "rust", "clap", "env-logger", "css", "csv"]
+related = ["commit", "open-source", "repository", "rust", "clap", "env-logger", "alpine-js", "axe-core"]
 og_title = "serde: slovník"
 og_image = "og/cs-glossary-serde.png"
 keywords = ["serde", "Technologie", "Slovník", "Tomáš Korčák"]

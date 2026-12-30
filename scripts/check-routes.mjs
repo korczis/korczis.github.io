@@ -270,6 +270,14 @@ test('the tests Playwright lists are compared with the routes, one each', () => 
   assert.throws(() => listTests('/site', () => ({ status: 1, stdout: '', stderr: 'line 1\nError: no tests found' })), /playwright test --list exited 1: line 1 \| Error: no tests found/);
 });
 
+test('the test runner and the browser come from one Playwright version, held together in dependabot', () => {
+  const { devDependencies: d, dependencies } = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'));
+  const of = (name) => ({ ...dependencies, ...d })[name];
+  assert.equal(of('@playwright/test'), of('playwright-core'));
+  const bot = readFileSync(new URL('../.github/dependabot.yml', import.meta.url), 'utf8');
+  for (const name of ['playwright-core', "'@playwright/test'"]) assert.ok(bot.includes(`dependency-name: ${name}\n        update-types: ['version-update:semver-minor'`), name);
+});
+
 test('the suite lists exactly the routes of the build it is given (playwright test --list)', () => {
   const site = build();
   const titles = listTests(site);

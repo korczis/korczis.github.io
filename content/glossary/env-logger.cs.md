@@ -3,7 +3,7 @@
 title = "env_logger"
 description = "Logger pro Rust nastavovaný proměnnou prostředí RUST_LOG."
 template = "term.html"
-weight = 90
+weight = 94
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]
@@ -14,10 +14,12 @@ seo_title = "env_logger (technologie)"
 term = "env-logger"
 kind = "technology"
 definition = "Logger pro Rust nastavovaný proměnnou prostředí RUST_LOG."
+how = "Knihovny píšou přes společné rozhraní log a nezajímá je, kdo poslouchá. Program tento logger jednou spustí, on si z prostředí přečte filtr, třeba úroveň pro celý program a jinou pro jeden modul, a vyhovující řádky vypíše na chybový výstup."
+limits = "Bez proměnné se ukážou jen chyby, takže tichý program může být jen nenastavený. Řádky jsou prostý text bez vzájemné vazby. Asynchronní službě, kde se práce prolíná, poslouží lépe knihovna tracing."
 aliases = []
 reference = { title = "env_logger documentation", url = "https://docs.rs/env_logger/" }
 pages = ["work/graph-flow.cs.md", "work/maze-rs.cs.md", "work/rocksdb-indexer.cs.md", "work/wims.cs.md"]
-related = ["commit", "open-source", "repository", "rust", "clap", "serde", "data-visualisation", "css"]
+related = ["commit", "open-source", "repository", "rust", "clap", "serde", "data-visualisation", "alpine-js"]
 og_title = "env_logger: slovník"
 og_image = "og/cs-glossary-env-logger.png"
 keywords = ["env_logger", "Technologie", "Slovník", "Tomáš Korčák"]

@@ -17,6 +17,10 @@ cs = "Odvozeno"
 en = "Direction"
 cs = "Směr"
 
+[js_flow_dir_auto]
+en = "Whichever fits the box"
+cs = "Podle místa v rámečku"
+
 [js_flow_dir_lr]
 en = "Left to right"
 cs = "Zleva doprava"

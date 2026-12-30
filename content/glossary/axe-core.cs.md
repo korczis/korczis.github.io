@@ -14,9 +14,11 @@ seo_title = "axe-core (technologie)"
 term = "axe-core"
 kind = "technology"
 definition = "Engine pro testování přístupnosti, který kontroluje vykreslené stránky podle pravidel WCAG; spouští ho browser audit tohoto webu."
+how = "Skript se vloží do hotové stránky a prochází prvky se sadou pravidel, třeba že obrázek má text nebo že barvy mají dost kontrastu. Vrátí porušení, splněné případy a ty, které rozhodnout neumí, každé s prvkem a radou."
+limits = "Snaží se nehlásit plané poplachy, takže v nejistotě mlčí. Zda je popis pravdivý nebo pořadí dává smysl, nepozná. Stránku vidí jen v aktuálním stavu; nabídku je třeba před kontrolou otevřít."
 aliases = []
 reference = { title = "axe-core on GitHub", url = "https://github.com/dequelabs/axe-core" }
-pages = ["skills/compliance-mapping.cs.md", "skills/narrative-analysis.cs.md", "skills/policy-as-code.cs.md", "skills/registry-intelligence.cs.md", "skills/web-automation.cs.md", "work/algoglyph.cs.md", "work/crisis-map.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/korczis-github-io.cs.md", "work/oscilla.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-site.cs.md", "work/sig.cs.md", "work/sonic-playground.cs.md", "work/u-tygra.cs.md", "work/waveglass.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
+pages = ["skills/compliance-mapping.cs.md", "skills/narrative-analysis.cs.md", "skills/policy-as-code.cs.md", "skills/registry-intelligence.cs.md", "skills/web-automation.cs.md", "work/algoglyph.cs.md", "work/crisis-map.cs.md", "work/csv2psql.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/korczis-github-io.cs.md", "work/maze-rs.cs.md", "work/oscilla.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-site.cs.md", "work/sig.cs.md", "work/sonic-playground.cs.md", "work/u-tygra.cs.md", "work/waveglass.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
 related = ["html", "javascript", "alpine-js", "flowbite-pro", "github-pages", "github-actions", "playwright", "commit"]
 og_title = "axe-core: slovník"
 og_image = "og/cs-glossary-axe-core.png"
@@ -40,12 +42,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-axe-core je součástí 13 mých veřejných repozitářů, od roku 2024 do 2026.
+axe-core je součástí 15 mých veřejných repozitářů, od roku 2014 do 2026.
 
-K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (4), [Inženýrství AI](@/projects/ai.cs.md) (2), [Bezpečnost a OSINT](@/projects/security.cs.md) (2) a [Web](@/projects/web.cs.md) (2).
+K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (5), [Inženýrství AI](@/projects/ai.cs.md) (2), [Bezpečnost a OSINT](@/projects/security.cs.md) (2) a [Web](@/projects/web.cs.md) (2).
 
 Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [korczis.github.io](@/work/korczis-github-io.cs.md); [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.
 
-12 z těchto projektů běží jako živé weby.
+14 z těchto projektů běží jako živé weby.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak axe-core používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje axe-core s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

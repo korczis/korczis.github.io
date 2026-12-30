@@ -6,10 +6,12 @@ The parts several templates share.
 
 | File | What it is |
 | --- | --- |
+| `academy-demo.html` | The demonstration of a lesson, by its front matter (extra.demo) |
 | `article.html` | Every page is also an article |
 | `catalogue.html` | The catalogue grid and its toolbar (Flowbite Pro table header, adapted), shared by /projects/ and every category page |
 | `catalogue_kpis.html` | Measured KPIs of a catalogue scope (all, or one category) |
 | `copy-field.html` | A read-only field with Flowbite's copy button, its tooltip and a polite status |
+| `depth-lab.html` | The depth laboratory |
 | `experience-data.html` | The experience simulator's data (static/js/viz/experience.js), in the page's language |
 | `experience.html` | Experience |
 | `footer.html` | Flowbite Pro application shell |
@@ -23,6 +25,8 @@ The parts several templates share.
 | `navbar.html` | Flowbite Pro application shell |
 | `palette.html` | Command palette (⌘K, Ctrl+K or /) |
 | `post-body.html` | A blog post's body (templates/post.html |
+| `quality-depth.html` | The depth of every page and the benchmarks, on /quality/ (rules project.pages-are-papers, project.rust-core) |
+| `references.html` | What makes a page checkable, on every page and derived (rule project.pages-are-papers) |
 | `role-evidence.html` | The evidence of one hire role (data/cv.toml [hire] roles[ri]), inferred from the role's own words |
 | `seo.html` | SEO, Open Graph, Twitter and JSON-LD, derived from the page's front matter (title, description, [extra] seo_title, og_title, og_image, keywords, schema) and from data/ |
 | `service-evidence.html` | The derived evidence of a service or a skill (data/services.json, scripts/lib/services.mjs), shared by templates/service.html and skill.html |

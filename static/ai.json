@@ -3,11 +3,11 @@
  "description": "The Majordomus layer of korczis/korczis.github.io: every object of .ai/ with its MCP resource URI",
  "source": "majordomus run objects.list, capabilities.list",
  "majordomus": "1.5.1",
- "tree": "510a76f95c1d04d3d5381a252081ac5c48c85672e94f58ac8e738aa9723793a2",
+ "tree": "f447305c468f07ae2ca540e8ec02f51bfa9af0857046d943662d204e18a305c2",
  "counts": {
-  "objects": 197,
+  "objects": 202,
   "kinds": {
-   "adr": 10,
+   "adr": 11,
    "context": 21,
    "critique": 2,
    "document": 10,
@@ -19,14 +19,14 @@
    "policy": 1,
    "profile": 4,
    "prompt": 4,
-   "rule": 100,
+   "rule": 104,
    "scope": 1,
    "skill": 1,
    "taxonomy": 8
   },
-  "capabilities": 438,
+  "capabilities": 443,
   "mcp_tools": 220,
-  "mcp_resources": 255,
+  "mcp_resources": 260,
   "http_routes": 224
  },
  "objects": [
@@ -109,6 +109,14 @@
    "title": "Offer-first landing - two primary paths, the cases before the catalogue, honest labels and Czech typography",
    "description": "Offer-first landing - two primary paths, the cases before the catalogue, honest labels and Czech typography",
    "path": ".ai/repo/adrs/0010-offer-first-landing-two-primary-paths-cases-before-the-catalo.md"
+  },
+  {
+   "uri": "majordomus://adr/adr-0011",
+   "kind": "adr",
+   "identity": "adr-0011",
+   "title": "Node graphs are Cytoscape.js laid out by ELK through one component, charts stay on ECharts",
+   "description": "Node graphs are Cytoscape.js laid out by ELK through one component, charts stay on ECharts",
+   "path": ".ai/repo/adrs/0011-node-graphs-are-cytoscape-laid-out-by-elk.md"
   },
   {
    "uri": "majordomus://context/ai.layer",
@@ -1287,6 +1295,14 @@
    "path": ".ai/repo/rules/vendor/majordomus/rules/principle-08-verify-outcomes.v1.md"
   },
   {
+   "uri": "majordomus://rule/project.academy-in-sync@1",
+   "kind": "rule",
+   "identity": "project.academy-in-sync@1",
+   "title": "A lesson shows the repository's own code, demonstrates it live and is refused when it drifts",
+   "description": "Every lesson of content/academy/ exists in every language with one order, demonstration and set of tasks; its code blocks are written from the files it names by scripts/build-academy.mjs, and the gate refuses a stale block, a missing place, command or file, and a lesson without a demonstration or tasks.",
+   "path": ".ai/repo/rules/project/academy-in-sync.v1.md"
+  },
+  {
    "uri": "majordomus://rule/project.blog-bilingual@1",
    "kind": "rule",
    "identity": "project.blog-bilingual@1",
@@ -1447,6 +1463,14 @@
    "path": ".ai/repo/rules/project/pages-are-articles.v1.md"
   },
   {
+   "uri": "majordomus://rule/project.pages-are-papers@1",
+   "kind": "rule",
+   "identity": "project.pages-are-papers@1",
+   "title": "No page is a stub; every page has the parts of a paper, measured and never padded",
+   "description": "Every page the sitemap lists has text of its own, sections, a figure or table, sources outside this site and a citation of its own address, each above the floor of its kind in data/page-depth.rhai; crates/page-depth measures them on the built site and text repeated across pages counts for nothing.",
+   "path": ".ai/repo/rules/project/pages-are-papers.v1.md"
+  },
+  {
    "uri": "majordomus://rule/project.pictures-are-png@1",
    "kind": "rule",
    "identity": "project.pictures-are-png@1",
@@ -1455,12 +1479,28 @@
    "path": ".ai/repo/rules/project/pictures-are-png.v1.md"
   },
   {
+   "uri": "majordomus://rule/project.projects-ordered@1",
+   "kind": "rule",
+   "identity": "project.projects-ordered@1",
+   "title": "Projects stand from the most finished and interesting to the least, the ones that divide readers last",
+   "description": "One policy, data/project-order.rhai, gives each project its points for being finished and interesting and names the projects that stand last with the reason; crates/project-order orders by it, scripts/build-order.mjs writes the order into the data every page reads, and the order gates refuse any list that differs.",
+   "path": ".ai/repo/rules/project/projects-ordered.v1.md"
+  },
+  {
    "uri": "majordomus://rule/project.quality-ratchet@1",
    "kind": "rule",
    "identity": "project.quality-ratchet@1",
    "title": "The site's measured quality only ratchets up",
    "description": "scripts/quality.mjs measures a set of metrics from the repository's data and the built site, each with the direction that is better, and data/quality.json keeps the bar of each (the best value written); a hard metric below its bar beyond its tolerance, a gain not written, a new or dropped metric or stale definitions fail the quality gate, a metric moved from outside the repository only warns, and the refresh raises the bar before its gates.",
    "path": ".ai/repo/rules/project/quality-ratchet.v1.md"
+  },
+  {
+   "uri": "majordomus://rule/project.rust-core@1",
+   "kind": "rule",
+   "identity": "project.rust-core@1",
+   "title": "New computation is Rust with its policy in Rhai, tested, benchmarked and proven; no Python",
+   "description": "What the site computes anew lives in crates/ as one core that runs natively in the gates and as WebAssembly on the page that shows it; its policy is a Rhai script; tests, properties, a benchmark with a budget and a Lean proof of what it states come with it; no tracked file is Python and nothing here calls it.",
+   "path": ".ai/repo/rules/project/rust-core.v1.md"
   },
   {
    "uri": "majordomus://rule/project.seo-derived@2",
@@ -1515,7 +1555,7 @@
    "kind": "rule",
    "identity": "project.viz-component-layer@1",
    "title": "Every visual goes through one component layer",
-   "description": "p5.js, D3 and Apache ECharts are constructed only in static/js/viz/<name>.js, registered with KorczisHub.viz, lazy-loaded, themed from the CSS tokens and given a text alternative.",
+   "description": "p5.js, D3 and Apache ECharts are constructed only in static/js/viz/<name>.js and Cytoscape.js with ELK only in static/js/graph-view.js, registered with KorczisHub.viz, lazy-loaded, themed from the CSS tokens and given a text alternative.",
    "path": ".ai/repo/rules/project/viz-component-layer.v1.md"
   },
   {
@@ -1523,7 +1563,7 @@
    "kind": "rule",
    "identity": "project.viz-ergonomics@1",
    "title": "Every visual is a maximizable simulator on the best library",
-   "description": "Every visual that is not declared static can be maximized to the viewport, deep-linked, restored with Escape, and is a model the visitor drives through declared parameters whose state lives in the address; charts and graphs are Apache ECharts through the layer, D3 is for bespoke layouts and physics, p5 for generative art.",
+   "description": "Every visual that is not declared static can be maximized to the viewport, deep-linked, restored with Escape, and is a model the visitor drives through declared parameters whose state lives in the address; charts are Apache ECharts through the layer, node graphs Cytoscape.js laid out by ELK through one component, D3 is for bespoke layouts and physics, p5 for generative art.",
    "path": ".ai/repo/rules/project/viz-ergonomics.v1.md"
   },
   {

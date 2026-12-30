@@ -14,6 +14,8 @@ seo_title = "R (programovací jazyk)"
 term = "r"
 kind = "language"
 definition = "Jazyk a prostředí pro statistiku a analýzu dat, s grafy a rozsáhlou knihovnou statistických metod."
+how = "Základní hodnotou je vektor, takže funkce působí na celý sloupec najednou. Tabulky drží data frame, vzorec popíše model jmény proměnných a balíčky z jednoho spravovaného archivu přidávají metody, často od jejich autorů."
+limits = "Data drží v paměti a kopíruje je častěji, než člověk čeká. Jazyk rostl desítky let a na všechno je několik způsobů. Metodu je snadné spustit a stejně snadné použít špatně; že neplatí její předpoklady, neřekne."
 aliases = []
 reference = { title = "The R Project", url = "https://www.r-project.org/about.html" }
 pages = ["projects/data.cs.md", "work/apollo-box.cs.md", "work/datascience.cs.md", "work/zeman-ucet.cs.md"]

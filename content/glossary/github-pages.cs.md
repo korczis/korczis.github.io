@@ -3,7 +3,7 @@
 title = "GitHub Pages"
 description = "Hosting statických webů od GitHubu nasazovaný z repozitáře; žije tam tento web i většina webů projektů."
 template = "term.html"
-weight = 113
+weight = 117
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]
@@ -14,10 +14,12 @@ seo_title = "GitHub Pages (technologie)"
 term = "github-pages"
 kind = "technology"
 definition = "Hosting statických webů od GitHubu nasazovaný z repozitáře; žije tam tento web i většina webů projektů."
+how = "Workflow web sestaví, složku nahraje jako artefakt a nasazení ji zveřejní přes síť pro doručování obsahu i s certifikátem. Repozitář pojmenovaný po účtu je v kořeni adresy, každý další pod vlastní cestou."
+limits = "Posílá jen soubory: žádný kód na serveru, žádná pravidla přesměrování ani vlastní hlavičky. Web má zůstat pod jedním gigabajtem. Návštěvníci mohou asi deset minut po nasazení vidět starou kopii."
 aliases = ["github-pages"]
 reference = { title = "GitHub Pages documentation", url = "https://docs.github.com/en/pages" }
-pages = ["interfaces.cs.md", "production.cs.md", "services/_index.cs.md", "skills/_index.cs.md", "skills/audit-trail.cs.md", "skills/compliance-mapping.cs.md", "skills/geospatial-analysis.cs.md", "skills/interactive-visualisation.cs.md", "skills/llm-agents.cs.md", "skills/narrative-analysis.cs.md", "skills/osint-investigation.cs.md", "skills/policy-as-code.cs.md", "skills/registry-intelligence.cs.md", "stack.cs.md", "work/algoglyph.cs.md", "work/apollon.cs.md", "work/astronomists.cs.md", "work/bubbler.cs.md", "work/catharsis-as-a-service.cs.md", "work/crisis-map.cs.md", "work/csv2psql.cs.md", "work/data-atlas.cs.md", "work/homenet-public.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/korczis-github-com.cs.md", "work/korczis-github-io.cs.md", "work/majordomus-reel.cs.md", "work/masscan.cs.md", "work/maze-rs.cs.md", "work/nette-benchmark.cs.md", "work/oscilla.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/prismatic-blog.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-flipperzero.cs.md", "work/prismatic-majordomus.cs.md", "work/prismatic-site.cs.md", "work/sig.cs.md", "work/sonic-playground.cs.md", "work/u-tygra.cs.md", "work/vomaste-cz.cs.md", "work/waveglass.cs.md", "work/weapon.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
-related = ["javascript", "html", "github-actions", "flowbite-pro", "commit", "playwright", "repository", "open-source"]
+pages = ["interfaces.cs.md", "production.cs.md", "services/_index.cs.md", "skills/_index.cs.md", "skills/audit-trail.cs.md", "skills/compliance-mapping.cs.md", "skills/geospatial-analysis.cs.md", "skills/interactive-visualisation.cs.md", "skills/knowledge-graph.cs.md", "skills/llm-agents.cs.md", "skills/market-intelligence.cs.md", "skills/narrative-analysis.cs.md", "skills/osint-investigation.cs.md", "skills/policy-as-code.cs.md", "skills/registry-intelligence.cs.md", "stack.cs.md", "work/algoglyph.cs.md", "work/apollon.cs.md", "work/astronomists.cs.md", "work/bubbler.cs.md", "work/catharsis-as-a-service.cs.md", "work/crisis-map.cs.md", "work/csv2psql.cs.md", "work/data-atlas.cs.md", "work/grand-finale.cs.md", "work/homenet-public.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/korczis-github-com.cs.md", "work/korczis-github-io.cs.md", "work/majordomus-reel.cs.md", "work/masscan.cs.md", "work/maze-rs.cs.md", "work/nette-benchmark.cs.md", "work/oscilla.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/prismatic-blog.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-flipperzero.cs.md", "work/prismatic-majordomus.cs.md", "work/prismatic-site.cs.md", "work/sig.cs.md", "work/sonic-playground.cs.md", "work/u-tygra.cs.md", "work/vomaste-cz.cs.md", "work/waveglass.cs.md", "work/weapon.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
+related = ["javascript", "html", "flowbite-pro", "github-actions", "playwright", "alpine-js", "tailwind-css", "commit"]
 og_title = "GitHub Pages: slovník"
 og_image = "og/cs-glossary-github-pages.png"
 keywords = ["GitHub Pages", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -40,12 +42,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-GitHub Pages je součástí 27 mých veřejných repozitářů, od roku 2014 do 2026.
+GitHub Pages je součástí 30 mých veřejných repozitářů, od roku 2014 do 2026.
 
-K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (5), [Média a umění](@/projects/media.cs.md) (4), [Nástroje](@/projects/tools.cs.md) (4) a [Inženýrství AI](@/projects/ai.cs.md) (3).
+K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (5), [Bezpečnost a OSINT](@/projects/security.cs.md) (5), [Média a umění](@/projects/media.cs.md) (4) a [Nástroje](@/projects/tools.cs.md) (4).
 
 Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [korczis.github.io](@/work/korczis-github-io.cs.md); [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.
 
-25 z těchto projektů běží jako živé weby.
+28 z těchto projektů běží jako živé weby.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak GitHub Pages používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje GitHub Pages s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

@@ -20,6 +20,27 @@ latest = 5
 # (data/projects.toml), the state and its date are measured (data/production.json).
 # scripts/check-landing.mjs compares the cards with this list.
 [[landing.selected]]
+repo = "algoglyph"
+problem = "A still picture does not show how an algorithm behaves."
+problem_cs = "Nehybný obrázek neukáže, jak se algoritmus chová."
+action = "Run an algorithm"
+action_cs = "Spustit algoritmus"
+
+[[landing.selected]]
+repo = "prismatic-boxer"
+problem = "When you train alone, nobody tells you what is wrong with your form."
+problem_cs = "Když cvičíte sami, nikdo vám neřekne, co děláte špatně."
+action = "Open the training diary"
+action_cs = "Otevřít tréninkový deník"
+
+[[landing.selected]]
+repo = "waveglass"
+problem = "Listening to a radio band usually takes installed software and drivers."
+problem_cs = "Poslech rádiového pásma obvykle vyžaduje nainstalovaný program a ovladače."
+action = "Try the receiver"
+action_cs = "Vyzkoušet přijímač"
+
+[[landing.selected]]
 repo = "sig"
 problem = "Questions about projects get answered from memory, without a source."
 problem_cs = "Na otázky o projektech se odpovídá z paměti a bez zdroje."
@@ -39,27 +60,6 @@ problem = "Incident reports come in different shapes and without coordinates."
 problem_cs = "Hlášení incidentů přicházejí v různých podobách a bez souřadnic."
 action = "Open the crisis map"
 action_cs = "Otevřít krizovou mapu"
-
-[[landing.selected]]
-repo = "algoglyph"
-problem = "A still picture does not show how an algorithm behaves."
-problem_cs = "Nehybný obrázek neukáže, jak se algoritmus chová."
-action = "Run an algorithm"
-action_cs = "Spustit algoritmus"
-
-[[landing.selected]]
-repo = "waveglass"
-problem = "Listening to a radio band usually takes installed software and drivers."
-problem_cs = "Poslech rádiového pásma obvykle vyžaduje nainstalovaný program a ovladače."
-action = "Try the receiver"
-action_cs = "Vyzkoušet přijímač"
-
-[[landing.selected]]
-repo = "prismatic-boxer"
-problem = "When you train alone, nobody tells you what is wrong with your form."
-problem_cs = "Když cvičíte sami, nikdo vám neřekne, co děláte špatně."
-action = "Open the training diary"
-action_cs = "Otevřít tréninkový deník"
 
 # The blog (templates/blog.html, post.html): posts shown as cover cards under the featured latest
 # one (the rest form the dated archive), how many related posts a post links, and how many of the
@@ -116,10 +116,18 @@ here_cs = "Filtry, detailní drawer, příkazová paleta, živá karta Majordomu
 [[stack.tools]]
 name = "Apache ECharts"
 icon = "graph"
-role = "Dense, interactive charts and networks: sunbursts, graphs, stacked bars, drilled down in place."
-role_cs = "Husté interaktivní grafy a sítě: sunbursty, grafy vztahů, skládané sloupce, s proklikem do hloubky."
-here = "The skillset sunburst, the ecosystem graph and the language charts."
-here_cs = "Sunburst dovedností, graf ekosystému a grafy jazyků."
+role = "Dense, interactive charts: sunbursts, sankeys, stacked bars, drilled down in place."
+role_cs = "Husté interaktivní grafy: sunbursty, sankeye, skládané sloupce, s proklikem do hloubky."
+here = "The skillset sunburst, the experience sankey and the language charts."
+here_cs = "Sunburst dovedností, sankey zkušeností a grafy jazyků."
+
+[[stack.tools]]
+name = "Cytoscape.js"
+icon = "graph"
+role = "Networks and diagrams, laid out by ELK: cards that never overlap, edges that go around them."
+role_cs = "Sítě a diagramy rozložené knihovnou ELK: karty se nepřekrývají a hrany je obcházejí."
+here = "The ecosystem graph and the architecture of every work page."
+here_cs = "Graf ekosystému a architektura na stránce každého projektu."
 
 [[stack.tools]]
 name = "D3.js"

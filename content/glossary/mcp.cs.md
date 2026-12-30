@@ -3,7 +3,7 @@
 title = "MCP"
 description = "Model Context Protocol: otevřený protokol, kterým AI aplikace přistupují k nástrojům a datům."
 template = "term.html"
-weight = 149
+weight = 153
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]
@@ -14,10 +14,12 @@ seo_title = "MCP (technologie)"
 term = "mcp"
 kind = "technology"
 definition = "Model Context Protocol: otevřený protokol, kterým AI aplikace přistupují k nástrojům a datům."
+how = "Server ohlásí své nástroje, každý s popisem a schématem vstupu v JSON, a také zdroje ke čtení a připravené prompty. Klient seznam předá modelu, provede, o co model požádá, a vrátí výsledek. Zprávy jsou JSON-RPC přes rouru nebo HTTP."
+limits = "Popis pochází od serveru a může se snažit model navést, takže serveru se důvěřuje jako programu, který si instalujete. Každý nástroj zabírá místo v kontextu. Co nástroj vrátí, jsou data k posouzení, nikdy příkaz."
 aliases = ["model-context-protocol", "Model Context Protocol"]
 reference = { title = "modelcontextprotocol.io", url = "https://modelcontextprotocol.io/" }
-pages = ["_index.cs.md", "blog/agents-that-leave-records.cs.md", "blog/every-flag-of-masscan-typed.cs.md", "hire.cs.md", "interfaces.cs.md", "projects/ai.cs.md", "projects/data.cs.md", "projects/security.cs.md", "projects/systems.cs.md", "services/ai-engineering-governance.cs.md", "services/decision-support-ai.cs.md", "skills/geospatial-analysis.cs.md", "skills/interactive-visualisation.cs.md", "skills/knowledge-graph.cs.md", "skills/llm-agents.cs.md", "work/algoglyph.cs.md", "work/crisis-map.cs.md", "work/data-atlas.cs.md", "work/homenet-public.cs.md", "work/masscan.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/sig.cs.md", "work/waveglass.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
-related = ["javascript", "rust", "html", "repository", "flowbite-pro", "github-pages", "openapi", "github-actions"]
+pages = ["_index.cs.md", "blog/agents-that-leave-records.cs.md", "blog/every-flag-of-masscan-typed.cs.md", "hire.cs.md", "interfaces.cs.md", "projects/ai.cs.md", "projects/data.cs.md", "projects/security.cs.md", "projects/systems.cs.md", "services/ai-engineering-governance.cs.md", "services/decision-support-ai.cs.md", "skills/geospatial-analysis.cs.md", "skills/interactive-visualisation.cs.md", "skills/knowledge-graph.cs.md", "skills/llm-agents.cs.md", "work/algoglyph.cs.md", "work/crisis-map.cs.md", "work/data-atlas.cs.md", "work/grand-finale.cs.md", "work/homenet-public.cs.md", "work/masscan.cs.md", "work/nette-benchmark.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/sig.cs.md", "work/waveglass.cs.md", "work/weapon.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
+related = ["javascript", "github-pages", "html", "repository", "rust", "flowbite-pro", "github-actions", "alpine-js"]
 og_title = "MCP: slovník"
 og_image = "og/cs-glossary-mcp.png"
 keywords = ["MCP", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -40,12 +42,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-MCP je součástí 11 mých veřejných repozitářů, od roku 2014 do 2026.
+MCP je součástí 13 mých veřejných repozitářů, od roku 2014 do 2026.
 
-K čemu to sloužilo: [Inženýrství AI](@/projects/ai.cs.md) (3), [Věda a vizualizace](@/projects/science.cs.md) (3), [Data a GIS](@/projects/data.cs.md) (2) a [Bezpečnost a OSINT](@/projects/security.cs.md) (2).
+K čemu to sloužilo: [Inženýrství AI](@/projects/ai.cs.md) (3), [Věda a vizualizace](@/projects/science.cs.md) (3), [Bezpečnost a OSINT](@/projects/security.cs.md) (3) a [Data a GIS](@/projects/data.cs.md) (2).
 
 Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP; [weapon](@/work/weapon.cs.md): Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.
 
-11 z těchto projektů běží jako živé weby.
+13 z těchto projektů běží jako živé weby.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak MCP používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje MCP s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

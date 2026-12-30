@@ -14,6 +14,8 @@ seo_title = "Erlang (programming language)"
 term = "erlang"
 kind = "language"
 definition = "A language and runtime from telecoms, designed for systems that must keep running while parts of them fail."
+how = "The scheduler gives each process a fixed number of steps and then switches, so no one can hold the machine. Processes link to each other and learn of a failure as a message. New code can be loaded while the system runs."
+limits = "The syntax comes from Prolog and is unusual. Text is weakly supported, and the ecosystem is smaller than its reputation. Nodes of a cluster trust each other completely, so their network must be closed."
 aliases = ["OTP", "ETS", "Erlang/OTP", "Erlang NIF", "DETS"]
 reference = { title = "erlang.org", url = "https://www.erlang.org/" }
 pages = ["projects/learning.md", "work/distance-calculator.md", "work/edna.md", "work/el-magico-cache.md", "work/hydra.md", "work/job-processor.md", "work/maze.md", "work/microcrawler-elixir.md", "work/rustler-mix.md", "work/rustler-test.md", "work/simple-geocoder.md", "work/skull-erlang.md"]

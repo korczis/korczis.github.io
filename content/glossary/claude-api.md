@@ -3,7 +3,7 @@
 title = "Claude API"
 description = "Anthropic's API to the Claude models: messages, tool use and agents that read, reason and act."
 template = "term.html"
-weight = 64
+weight = 65
 
 [taxonomies]
 tags = ["Glossary", "Technology"]
@@ -14,10 +14,12 @@ seo_title = "Claude API (technology)"
 term = "claude-api"
 kind = "technology"
 definition = "Anthropic's API to the Claude models: messages, tool use and agents that read, reason and act."
+how = "A request carries the whole conversation, the instructions and the tools the model may use. The answer is text or a request to call a tool, whose result is sent back in the next message. An unchanged beginning can be cached, which lowers price and delay."
+limits = "The service keeps no memory between requests. The model can be wrong and sound sure, so results need a check outside of it. Limits on requests and tokens apply, and a program must handle being told to wait."
 aliases = ["claude-code", "Claude"]
 reference = { title = "Claude API documentation", url = "https://docs.anthropic.com/" }
-pages = ["services/ai-engineering-governance.md", "services/decision-support-ai.md", "services/reputation-intelligence.md", "skills/ai-transformation.md", "skills/data-integration.md", "skills/data-room.md", "skills/document-extraction.md", "skills/due-diligence.md", "skills/entity-resolution.md", "skills/insolvency-monitoring.md", "skills/m-and-a-screening.md", "skills/media-forensics.md", "skills/orchestration.md", "skills/risk-scoring.md", "_index.md"]
-related = ["skill", "alpine-js", "dockerfile", "html", "javascript", "flowbite-pro", "github-actions", "fastapi"]
+pages = ["services/ai-engineering-governance.md", "services/decision-support-ai.md", "services/reputation-intelligence.md", "skills/ai-transformation.md", "skills/data-room.md", "skills/document-extraction.md", "skills/due-diligence.md", "skills/entity-resolution.md", "skills/insolvency-monitoring.md", "skills/m-and-a-screening.md", "skills/media-forensics.md", "skills/orchestration.md", "skills/risk-scoring.md", "_index.md"]
+related = ["skill", "alpine-js", "dockerfile", "github-actions", "html", "javascript", "fastapi", "flowbite-pro"]
 og_title = "Claude API: glossary"
 og_image = "og/glossary-claude-api.png"
 keywords = ["Claude API", "Technology", "Glossary", "Tomas Korcak"]

@@ -69,6 +69,7 @@ jobs:
         # `npm run check` runs the refusals gate, whose e2e-route case drives a real browser.
         with:
           browser: 'true'
+          lean: 'true'
       # The refresh commits like anyone else: through the repository's hooks (Majordomus doctor on
       # commit, finish --check on push), never around them. Pinned like CI; the installer verifies
       # the release's SHA-256.
@@ -111,7 +112,7 @@ jobs:
       # a new page adds a route and its browser test, and data/routes.json follows it.
       - name: Raise the quality bar (build, then scripts/quality.mjs --write)
         if: steps.due.outputs.due == 'true'
-        run: npm run --silent build && node scripts/quality.mjs --write && node scripts/routes.mjs --write
+        run: npm run --silent build && node scripts/quality.mjs --write && node scripts/routes.mjs --write && npm run --silent depth && node scripts/bench.mjs --write
       - name: Every gate (scripts/gates.mjs run --ci)
         if: steps.due.outputs.due == 'true'
         env:

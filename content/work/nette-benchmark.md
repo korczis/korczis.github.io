@@ -3,7 +3,7 @@
 title = "Nette benchmark"
 description = "What rendering a page on every request costs, measured instead of argued."
 template = "work.html"
-weight = 7
+weight = 6
 updated = "2026-12-25T17:45:28Z"
 
 [taxonomies]
@@ -17,8 +17,18 @@ og_description = "What rendering a page on every request costs, measured instead
 og_image = "og/work-nette-benchmark.png"
 schema = "project"
 keywords = ["Nette benchmark", "nette-benchmark", "Web", "JavaScript", "Latte", "HTML", "benchmark", "elixir", "lean4", "nette", "php", "reproducible-research", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["javascript", "latte", "html", "php", "rust", "elixir", "nette", "dockerfile", "static-site-generator", "github-pages", "repository", "commit", "open-source"]
-related_work = []
+terms = ["javascript", "latte", "html", "php", "rust", "elixir", "nette", "dockerfile", "axum", "eex", "nodejs", "lean", "tailwind-css", "flowbite-pro", "alpine-js", "apache-echarts", "p5-js", "playwright", "mcp", "github-actions", "github-pages", "static-site-generator", "repository", "commit", "open-source"]
+related_work = ["korczis.github.io", "rest-hello-world-benchmark"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -40,5 +50,9 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 Its source is on [GitHub](https://github.com/korczis/nette-benchmark).
 
 Related work in [Web](@/projects/web.md): [the-scratch](@/work/the-scratch.md) (2017–2018), [tosh](@/work/tosh.md) (2019), [web-spa](@/work/web-spa.md) (2017) and [korczis.github.io](@/work/korczis-github-io.md) (2024–2026).
+
+Its dossier, inferred from its files, relates it to [korczis.github.io](@/work/korczis-github-io.md) and [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.md).
+
+The dossiers of [korczis.github.io](@/work/korczis-github-io.md) and [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

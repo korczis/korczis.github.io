@@ -3,7 +3,7 @@
 title = "Nette"
 description = "A PHP framework from the Czech Republic for server-rendered web applications: presenters answer requests, a container wires the services and Latte renders the pages."
 template = "term.html"
-weight = 157
+weight = 161
 
 [taxonomies]
 tags = ["Glossary", "Technology"]
@@ -14,10 +14,12 @@ seo_title = "Nette (technology)"
 term = "nette"
 kind = "technology"
 definition = "A PHP framework from the Czech Republic for server-rendered web applications: presenters answer requests, a container wires the services and Latte renders the pages."
+how = "An address is translated to a presenter and an action, the presenter prepares data and the template draws it. A form is an object that checks its input in the browser and again on the server. Named parts of a page can be redrawn without loading it whole."
+limits = "Most of its community and much of the help is Czech, so a foreign team finds fewer people and answers. It has no built-in layer over the database comparable to Doctrine. For an interface without pages a smaller framework is enough."
 aliases = []
 reference = { title = "Nette documentation", url = "https://doc.nette.org/en/" }
 pages = ["projects/web.md", "work/nette-benchmark.md"]
-related = ["dockerfile", "elixir", "html", "javascript", "php", "repository", "static-site-generator", "alpine-js"]
+related = ["alpine-js", "dockerfile", "elixir", "flowbite-pro", "html", "javascript", "php", "playwright"]
 og_title = "Nette: glossary"
 og_image = "og/glossary-nette.png"
 keywords = ["Nette", "Technology", "Glossary", "Tomas Korcak"]

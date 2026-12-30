@@ -14,10 +14,12 @@ seo_title = "EEx and HEEx (programming language)"
 term = "eex"
 kind = "language"
 definition = "Elixir's embedded templates: EEx puts Elixir in text, HEEx in HTML that Phoenix LiveView checks and renders."
+how = "A template is compiled into an Elixir function, not read at run time. In HEEx the markup is parsed, so an unclosed tag stops compilation, values are escaped, and the static parts are separated from the changing ones, which lets LiveView send only the latter."
+limits = "Plain EEx escapes nothing and must not produce HTML from what a visitor typed. Logic inside a template is hard to test, so it belongs in a component function. A variable computed in the template defeats the tracking of changes."
 aliases = ["HTML+EEX", "EEx", "HEEx"]
 reference = { title = "Phoenix.Component and HEEx", url = "https://hexdocs.pm/phoenix_live_view/Phoenix.Component.html" }
-pages = ["work/korczis-gitlab-io.md", "work/rustler-mix.md", "work/simple-geocoder.md", "work/the-psycho.md"]
-related = ["commit", "elixir", "open-source", "repository", "css", "erlang", "phoenix", "rust"]
+pages = ["work/korczis-gitlab-io.md", "work/nette-benchmark.md", "work/rustler-mix.md", "work/simple-geocoder.md", "work/the-psycho.md"]
+related = ["commit", "elixir", "open-source", "repository", "rust", "tailwind-css", "css", "dockerfile"]
 og_title = "EEx and HEEx: glossary"
 og_image = "og/glossary-eex.png"
 keywords = ["EEx and HEEx", "Programming language", "Glossary", "Tomas Korcak"]
@@ -40,10 +42,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-I have written EEx and HEEx in 4 public repositories, from 2016 to 2026.
+I have written EEx and HEEx in 5 public repositories, from 2016 to 2026.
 
-What it was for: [Tools](@/projects/tools.md) (3) and [Web](@/projects/web.md) (1).
+What it was for: [Tools](@/projects/tools.md) (3) and [Web](@/projects/web.md) (2).
 
-Most recently: [korczis.gitlab.io](@/work/korczis-gitlab-io.md); [simple\_geocoder](@/work/simple-geocoder.md); [the-psycho](@/work/the-psycho.md).
+Most recently: [Nette benchmark](@/work/nette-benchmark.md): A subset of this hub reimplemented in the Nette framework and measured against bare PHP, Rust, Elixir, a response cache and static files, on several machines with intervals. With a paper, an academy of interactive lessons, the raw data and the correction of its own first result; [korczis.gitlab.io](@/work/korczis-gitlab-io.md); [simple\_geocoder](@/work/simple-geocoder.md).
+
+1 of these projects runs as a live site.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses EEx and HEEx: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links EEx and HEEx to the repositories and to the other languages and technologies they use together.

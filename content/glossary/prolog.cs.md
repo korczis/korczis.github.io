@@ -14,6 +14,8 @@ seo_title = "Prolog (programovací jazyk)"
 term = "prolog"
 kind = "language"
 definition = "Jazyk logického programování: program je množina faktů a pravidel a spustit ho znamená položit dotaz, který systém dokáže prohledáváním a unifikací."
+how = "Na otázku systém hledá pravidlo, jehož hlava sedí, doplněním proměnných obě strany srovná a pak musí dokázat tělo. Když cesta selže, vrátí se k poslední volbě a zkusí další. Na jeden vztah se lze ptát několika směry."
+limits = "Pořadí pravidel rozhoduje o rychlosti, a dokonce i o tom, zda výpočet skončí. Co nelze dokázat, platí za nepravdu, a to není totéž jako nepravdivé. Čísla potřebují jiný zápis, pokud se nepoužijí omezení."
 aliases = []
 reference = { title = "SWI-Prolog manual", url = "https://www.swi-prolog.org/pldoc/doc_for?object=manual" }
 pages = ["work/happ.cs.md", "work/mindscape.cs.md"]

@@ -8,8 +8,12 @@
 /static/css/app.css
 /static/js/vendor/
 /static/fonts/
+/static/wasm/
 
 # Local noise.
 .DS_Store
 .idea/
 npm-debug.log
+
+# Rust build output (Cargo.toml)
+/target/

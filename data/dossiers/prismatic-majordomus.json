@@ -4,34 +4,36 @@
   "sources": {
     "github": "https://github.com/korczis/prismatic-majordomus",
     "gitlab": null,
-    "commit": "ced305d06185cf747629baddc3242ca62c9f2498",
-    "read_at": "2026-12-17",
+    "commit": "d523ca7568f2b6f2f1e2db4caceba405ae2fdb7a",
+    "read_at": "2026-12-30",
     "read": [
-      "README.md",
+      "README.md (diff since ced305d06185cf747629baddc3242ca62c9f2498)",
       "top-level tree",
       "apps/",
       "apps/majordomus-cli/Cargo.toml",
       "apps/majordomus-core/Cargo.toml",
-      "docs/",
-      "docs/MESH.md",
-      "docs/CI.md",
-      "release notes v1.5.0",
-      "commit history since 2e99e676e5efaf3de0b8ff14ebd6df540ca80877"
+      "docs/EXECUTIONS.md (sections)",
+      "docs/MESH.md (claims)",
+      "docs/WATCHDOG.md",
+      "docs/ECONOMICS.md (introduction)",
+      "docs/generated/changelog.md (v1.5.1)",
+      ".ai/repo/releases/v1.5.1.yaml",
+      "commit history since ced305d06185cf747629baddc3242ca62c9f2498"
     ]
   },
   "provenance": "inferred",
   "kind": "cli",
   "summary": {
-    "en": "Prismatic Majordomus is a supervisory control layer for AI coding agents working in a git repository. It keeps one canonical policy in a portable .ai/ layer, generates the instruction file each AI tool reads, records tasks, scopes and handovers in the repository, and refuses to call work finished until a declared contract is met. A portable shell tool answers the task cycle and a Rust executable, released as 1.5.0, serves everything else; it never invokes a model.",
-    "cs": "Prismatic Majordomus je dohledová vrstva pro AI agenty, kteří pracují v git repozitáři. Drží jednu kanonickou politiku v přenositelné vrstvě .ai/, generuje z ní instrukční soubor pro každý AI nástroj, zapisuje úkoly, rozsahy a předávky přímo do repozitáře a odmítne označit práci za hotovou, dokud není splněný deklarovaný kontrakt. Životní cyklus úkolu obslouží přenositelný shellový nástroj, vše ostatní Rust binárka vydaná jako 1.5.0; sám žádný model nevolá."
+    "en": "Prismatic Majordomus is a supervisory control layer for AI coding agents working in a git repository. It keeps one canonical policy in a portable .ai/ layer, generates the instruction file each AI tool reads, records tasks, scopes and handovers in the repository, and refuses to call work finished until a declared contract is met. A portable shell tool answers the task cycle and a Rust executable, last released as 1.5.1, serves everything else. The task cycle, the server and the mesh call no model; only an advisor consult and the economics runs do, each started by name.",
+    "cs": "Prismatic Majordomus je dohledová vrstva pro AI agenty, kteří pracují v git repozitáři. Drží jednu kanonickou politiku v přenositelné vrstvě .ai/, generuje z ní instrukční soubor pro každý AI nástroj, zapisuje úkoly, rozsahy a předávky přímo do repozitáře a odmítne označit práci za hotovou, dokud není splněný deklarovaný kontrakt. Životní cyklus úkolu obslouží přenositelný shellový nástroj, vše ostatní Rust binárka, naposledy vydaná jako 1.5.1. Životní cyklus úkolu, server ani mesh žádný model nevolají; dělá to jen konzultace s poradci a měřicí běhy ekonomiky, obojí spuštěné výslovně jménem."
   },
   "problem": {
     "en": "Instruction files for different AI tools in the same repository drift apart, checks documented as blocking are often not wired, and an agent can declare a task done without proof. State that should be durable ends up in conversation transcripts, parallel workers on one or several machines collide on the same files, and merged work is not the same as delivered work.",
     "cs": "Instrukční soubory různých AI nástrojů v jednom repozitáři se rozcházejí, kontroly popsané jako blokující často vůbec nejsou zapojené a agent může prohlásit úkol za hotový bez důkazu. Stav, který má přežít, končí v přepisech konverzací, paralelní workeři na jednom i více strojích si šlapou do stejných souborů a začleněná práce ještě není dodaná práce."
   },
   "solution": {
-    "en": "A task lifecycle of start, check and finish records the task, its path scope and branch state computed from git; finish runs the verification command for real and refuses with a reproducible command per unmet line. Rules are portable rule objects, each blocking or advisory, and doctor proves every declared rule is actually wired. Every operation is one capability in a registry projected to the command line, MCP, HTTP with OpenAPI, the Cockpit, the delivery UI and the generated docs and site. An opt-in mesh links machines by signed handshakes and one replicated journal, and an integration engine takes pull requests to master as validated trains.",
-    "cs": "Životní cyklus úkolu start, check a finish zapisuje úkol, jeho rozsah cest a stav větve spočítaný z gitu; finish verifikační příkaz opravdu spustí a ke každému nesplněnému řádku dá příkaz pro reprodukci. Pravidla jsou přenositelné objekty, každé blokující nebo poradní, a doctor dokazuje, že je každé deklarované pravidlo skutečně zapojené. Každá operace je jedna schopnost v registru, který se promítá do příkazové řádky, MCP, HTTP s OpenAPI, Cockpitu, UI dodávky i generované dokumentace a webu. Volitelný mesh propojuje stroje podepsaným handshakem a jedním replikovaným žurnálem a integrační engine dovádí pull requesty do masteru jako ověřené vlaky."
+    "en": "A task lifecycle of start, check and finish records the task, its path scope and branch state computed from git; finish runs the verification command for real and refuses with a reproducible command per unmet line. Rules are portable rule objects, each blocking or advisory, and doctor proves every declared rule is actually wired. Every operation is one capability in a registry projected to the command line, MCP, HTTP with OpenAPI, the Cockpit, the delivery UI and the generated docs and site. An opt-in mesh links machines by signed handshakes and one replicated journal, an issue can be implemented as a watched execution once its readiness, intent and claim checks pass, and an integration engine takes pull requests to master as validated trains.",
+    "cs": "Životní cyklus úkolu start, check a finish zapisuje úkol, jeho rozsah cest a stav větve spočítaný z gitu; finish verifikační příkaz opravdu spustí a ke každému nesplněnému řádku dá příkaz pro reprodukci. Pravidla jsou přenositelné objekty, každé blokující nebo poradní, a doctor dokazuje, že je každé deklarované pravidlo skutečně zapojené. Každá operace je jedna schopnost v registru, který se promítá do příkazové řádky, MCP, HTTP s OpenAPI, Cockpitu, UI dodávky i generované dokumentace a webu. Volitelný mesh propojuje stroje podepsaným handshakem a jedním replikovaným žurnálem, issue lze nechat implementovat jako sledovaný běh, jakmile projdou kontroly připravenosti, záměru a claimu, a integrační engine dovádí pull requesty do masteru jako ověřené vlaky."
   },
   "highlights": [
     {
@@ -47,8 +49,8 @@
       "cs": "Deklarovat jednou, odvodit vše: z bloku schopnosti vznikne příkaz CLI, MCP nástroj, HTTP route, záznam v OpenAPI, stránka v Cockpitu i cíl benchmarku."
     },
     {
-      "en": "Opt-in mesh with Ed25519 node identities and a signed, replicated journal of sessions, claims and handovers; since 1.2 typed coordination records live in it too.",
-      "cs": "Volitelný mesh s identitami uzlů Ed25519 a podepsaným replikovaným žurnálem relací, claimů a předávek; od verze 1.2 v něm žijí i typované koordinační záznamy."
+      "en": "Opt-in mesh with Ed25519 node identities and a signed, replicated journal of sessions, claims and handovers; since 1.2 typed coordination records live in it too. On the trunk after 1.5.1, an exclusive claim carries a fencing epoch, so a stale holder's record writes are refused.",
+      "cs": "Volitelný mesh s identitami uzlů Ed25519 a podepsaným replikovaným žurnálem relací, claimů a předávek; od verze 1.2 v něm žijí i typované koordinační záznamy. V hlavní větvi po verzi 1.5.1 nese výlučný claim epochu, takže zápisy záznamů od zastaralého držitele jsou odmítnuty."
     },
     {
       "en": "Pull requests reach master through one engine: a disposition per pull request, a ranked queue, trains validated once at their top and landed by a non-forced fast-forward.",
@@ -65,6 +67,14 @@
     {
       "en": "Since 1.5 it keeps itself current: self update verifies every archive before it swaps anything, and a server of an enrolled machine follows the stable release forward only; a machine the committed mesh declaration lists is a mesh node with no command run by hand.",
       "cs": "Od verze 1.5 se sám udržuje aktuální: self update ověří každý archiv dřív, než cokoli vymění, a server zapsaného stroje sleduje stabilní vydání jen dopředu; stroj, který uvádí commitnutá deklarace meshe, je uzlem meshe bez jediného ručně spuštěného příkazu."
+    },
+    {
+      "en": "Implementing an issue is one request: every check must pass before a worktree is created, the run streams live and can be cancelled, and on the trunk after 1.5.1 a durable journal answers for it after a restart, saying unknown outcome when it cannot tell.",
+      "cs": "Implementace issue je jeden požadavek: dřív než vznikne worktree, musí projít všechny kontroly, běh se přenáší živě a dá se zrušit a v hlavní větvi po verzi 1.5.1 za něj po restartu odpovídá trvalý žurnál, který přizná neznámý výsledek, když ho neumí určit."
+    },
+    {
+      "en": "On the trunk after 1.5.1, a watchdog gives each kind of waiting work its own deadline, reruns a failed trunk check at most once, never a release or a deploy, and escalates the rest once per state.",
+      "cs": "V hlavní větvi po verzi 1.5.1 dává watchdog každému druhu čekající práce vlastní lhůtu, neúspěšnou kontrolu hlavní větve spustí znovu nejvýš jednou, vydání ani nasazení nikdy, a zbytek eskaluje jednou pro každý stav."
     },
     {
       "en": "A CI queue janitor cancels idle runs that decide nothing, and while master is red the integration drain lands only the change named to fix it.",
@@ -118,9 +128,12 @@
     "waveglass",
     "data-atlas",
     "homenet-public",
+    "grand-finale",
     "prismatic-boxer",
     "sig",
-    "znojemska-trzni-ochrana"
+    "znojemska-trzni-ochrana",
+    "weapon",
+    "masscan"
   ],
   "confidence": "high"
 }

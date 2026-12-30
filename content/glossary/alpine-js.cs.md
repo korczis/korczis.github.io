@@ -14,10 +14,12 @@ seo_title = "Alpine.js (technologie)"
 term = "alpine-js"
 kind = "technology"
 definition = "Malý JavaScriptový framework, který přidává chování do HTML přímo v atributech; tady filtry, drawery a paleta."
+how = "Atribut deklaruje stav prvku a další na něj vážou text, třídy nebo události. Při změně hodnoty se znovu vyhodnotí jen atributy, které ji čtou. Stránka nejdřív funguje jako prosté HTML a chování získá, až dorazí skript."
+limits = "Výrazy v atributech nemají typy a špatně se testují, takže větší logika patří do modulu. Běžné sestavení vyhodnocuje text jako kód, což přísná bezpečnostní politika zakáže; zvláštní sestavení se tomu vyhne. Dlouhé seznamy překresluje pomalu."
 aliases = ["alpinejs"]
 reference = { title = "alpinejs.dev", url = "https://alpinejs.dev/" }
-pages = ["blog/the-sound-that-survives-a-page.cs.md", "projects/knowledge.cs.md", "projects/science.cs.md", "projects/security.cs.md", "projects/web.cs.md", "services/_index.cs.md", "skills/_index.cs.md", "skills/ai-transformation.cs.md", "skills/audit-trail.cs.md", "skills/compliance-mapping.cs.md", "skills/data-integration.cs.md", "skills/data-room.cs.md", "skills/decision-support.cs.md", "skills/document-extraction.cs.md", "skills/due-diligence.cs.md", "skills/entity-resolution.cs.md", "skills/insolvency-monitoring.cs.md", "skills/interactive-visualisation.cs.md", "skills/knowledge-graph.cs.md", "skills/llm-agents.cs.md", "skills/m-and-a-screening.cs.md", "skills/market-intelligence.cs.md", "skills/narrative-analysis.cs.md", "skills/orchestration.cs.md", "skills/osint-investigation.cs.md", "skills/policy-as-code.cs.md", "skills/registry-intelligence.cs.md", "skills/risk-scoring.cs.md", "skills/web-automation.cs.md", "stack.cs.md", "work/algoglyph.cs.md", "work/astronomists.cs.md", "work/catharsis-as-a-service.cs.md", "work/crisis-map.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/korczis-github-io.cs.md", "work/masscan.cs.md", "work/oscilla.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/prismatic-site.cs.md", "work/sig.cs.md", "work/u-tygra.cs.md", "work/waveglass.cs.md", "work/weapon.cs.md", "work/znojemska-trzni-ochrana.cs.md", "_index.cs.md"]
-related = ["javascript", "flowbite-pro", "html", "github-actions", "playwright", "github-pages", "shell", "tailwind-css"]
+pages = ["blog/the-sound-that-survives-a-page.cs.md", "projects/knowledge.cs.md", "projects/science.cs.md", "projects/security.cs.md", "projects/web.cs.md", "services/_index.cs.md", "skills/_index.cs.md", "skills/ai-transformation.cs.md", "skills/audit-trail.cs.md", "skills/compliance-mapping.cs.md", "skills/data-integration.cs.md", "skills/data-room.cs.md", "skills/decision-support.cs.md", "skills/document-extraction.cs.md", "skills/due-diligence.cs.md", "skills/entity-resolution.cs.md", "skills/insolvency-monitoring.cs.md", "skills/interactive-visualisation.cs.md", "skills/knowledge-graph.cs.md", "skills/llm-agents.cs.md", "skills/m-and-a-screening.cs.md", "skills/market-intelligence.cs.md", "skills/narrative-analysis.cs.md", "skills/orchestration.cs.md", "skills/osint-investigation.cs.md", "skills/policy-as-code.cs.md", "skills/registry-intelligence.cs.md", "skills/risk-scoring.cs.md", "skills/web-automation.cs.md", "stack.cs.md", "work/algoglyph.cs.md", "work/astronomists.cs.md", "work/catharsis-as-a-service.cs.md", "work/crisis-map.cs.md", "work/csv2psql.cs.md", "work/grand-finale.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/korczis-github-io.cs.md", "work/masscan.cs.md", "work/maze-rs.cs.md", "work/nette-benchmark.cs.md", "work/oscilla.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/prismatic-site.cs.md", "work/sig.cs.md", "work/u-tygra.cs.md", "work/waveglass.cs.md", "work/weapon.cs.md", "work/znojemska-trzni-ochrana.cs.md", "_index.cs.md"]
+related = ["javascript", "flowbite-pro", "html", "github-actions", "playwright", "github-pages", "tailwind-css", "shell"]
 og_title = "Alpine.js: slovník"
 og_image = "og/cs-glossary-alpine-js.png"
 keywords = ["Alpine.js", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -40,13 +42,13 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Alpine.js je součástí 17 mých veřejných repozitářů, od roku 2014 do 2026.
+Alpine.js je součástí 21 mých veřejných repozitářů, od roku 2014 do 2026.
 
-K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (4), [Bezpečnost a OSINT](@/projects/security.cs.md) (4), [Inženýrství AI](@/projects/ai.cs.md) (3) a [Web](@/projects/web.cs.md) (2).
+K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (5), [Bezpečnost a OSINT](@/projects/security.cs.md) (5), [Inženýrství AI](@/projects/ai.cs.md) (3) a [Web](@/projects/web.cs.md) (3).
 
 Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [korczis.github.io](@/work/korczis-github-io.cs.md); [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.
 
-16 z těchto projektů běží jako živé weby.
+20 z těchto projektů běží jako živé weby.
 
 Používal jsem ho také v klientské práci pod dohodami o mlčenlivosti. Role: Architekt, Vedoucí inženýr, Inženýr AI a Datový inženýr. Co se řešilo: Agenti s LLM, Podpora rozhodování, Transformace s AI a Auditní stopa. Případy užití níže popisují princip a záměr této práce; žádný klient, osoba, datum ani číslo nejsou uvedeny.
 

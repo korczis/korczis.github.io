@@ -7,7 +7,7 @@ weight = 11
 updated = "2026-12-28T16:49:34Z"
 
 [taxonomies]
-tags = ["Nástroje", "json2csv", "csv2psql", "astronomists", "kanec"]
+tags = ["Nástroje", "csv2psql", "json2csv", "astronomists", "kanec"]
 
 [extra]
 category = "tools"
@@ -15,7 +15,7 @@ og_title = "Nástroje: 61 repozitářů."
 og_image = "og/cs-category-tools.png"
 schema = "collection"
 terms = ["open-source", "javascript", "elixir", "ruby", "rust", "python", "shell", "typescript", "csharp", "cpp", "just", "openscad", "swift", "tex", "postgresql", "repository"]
-keywords = ["Nástroje", "json2csv", "csv2psql", "astronomists", "kanec", "vomaste.cz", "the-psycho", "simple_geocoder", "job-processor", "Tomáš Korčák"]
+keywords = ["Nástroje", "csv2psql", "json2csv", "astronomists", "kanec", "simple_geocoder", "job-processor", "dispatcher", "pdf_renderer", "Tomáš Korčák"]
 
 [[extra.viz]]
 kind = "constellation"
@@ -28,7 +28,7 @@ tone = "night"
 +++
 Malé, ostré nástroje pro příkazovou řádku a indexy: převody dat, CSV do SQL, hledání v gistech.
 
-Kategorie má 61 repozitářů; nejčastějšími jazyky jsou [JavaScript](@/glossary/javascript.cs.md), [Elixir](@/glossary/elixir.cs.md), [Ruby](@/glossary/ruby.cs.md), [Rust](@/glossary/rust.cs.md) a [Python](@/glossary/python.cs.md). Vybrané projekty: **json2csv** a **csv2psql**.
+Kategorie má 61 repozitářů; nejčastějšími jazyky jsou [JavaScript](@/glossary/javascript.cs.md), [Elixir](@/glossary/elixir.cs.md), [Ruby](@/glossary/ruby.cs.md), [Rust](@/glossary/rust.cs.md) a [Python](@/glossary/python.cs.md). Vybrané projekty: **csv2psql** a **json2csv**.
 
 Klíčový pojem: [Open source](@/glossary/open-source.cs.md).
 

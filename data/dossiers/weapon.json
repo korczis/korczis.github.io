@@ -1,0 +1,110 @@
+{
+  "schema": "korczis-hub-dossier/v1",
+  "repo": "weapon",
+  "sources": {
+    "github": "https://github.com/korczis/weapon",
+    "gitlab": null,
+    "commit": "261bc19a813415ee0b072343f0cfc6f9401c642b",
+    "read_at": "2026-12-30",
+    "read": [
+      "README.md",
+      "PAPER.md (abstract to section 7)",
+      "docs/federation.md",
+      "docs/reactions.md",
+      "docs/adr/0004-local-token-and-elevated-mode.md",
+      "docs/experiments/ (README files)",
+      "engagement.example.toml",
+      "weapon.example.toml",
+      "demo/README.md",
+      "Cargo.toml",
+      "crates/ (manifests and file tree)",
+      "crates/weapon/src/main.rs (commands)",
+      "crates/weapon-core/src/operations.rs (first part)",
+      "lean/ (theorem statements)",
+      "package.json",
+      "justfile (recipes)",
+      "scripts/coverage.sh",
+      "site/i18n/ (file tree and site.toml)",
+      ".ai/repo/rules/project/discovery-runs-nothing.v1.md",
+      ".github/workflows/ci.yml",
+      ".github/workflows/pages.yml"
+    ]
+  },
+  "provenance": "inferred",
+  "kind": "cli",
+  "summary": {
+    "en": "weapon is a penetration testing tool in Rust for one's own systems or ones contracted to test. It finds the recipes, Cargo programs and scripts of a workspace, joins neighbouring servers such as a port scanner and a receive-only software radio, and offers all of it from one command line, over HTTP with OpenAPI, over MCP for agents and in Rhai scripts. A scan starts only inside an engagement file that states the agreed addresses, ports, rate and time, and what runs or is refused goes to an append-only audit log.",
+    "cs": "weapon je nástroj pro penetrační testování v Rustu, určený pro vlastní systémy nebo ty, které má tester smluvně prověřit. Najde v pracovním prostoru recepty, programy Cargo a skripty, připojí sousední servery, například skener portů a softwarové rádio, které jen přijímá, a všechno nabídne z jedné příkazové řádky, přes HTTP s OpenAPI, přes MCP pro agenty a ve skriptech Rhai. Sken se spustí jen uvnitř souboru s dohodnutým rozsahem, který uvádí adresy, porty, rychlost a čas, a co se spustí nebo odmítne, jde do auditního logu, do kterého se jen připisuje."
+  },
+  "problem": {
+    "en": "The tools of a penetration test each have their own command line, output and idea of what is allowed. The agreed scope lives in a document that no program checks, and it is hard to show afterwards that a scan stayed inside it. Giving such tools to an agent makes both worse: one interface now reaches everything a developer's machine can run, and safety stated only in documentation decays as the code grows.",
+    "cs": "Nástroje penetračního testu mají každý vlastní příkazovou řádku, výstup i představu o tom, co je dovolené. Dohodnutý rozsah leží v dokumentu, který žádný program nekontroluje, a zpětně se těžko dokládá, že sken zůstal uvnitř. Když takové nástroje dostane agent, obojí se zhorší: jedno rozhraní dosáhne na vše, co lze na počítači vývojáře spustit, a bezpečnost popsaná jen v dokumentaci s růstem kódu slábne."
+  },
+  "solution": {
+    "en": "A core library in Rust reads the workspace without running anything in it and keeps one registry of capabilities. Work with neighbours is defined once as five operations, which the command line, HTTP, MCP and Rhai all derive and which pass the same checks. For a scan, weapon judges the request against the engagement, asks the scanner for its plan, compares the two, writes the intent to the log and only then starts; a job that differs from its plan is cancelled. A server's tools run by their declared effect, and WebAssembly libraries are pinned by hash and import nothing. Arbitrary commands are off by default, HTTP requests beyond a read need a local token, and high danger waits for an elevated mode. The decision rules are modelled and proven in Lean, and CI runs weapon against the real neighbouring servers without transmitting anything.",
+    "cs": "Základní knihovna v Rustu čte pracovní prostor, nic z něj nespouští a vede jeden registr schopností. Práce se sousedy je definovaná jednou jako pět operací, které příkazová řádka, HTTP, MCP i Rhai odvozují a které procházejí stejnými kontrolami. U skenu weapon posoudí požadavek podle dohodnutého rozsahu, vyžádá si od skeneru plán, porovná je, zapíše záměr do logu a teprve pak začne; úlohu, která se od plánu liší, zruší. Nástroje serveru se spouštějí podle deklarovaného účinku a knihovny ve WebAssembly jsou připnuté hashem a nic neimportují. Libovolné příkazy jsou ve výchozím stavu vypnuté, požadavky HTTP nad rámec čtení potřebují místní token a vysoké nebezpečí čeká na zvláštní režim. Rozhodovací pravidla jsou modelovaná a dokázaná v Leanu a CI spouští weapon proti skutečným sousedním serverům, aniž by cokoli vysílalo."
+  },
+  "highlights": [
+    {
+      "en": "No request can bring or widen its own scope: the engagement comes from the operator's file, and without it weapon starts no scan. A script of one's own that runs a scanner by itself is outside this check.",
+      "cs": "Žádný požadavek si nemůže přinést ani rozšířit vlastní rozsah: dohodu určuje soubor provozovatele a bez něj weapon žádný sken nespustí. Vlastní skript, který skener spouští sám, tato kontrola nepokrývá."
+    },
+    {
+      "en": "Discovery only reads the workspace; a native plugin loads only from a folder the operator names outside it.",
+      "cs": "Vyhledávání pracovní prostor jen čte; nativní plugin se načte jen ze složky, kterou provozovatel určí mimo něj."
+    },
+    {
+      "en": "The accompanying paper audits the tool against its own safety claims, lists five findings with their fixes and states the limits that remain.",
+      "cs": "Doprovodná studie prověřuje nástroj podle jeho vlastních bezpečnostních tvrzení, uvádí pět nálezů s opravami a popisuje zbývající meze."
+    },
+    {
+      "en": "27 theorems in five Lean files cover the command gate, the scan scope, the bounds on reactions, the editor's door and the scoring of correlations.",
+      "cs": "27 vět v pěti souborech Leanu pokrývá bránu příkazů, rozsah skenu, meze reakcí, přístup k editoru a skórování korelací."
+    },
+    {
+      "en": "Rhai handlers can react to a scan's events; they rehearse by default, and the depth and number of firings are bounded.",
+      "cs": "Obsluhy v Rhai mohou reagovat na události skenu; ve výchozím stavu jen zkoušejí nanečisto a hloubka i počet spuštění jsou omezené."
+    },
+    {
+      "en": "Defence is part of the project: a synthetic lab without credentials, detection rules for the pattern it demonstrates and eight folders of repeatable experiments.",
+      "cs": "Součástí projektu je i obrana: syntetická laboratoř bez přihlašovacích údajů, detekční pravidla pro předváděný postup a osm složek opakovatelných experimentů."
+    },
+    {
+      "en": "A gate requires 100 % line coverage with two documented exemptions, and the site is built in Czech and English or not at all.",
+      "cs": "Brána vyžaduje stoprocentní pokrytí řádků se dvěma zdokumentovanými výjimkami a web se sestaví česky i anglicky, nebo vůbec."
+    }
+  ],
+  "stack": [
+    "Rust",
+    "Rhai",
+    "MCP",
+    "OpenAPI",
+    "axum",
+    "WebAssembly",
+    "Lean",
+    "Zola",
+    "Tailwind CSS",
+    "Flowbite",
+    "Alpine.js",
+    "CodeMirror",
+    "Cytoscape.js",
+    "ELK",
+    "Playwright",
+    "GitHub Actions",
+    "GitHub Pages"
+  ],
+  "architecture": {
+    "mermaid": "flowchart LR\n  Work[Recipes, programs and scripts] -->|read only| Reg[(Capability registry)]\n  Ways[CLI, HTTP, MCP and Rhai] --> Core[weapon core]\n  Reg --> Core\n  Core --> Gate{Engagement and plan check}\n  File[Engagement file] --> Gate\n  Gate --> Scan[Port scanner server]\n  Core -->|declared effect| Tools[Other MCP servers]\n  Core --> Lib[Pinned WebAssembly library]\n  Core --> Log[(Audit log)]\n  Proof[Lean model] -.->|models| Gate",
+    "caption": {
+      "en": "Four ways in lead to one core; a scan passes the engagement and the comparison with the scanner's plan, other tools run by their declared effect, and calls and refusals reach the audit log.",
+      "cs": "Čtyři cesty vedou do jednoho jádra; sken projde dohodnutým rozsahem a porovnáním s plánem skeneru, ostatní nástroje se spouštějí podle deklarovaného účinku a volání i odmítnutí končí v auditním logu."
+    }
+  },
+  "related": [
+    "masscan",
+    "waveglass",
+    "algoglyph",
+    "prismatic-majordomus"
+  ],
+  "confidence": "high"
+}

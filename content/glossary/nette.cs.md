@@ -3,7 +3,7 @@
 title = "Nette"
 description = "PHP framework z Česka pro webové aplikace vykreslované na serveru: presentery odpovídají na požadavky, kontejner propojuje služby a stránky vykresluje Latte."
 template = "term.html"
-weight = 157
+weight = 161
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]
@@ -14,10 +14,12 @@ seo_title = "Nette (technologie)"
 term = "nette"
 kind = "technology"
 definition = "PHP framework z Česka pro webové aplikace vykreslované na serveru: presentery odpovídají na požadavky, kontejner propojuje služby a stránky vykresluje Latte."
+how = "Adresa se přeloží na presenter a akci, presenter připraví data a šablona je vykreslí. Formulář je objekt, který vstup kontroluje v prohlížeči a znovu na serveru. Pojmenované části stránky lze překreslit bez načtení celku."
+limits = "Většina komunity a velká část rad je česká, takže zahraniční tým najde méně lidí i odpovědí. Vestavěnou vrstvu nad databází srovnatelnou s Doctrine nemá. Na rozhraní bez stránek stačí menší framework."
 aliases = []
 reference = { title = "Nette documentation", url = "https://doc.nette.org/en/" }
 pages = ["projects/web.cs.md", "work/nette-benchmark.cs.md"]
-related = ["dockerfile", "elixir", "html", "javascript", "php", "repository", "static-site-generator", "alpine-js"]
+related = ["alpine-js", "dockerfile", "elixir", "flowbite-pro", "html", "javascript", "php", "playwright"]
 og_title = "Nette: slovník"
 og_image = "og/cs-glossary-nette.png"
 keywords = ["Nette", "Technologie", "Slovník", "Tomáš Korčák"]

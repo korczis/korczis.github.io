@@ -3,7 +3,7 @@
 title = "MCP"
 description = "The Model Context Protocol: an open protocol through which AI applications reach tools and data."
 template = "term.html"
-weight = 149
+weight = 153
 
 [taxonomies]
 tags = ["Glossary", "Technology"]
@@ -14,10 +14,12 @@ seo_title = "MCP (technology)"
 term = "mcp"
 kind = "technology"
 definition = "The Model Context Protocol: an open protocol through which AI applications reach tools and data."
+how = "A server announces its tools, each with a description and a JSON schema of its input, and also resources to read and prepared prompts. The client passes the list to a model, runs what the model asks for and returns the result. Messages are JSON-RPC over a pipe or HTTP."
+limits = "A description comes from the server and can try to steer the model, so a server is trusted like a program one installs. Every tool takes space in the context. What a tool returns is data to be judged, never an instruction."
 aliases = ["model-context-protocol", "Model Context Protocol"]
 reference = { title = "modelcontextprotocol.io", url = "https://modelcontextprotocol.io/" }
-pages = ["_index.md", "blog/agents-that-leave-records.md", "blog/every-flag-of-masscan-typed.md", "hire.md", "interfaces.md", "projects/ai.md", "projects/data.md", "projects/security.md", "projects/systems.md", "services/ai-engineering-governance.md", "services/decision-support-ai.md", "skills/geospatial-analysis.md", "skills/interactive-visualisation.md", "skills/knowledge-graph.md", "skills/llm-agents.md", "work/algoglyph.md", "work/crisis-map.md", "work/data-atlas.md", "work/homenet-public.md", "work/masscan.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md", "work/waveglass.md", "work/znojemska-trzni-ochrana.md"]
-related = ["javascript", "rust", "html", "repository", "flowbite-pro", "github-pages", "openapi", "github-actions"]
+pages = ["_index.md", "blog/agents-that-leave-records.md", "blog/every-flag-of-masscan-typed.md", "hire.md", "interfaces.md", "projects/ai.md", "projects/data.md", "projects/security.md", "projects/systems.md", "services/ai-engineering-governance.md", "services/decision-support-ai.md", "skills/geospatial-analysis.md", "skills/interactive-visualisation.md", "skills/knowledge-graph.md", "skills/llm-agents.md", "work/algoglyph.md", "work/crisis-map.md", "work/data-atlas.md", "work/grand-finale.md", "work/homenet-public.md", "work/masscan.md", "work/nette-benchmark.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md", "work/waveglass.md", "work/weapon.md", "work/znojemska-trzni-ochrana.md"]
+related = ["javascript", "github-pages", "html", "repository", "rust", "flowbite-pro", "github-actions", "alpine-js"]
 og_title = "MCP: glossary"
 og_image = "og/glossary-mcp.png"
 keywords = ["MCP", "Technology", "Glossary", "Tomas Korcak"]
@@ -40,12 +42,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-MCP is part of 11 of my public repositories, from 2014 to 2026.
+MCP is part of 13 of my public repositories, from 2014 to 2026.
 
-What it was for: [AI engineering](@/projects/ai.md) (3), [Science and visualisation](@/projects/science.md) (3), [Data and GIS](@/projects/data.md) (2) and [Security and OSINT](@/projects/security.md) (2).
+What it was for: [AI engineering](@/projects/ai.md) (3), [Science and visualisation](@/projects/science.md) (3), [Security and OSINT](@/projects/security.md) (3) and [Data and GIS](@/projects/data.md) (2).
 
 Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [waveglass](@/work/waveglass.md): Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools; [weapon](@/work/weapon.md): Drives masscan, a software radio and your own scripts from one place, over a command line, an HTTP API with Swagger UI, and MCP tools. Its scan command starts only inside the scope agreed with the client and written in a file; scripts you run through it are not checked against that scope. The site has written-up use cases and the services offered.
 
-11 of these projects run as live sites.
+13 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses MCP: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links MCP to the repositories and to the other languages and technologies they use together.

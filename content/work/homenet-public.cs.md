@@ -3,7 +3,7 @@
 title = "homenet"
 description = "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert."
 template = "work.html"
-weight = 6
+weight = 5
 updated = "2026-12-27T11:50:35Z"
 
 [taxonomies]
@@ -17,8 +17,8 @@ og_description = "Domácí a laboratorní síť generovaná z jednoho inventář
 og_image = "og/cs-work-homenet-public.png"
 schema = "project"
 keywords = ["homenet", "homenet-public", "Systémy a infrastruktura", "JavaScript", "TypeScript", "CSS", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["javascript", "typescript", "css", "shell", "nextjs", "react", "apache-echarts", "mcp", "tailwind-css", "flowbite-pro", "cytoscape-js", "mermaid", "vitest", "playwright", "github-actions", "github-pages", "repository", "commit", "open-source"]
-related_work = ["algoglyph", "korczis.github.io", "masscan", "prismatic-majordomus"]
+terms = ["javascript", "typescript", "css", "shell", "nextjs", "react", "apache-echarts", "mcp", "tailwind-css", "flowbite-pro", "cytoscape-js", "elk", "mermaid", "vitest", "playwright", "github-actions", "github-pages", "repository", "commit", "open-source"]
+related_work = ["algoglyph", "grand-finale", "korczis.github.io", "masscan", "prismatic-majordomus"]
 
 [[extra.viz]]
 id = "architecture"
@@ -51,8 +51,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/homenet-public).
 
 Související práce v kategorii [Systémy a infrastruktura](@/projects/systems.cs.md): [gh-exec-3000](@/work/gh-exec-3000.cs.md) (2022), [server-archlinux](@/work/server-archlinux.cs.md) (2019), [zdeny-docker](@/work/zdeny-docker.cs.md) (2019) a [server-atomic](@/work/server-atomic.cs.md) (2019).
 
-Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algoglyph](@/work/algoglyph.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md) a [Majordomus](@/work/prismatic-majordomus.cs.md).
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algoglyph](@/work/algoglyph.cs.md), [Grand Finale](@/work/grand-finale.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [masscan surfaces](@/work/masscan.cs.md) a [Majordomus](@/work/prismatic-majordomus.cs.md).
 
-Za související ho označují dossiery projektů [algoglyph](@/work/algoglyph.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [masscan surfaces](@/work/masscan.cs.md) a [Majordomus](@/work/prismatic-majordomus.cs.md).
+Za související ho označují dossiery projektů [algoglyph](@/work/algoglyph.cs.md), [Grand Finale](@/work/grand-finale.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [masscan surfaces](@/work/masscan.cs.md) a [Majordomus](@/work/prismatic-majordomus.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

@@ -14,6 +14,8 @@ seo_title = "Objective-C (programovací jazyk)"
 term = "objective-c"
 kind = "language"
 definition = "Jazyk C rozšířený o objekty a zprávy ve stylu Smalltalku; jazyk platforem Apple před příchodem Swiftu."
+how = "Volání je zpráva, která se za běhu hledá podle jména, takže na ni objekt může odpovědět, předat ji, nebo ji pominout, a stávajícím třídám lze přidat metody. Počítání odkazů, které uvolňuje paměť, vkládá překladač. Uvnitř funguje celé C."
+limits = "Zpráva poslaná ničemu neudělá nic, a to skrývá chyby. Na dynamické části překladač nevidí. Nový kód se píše ve Swiftu; tento jazyk zůstává pro staré aplikace a pro spojení C++ s rozhraním."
 aliases = []
 reference = { title = "Programming with Objective-C (Apple)", url = "https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/Introduction/Introduction.html" }
 pages = ["work/happ.cs.md"]

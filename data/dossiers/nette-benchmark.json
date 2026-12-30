@@ -1,0 +1,105 @@
+{
+  "schema": "korczis-hub-dossier/v1",
+  "repo": "nette-benchmark",
+  "sources": {
+    "github": "https://github.com/korczis/nette-benchmark",
+    "gitlab": null,
+    "commit": "487946f2d2c0ed97916dd772aaf7a3936707a18f",
+    "read_at": "2026-12-30",
+    "read": [
+      "README.md",
+      "full tree",
+      "docs/DECISIONS.md",
+      "docs/DATA.md",
+      "app/composer.json",
+      "bench/results/results.json (plan, versions, machines, headline, hypotheses)",
+      "bench/arms/rust/Cargo.toml",
+      "bench/arms/elixir/mix.exs",
+      "proofs/Method.lean (statements)",
+      "mcp/README.md",
+      "mcp/server.mjs (tools)",
+      "scripts/build-pages.mjs (header)",
+      ".github/workflows/ci.yml",
+      ".github/workflows/pages.yml"
+    ]
+  },
+  "provenance": "inferred",
+  "kind": "experiment",
+  "summary": {
+    "en": "A controlled benchmark of what rendering a page on every request costs. A subset of korczis.github.io is reimplemented in the Nette framework and compared with bare PHP, a response cache, static files and the same pages rendered in Rust and Elixir. The published run covers 10 GitHub-hosted machines: static files served about 61 times as many requests per second as Nette, and Nette behind nginx's cache reached about 95 % of static throughput. The Nette app also publishes the paper, the results, the raw data and an academy of seven lessons in English and Czech.",
+    "cs": "Kontrolovaný benchmark toho, kolik stojí vykreslit stránku při každém požadavku. Část webu korczis.github.io je přepsaná ve frameworku Nette a porovnaná s holým PHP, cache odpovědí, statickými soubory a stejnými stránkami vykreslenými v Rustu a Elixiru. Zveřejněné měření zahrnuje 10 strojů hostovaných GitHubem: statické soubory obsloužily asi 61krát víc požadavků za sekundu než Nette a Nette za cache nginxu dosáhlo asi 95 % propustnosti statických souborů. Aplikace v Nette zároveň zveřejňuje článek, výsledky, surová data a akademii sedmi lekcí v angličtině a češtině."
+  },
+  "problem": {
+    "en": "Arguments about the speed of PHP or a framework often rest on opinion or on a measurement with a hidden limit. This project's own first result, that static files are 3 to 5 times faster, was wrong because the load generator was the bottleneck. A comparison also misleads when the pages differ, when one machine stands for all, or when a long-running server keeps data that PHP loads anew.",
+    "cs": "Spory o rychlost PHP nebo frameworku často stojí na názoru nebo na měření se skrytým limitem. První výsledek tohoto projektu, že statické soubory jsou 3 až 5krát rychlejší, byl chybný, protože úzkým hrdlem byl generátor zátěže. Srovnání klame i tehdy, když se stránky liší, když jeden stroj zastupuje všechny nebo když si dlouho běžící server drží data, která PHP načítá pokaždé znovu."
+  },
+  "solution": {
+    "en": "Eight arms serve the same pages: static, cached, a PHP floor without a framework, Nette, and Rust and Elixir each with the catalogue in memory or read for every request. The Rust and Elixir templates are generated from the Latte ones, and the harness compares the pages byte for byte before measuring. Capacity is measured with wrk and latency at a fixed rate with oha, together with CPU time per request and a repeated static arm as a control; a machine that breaks a validity check is rejected and leaves only the reason. A report script derives medians, 95 % bootstrap intervals and verdicts on eight hypotheses from the raw files, and CI refuses a published number that no longer matches them.",
+    "cs": "Stejné stránky servíruje osm variant: statická, s cache, holé PHP bez frameworku, Nette a dále Rust a Elixir, každý s katalogem v paměti nebo čteným při každém požadavku. Šablony pro Rust a Elixir se generují ze šablon Latte a nástroj před měřením porovná stránky bajt po bajtu. Kapacita se měří nástrojem wrk a latence při pevné rychlosti nástrojem oha, spolu s procesorovým časem na požadavek a opakovanou statickou variantou jako kontrolou; stroj, který poruší kontrolu platnosti, se vyřadí a zůstane po něm jen důvod. Skript ze surových souborů odvodí mediány, 95% bootstrapové intervaly a verdikty osmi hypotéz a CI odmítne zveřejněné číslo, které jim už neodpovídá."
+  },
+  "highlights": [
+    {
+      "en": "Compared with Nette, Rust served about 13.5 times and Elixir about 6.8 times as many requests per second; reading the catalogue for every request, as PHP does, about 9.3 and 4.2 times.",
+      "cs": "Proti Nette obsloužil Rust asi 13,5krát a Elixir asi 6,8krát víc požadavků za sekundu; při čtení katalogu v každém požadavku, jak to dělá PHP, asi 9,3krát a 4,2krát."
+    },
+    {
+      "en": "The first published result was withdrawn and corrected in the open, and the paper says that one hypothesis was supported only on the second attempt.",
+      "cs": "První zveřejněný výsledek byl otevřeně stažen a opraven a článek přiznává, že jedna hypotéza byla potvrzena až na druhý pokus."
+    },
+    {
+      "en": "Two steps of the argument are proved in Lean 4: a slow load generator can only shrink a measured ratio, and how often the range of n machines misses the true median.",
+      "cs": "Dva kroky argumentu jsou dokázané v Lean 4: pomalý generátor zátěže může naměřený poměr jen zmenšit a jak často rozpětí n strojů mine skutečný medián."
+    },
+    {
+      "en": "Seven lessons with demos running on the measured numbers, in both languages; the commands they publish come from one file, and CI runs those marked for it exactly as written.",
+      "cs": "Sedm lekcí s ukázkami nad naměřenými čísly v obou jazycích; příkazy v nich pocházejí z jednoho souboru a CI ty, které jsou k tomu označené, spouští přesně tak, jak jsou napsané."
+    },
+    {
+      "en": "The measurements are open as raw JSON, one CSV table and a JSON API with OpenAPI, under CC BY 4.0, and a dependency-free MCP server answers from the same files with five read-only tools.",
+      "cs": "Měření jsou otevřená jako surový JSON, jedna tabulka CSV a JSON API s OpenAPI pod licencí CC BY 4.0 a MCP server bez závislostí odpovídá ze stejných souborů pěti nástroji jen pro čtení."
+    },
+    {
+      "en": "GitHub Pages serves a static snapshot of the running Nette app, deployed only after CI passes and then tested again in a browser at its public address.",
+      "cs": "GitHub Pages servíruje statický snímek běžící aplikace v Nette, který se nasadí až po úspěšném CI a pak se znovu testuje v prohlížeči na veřejné adrese."
+    }
+  ],
+  "stack": [
+    "PHP",
+    "Nette",
+    "Latte",
+    "nginx",
+    "Docker",
+    "Rust",
+    "axum",
+    "Askama",
+    "Elixir",
+    "Bandit",
+    "EEx",
+    "Node.js",
+    "wrk",
+    "oha",
+    "Lean 4",
+    "Tailwind CSS",
+    "Flowbite",
+    "Alpine.js",
+    "Apache ECharts",
+    "p5.js",
+    "Playwright",
+    "PHPStan",
+    "Model Context Protocol",
+    "GitHub Actions",
+    "GitHub Pages"
+  ],
+  "architecture": {
+    "mermaid": "flowchart LR\n  Cat[Hub catalogue] --> Nette[Nette app]\n  Cat --> Arms[Rust and Elixir arms]\n  Nette -->|templates ported| Arms\n  Nette --> Srv[nginx with cache, static files and PHP floor]\n  Arms --> Srv\n  Drv[Load generators wrk and oha] --> Srv\n  Srv --> Raw[Raw runs per machine]\n  Raw --> Rep[Report with intervals and verdicts]\n  Rep --> Pub[Results, paper and academy]\n  Rep --> Api[JSON API and MCP server]\n  Pub --> Pages[Static snapshot on GitHub Pages]",
+    "caption": {
+      "en": "One catalogue feeds every arm behind nginx; the load generators write raw runs, and the report derives every number that the site, the API and the MCP server show.",
+      "cs": "Jeden katalog krmí všechny varianty za nginxem; generátory zátěže zapisují surové běhy a skript z nich odvodí každé číslo, které ukazuje web, API i MCP server."
+    }
+  },
+  "related": [
+    "korczis.github.io",
+    "rest-hello-world-benchmark"
+  ],
+  "confidence": "high"
+}

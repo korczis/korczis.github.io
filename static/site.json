@@ -166,6 +166,93 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/academy/",
+   "lang": "en",
+   "title": "Academy · Tomas Korcak",
+   "description": "Short lessons on how this site checks itself, each with a live demonstration, the code as the repository has it, and tasks with answers.",
+   "type": "collection",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/academy.png",
+   "keywords": [
+    "Academy",
+    "Tutorials",
+    "Property-based testing",
+    "Rust",
+    "WebAssembly",
+    "Lean",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/academy/a-floor-you-can-prove/",
+   "lang": "en",
+   "title": "A floor you can prove · Tomas Korcak",
+   "description": "Build a quality gate that padding cannot cheat: measure in Rust, judge by a Rhai script, run it in the browser and prove the definition in Lean.",
+   "type": "lesson",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/academy-a-floor-you-can-prove.png",
+   "keywords": [
+    "Academy",
+    "Tutorial",
+    "Rust",
+    "Rhai",
+    "WebAssembly",
+    "Lean",
+    "Quality gate"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/academy/a-list-that-only-shrinks/",
+   "lang": "en",
+   "title": "A list that only shrinks · Tomas Korcak",
+   "description": "Bring a strict rule to an old project that breaks it everywhere: tolerate the old debt by name, refuse every new one, and keep daily data out of the list.",
+   "type": "lesson",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/academy-a-list-that-only-shrinks.png",
+   "keywords": [
+    "Academy",
+    "Tutorial",
+    "Baseline",
+    "Technical debt",
+    "Quality gate",
+    "Continuous integration"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/academy/picture-from-text/",
+   "lang": "en",
+   "title": "A picture nobody draws · Tomas Korcak",
+   "description": "Turn a text into its own picture: read its diagram, table or code, draw it as SVG and refuse a picture that no longer matches the words.",
+   "type": "lesson",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/academy-picture-from-text.png",
+   "keywords": [
+    "Academy",
+    "Tutorial",
+    "SVG",
+    "Open Graph image",
+    "Markdown",
+    "Derived content"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/academy/property-that-bites/",
+   "lang": "en",
+   "title": "A test that can fail · Tomas Korcak",
+   "description": "State what must hold for every input, let the machine look for a counterexample, and prove that your test is able to fail before you trust it.",
+   "type": "lesson",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/academy-property-that-bites.png",
+   "keywords": [
+    "Academy",
+    "Tutorial",
+    "Property-based testing",
+    "Shrinking",
+    "async await",
+    "Test quality"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/blog/",
    "lang": "en",
    "title": "Blog: notes on evidence, AI agents and the tools behind this site",
@@ -352,6 +439,21 @@
     "Dijkstra",
     "A* search",
     "Interactive learning",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/one-machine-more/",
+   "lang": "en",
+   "title": "One machine more: how data outgrew a site nobody had changed",
+   "description": "A site stopped deploying although nobody had touched its code. Some things in it were typed by hand, and the data outgrew them.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-one-machine-more.png",
+   "keywords": [
+    "Testing",
+    "Web",
+    "Systems and infrastructure",
     "Tomas Korcak"
    ]
   },
@@ -844,6 +946,93 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/cs/academy/",
+   "lang": "cs",
+   "title": "Akademie · Tomáš Korčák",
+   "description": "Krátké lekce o tom, jak se tento web sám kontroluje. Každá má živou ukázku, kód přímo z repozitáře a úkoly s odpověďmi.",
+   "type": "collection",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-academy.png",
+   "keywords": [
+    "Akademie",
+    "Tutoriály",
+    "Testování vlastností",
+    "Rust",
+    "WebAssembly",
+    "Lean",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/academy/a-floor-you-can-prove/",
+   "lang": "cs",
+   "title": "Práh, který se dá dokázat · Tomáš Korčák",
+   "description": "Postavte bránu kvality, kterou neošidí vata: měří ji Rust, soudí skript v Rhai, běží i v prohlížeči a její definici dokazuje Lean.",
+   "type": "lesson",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-academy-a-floor-you-can-prove.png",
+   "keywords": [
+    "Akademie",
+    "Tutoriál",
+    "Rust",
+    "Rhai",
+    "WebAssembly",
+    "Lean",
+    "Brána kvality"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/academy/a-list-that-only-shrinks/",
+   "lang": "cs",
+   "title": "Seznam, který se jen zkracuje · Tomáš Korčák",
+   "description": "Zaveďte přísné pravidlo ve starém projektu, který ho porušuje všude: starý dluh tolerujte jmenovitě, nový odmítněte a denní data do seznamu nepouštějte.",
+   "type": "lesson",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-academy-a-list-that-only-shrinks.png",
+   "keywords": [
+    "Akademie",
+    "Tutoriál",
+    "Baseline",
+    "Technický dluh",
+    "Brána kvality",
+    "Průběžná integrace"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/academy/picture-from-text/",
+   "lang": "cs",
+   "title": "Obrázek, který nikdo nekreslí · Tomáš Korčák",
+   "description": "Udělejte z textu jeho vlastní obrázek: přečtěte diagram, tabulku nebo kód, nakreslete ho jako SVG a odmítněte obrázek, který už neodpovídá slovům.",
+   "type": "lesson",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-academy-picture-from-text.png",
+   "keywords": [
+    "Akademie",
+    "Tutoriál",
+    "SVG",
+    "Náhledový obrázek",
+    "Markdown",
+    "Odvozený obsah"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/academy/property-that-bites/",
+   "lang": "cs",
+   "title": "Test, který umí selhat · Tomáš Korčák",
+   "description": "Řekněte, co musí platit pro každý vstup, nechte stroj hledat protipříklad a dokažte, že váš test umí selhat, než mu začnete věřit.",
+   "type": "lesson",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-academy-property-that-bites.png",
+   "keywords": [
+    "Akademie",
+    "Tutoriál",
+    "Testování vlastností",
+    "Zmenšování protipříkladu",
+    "async await",
+    "Kvalita testů"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/cs/blog/",
    "lang": "cs",
    "title": "Blog: důkazy, AI agenti a nástroje tohoto webu · Tomáš Korčák",
@@ -1030,6 +1219,21 @@
     "Dijkstra",
     "Hledání A*",
     "Interaktivní učení",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/one-machine-more/",
+   "lang": "cs",
+   "title": "O jeden stroj víc: jak data přerostla web, který nikdo neměnil",
+   "description": "Web se přestal nasazovat, i když na jeho kód nikdo nesáhl. Některé věci v něm byly zapsané ručně a data je přerostla.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-one-machine-more.png",
+   "keywords": [
+    "Testování",
+    "Web",
+    "Systémy a infrastruktura",
     "Tomáš Korčák"
    ]
   },
@@ -1485,8 +1689,8 @@
   {
    "url": "https://korczis.github.io/cs/glossary/",
    "lang": "cs",
-   "title": "Slovník: 288 pojmů, definovaných a se zdroji · Tomáš Korčák",
-   "description": "288 pojmů, kterými se web vysvětluje: jazyky, technologie a koncepty, každý definovaný, se zdrojem a s odkazem na stránky, které ho používají.",
+   "title": "Slovník: 292 pojmů, definovaných a se zdroji · Tomáš Korčák",
+   "description": "292 pojmů, kterými se web vysvětluje: jazyky, technologie a koncepty, každý definovaný, se zdrojem a s odkazem na stránky, které ho používají.",
    "type": "glossary",
    "category": null,
    "og_image": "https://korczis.github.io/og/cs-glossary.png",
@@ -1728,6 +1932,21 @@
    "og_image": "https://korczis.github.io/og/cs-glossary-axon.png",
    "keywords": [
     "Axon",
+    "Technologie",
+    "Slovník",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/glossary/axum/",
+   "lang": "cs",
+   "title": "axum (technologie)",
+   "description": "Webový framework pro Rust od autorů Tokia: cesty vedou na obyčejné funkce a typy jejich argumentů říkají, co se má z požadavku přečíst.",
+   "type": "term",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-glossary-axum.png",
+   "keywords": [
+    "axum",
     "Technologie",
     "Slovník",
     "Tomáš Korčák"
@@ -2047,6 +2266,21 @@
    "og_image": "https://korczis.github.io/og/cs-glossary-cockpit.png",
    "keywords": [
     "Cockpit",
+    "Technologie",
+    "Slovník",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/glossary/codemirror/",
+   "lang": "cs",
+   "title": "CodeMirror (technologie)",
+   "description": "Editor kódu pro webové stránky, který se skládá z rozšíření: zvýrazňování, čísla řádků, hledání a klávesové zkratky se přidávají podle potřeby.",
+   "type": "term",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-glossary-codemirror.png",
+   "keywords": [
+    "CodeMirror",
     "Technologie",
     "Slovník",
     "Tomáš Korčák"
@@ -2538,6 +2772,21 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/cs/glossary/ed25519/",
+   "lang": "cs",
+   "title": "Ed25519 (technologie)",
+   "description": "Schéma digitálního podpisu s krátkými klíči a rychlým ověřením: kdo má veřejný klíč, ověří, kdo zprávu podepsal a že ji nikdo nezměnil.",
+   "type": "term",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-glossary-ed25519.png",
+   "keywords": [
+    "Ed25519",
+    "Technologie",
+    "Slovník",
+    "Tomáš Korčák"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/cs/glossary/eex/",
    "lang": "cs",
    "title": "EEx and HEEx (programovací jazyk)",
@@ -2593,6 +2842,22 @@
    "keywords": [
     "Elixir",
     "Programovací jazyk",
+    "Slovník",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/glossary/elk/",
+   "lang": "cs",
+   "title": "ELK (rozvržení diagramů)",
+   "description": "Eclipse Layout Kernel, knihovna, která počítá, kde mají v diagramu stát uzly a hrany. Sama nic nekreslí.",
+   "type": "term",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-glossary-elk.png",
+   "keywords": [
+    "ELK (rozvržení diagramů)",
+    "ELK",
+    "Technologie",
     "Slovník",
     "Tomáš Korčák"
    ]
@@ -6087,8 +6352,8 @@
    "keywords": [
     "Média a umění",
     "Majordomus reel",
-    "Catharsis as a Service",
     "Sonic Playground",
+    "Catharsis as a Service",
     "openttd-prismatic-bridge",
     "prismatic-blog",
     "dj-schnapps",
@@ -6107,9 +6372,9 @@
    "og_image": "https://korczis.github.io/og/cs-category-science.png",
    "keywords": [
     "Věda a vizualizace",
-    "Oscilla",
-    "Prismatic BoxER",
     "algoglyph",
+    "Prismatic BoxER",
+    "Oscilla",
     "waveglass",
     "maze-rs",
     "big-png",
@@ -6132,15 +6397,15 @@
    "og_image": "https://korczis.github.io/og/cs-category-security.png",
    "keywords": [
     "Bezpečnost a OSINT",
-    "weapon",
-    "masscan surfaces",
-    "Prismatic site",
     "Grand Finale",
-    "osint-case-ratcliffe-moscow-2026",
+    "Prismatic site",
+    "masscan surfaces",
+    "weapon",
     "magic",
     "zlown",
     "peacemaker",
     "ratnet",
+    "osint-case-ratcliffe-moscow-2026",
     "Tomáš Korčák"
    ]
   },
@@ -6174,14 +6439,14 @@
    "og_image": "https://korczis.github.io/og/cs-category-tools.png",
    "keywords": [
     "Nástroje",
-    "json2csv",
     "csv2psql",
+    "json2csv",
     "astronomists",
     "kanec",
-    "vomaste.cz",
-    "the-psycho",
     "simple_geocoder",
     "job-processor",
+    "dispatcher",
+    "pdf_renderer",
     "Tomáš Korčák"
    ]
   },
@@ -7023,13 +7288,13 @@
     "Tomáš Korčák: projekty",
     "korczis",
     "waveglass",
-    "weapon",
     "algoglyph",
     "korczis.github.io",
     "grand-finale",
     "homenet-public",
     "nette-benchmark",
-    "oscilla"
+    "oscilla",
+    "prismatic-majordomus"
    ]
   },
   {
@@ -11265,8 +11530,8 @@
   {
    "url": "https://korczis.github.io/glossary/",
    "lang": "en",
-   "title": "Glossary: 288 terms, defined and sourced · Tomas Korcak",
-   "description": "The 288 terms this site explains itself with: languages, technologies and concepts, each defined, sourced and linked to every page that uses it.",
+   "title": "Glossary: 292 terms, defined and sourced · Tomas Korcak",
+   "description": "The 292 terms this site explains itself with: languages, technologies and concepts, each defined, sourced and linked to every page that uses it.",
    "type": "glossary",
    "category": null,
    "og_image": "https://korczis.github.io/og/glossary.png",
@@ -11507,6 +11772,21 @@
    "og_image": "https://korczis.github.io/og/glossary-axon.png",
    "keywords": [
     "Axon",
+    "Technology",
+    "Glossary",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/glossary/axum/",
+   "lang": "en",
+   "title": "axum (technology)",
+   "description": "A web framework for Rust from the authors of Tokio: routes lead to plain functions, and the types of their arguments say what is read from the request.",
+   "type": "term",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/glossary-axum.png",
+   "keywords": [
+    "axum",
     "Technology",
     "Glossary",
     "Tomas Korcak"
@@ -11822,6 +12102,21 @@
    "og_image": "https://korczis.github.io/og/glossary-cockpit.png",
    "keywords": [
     "Cockpit",
+    "Technology",
+    "Glossary",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/glossary/codemirror/",
+   "lang": "en",
+   "title": "CodeMirror (technology)",
+   "description": "A code editor for web pages, put together from extensions: highlighting, line numbers, search and key bindings are added as needed.",
+   "type": "term",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/glossary-codemirror.png",
+   "keywords": [
+    "CodeMirror",
     "Technology",
     "Glossary",
     "Tomas Korcak"
@@ -12308,6 +12603,21 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/glossary/ed25519/",
+   "lang": "en",
+   "title": "Ed25519 (technology)",
+   "description": "A digital signature scheme with short keys and fast checking: whoever holds the public key can verify who signed a message and that nobody changed it.",
+   "type": "term",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/glossary-ed25519.png",
+   "keywords": [
+    "Ed25519",
+    "Technology",
+    "Glossary",
+    "Tomas Korcak"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/glossary/eex/",
    "lang": "en",
    "title": "EEx and HEEx (programming language)",
@@ -12363,6 +12673,22 @@
    "keywords": [
     "Elixir",
     "Programming language",
+    "Glossary",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/glossary/elk/",
+   "lang": "en",
+   "title": "ELK (diagram layout)",
+   "description": "The Eclipse Layout Kernel, a library that computes where the nodes and edges of a diagram stand. It draws nothing itself.",
+   "type": "term",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/glossary-elk.png",
+   "keywords": [
+    "ELK (diagram layout)",
+    "ELK",
+    "Technology",
     "Glossary",
     "Tomas Korcak"
    ]
@@ -15835,8 +16161,8 @@
    "keywords": [
     "Media and art",
     "Majordomus reel",
-    "Catharsis as a Service",
     "Sonic Playground",
+    "Catharsis as a Service",
     "openttd-prismatic-bridge",
     "prismatic-blog",
     "dj-schnapps",
@@ -15855,9 +16181,9 @@
    "og_image": "https://korczis.github.io/og/category-science.png",
    "keywords": [
     "Science and visualisation",
-    "Oscilla",
-    "Prismatic BoxER",
     "algoglyph",
+    "Prismatic BoxER",
+    "Oscilla",
     "waveglass",
     "maze-rs",
     "big-png",
@@ -15880,15 +16206,15 @@
    "og_image": "https://korczis.github.io/og/category-security.png",
    "keywords": [
     "Security and OSINT",
-    "weapon",
-    "masscan surfaces",
-    "Prismatic site",
     "Grand Finale",
-    "osint-case-ratcliffe-moscow-2026",
+    "Prismatic site",
+    "masscan surfaces",
+    "weapon",
     "magic",
     "zlown",
     "peacemaker",
     "ratnet",
+    "osint-case-ratcliffe-moscow-2026",
     "Tomas Korcak"
    ]
   },
@@ -15922,14 +16248,14 @@
    "og_image": "https://korczis.github.io/og/category-tools.png",
    "keywords": [
     "Tools",
-    "json2csv",
     "csv2psql",
+    "json2csv",
     "astronomists",
     "kanec",
-    "vomaste.cz",
-    "the-psycho",
     "simple_geocoder",
     "job-processor",
+    "dispatcher",
+    "pdf_renderer",
     "Tomas Korcak"
    ]
   },
@@ -16771,13 +17097,13 @@
     "Tomas Korcak projects",
     "korczis",
     "waveglass",
-    "weapon",
     "algoglyph",
     "korczis.github.io",
     "grand-finale",
     "homenet-public",
     "nette-benchmark",
-    "oscilla"
+    "oscilla",
+    "prismatic-majordomus"
    ]
   },
   {
@@ -21092,6 +21418,21 @@
  ],
  "projects": [
   {
+   "name": "algoglyph",
+   "repo": "https://github.com/korczis/algoglyph",
+   "url": "https://korczis.github.io/projects/?project=algoglyph",
+   "site": "https://korczis.github.io/algoglyph/",
+   "category": "science",
+   "tagline": "Algorithms and physics drawn as glyphs.",
+   "stack": [
+    "TypeScript",
+    "p5.js",
+    "Apache ECharts",
+    "Alpine.js",
+    "Flowbite Pro"
+   ]
+  },
+  {
    "name": "Majordomus",
    "repo": "https://github.com/korczis/prismatic-majordomus",
    "url": "https://korczis.github.io/projects/?project=prismatic-majordomus",
@@ -21102,18 +21443,6 @@
     "Rust",
     "MCP",
     "Zola"
-   ]
-  },
-  {
-   "name": "Oscilla",
-   "repo": "https://github.com/korczis/oscilla",
-   "url": "https://korczis.github.io/projects/?project=oscilla",
-   "site": "https://korczis.github.io/oscilla/",
-   "category": "science",
-   "tagline": "A zero-install acoustic laboratory in the browser.",
-   "stack": [
-    "JavaScript",
-    "Web Audio"
    ]
   },
   {
@@ -21135,18 +21464,29 @@
    ]
   },
   {
-   "name": "algoglyph",
-   "repo": "https://github.com/korczis/algoglyph",
-   "url": "https://korczis.github.io/projects/?project=algoglyph",
-   "site": "https://korczis.github.io/algoglyph/",
-   "category": "science",
-   "tagline": "Algorithms and physics drawn as glyphs.",
+   "name": "Grand Finale",
+   "repo": "https://github.com/korczis/grand-finale",
+   "url": "https://korczis.github.io/projects/?project=grand-finale",
+   "site": "https://ifever.dev/en/",
+   "category": "security",
+   "tagline": "Actions you authorize in advance, run after loss of contact, simulated end to end.",
    "stack": [
-    "TypeScript",
-    "p5.js",
-    "Apache ECharts",
-    "Alpine.js",
-    "Flowbite Pro"
+    "Rust",
+    "Rhai",
+    "WebAssembly",
+    "Zola"
+   ]
+  },
+  {
+   "name": "Oscilla",
+   "repo": "https://github.com/korczis/oscilla",
+   "url": "https://korczis.github.io/projects/?project=oscilla",
+   "site": "https://korczis.github.io/oscilla/",
+   "category": "science",
+   "tagline": "A zero-install acoustic laboratory in the browser.",
+   "stack": [
+    "JavaScript",
+    "Web Audio"
    ]
   },
   {
@@ -21162,21 +21502,6 @@
     "Rust",
     "WebAssembly",
     "Apache ECharts",
-    "Flowbite Pro"
-   ]
-  },
-  {
-   "name": "Kompendium",
-   "repo": "https://github.com/korczis/kompendium-epistemicke-anihilace",
-   "url": "https://korczis.github.io/projects/?project=kompendium-epistemicke-anihilace",
-   "site": "https://korczis.github.io/kompendium-epistemicke-anihilace/",
-   "category": "knowledge",
-   "tagline": "A defensive taxonomy of epistemic and cognitive manipulation (Czech).",
-   "stack": [
-    "Zola",
-    "Cytoscape.js",
-    "Apache ECharts",
-    "Alpine.js",
     "Flowbite Pro"
    ]
   },
@@ -21203,74 +21528,6 @@
    ]
   },
   {
-   "name": "homenet",
-   "repo": "https://github.com/korczis/homenet-public",
-   "url": "https://korczis.github.io/projects/?project=homenet-public",
-   "site": "https://korczis.github.io/homenet-public/",
-   "category": "systems",
-   "tagline": "A home and lab network generated from one inventory, published pseudonymised.",
-   "stack": [
-    "Next.js",
-    "React",
-    "ECharts",
-    "MCP"
-   ]
-  },
-  {
-   "name": "weapon",
-   "repo": "https://github.com/korczis/weapon",
-   "url": "https://korczis.github.io/projects/?project=weapon",
-   "site": "https://korczis.github.io/weapon/",
-   "category": "security",
-   "tagline": "A penetration testing tool in Rust whose scan command stays inside the agreed scope.",
-   "stack": [
-    "Rust",
-    "Rhai",
-    "Cytoscape.js",
-    "Alpine.js",
-    "Flowbite Pro"
-   ]
-  },
-  {
-   "name": "masscan surfaces",
-   "repo": "https://github.com/korczis/masscan",
-   "url": "https://korczis.github.io/projects/?project=masscan",
-   "site": "https://korczis.github.io/masscan/",
-   "category": "security",
-   "tagline": "The masscan port scanner, every function typed over HTTP, MCP, WebMCP and GraphQL.",
-   "stack": [
-    "C",
-    "Rust",
-    "MCP",
-    "GraphQL",
-    "OpenAPI"
-   ]
-  },
-  {
-   "name": "Crisis map",
-   "repo": "https://github.com/korczis/crisis-map",
-   "url": "https://korczis.github.io/projects/?project=crisis-map",
-   "site": "https://korczis.github.io/crisis-map/",
-   "category": "data",
-   "tagline": "Incident reports, normalised, geocoded and mapped.",
-   "stack": [
-    "Elixir",
-    "PostGIS",
-    "MCP"
-   ]
-  },
-  {
-   "name": "Catharsis as a Service",
-   "repo": "https://github.com/korczis/catharsis-as-a-service",
-   "url": "https://korczis.github.io/projects/?project=catharsis-as-a-service",
-   "site": "https://korczis.github.io/catharsis-as-a-service/",
-   "category": "media",
-   "tagline": "An emotional state transition endpoint.",
-   "stack": [
-    "HTML"
-   ]
-  },
-  {
    "name": "Sonic Playground",
    "repo": "https://github.com/korczis/sonic-playground",
    "url": "https://korczis.github.io/projects/?project=sonic-playground",
@@ -21279,6 +21536,20 @@
    "tagline": "Music that moves you, not algorithmic noise.",
    "stack": [
     "Elixir"
+   ]
+  },
+  {
+   "name": "SIG",
+   "repo": "https://github.com/korczis/sig",
+   "url": "https://korczis.github.io/projects/?project=sig",
+   "site": "https://korczis.github.io/sig/",
+   "category": "ai",
+   "tagline": "A receptionist that answers from the projects' own records, every fact with its file.",
+   "stack": [
+    "Rust",
+    "WebAssembly",
+    "Rhai",
+    "MCP"
    ]
   },
   {
@@ -21297,31 +21568,144 @@
    ]
   },
   {
-   "name": "SIG",
-   "repo": "https://github.com/korczis/sig",
-   "url": "https://korczis.github.io/projects/?project=sig",
-   "site": "https://korczis.github.io/sig/",
-   "category": "ai",
-   "tagline": "A receptionist that answers from the projects' own records, every fact with its file.",
+   "name": "U Tygra",
+   "repo": "https://github.com/korczis/u-tygra",
+   "url": "https://korczis.github.io/projects/?project=u-tygra",
+   "site": "https://korczis.github.io/u-tygra/",
+   "category": "web",
+   "tagline": "A pub website with live beer lists, TV signage and a staff admin panel (Czech).",
    "stack": [
-    "Rust",
-    "WebAssembly",
-    "Rhai",
+    "Zola",
+    "Alpine.js",
+    "Flowbite Pro",
+    "Firebase",
+    "Playwright"
+   ]
+  },
+  {
+   "name": "Crisis map",
+   "repo": "https://github.com/korczis/crisis-map",
+   "url": "https://korczis.github.io/projects/?project=crisis-map",
+   "site": "https://korczis.github.io/crisis-map/",
+   "category": "data",
+   "tagline": "Incident reports, normalised, geocoded and mapped.",
+   "stack": [
+    "Elixir",
+    "PostGIS",
     "MCP"
    ]
   },
   {
-   "name": "Grand Finale",
-   "repo": "https://github.com/korczis/grand-finale",
-   "url": "https://korczis.github.io/projects/?project=grand-finale",
-   "site": "https://ifever.dev/en/",
-   "category": "security",
-   "tagline": "Actions you authorize in advance, run after loss of contact, simulated end to end.",
+   "name": "maze-rs",
+   "repo": "https://github.com/korczis/maze-rs",
+   "url": "https://korczis.github.io/projects/?project=maze-rs",
+   "site": "https://korczis.github.io/maze-rs/",
+   "category": "science",
+   "tagline": "Mazes for Programmers, in Rust.",
    "stack": [
+    "Rust"
+   ]
+  },
+  {
+   "name": "homenet",
+   "repo": "https://github.com/korczis/homenet-public",
+   "url": "https://korczis.github.io/projects/?project=homenet-public",
+   "site": "https://korczis.github.io/homenet-public/",
+   "category": "systems",
+   "tagline": "A home and lab network generated from one inventory, published pseudonymised.",
+   "stack": [
+    "Next.js",
+    "React",
+    "ECharts",
+    "MCP"
+   ]
+  },
+  {
+   "name": "Catharsis as a Service",
+   "repo": "https://github.com/korczis/catharsis-as-a-service",
+   "url": "https://korczis.github.io/projects/?project=catharsis-as-a-service",
+   "site": "https://korczis.github.io/catharsis-as-a-service/",
+   "category": "media",
+   "tagline": "An emotional state transition endpoint.",
+   "stack": [
+    "HTML"
+   ]
+  },
+  {
+   "name": "Nette benchmark",
+   "repo": "https://github.com/korczis/nette-benchmark",
+   "url": "https://korczis.github.io/projects/?project=nette-benchmark",
+   "site": "https://korczis.github.io/nette-benchmark/",
+   "category": "web",
+   "tagline": "What rendering a page on every request costs, measured instead of argued.",
+   "stack": [
+    "PHP",
+    "Nette",
+    "Docker"
+   ]
+  },
+  {
+   "name": "csv2psql",
+   "repo": "https://github.com/korczis/csv2psql",
+   "url": "https://korczis.github.io/projects/?project=csv2psql",
+   "site": "https://korczis.github.io/csv2psql/",
+   "category": "tools",
+   "tagline": "CSV into SQL statements for PostgreSQL.",
+   "stack": [
+    "Ruby",
+    "PostgreSQL"
+   ]
+  },
+  {
+   "name": "json2csv",
+   "repo": "https://github.com/korczis/json2csv",
+   "url": "https://korczis.github.io/projects/?project=json2csv",
+   "site": null,
+   "category": "tools",
+   "tagline": "Easy to use tool for converting JSON to CSV.",
+   "stack": [
+    "Ruby"
+   ]
+  },
+  {
+   "name": "big-png",
+   "repo": "https://github.com/korczis/big-png",
+   "url": "https://korczis.github.io/projects/?project=big-png",
+   "site": null,
+   "category": "science",
+   "tagline": "The biggest image in the smallest space.",
+   "stack": [
+    "Python"
+   ]
+  },
+  {
+   "name": "masscan surfaces",
+   "repo": "https://github.com/korczis/masscan",
+   "url": "https://korczis.github.io/projects/?project=masscan",
+   "site": "https://korczis.github.io/masscan/",
+   "category": "security",
+   "tagline": "The masscan port scanner, every function typed over HTTP, MCP, WebMCP and GraphQL.",
+   "stack": [
+    "C",
     "Rust",
-    "Rhai",
-    "WebAssembly",
-    "Zola"
+    "MCP",
+    "GraphQL",
+    "OpenAPI"
+   ]
+  },
+  {
+   "name": "Kompendium",
+   "repo": "https://github.com/korczis/kompendium-epistemicke-anihilace",
+   "url": "https://korczis.github.io/projects/?project=kompendium-epistemicke-anihilace",
+   "site": "https://korczis.github.io/kompendium-epistemicke-anihilace/",
+   "category": "knowledge",
+   "tagline": "A defensive taxonomy of epistemic and cognitive manipulation (Czech).",
+   "stack": [
+    "Zola",
+    "Cytoscape.js",
+    "Apache ECharts",
+    "Alpine.js",
+    "Flowbite Pro"
    ]
   },
   {
@@ -21339,101 +21723,22 @@
    ]
   },
   {
-   "name": "U Tygra",
-   "repo": "https://github.com/korczis/u-tygra",
-   "url": "https://korczis.github.io/projects/?project=u-tygra",
-   "site": "https://korczis.github.io/u-tygra/",
-   "category": "web",
-   "tagline": "A pub website with live beer lists, TV signage and a staff admin panel (Czech).",
+   "name": "weapon",
+   "repo": "https://github.com/korczis/weapon",
+   "url": "https://korczis.github.io/projects/?project=weapon",
+   "site": "https://korczis.github.io/weapon/",
+   "category": "security",
+   "tagline": "A penetration testing tool in Rust whose scan command stays inside the agreed scope.",
    "stack": [
-    "Zola",
+    "Rust",
+    "Rhai",
+    "Cytoscape.js",
     "Alpine.js",
-    "Flowbite Pro",
-    "Firebase",
-    "Playwright"
-   ]
-  },
-  {
-   "name": "Nette benchmark",
-   "repo": "https://github.com/korczis/nette-benchmark",
-   "url": "https://korczis.github.io/projects/?project=nette-benchmark",
-   "site": "https://korczis.github.io/nette-benchmark/",
-   "category": "web",
-   "tagline": "What rendering a page on every request costs, measured instead of argued.",
-   "stack": [
-    "PHP",
-    "Nette",
-    "Docker"
-   ]
-  },
-  {
-   "name": "json2csv",
-   "repo": "https://github.com/korczis/json2csv",
-   "url": "https://korczis.github.io/projects/?project=json2csv",
-   "site": null,
-   "category": "tools",
-   "tagline": "Easy to use tool for converting JSON to CSV.",
-   "stack": [
-    "Ruby"
-   ]
-  },
-  {
-   "name": "maze-rs",
-   "repo": "https://github.com/korczis/maze-rs",
-   "url": "https://korczis.github.io/projects/?project=maze-rs",
-   "site": "https://korczis.github.io/maze-rs/",
-   "category": "science",
-   "tagline": "Mazes for Programmers, in Rust.",
-   "stack": [
-    "Rust"
-   ]
-  },
-  {
-   "name": "csv2psql",
-   "repo": "https://github.com/korczis/csv2psql",
-   "url": "https://korczis.github.io/projects/?project=csv2psql",
-   "site": "https://korczis.github.io/csv2psql/",
-   "category": "tools",
-   "tagline": "CSV into SQL statements for PostgreSQL.",
-   "stack": [
-    "Ruby",
-    "PostgreSQL"
-   ]
-  },
-  {
-   "name": "big-png",
-   "repo": "https://github.com/korczis/big-png",
-   "url": "https://korczis.github.io/projects/?project=big-png",
-   "site": null,
-   "category": "science",
-   "tagline": "The biggest image in the smallest space.",
-   "stack": [
-    "Python"
+    "Flowbite Pro"
    ]
   }
  ],
  "repositories": [
-  {
-   "name": "weapon",
-   "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
-   "language": "Rust",
-   "category": "security",
-   "page": "https://korczis.github.io/work/weapon/",
-   "pages": {
-    "en": "https://korczis.github.io/work/weapon/",
-    "cs": "https://korczis.github.io/cs/work/weapon/"
-   },
-   "github": "https://github.com/korczis/weapon",
-   "gitlab": null,
-   "site": "https://korczis.github.io/weapon/",
-   "created": "2026-12-25T14:14:42Z",
-   "active": "2026-12-29T21:22:56Z",
-   "last_commit": "2026-12-29T20:48:43Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
   {
    "name": "waveglass",
    "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
@@ -21687,27 +21992,6 @@
    "supervised": true
   },
   {
-   "name": "masscan",
-   "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
-   "language": "C",
-   "category": "security",
-   "page": "https://korczis.github.io/work/masscan/",
-   "pages": {
-    "en": "https://korczis.github.io/work/masscan/",
-    "cs": "https://korczis.github.io/cs/work/masscan/"
-   },
-   "github": "https://github.com/korczis/masscan",
-   "gitlab": "https://gitlab.com/korczis/masscan",
-   "site": "https://korczis.github.io/masscan/",
-   "created": "2014-09-26T00:05:33Z",
-   "active": "2026-12-19T22:46:22Z",
-   "last_commit": "2026-12-19T10:37:06Z",
-   "period": 12,
-   "archive": false,
-   "stars": 1,
-   "supervised": true
-  },
-  {
    "name": "csv2psql",
    "description": "Tool for transforming CSV into SQL statements for insert or update into DB",
    "language": "JavaScript",
@@ -21876,69 +22160,6 @@
    "supervised": true
   },
   {
-   "name": "osint-case-ratcliffe-moscow-2026",
-   "description": "Open-source intelligence assessment of the CIA Director's unannounced Moscow visit (2026-08-25) — maintained with Claude Code skills; reusable OSINT case toolkit",
-   "language": "HTML",
-   "category": "security",
-   "page": "https://korczis.github.io/work/osint-case-ratcliffe-moscow-2026/",
-   "pages": {
-    "en": "https://korczis.github.io/work/osint-case-ratcliffe-moscow-2026/",
-    "cs": "https://korczis.github.io/cs/work/osint-case-ratcliffe-moscow-2026/"
-   },
-   "github": "https://github.com/korczis/osint-case-ratcliffe-moscow-2026",
-   "gitlab": null,
-   "site": "https://korczis.github.io/osint-case-ratcliffe-moscow-2026/",
-   "created": "2026-08-26T21:24:36Z",
-   "active": "2026-12-15T20:53:50Z",
-   "last_commit": "2026-12-15T19:31:47Z",
-   "period": 12,
-   "archive": false,
-   "stars": 1,
-   "supervised": false
-  },
-  {
-   "name": "kompendium-epistemicke-anihilace",
-   "description": "Kompendium epistemické a kognitivní anihilace: defenzivní taxonomie epistemické a kognitivní manipulace (CZ). Kniha, web na GitHub Pages, wiki.",
-   "language": "Elixir",
-   "category": "knowledge",
-   "page": "https://korczis.github.io/work/kompendium-epistemicke-anihilace/",
-   "pages": {
-    "en": "https://korczis.github.io/work/kompendium-epistemicke-anihilace/",
-    "cs": "https://korczis.github.io/cs/work/kompendium-epistemicke-anihilace/"
-   },
-   "github": "https://github.com/korczis/kompendium-epistemicke-anihilace",
-   "gitlab": null,
-   "site": "https://korczis.github.io/kompendium-epistemicke-anihilace/",
-   "created": "2026-11-09T22:04:50Z",
-   "active": "2026-12-15T19:27:09Z",
-   "last_commit": "2026-12-15T15:35:48Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "prismatic-flipperzero",
-   "description": "Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a deterministic pack compiler and a portable C core",
-   "language": "C",
-   "category": "knowledge",
-   "page": "https://korczis.github.io/work/prismatic-flipperzero/",
-   "pages": {
-    "en": "https://korczis.github.io/work/prismatic-flipperzero/",
-    "cs": "https://korczis.github.io/cs/work/prismatic-flipperzero/"
-   },
-   "github": "https://github.com/korczis/prismatic-flipperzero",
-   "gitlab": null,
-   "site": "https://korczis.github.io/prismatic-flipperzero/",
-   "created": "2026-11-25T03:06:03Z",
-   "active": "2026-12-15T19:23:23Z",
-   "last_commit": "2026-12-15T15:35:42Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
    "name": "data-atlas",
    "description": "Katalog GIS a geodatových zdrojů — datasety, katastr, doprava, remote sensing, prostorová analytika. Jednosouborová prohledávatelná stránka.",
    "language": "Python",
@@ -21958,27 +22179,6 @@
    "archive": false,
    "stars": 0,
    "supervised": true
-  },
-  {
-   "name": "vomaste.cz",
-   "description": null,
-   "language": "JavaScript",
-   "category": "tools",
-   "page": "https://korczis.github.io/work/vomaste-cz/",
-   "pages": {
-    "en": "https://korczis.github.io/work/vomaste-cz/",
-    "cs": "https://korczis.github.io/cs/work/vomaste-cz/"
-   },
-   "github": "https://github.com/korczis/vomaste.cz",
-   "gitlab": null,
-   "site": "https://korczis.github.io/vomaste.cz/",
-   "created": "2026-07-21T08:54:25Z",
-   "active": "2026-12-14T21:08:41Z",
-   "last_commit": "2026-12-14T21:08:41Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
   },
   {
    "name": "u-tygra",
@@ -22018,27 +22218,6 @@
    "active": "2026-12-13T02:47:17.345Z",
    "last_commit": "2025-08-22T22:21:57.000+02:00",
    "period": 24,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
-  },
-  {
-   "name": "the-psycho",
-   "description": null,
-   "language": "Elixir",
-   "category": "tools",
-   "page": "https://korczis.github.io/work/the-psycho/",
-   "pages": {
-    "en": "https://korczis.github.io/work/the-psycho/",
-    "cs": "https://korczis.github.io/cs/work/the-psycho/"
-   },
-   "github": null,
-   "gitlab": "https://gitlab.com/korczis/the-psycho",
-   "site": null,
-   "created": "2025-01-25T02:41:53.111Z",
-   "active": "2026-12-13T01:12:43.399Z",
-   "last_commit": "2026-02-05T00:37:05.000+01:00",
-   "period": 12,
    "archive": false,
    "stars": 0,
    "supervised": false
@@ -25905,6 +26084,153 @@
    "period": null,
    "archive": true,
    "stars": 1,
+   "supervised": false
+  },
+  {
+   "name": "weapon",
+   "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+   "language": "Rust",
+   "category": "security",
+   "page": "https://korczis.github.io/work/weapon/",
+   "pages": {
+    "en": "https://korczis.github.io/work/weapon/",
+    "cs": "https://korczis.github.io/cs/work/weapon/"
+   },
+   "github": "https://github.com/korczis/weapon",
+   "gitlab": null,
+   "site": "https://korczis.github.io/weapon/",
+   "created": "2026-12-25T14:14:42Z",
+   "active": "2026-12-29T21:22:56Z",
+   "last_commit": "2026-12-29T20:48:43Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "masscan",
+   "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
+   "language": "C",
+   "category": "security",
+   "page": "https://korczis.github.io/work/masscan/",
+   "pages": {
+    "en": "https://korczis.github.io/work/masscan/",
+    "cs": "https://korczis.github.io/cs/work/masscan/"
+   },
+   "github": "https://github.com/korczis/masscan",
+   "gitlab": "https://gitlab.com/korczis/masscan",
+   "site": "https://korczis.github.io/masscan/",
+   "created": "2014-09-26T00:05:33Z",
+   "active": "2026-12-19T22:46:22Z",
+   "last_commit": "2026-12-19T10:37:06Z",
+   "period": 12,
+   "archive": false,
+   "stars": 1,
+   "supervised": true
+  },
+  {
+   "name": "osint-case-ratcliffe-moscow-2026",
+   "description": "Open-source intelligence assessment of the CIA Director's unannounced Moscow visit (2026-08-25) — maintained with Claude Code skills; reusable OSINT case toolkit",
+   "language": "HTML",
+   "category": "security",
+   "page": "https://korczis.github.io/work/osint-case-ratcliffe-moscow-2026/",
+   "pages": {
+    "en": "https://korczis.github.io/work/osint-case-ratcliffe-moscow-2026/",
+    "cs": "https://korczis.github.io/cs/work/osint-case-ratcliffe-moscow-2026/"
+   },
+   "github": "https://github.com/korczis/osint-case-ratcliffe-moscow-2026",
+   "gitlab": null,
+   "site": "https://korczis.github.io/osint-case-ratcliffe-moscow-2026/",
+   "created": "2026-08-26T21:24:36Z",
+   "active": "2026-12-15T20:53:50Z",
+   "last_commit": "2026-12-15T19:31:47Z",
+   "period": 12,
+   "archive": false,
+   "stars": 1,
+   "supervised": false
+  },
+  {
+   "name": "kompendium-epistemicke-anihilace",
+   "description": "Kompendium epistemické a kognitivní anihilace: defenzivní taxonomie epistemické a kognitivní manipulace (CZ). Kniha, web na GitHub Pages, wiki.",
+   "language": "Elixir",
+   "category": "knowledge",
+   "page": "https://korczis.github.io/work/kompendium-epistemicke-anihilace/",
+   "pages": {
+    "en": "https://korczis.github.io/work/kompendium-epistemicke-anihilace/",
+    "cs": "https://korczis.github.io/cs/work/kompendium-epistemicke-anihilace/"
+   },
+   "github": "https://github.com/korczis/kompendium-epistemicke-anihilace",
+   "gitlab": null,
+   "site": "https://korczis.github.io/kompendium-epistemicke-anihilace/",
+   "created": "2026-11-09T22:04:50Z",
+   "active": "2026-12-15T19:27:09Z",
+   "last_commit": "2026-12-15T15:35:48Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "prismatic-flipperzero",
+   "description": "Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a deterministic pack compiler and a portable C core",
+   "language": "C",
+   "category": "knowledge",
+   "page": "https://korczis.github.io/work/prismatic-flipperzero/",
+   "pages": {
+    "en": "https://korczis.github.io/work/prismatic-flipperzero/",
+    "cs": "https://korczis.github.io/cs/work/prismatic-flipperzero/"
+   },
+   "github": "https://github.com/korczis/prismatic-flipperzero",
+   "gitlab": null,
+   "site": "https://korczis.github.io/prismatic-flipperzero/",
+   "created": "2026-11-25T03:06:03Z",
+   "active": "2026-12-15T19:23:23Z",
+   "last_commit": "2026-12-15T15:35:42Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "vomaste.cz",
+   "description": null,
+   "language": "JavaScript",
+   "category": "tools",
+   "page": "https://korczis.github.io/work/vomaste-cz/",
+   "pages": {
+    "en": "https://korczis.github.io/work/vomaste-cz/",
+    "cs": "https://korczis.github.io/cs/work/vomaste-cz/"
+   },
+   "github": "https://github.com/korczis/vomaste.cz",
+   "gitlab": null,
+   "site": "https://korczis.github.io/vomaste.cz/",
+   "created": "2026-07-21T08:54:25Z",
+   "active": "2026-12-14T21:08:41Z",
+   "last_commit": "2026-12-14T21:08:41Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": false
+  },
+  {
+   "name": "the-psycho",
+   "description": null,
+   "language": "Elixir",
+   "category": "tools",
+   "page": "https://korczis.github.io/work/the-psycho/",
+   "pages": {
+    "en": "https://korczis.github.io/work/the-psycho/",
+    "cs": "https://korczis.github.io/cs/work/the-psycho/"
+   },
+   "github": null,
+   "gitlab": "https://gitlab.com/korczis/the-psycho",
+   "site": null,
+   "created": "2025-01-25T02:41:53.111Z",
+   "active": "2026-12-13T01:12:43.399Z",
+   "last_commit": "2026-02-05T00:37:05.000+01:00",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
    "supervised": false
   }
  ],

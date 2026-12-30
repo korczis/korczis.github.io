@@ -4,33 +4,35 @@
   "sources": {
     "github": "https://github.com/korczis/maze-rs",
     "gitlab": "https://gitlab.com/korczis/maze-rs",
-    "commit": "93a44a1b54ca75f047a26abdf4d6f796e068b7b4",
-    "read_at": "2026-12-17",
+    "commit": "ca7cec4040f0499d400caa3a62898c0b8d87b387",
+    "read_at": "2026-12-30",
     "read": [
       "README.md",
       "Cargo.toml",
-      "rust-toolchain.toml",
       "src/generator/mod.rs",
       "src/web/mod.rs",
-      "src/bin/maze-server.rs",
+      "pages/compose.mjs",
+      "pages/package.json",
+      "pages/site-kit.json",
+      "pages/src/maze.js",
       ".github/workflows/pages.yml",
-      ".github/workflows/rust.yml",
-      "top-level tree"
+      "top-level tree",
+      "diff since 93a44a1b54ca75f047a26abdf4d6f796e068b7b4"
     ]
   },
   "provenance": "inferred",
   "kind": "cli",
   "summary": {
-    "en": "A maze generator in Rust, packaged as a library, a command-line tool and a small REST server. It implements the Aldous-Broder, Binary Tree, Sidewinder and Wilson algorithms with a seeded ChaCha8 generator, so the same seed, algorithm and size always give the same maze; it renders ASCII art, PNG or JSON and can print a shortest-path solution. A canvas viewer of a JSON maze is published on GitHub Pages.",
-    "cs": "Generátor bludišť v Rustu, dostupný jako knihovna, nástroj pro příkazovou řádku i malý REST server. Implementuje algoritmy Aldous-Broder, Binary Tree, Sidewinder a Wilson se seedovaným generátorem ChaCha8, takže stejný seed, algoritmus a velikost dají vždy stejné bludiště; vykresluje ASCII art, PNG nebo JSON a umí vypsat řešení nejkratší cestou. Prohlížeč bludiště v JSON na canvasu je publikovaný na GitHub Pages."
+    "en": "A maze generator in Rust, packaged as a library, a command-line tool and a small REST server. It implements the Aldous-Broder, Binary Tree, Sidewinder and Wilson algorithms with a seeded ChaCha8 generator, so the same seed, algorithm and size always give the same maze; it renders ASCII art, PNG or JSON and can print a shortest-path solution. A project page on GitHub Pages draws one generated maze on a canvas and describes the generators from the crate's own source.",
+    "cs": "Generátor bludišť v Rustu, dostupný jako knihovna, nástroj pro příkazovou řádku i malý REST server. Implementuje algoritmy Aldous-Broder, Binary Tree, Sidewinder a Wilson se seedovaným generátorem ChaCha8, takže stejný seed, algoritmus a velikost dají vždy stejné bludiště; vykresluje ASCII art, PNG nebo JSON a umí vypsat řešení nejkratší cestou. Stránka projektu na GitHub Pages kreslí jedno vygenerované bludiště na canvas a popisuje generátory podle zdrojového kódu samotného crate."
   },
   "problem": {
     "en": "Maze algorithms differ in bias and cost, and comparing them needs one grid model, several generators and several outputs behind the same interface.",
     "cs": "Algoritmy pro bludiště se liší zkreslením i náročností a jejich srovnání vyžaduje jeden model mřížky, víc generátorů a víc výstupů za stejným rozhraním."
   },
   "solution": {
-    "en": "A shared Grid/Cell model feeds four generator modules behind one Algorithm enum, each carving a perfect maze from the RNG it is given, and output writers for ASCII, JSON and PNG. clap provides the CLI with size, colour, algorithm, seed and verbosity options, and timestamped log lines name the random seed so any run can be reproduced. A tiny_http server, as its own binary or the CLI's --rest mode, answers ASCII mazes at the root and JSON mazes and the algorithm list under /api, with bounded sizes, JSON errors and the seed and generation time in headers. Tests check that every algorithm carves a perfect maze, that seeds are stable, every output, every REST route and error, and that the README's command examples print exactly what they show.",
-    "cs": "Společný model Grid/Cell napájí čtyři generátory za jedním výčtem Algorithm, z nichž každý vyřeže dokonalé bludiště z RNG, které dostane, a výstupní moduly pro ASCII, JSON a PNG. clap obstarává CLI s volbami velikosti, barev, algoritmu, seedu a výřečnosti a logy s časovým razítkem uvádějí náhodný seed, takže jde každý běh zopakovat. Server na tiny_http, jako samostatná binárka nebo režim --rest v CLI, vrací na kořeni bludiště v ASCII a pod /api bludiště v JSON a seznam algoritmů, s omezenou velikostí, chybami v JSON a seedem a dobou generování v hlavičkách. Testy ověřují, že každý algoritmus vyřeže dokonalé bludiště, že seedy jsou stabilní, každý výstup, každou REST cestu i chybu a že příklady příkazů v README vypíšou přesně to, co ukazují."
+    "en": "A shared Grid/Cell model feeds four generator modules behind one Algorithm enum, each carving a perfect maze from the RNG it is given, and output writers for ASCII, JSON and PNG. clap provides the CLI with size, colour, algorithm, seed and verbosity options, and timestamped log lines name the random seed so any run can be reproduced. A tiny_http server, as its own binary or the CLI's --rest mode, answers ASCII mazes at the root and JSON mazes and the algorithm list under /api, with bounded sizes, JSON errors and the seed and generation time in headers. Tests check that every algorithm carves a perfect maze, that seeds are stable, every output, every REST route and error, and that the README's command examples print exactly what they show. The project page is composed by a Node script that reads the generator names and descriptions, the output formats and the maze's size from the source files, then adds the search metadata and refuses broken links.",
+    "cs": "Společný model Grid/Cell napájí čtyři generátory za jedním výčtem Algorithm, z nichž každý vyřeže dokonalé bludiště z RNG, které dostane, a výstupní moduly pro ASCII, JSON a PNG. clap obstarává CLI s volbami velikosti, barev, algoritmu, seedu a výřečnosti a logy s časovým razítkem uvádějí náhodný seed, takže jde každý běh zopakovat. Server na tiny_http, jako samostatná binárka nebo režim --rest v CLI, vrací na kořeni bludiště v ASCII a pod /api bludiště v JSON a seznam algoritmů, s omezenou velikostí, chybami v JSON a seedem a dobou generování v hlavičkách. Testy ověřují, že každý algoritmus vyřeže dokonalé bludiště, že seedy jsou stabilní, každý výstup, každou REST cestu i chybu a že příklady příkazů v README vypíšou přesně to, co ukazují. Stránku projektu skládá skript v Node, který názvy a popisy generátorů, výstupní formáty i velikost bludiště čte ze zdrojových souborů, pak doplní metadata pro vyhledávače a odmítne nefunkční odkazy."
   },
   "highlights": [
     {
@@ -54,8 +56,8 @@
       "cs": "Příklady v README se spouštějí jako testy; CI na připnutém toolchainu sestaví, otestuje a projede clippy i rustfmt."
     },
     {
-      "en": "Canvas viewer published to GitHub Pages and checked in Chromium once production serves the new commit.",
-      "cs": "Prohlížeč na canvasu publikovaný na GitHub Pages a ověřený v Chromiu, jakmile produkce servíruje nový commit."
+      "en": "Project page tested on every pull request at three widths, in light and dark, with an accessibility check; only that tested build is published, and Chromium opens it again in production.",
+      "cs": "Stránka projektu se při každém pull requestu testuje na třech šířkách, ve světlém i tmavém režimu a s kontrolou přístupnosti; publikuje se jen toto otestované sestavení a Chromium ho znovu otevře v produkci."
     }
   ],
   "stack": [
@@ -68,12 +70,17 @@
     "rand",
     "env_logger",
     "JavaScript",
+    "Node.js",
+    "Tailwind CSS",
+    "Flowbite",
+    "Alpine.js",
     "Playwright",
+    "axe-core",
     "GitHub Actions",
     "GitHub Pages"
   ],
   "architecture": {
-    "mermaid": "flowchart LR\n  CLI[clap CLI] --> G[Algorithm and seed]\n  REST[REST server] --> G\n  G --> AB[Aldous-Broder]\n  G --> BI[Binary]\n  G --> SW[Sidewinder]\n  G --> WI[Wilson]\n  AB --> GR[Grid model]\n  BI --> GR\n  SW --> GR\n  WI --> GR\n  GR --> OUT[ASCII PNG JSON and solution]\n  OUT --> WEB[Pages viewer]",
+    "mermaid": "flowchart LR\n  CLI[clap CLI] --> G[Algorithm and seed]\n  REST[REST server] --> G\n  G --> AB[Aldous-Broder]\n  G --> BI[Binary]\n  G --> SW[Sidewinder]\n  G --> WI[Wilson]\n  AB --> GR[Grid model]\n  BI --> GR\n  SW --> GR\n  WI --> GR\n  GR --> OUT[ASCII PNG JSON and solution]\n  OUT --> WEB[Project page]",
     "caption": {
       "en": "The CLI and the REST server pick an algorithm and a seed; every generator carves the same grid model, from which the outputs and the shortest-path solution are read.",
       "cs": "CLI i REST server zvolí algoritmus a seed; každý generátor vyřezává stejný model mřížky, z něhož se čtou výstupy i řešení nejkratší cestou."
@@ -83,7 +90,8 @@
     "maze",
     "maze-js",
     "algorithms",
-    "reading"
+    "reading",
+    "algoglyph"
   ],
   "confidence": "high"
 }

@@ -14,6 +14,8 @@ seo_title = "Arduino (programming language)"
 term = "arduino"
 kind = "language"
 definition = "The C++ dialect and libraries of the Arduino microcontroller platform, written as sketches."
+how = "A sketch has two functions: setup runs once after power comes on, loop runs again and again. The tool adds the missing declarations, compiles for the chosen board and sends the program over USB to a small bootloader. Pins are read and set by number."
+limits = "A delay stops everything, so a program doing two things must watch the clock instead. A classic board has two kilobytes of working memory. The simple functions are slower than direct access to the registers, and there is no debugger on the basic boards."
 aliases = []
 reference = { title = "Arduino Language Reference", url = "https://docs.arduino.cc/language-reference/" }
 pages = ["work/icave.md"]

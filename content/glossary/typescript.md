@@ -14,6 +14,8 @@ seo_title = "TypeScript (programming language)"
 term = "typescript"
 kind = "language"
 definition = "JavaScript with static types, checked before the code runs and compiled to plain JavaScript."
+how = "Types are compared by their shape, not their name, and most are inferred without being written. The checker narrows a type as conditions are tested. Afterwards the types are erased, and what runs is ordinary JavaScript."
+limits = "Nothing checks data at run time, so an answer from a server needs its own validation. The type any switches the checks off and spreads. The language accepts some unsound code on purpose, for convenience."
 aliases = []
 reference = { title = "TypeScript handbook", url = "https://www.typescriptlang.org/docs/" }
 pages = ["projects/science.md", "projects/tools.md", "work/algoglyph.md", "work/astronomists.md", "work/dispatcher.md", "work/homenet-public.md", "work/korczis-github-io.md", "work/majordomus-reel.md", "work/prismatic-boxer.md", "work/prismatic-flipperzero.md", "work/sig.md", "work/sonic-playground.md", "work/ts-logger.md", "work/u-tygra.md", "_index.md"]

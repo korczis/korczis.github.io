@@ -14,6 +14,8 @@ seo_title = "AVFoundation (technologie)"
 term = "avfoundation"
 kind = "technology"
 definition = "Framework Applu pro časová média: snímání z kamery, přehrávání, nahrávání a úpravy zvuku a videa."
+how = "Snímací relace spojuje vstupy, třeba kameru, s výstupy, třeba souborem nebo proudem snímků. Přehrávač sleduje položku po časové ose a kompozice spojí kusy několika nahrávek, aniž by je přepisovala."
+limits = "Práce probíhá ve frontách na pozadí a sahat z nich na rozhraní je častá příčina pádu. Přístup ke kameře a mikrofonu musí povolit uživatel a aplikace musí uvést důvod. Umí formáty, které podporuje Apple; na ostatní se používá FFmpeg."
 aliases = []
 reference = { title = "AVFoundation documentation", url = "https://developer.apple.com/documentation/avfoundation" }
 pages = ["work/minervaeye.cs.md", "work/readingphonenumbersinrealtime.cs.md"]

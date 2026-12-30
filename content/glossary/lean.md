@@ -14,10 +14,12 @@ seo_title = "Lean (programming language)"
 term = "lean"
 kind = "language"
 definition = "A functional language and proof assistant: programs and the mathematical proofs that they are correct, checked by the machine."
+how = "A statement is a type and its proof a value of that type, so checking a proof means checking a type. A person writes steps called tactics, which build the value, and a small kernel verifies it. Whoever does not trust the tactics needs to trust only the kernel."
+limits = "It proves what was stated, and a badly stated theorem is proved just as firmly. The proof concerns a model; that the running program matches it is another claim, supported by tests. Proofs take much longer than the code they speak about."
 aliases = ["Lean 4"]
 reference = { title = "Lean documentation", url = "https://lean-lang.org/documentation/" }
-pages = ["blog/a-proof-with-a-hole-is-a-goal.md", "services/digital-forensics.md", "skills/interactive-visualisation.md", "work/algoglyph.md", "work/grand-finale.md", "work/waveglass.md", "work/weapon.md"]
-related = ["rust", "html", "javascript", "rhai", "alpine-js", "commit", "flowbite-pro", "github-pages"]
+pages = ["academy/_index.md", "academy/a-floor-you-can-prove.md", "blog/a-proof-with-a-hole-is-a-goal.md", "quality.md", "services/digital-forensics.md", "work/algoglyph.md", "work/grand-finale.md", "work/nette-benchmark.md", "work/waveglass.md", "work/weapon.md"]
+related = ["rust", "rhai", "github-actions", "commit", "javascript", "repository", "webassembly", "alpine-js"]
 og_title = "Lean: glossary"
 og_image = "og/glossary-lean.png"
 keywords = ["Lean", "Programming language", "Glossary", "Tomas Korcak"]
@@ -40,12 +42,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-I have written Lean in 4 public repositories, from 2026 to 2026.
+I have written Lean in 5 public repositories, from 2026 to 2026.
 
-What it was for: [Science and visualisation](@/projects/science.md) (2) and [Security and OSINT](@/projects/security.md) (2).
+What it was for: [Science and visualisation](@/projects/science.md) (2), [Security and OSINT](@/projects/security.md) (2) and [Web](@/projects/web.md) (1).
 
 Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [waveglass](@/work/waveglass.md): Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools; [weapon](@/work/weapon.md): Drives masscan, a software radio and your own scripts from one place, over a command line, an HTTP API with Swagger UI, and MCP tools. Its scan command starts only inside the scope agreed with the client and written in a file; scripts you run through it are not checked against that scope. The site has written-up use cases and the services offered.
 
-4 of these projects run as live sites.
+5 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses Lean: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links Lean to the repositories and to the other languages and technologies they use together.

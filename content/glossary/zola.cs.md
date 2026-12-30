@@ -3,7 +3,7 @@
 title = "Zola"
 description = "Generátor statických webů v jedné binárce v Rustu: dovnitř Markdown a šablony, ven celý vícejazyčný web."
 template = "term.html"
-weight = 241
+weight = 245
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]
@@ -14,10 +14,12 @@ seo_title = "Zola (technologie)"
 term = "zola"
 kind = "technology"
 definition = "Generátor statických webů v jedné binárce v Rustu: dovnitř Markdown a šablony, ven celý vícejazyčný web."
+how = "Ze složek s Markdownem vzniknou sekce a stránky, hlavička vybere šablonu a Tera vše souběžně vykreslí do prostých souborů. Odkazy uvnitř webu se kontrolují při sestavení a šablony umí číst přímo datové soubory."
+limits = "Nemá doplňky, takže co šablony nezvládnou, musí proběhnout před sestavením nebo po něm. Nové verze občas mění pravidla šablon a verzi je dobré připnout. Co se liší podle návštěvníka, potřebuje JavaScript nebo server."
 aliases = []
 reference = { title = "getzola.org", url = "https://www.getzola.org/documentation/getting-started/overview/" }
-pages = ["_index.cs.md", "blog/daily-bilingual-blog.cs.md", "blog/one-paragraph-on-sixty-pages.cs.md", "blog/the-build-nobody-tested.cs.md", "projects/ai.cs.md", "projects/knowledge.cs.md", "projects/security.cs.md", "projects/web.cs.md", "services/interactive-data-products.cs.md", "stack.cs.md", "work/astronomists.cs.md", "work/catharsis-as-a-service.cs.md", "work/grand-finale.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/korczis-github-io.cs.md", "work/korczis-gitlab-io.cs.md", "work/prismatic-blog.cs.md", "work/prismatic-majordomus.cs.md", "work/prismatic-site.cs.md", "work/sonic-playground.cs.md", "work/u-tygra.cs.md", "work/vomaste-cz.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
-related = ["repository", "commit", "flowbite-pro", "html", "javascript", "open-source", "alpine-js", "css"]
+pages = ["_index.cs.md", "blog/daily-bilingual-blog.cs.md", "blog/one-paragraph-on-sixty-pages.cs.md", "blog/the-build-nobody-tested.cs.md", "projects/ai.cs.md", "projects/knowledge.cs.md", "projects/security.cs.md", "projects/web.cs.md", "services/interactive-data-products.cs.md", "stack.cs.md", "work/astronomists.cs.md", "work/catharsis-as-a-service.cs.md", "work/grand-finale.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/korczis-github-io.cs.md", "work/korczis-gitlab-io.cs.md", "work/prismatic-blog.cs.md", "work/prismatic-majordomus.cs.md", "work/prismatic-site.cs.md", "work/sonic-playground.cs.md", "work/u-tygra.cs.md", "work/vomaste-cz.cs.md", "work/waveglass.cs.md", "work/weapon.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
+related = ["repository", "flowbite-pro", "commit", "html", "javascript", "alpine-js", "github-pages", "open-source"]
 og_title = "Zola: slovník"
 og_image = "og/cs-glossary-zola.png"
 keywords = ["Zola", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -40,12 +42,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Zola je součástí 13 mých veřejných repozitářů, od roku 2024 do 2026.
+Zola je součástí 15 mých veřejných repozitářů, od roku 2024 do 2026.
 
-K čemu to sloužilo: [Média a umění](@/projects/media.cs.md) (3), [Web](@/projects/web.cs.md) (3), [Inženýrství AI](@/projects/ai.cs.md) (2) a [Bezpečnost a OSINT](@/projects/security.cs.md) (2).
+K čemu to sloužilo: [Média a umění](@/projects/media.cs.md) (3), [Bezpečnost a OSINT](@/projects/security.cs.md) (3), [Web](@/projects/web.cs.md) (3) a [Inženýrství AI](@/projects/ai.cs.md) (2).
 
-Naposledy: [korczis.github.io](@/work/korczis-github-io.cs.md); [astronomists](@/work/astronomists.cs.md); [Grand Finale](@/work/grand-finale.cs.md): Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.
+Naposledy: [korczis.github.io](@/work/korczis-github-io.cs.md); [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP; [weapon](@/work/weapon.cs.md): Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.
 
-11 z těchto projektů běží jako živé weby.
+13 z těchto projektů běží jako živé weby.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak Zola používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje Zola s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

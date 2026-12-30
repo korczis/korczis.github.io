@@ -3,7 +3,7 @@
 title = "Majordomus"
 description = "The owner's supervisory layer for AI-assisted work: one policy for every coding agent, scoped tasks, and finishes that must be proven."
 template = "term.html"
-weight = 147
+weight = 151
 
 [taxonomies]
 tags = ["Glossary", "Technology"]
@@ -14,10 +14,12 @@ seo_title = "Majordomus (technology)"
 term = "majordomus"
 kind = "technology"
 definition = "The owner's supervisory layer for AI-assisted work: one policy for every coding agent, scoped tasks, and finishes that must be proven."
+how = "A folder in the repository holds the rules, decisions and workflows, and every agent reads the same ones. A task starts with a stated scope and ends only after its checks have run. Hooks and continuous integration ask the same gates, so skipping one is visible."
+limits = "It proves that the agreed checks ran, not that the right checks were agreed. Rules cost time on every change and have to be thinned out. It supervises a process; reading the result remains a person's work."
 aliases = []
 reference = { title = "majordomus.dev", url = "https://majordomus.dev" }
-pages = ["about.md", "blog/agents-that-leave-records.md", "blog/an-installer-that-runs-what-it-installs.md", "blog/daily-bilingual-blog.md", "blog/the-checker-that-read-another-source.md", "blog/the-lock-that-forgot-who-was-alive.md", "blog/three-programs-called-awk.md", "blog/when-silence-means-consent.md", "hire.md", "interfaces.md", "pf.md", "production.md", "quality.md", "services/ai-engineering-governance.md", "skills/data-integration.md", "skills/data-room.md", "skills/insolvency-monitoring.md", "skills/market-intelligence.md", "skills/risk-scoring.md", "stack.md", "_index.md"]
-related = ["github-actions", "ai-agent", "blog", "alpine-js", "flowbite-pro", "javascript", "rust", "claude-api"]
+pages = ["about.md", "blog/agents-that-leave-records.md", "blog/an-installer-that-runs-what-it-installs.md", "blog/daily-bilingual-blog.md", "blog/the-checker-that-read-another-source.md", "blog/the-lock-that-forgot-who-was-alive.md", "blog/three-programs-called-awk.md", "blog/when-silence-means-consent.md", "hire.md", "interfaces.md", "pf.md", "production.md", "quality.md", "services/ai-engineering-governance.md", "skills/data-integration.md", "skills/data-room.md", "skills/insolvency-monitoring.md", "skills/risk-scoring.md", "stack.md", "_index.md"]
+related = ["github-actions", "ai-agent", "blog", "rust", "alpine-js", "flowbite-pro", "javascript", "claude-api"]
 og_title = "Majordomus: glossary"
 og_image = "og/glossary-majordomus.png"
 keywords = ["Majordomus", "Technology", "Glossary", "Tomas Korcak"]

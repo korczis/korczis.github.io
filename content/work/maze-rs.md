@@ -3,7 +3,7 @@
 title = "maze-rs"
 description = "Mazes for Programmers, in Rust. Active in the last 12 months; science and visualisation."
 template = "work.html"
-weight = 12
+weight = 10
 updated = "2026-12-18T00:13:09Z"
 
 [taxonomies]
@@ -17,8 +17,8 @@ og_description = "Mazes for Programmers, in Rust. Live site. maze-rs: Science an
 og_image = "og/work-maze-rs.png"
 schema = "project"
 keywords = ["maze-rs", "Science and visualisation", "JavaScript", "Rust", "HTML", "2016–2026", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
-terms = ["javascript", "rust", "html", "css", "shell", "clap", "serde", "rand", "env-logger", "playwright", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
-related_work = ["algorithms", "maze", "maze-js", "reading"]
+terms = ["javascript", "rust", "html", "css", "shell", "clap", "serde", "rand", "env-logger", "nodejs", "tailwind-css", "flowbite-pro", "alpine-js", "playwright", "axe-core", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["algoglyph", "algorithms", "maze", "maze-js", "reading"]
 
 [[extra.viz]]
 id = "architecture"
@@ -51,8 +51,8 @@ Related work in [Science and visualisation](@/projects/science.md): [Prismatic B
 
 The source of these projects proves that they build on it: [algoglyph](@/work/algoglyph.md) (port, not a dependency).
 
-Its dossier, inferred from its files, relates it to [algorithms](@/work/algorithms.md), [maze](@/work/maze.md), [maze-js](@/work/maze-js.md) and [reading](@/work/reading.md).
+Its dossier, inferred from its files, relates it to [algoglyph](@/work/algoglyph.md), [algorithms](@/work/algorithms.md), [maze](@/work/maze.md), [maze-js](@/work/maze-js.md) and [reading](@/work/reading.md).
 
-The dossiers of [maze](@/work/maze.md), [maze-js](@/work/maze-js.md) and [reading](@/work/reading.md) name it as related.
+The dossiers of [algoglyph](@/work/algoglyph.md), [algorithms](@/work/algorithms.md), [maze](@/work/maze.md), [maze-js](@/work/maze-js.md) and [reading](@/work/reading.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

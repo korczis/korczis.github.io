@@ -14,6 +14,32 @@
  ],
  "items": [
   {
+   "id": "https://korczis.github.io/cs/blog/one-machine-more/",
+   "url": "https://korczis.github.io/cs/blog/one-machine-more/",
+   "language": "cs",
+   "title": "O jeden stroj víc",
+   "summary": "Web se přestal nasazovat, i když na jeho kód nikdo nesáhl. Některé věci v něm byly zapsané ručně a data je přerostla.",
+   "content_text": "Web se přestal nasazovat, i když na jeho kód nikdo nesáhl. Některé věci v něm byly zapsané ručně a data je přerostla.",
+   "image": "https://korczis.github.io/og/cs-blog-one-machine-more.png",
+   "banner_image": "https://korczis.github.io/covers/cs-one-machine-more.svg",
+   "date_published": "2026-12-26T00:00:00Z",
+   "tags": [
+    "Testování",
+    "Web",
+    "Systémy a infrastruktura"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "pairs",
+    "image_alt": "Tabulka: Zapsáno ručně → Co to přerostlo · Co viděl čtenář. seznam tolerovaných jmen: z dat zmizel repozitář · starý web; výška kresby: do sítě přibyl stroj · starý web.",
+    "commits": [],
+    "works": [],
+    "translations": {
+     "en": "https://korczis.github.io/blog/one-machine-more/"
+    }
+   }
+  },
+  {
    "id": "https://korczis.github.io/cs/blog/the-property-nobody-waited-for/",
    "url": "https://korczis.github.io/cs/blog/the-property-nobody-waited-for/",
    "language": "cs",

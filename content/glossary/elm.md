@@ -14,6 +14,8 @@ seo_title = "Elm (programming language)"
 term = "elm"
 kind = "language"
 definition = "A purely functional language that compiles to JavaScript for web front ends, known for having no runtime exceptions in practice."
+how = "The whole program is a model, a function that updates it on a message and a function that draws it. A missing value and a failed request are types that must be handled, so the compiler will not let them pass. Its error messages explain what to change."
+limits = "The last release is from 2019, and the language moves slowly by intent. Talking to JavaScript goes only through ports, by messages. Its architecture lives on in Redux and elsewhere, where more libraries are at hand."
 aliases = []
 reference = { title = "elm-lang.org", url = "https://elm-lang.org/" }
 pages = ["work/magic.md", "work/mapoffacts.md", "work/the-scratch.md", "work/web-spa.md", "work/zaas.md"]

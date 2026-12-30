@@ -4,17 +4,20 @@
   "sources": {
     "github": "https://github.com/korczis/csv2psql",
     "gitlab": "https://gitlab.com/korczis/csv2psql",
-    "commit": "2885e013b88091e47c3c4ee845fa3cf83847bbc7",
-    "read_at": "2026-12-17",
+    "commit": "9e3bb5a410bb9a1f695082f5073d9bc2e25e89bd",
+    "read_at": "2026-12-30",
     "read": [
       "README.md",
-      "csv2psql.gemspec (tree)",
-      "lib (tree)",
-      "templates (ERB)",
       ".gemspec",
+      "lib (tree)",
       ".github/workflows/pages.yml",
-      "test/production/site.mjs",
-      "site/index.html"
+      "pages (tree)",
+      "pages/build.sh",
+      "pages/compose.mjs",
+      "pages/package.json",
+      "pages/site-kit.json",
+      "pages/e2e/site.spec.mjs",
+      "test/production/site.mjs (diff)"
     ]
   },
   "provenance": "inferred",
@@ -45,8 +48,12 @@
       "cs": "Zapisuje SQL na standardní výstup, připravené k poslání rourou do psql."
     },
     {
-      "en": "Every push to master publishes the project page with the commit it serves, and a Verify production job then opens every page it links to in Chromium; the gem itself leaves the page and its check out.",
-      "cs": "Každý push do masteru zveřejní stránku projektu i s commitem, který servíruje, a job Verify production pak v Chromiu otevře každou stránku, na kterou odkazuje; samotný gem stránku ani její kontrolu nenese."
+      "en": "The project site is composed from the gem's own sources: the version, the global options, a page per command, the value types and the SQL templates are read from its files, and a source the parser cannot read stops the build.",
+      "cs": "Web projektu se skládá z vlastních zdrojů gemu: verze, globální volby, stránka pro každý příkaz, typy hodnot i SQL šablony se čtou z jeho souborů a zdroj, který parser nepřečte, build zastaví."
+    },
+    {
+      "en": "Every pull request builds the site and tests it in Chromium on phone and desktop widths, light and dark, with axe WCAG 2.2 AA; a push to master publishes that tested build with the commit it serves, and a Verify production job then opens every page it links to. The gem itself leaves the site and its checks out.",
+      "cs": "Každý pull request web sestaví a otestuje v Chromiu na šířce telefonu i počítače, ve světlém i tmavém režimu a s axe WCAG 2.2 AA; push do masteru zveřejní tento otestovaný build i s commitem, který servíruje, a job Verify production pak otevře každou stránku, na kterou odkazuje. Samotný gem web ani jeho kontroly nenese."
     }
   ],
   "stack": [
@@ -56,9 +63,14 @@
     "ERB",
     "RSpec",
     "PostgreSQL",
+    "Node.js",
+    "Tailwind CSS",
+    "Flowbite",
+    "Alpine.js",
+    "Playwright",
+    "axe-core",
     "GitHub Actions",
-    "GitHub Pages",
-    "Playwright"
+    "GitHub Pages"
   ],
   "architecture": {
     "mermaid": "flowchart LR\n  A[CSV file] --> Ana[Type analyzers]\n  Ana --> Sch[schema command]\n  A --> Conv[convert command]\n  Sch --> Erb[ERB DDL templates]\n  Conv --> Erb\n  Conv --> Ins[INSERT statements]\n  Erb --> Out[SQL on stdout]\n  Ins --> Out\n  Out --> Psql[psql]",

@@ -33,6 +33,23 @@
     {%- endif %}
   </div>
 
+  {#- The evidence behind each capability as bars: the commit counts the cards below print. #}
+  {%- set_global most = 1 %}{% for c in e.capabilities %}{% if c.evidence.commits > most %}{% set_global most = c.evidence.commits %}{% endif %}{% endfor %}
+  {% <card labelledby="evidence-title"> %}
+    {{ <card_head id="evidence-title" title={trans(key="case_evidence", lang=lang)} lead={trans(key="case_evidence_lead", lang=lang)} eyebrow={trans(key="case_measured", lang=lang)} /> }}
+    <figure>
+      <ul class="space-y-3">
+        {%- for c in e.capabilities %}
+        <li>
+          <div class="mb-1 flex justify-between gap-3 text-sm"><a class="tap {{ link }}" href="{{ get_url(path='@/skills/' ~ c.key ~ '.md', lang=lang) }}">{{ xr.capabilities[c.key]["name" ~ sfx] }}</a><span class="tabular text-gray-600 dark:text-gray-400">{{ c.evidence.commits | num_format(locale=loc) }}+</span></div>
+          <div class="h-2 rounded-full bg-gray-200 dark:bg-gray-700"><div class="h-2 rounded-full bg-primary-600 dark:bg-primary-500" style="width:{{ (100 * c.evidence.commits / most) | round }}%"></div></div>
+        </li>
+        {%- endfor %}
+      </ul>
+      <figcaption class="mt-3 text-xs text-gray-600 dark:text-gray-400">{{ trans(key="case_evidence_caption", lang=lang) }}</figcaption>
+    </figure>
+  {% </card> %}
+
   <div class="grid grid-cols-1 gap-4 xl:grid-cols-3">
     {#- What was delivered: the strongest inferred capabilities as cards, the rest as chips. #}
     {% <card cls="xl:col-span-2" labelledby="delivered-title"> %}
@@ -41,7 +58,7 @@
         {%- for c in e.capabilities %}{% if loop.index <= solved %}{% set cap = xr.capabilities[c.key] %}
         <li class="flex"><a href="{{ get_url(path='@/skills/' ~ c.key ~ '.md', lang=lang) }}" class="group flex w-full flex-col rounded-lg border border-gray-200 p-4 hover:border-primary-300 hover:bg-primary-50 focus:outline-none focus:ring-4 focus:ring-primary-300 dark:border-gray-700 dark:hover:bg-gray-700 dark:focus:ring-primary-800">
           <span class="font-semibold text-gray-900 group-hover:text-primary-700 dark:text-white dark:group-hover:text-primary-300">{{ cap["name" ~ sfx] }}</span>
-          <span class="mt-1 text-sm text-gray-600 dark:text-gray-400">{{ cap["description" ~ sfx] }}</span>
+          <span class="mt-1 text-sm text-gray-600 dark:text-gray-400" data-quoted>{{ cap["description" ~ sfx] }}</span>
           <span class="tabular mt-auto pt-2 text-xs text-gray-600 dark:text-gray-400">{{ trans(key="xp_evidence", lang=lang) | replace(from="{commits}", to=c.evidence.commits | num_format(locale=loc)) | replace(from="{headings}", to=c.evidence.headings | num_format(locale=loc)) | replace(from="{paths}", to=c.evidence.paths | num_format(locale=loc)) }}</span>
         </a></li>
         {%- endif %}{% endfor %}

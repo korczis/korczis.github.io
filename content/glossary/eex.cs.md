@@ -14,10 +14,12 @@ seo_title = "EEx and HEEx (programovací jazyk)"
 term = "eex"
 kind = "language"
 definition = "Vložené šablony Elixiru: EEx vkládá Elixir do textu, HEEx do HTML, které Phoenix LiveView kontroluje a vykresluje."
+how = "Šablona se přeloží na funkci v Elixiru, za běhu se nečte. V HEEx se značky rozebírají, takže nezavřená značka zastaví překlad, hodnoty se ošetří a stálé části se oddělí od proměnlivých, díky čemuž LiveView posílá jen ty druhé."
+limits = "Samotné EEx nic neošetřuje a nesmí vyrábět HTML z toho, co napsal návštěvník. Logika v šabloně se těžko testuje, takže patří do funkce komponenty. Proměnná spočítaná v šabloně vyřadí sledování změn."
 aliases = ["HTML+EEX", "EEx", "HEEx"]
 reference = { title = "Phoenix.Component and HEEx", url = "https://hexdocs.pm/phoenix_live_view/Phoenix.Component.html" }
-pages = ["work/korczis-gitlab-io.cs.md", "work/rustler-mix.cs.md", "work/simple-geocoder.cs.md", "work/the-psycho.cs.md"]
-related = ["commit", "elixir", "open-source", "repository", "css", "erlang", "phoenix", "rust"]
+pages = ["work/korczis-gitlab-io.cs.md", "work/nette-benchmark.cs.md", "work/rustler-mix.cs.md", "work/simple-geocoder.cs.md", "work/the-psycho.cs.md"]
+related = ["commit", "elixir", "open-source", "repository", "rust", "tailwind-css", "css", "dockerfile"]
 og_title = "EEx and HEEx: slovník"
 og_image = "og/cs-glossary-eex.png"
 keywords = ["EEx and HEEx", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
@@ -40,10 +42,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-EEx and HEEx jsem psal ve 4 veřejných repozitářích, od roku 2016 do 2026.
+EEx and HEEx jsem psal v 5 veřejných repozitářích, od roku 2016 do 2026.
 
-K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (3) a [Web](@/projects/web.cs.md) (1).
+K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (3) a [Web](@/projects/web.cs.md) (2).
 
-Naposledy: [korczis.gitlab.io](@/work/korczis-gitlab-io.cs.md); [simple\_geocoder](@/work/simple-geocoder.cs.md); [the-psycho](@/work/the-psycho.cs.md).
+Naposledy: [Nette benchmark](@/work/nette-benchmark.cs.md): Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, akademií interaktivních lekcí, surovými daty a opravou vlastního prvního výsledku; [korczis.gitlab.io](@/work/korczis-gitlab-io.cs.md); [simple\_geocoder](@/work/simple-geocoder.cs.md).
+
+1 z těchto projektů běží jako živý web.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak EEx and HEEx používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje EEx and HEEx s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

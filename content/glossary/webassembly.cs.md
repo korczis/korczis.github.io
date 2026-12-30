@@ -3,7 +3,7 @@
 title = "WebAssembly"
 description = "Přenositelný binární formát instrukcí, ve kterém běží v prohlížeči kód zkompilovaný z C, C++, Rustu a dalších jazyků téměř nativní rychlostí."
 template = "term.html"
-weight = 232
+weight = 236
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]
@@ -14,10 +14,12 @@ seo_title = "WebAssembly (technologie)"
 term = "webassembly"
 kind = "technology"
 definition = "Přenositelný binární formát instrukcí, ve kterém běží v prohlížeči kód zkompilovaný z C, C++, Rustu a dalších jazyků téměř nativní rychlostí."
+how = "Modul je sada typovaných funkcí nad jednoduchým zásobníkem a jedním blokem paměti. Prohlížeč ho ověří, přeloží na strojový kód a spustí ve stejném odděleném prostoru jako skripty. Dosáhne jen na funkce, které dostal."
+limits = "Na stránku sám nesáhne; každá výměna jde přes JavaScript a text se musí kopírovat. U malých úloh je skript stejně rychlý. Program s chybou v paměti ji má i uvnitř, jen škoda zůstane v modulu."
 aliases = ["Wasm"]
 reference = { title = "MDN: WebAssembly", url = "https://developer.mozilla.org/en-US/docs/WebAssembly" }
-pages = ["blog/guess-first-then-run-both.cs.md", "blog/one-wrong-bit-makes-two.cs.md", "blog/read-the-punch-before-the-filter.cs.md", "blog/unknown-is-not-silence.cs.md", "projects/ai.cs.md", "projects/science.cs.md", "projects/security.cs.md", "work/algoglyph.cs.md", "work/grand-finale.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/sig.cs.md", "work/waveglass.cs.md"]
-related = ["rust", "javascript", "repository", "rhai", "alpine-js", "apache-echarts", "flowbite-pro", "html"]
+pages = ["academy/_index.cs.md", "academy/a-floor-you-can-prove.cs.md", "blog/guess-first-then-run-both.cs.md", "blog/one-wrong-bit-makes-two.cs.md", "blog/read-the-punch-before-the-filter.cs.md", "blog/unknown-is-not-silence.cs.md", "projects/ai.cs.md", "projects/science.cs.md", "projects/security.cs.md", "work/algoglyph.cs.md", "work/grand-finale.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/sig.cs.md", "work/waveglass.cs.md", "work/weapon.cs.md"]
+related = ["rust", "javascript", "rhai", "repository", "alpine-js", "flowbite-pro", "apache-echarts", "html"]
 og_title = "WebAssembly: slovník"
 og_image = "og/cs-glossary-webassembly.png"
 keywords = ["WebAssembly", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -40,12 +42,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-WebAssembly je součástí 7 mých veřejných repozitářů, od roku 2026 do 2026.
+WebAssembly je součástí 8 mých veřejných repozitářů, od roku 2026 do 2026.
 
-K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (3), [Inženýrství AI](@/projects/ai.cs.md) (2), [Znalosti](@/projects/knowledge.cs.md) (1) a [Bezpečnost a OSINT](@/projects/security.cs.md) (1).
+K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (3), [Inženýrství AI](@/projects/ai.cs.md) (2), [Bezpečnost a OSINT](@/projects/security.cs.md) (2) a [Znalosti](@/projects/knowledge.cs.md) (1).
 
-Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP; [Grand Finale](@/work/grand-finale.cs.md): Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.
+Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP; [weapon](@/work/weapon.cs.md): Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.
 
-7 z těchto projektů běží jako živé weby.
+8 z těchto projektů běží jako živé weby.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak WebAssembly používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje WebAssembly s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

@@ -20,8 +20,15 @@
     p5: 'js/vendor/p5.min.js',
     echarts: 'js/vendor/echarts.min.js',
     d3: 'js/vendor/d3.min.js',
+    // Node graphs: the one component (graph-view.js) loads Cytoscape.js and ELK, whose layouts run in
+    // a web worker, when the first graph comes near the viewport.
+    graph: 'js/graph-view.js',
+    cytoscape: 'js/vendor/cytoscape.min.js',
+    elk: 'js/vendor/elk-api.js',
     // The dossiers' flowchart grammar and layered layout (scripts/lib/flowchart.mjs), for flow.js.
     flowchart: 'js/vendor/flowchart.min.js',
+    // What the academy's demonstrations compute (scripts/lib/demos.mjs).
+    demos: 'js/vendor/demos.min.js',
   };
 
   const reducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;

@@ -14,10 +14,12 @@ seo_title = "Lean (programovací jazyk)"
 term = "lean"
 kind = "language"
 definition = "Funkcionální jazyk a asistent důkazů: programy i matematické důkazy jejich správnosti, ověřené strojem."
+how = "Tvrzení je typ a důkaz hodnota tohoto typu, takže ověřit důkaz znamená zkontrolovat typ. Člověk píše kroky zvané taktiky, ty hodnotu sestaví a malé jádro ji ověří. Kdo taktikám nevěří, musí věřit jen jádru."
+limits = "Dokáže to, co bylo vysloveno, a špatně vyslovená věta je dokázaná stejně pevně. Důkaz se týká modelu; že mu běžící program odpovídá, je jiné tvrzení, které podpírají testy. Důkazy trvají mnohem déle než kód, o kterém mluví."
 aliases = ["Lean 4"]
 reference = { title = "Lean documentation", url = "https://lean-lang.org/documentation/" }
-pages = ["blog/a-proof-with-a-hole-is-a-goal.cs.md", "services/digital-forensics.cs.md", "skills/interactive-visualisation.cs.md", "work/algoglyph.cs.md", "work/grand-finale.cs.md", "work/waveglass.cs.md", "work/weapon.cs.md"]
-related = ["rust", "html", "javascript", "rhai", "alpine-js", "commit", "flowbite-pro", "github-pages"]
+pages = ["academy/_index.cs.md", "academy/a-floor-you-can-prove.cs.md", "blog/a-proof-with-a-hole-is-a-goal.cs.md", "quality.cs.md", "services/digital-forensics.cs.md", "work/algoglyph.cs.md", "work/grand-finale.cs.md", "work/nette-benchmark.cs.md", "work/waveglass.cs.md", "work/weapon.cs.md"]
+related = ["rust", "rhai", "github-actions", "commit", "javascript", "repository", "webassembly", "alpine-js"]
 og_title = "Lean: slovník"
 og_image = "og/cs-glossary-lean.png"
 keywords = ["Lean", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
@@ -40,12 +42,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Lean jsem psal ve 4 veřejných repozitářích, od roku 2026 do 2026.
+Lean jsem psal v 5 veřejných repozitářích, od roku 2026 do 2026.
 
-K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (2) a [Bezpečnost a OSINT](@/projects/security.cs.md) (2).
+K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (2), [Bezpečnost a OSINT](@/projects/security.cs.md) (2) a [Web](@/projects/web.cs.md) (1).
 
 Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP; [weapon](@/work/weapon.cs.md): Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.
 
-4 z těchto projektů běží jako živé weby.
+5 z těchto projektů běží jako živé weby.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak Lean používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje Lean s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

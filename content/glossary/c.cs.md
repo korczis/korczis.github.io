@@ -14,6 +14,8 @@ seo_title = "C (programovací jazyk)"
 term = "c"
 kind = "language"
 definition = "Malý, rychlý systémový jazyk pod operačními systémy i většinou ostatních jazyků."
+how = "Jazyk je tenká vrstva nad pamětí: ukazatel je adresa, pole řada hodnot a přidělení i uvolnění je na programátorovi. Každý soubor se překládá samostatně a výsledky spojí linker podle deklarací v hlavičkách."
+limits = "Čtení za konec pole nic nezastaví a tak začíná většina vážných bezpečnostních děr. Co norma nechává nedefinované, s tím smí překladač udělat cokoli. Část odhalí sanitizery a fuzzing; nový kód často volí Rust."
 aliases = []
 reference = { title = "C (Wikipedia)", url = "https://en.wikipedia.org/wiki/C_(programming_language)" }
 pages = ["projects/knowledge.cs.md", "projects/learning.cs.md", "projects/security.cs.md", "skills/infrastructure-osint.cs.md", "work/algorithms.cs.md", "work/happ.cs.md", "work/icave.cs.md", "work/magic.cs.md", "work/masscan.cs.md", "work/nosqlight.cs.md", "work/peacemaker.cs.md", "work/prismatic-flipperzero.cs.md", "work/skull-c.cs.md"]

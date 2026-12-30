@@ -3,7 +3,7 @@
 title = "Majordomus"
 description = "Vlastníkova dohledová vrstva pro práci s AI: jedna politika pro každého agenta, vymezené úkoly a dokončení, která musí být doložena."
 template = "term.html"
-weight = 147
+weight = 151
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]
@@ -14,10 +14,12 @@ seo_title = "Majordomus (technologie)"
 term = "majordomus"
 kind = "technology"
 definition = "Vlastníkova dohledová vrstva pro práci s AI: jedna politika pro každého agenta, vymezené úkoly a dokončení, která musí být doložena."
+how = "Složka v repozitáři drží pravidla, rozhodnutí a postupy a každý agent čte stejné. Úloha začíná uvedeným rozsahem a skončí, až když proběhnou její kontroly. Háčky i průběžná integrace se ptají stejných bran, takže přeskočení je vidět."
+limits = "Dokládá, že dohodnuté kontroly proběhly, ne že byly dohodnuté ty správné. Pravidla stojí čas při každé změně a je třeba je probírat. Dohlíží na postup; přečíst výsledek zůstává na člověku."
 aliases = []
 reference = { title = "majordomus.dev", url = "https://majordomus.dev" }
-pages = ["about.cs.md", "blog/agents-that-leave-records.cs.md", "blog/an-installer-that-runs-what-it-installs.cs.md", "blog/daily-bilingual-blog.cs.md", "blog/the-checker-that-read-another-source.cs.md", "blog/the-lock-that-forgot-who-was-alive.cs.md", "blog/three-programs-called-awk.cs.md", "blog/when-silence-means-consent.cs.md", "hire.cs.md", "interfaces.cs.md", "pf.cs.md", "production.cs.md", "quality.cs.md", "services/ai-engineering-governance.cs.md", "skills/data-integration.cs.md", "skills/data-room.cs.md", "skills/insolvency-monitoring.cs.md", "skills/market-intelligence.cs.md", "skills/risk-scoring.cs.md", "stack.cs.md", "_index.cs.md"]
-related = ["github-actions", "ai-agent", "blog", "alpine-js", "flowbite-pro", "javascript", "rust", "claude-api"]
+pages = ["about.cs.md", "blog/agents-that-leave-records.cs.md", "blog/an-installer-that-runs-what-it-installs.cs.md", "blog/daily-bilingual-blog.cs.md", "blog/the-checker-that-read-another-source.cs.md", "blog/the-lock-that-forgot-who-was-alive.cs.md", "blog/three-programs-called-awk.cs.md", "blog/when-silence-means-consent.cs.md", "hire.cs.md", "interfaces.cs.md", "pf.cs.md", "production.cs.md", "quality.cs.md", "services/ai-engineering-governance.cs.md", "skills/data-integration.cs.md", "skills/data-room.cs.md", "skills/insolvency-monitoring.cs.md", "skills/risk-scoring.cs.md", "stack.cs.md", "_index.cs.md"]
+related = ["github-actions", "ai-agent", "blog", "rust", "alpine-js", "flowbite-pro", "javascript", "claude-api"]
 og_title = "Majordomus: slovník"
 og_image = "og/cs-glossary-majordomus.png"
 keywords = ["Majordomus", "Technologie", "Slovník", "Tomáš Korčák"]

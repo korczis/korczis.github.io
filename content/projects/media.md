@@ -7,7 +7,7 @@ weight = 5
 updated = "2026-12-21T19:48:37Z"
 
 [taxonomies]
-tags = ["Media and art", "Majordomus reel", "Catharsis as a Service", "Sonic Playground", "openttd-prismatic-bridge"]
+tags = ["Media and art", "Majordomus reel", "Sonic Playground", "Catharsis as a Service", "openttd-prismatic-bridge"]
 
 [extra]
 category = "media"
@@ -15,7 +15,7 @@ og_title = "Media and art: 8 repositories."
 og_image = "og/category-media.png"
 schema = "collection"
 terms = ["data-visualisation", "javascript", "dockerfile", "elixir", "html", "python", "repository"]
-keywords = ["Media and art", "Majordomus reel", "Catharsis as a Service", "Sonic Playground", "openttd-prismatic-bridge", "prismatic-blog", "dj-schnapps", "brepta", "talkie", "Tomas Korcak"]
+keywords = ["Media and art", "Majordomus reel", "Sonic Playground", "Catharsis as a Service", "openttd-prismatic-bridge", "prismatic-blog", "dj-schnapps", "brepta", "talkie", "Tomas Korcak"]
 
 [[extra.viz]]
 kind = "constellation"
@@ -28,7 +28,7 @@ tone = "night"
 +++
 Work made from code: a promo reel rendered end to end, a music blog, and a digital artifact or two.
 
-The category holds 8 original repositories, written most often in [JavaScript](@/glossary/javascript.md), [Dockerfile](@/glossary/dockerfile.md), [Elixir](@/glossary/elixir.md), [HTML](@/glossary/html.md) and [Python](@/glossary/python.md). Featured: **Majordomus reel**, **Catharsis as a Service** and **Sonic Playground**.
+The category holds 8 original repositories, written most often in [JavaScript](@/glossary/javascript.md), [Dockerfile](@/glossary/dockerfile.md), [Elixir](@/glossary/elixir.md), [HTML](@/glossary/html.md) and [Python](@/glossary/python.md). Featured: **Majordomus reel**, **Sonic Playground** and **Catharsis as a Service**.
 
 Key concept: [Data visualisation](@/glossary/data-visualisation.md).
 

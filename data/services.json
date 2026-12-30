@@ -543,22 +543,22 @@
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 10
+          "n": 11
         },
         {
           "id": "playwright",
           "name": "Playwright",
-          "n": 10
+          "n": 11
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 9
+          "n": 10
         },
         {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 9
+          "n": 10
         },
         {
           "id": "python",
@@ -566,13 +566,13 @@
           "n": 9
         },
         {
-          "id": "dockerfile",
-          "name": "Dockerfile",
-          "n": 8
-        },
-        {
           "id": "tailwind-css",
           "name": "Tailwind CSS",
+          "n": 9
+        },
+        {
+          "id": "dockerfile",
+          "name": "Dockerfile",
           "n": 8
         },
         {
@@ -583,6 +583,11 @@
         {
           "id": "claude-api",
           "name": "Claude API",
+          "n": 5
+        },
+        {
+          "id": "github-pages",
+          "name": "GitHub Pages",
           "n": 5
         },
         {
@@ -603,11 +608,6 @@
         {
           "id": "css",
           "name": "CSS",
-          "n": 3
-        },
-        {
-          "id": "github-pages",
-          "name": "GitHub Pages",
           "n": 3
         }
       ],
@@ -734,7 +734,7 @@
         {
           "id": "playwright",
           "name": "Playwright",
-          "n": 10,
+          "n": 11,
           "declared": true
         },
         {
@@ -1139,7 +1139,12 @@
         {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 10
+          "n": 11
+        },
+        {
+          "id": "github-pages",
+          "name": "GitHub Pages",
+          "n": 9
         },
         {
           "id": "shell",
@@ -1152,18 +1157,18 @@
           "n": 8
         },
         {
-          "id": "css",
-          "name": "CSS",
-          "n": 7
-        },
-        {
-          "id": "github-pages",
-          "name": "GitHub Pages",
-          "n": 7
+          "id": "tailwind-css",
+          "name": "Tailwind CSS",
+          "n": 8
         },
         {
           "id": "axe-core",
           "name": "axe-core",
+          "n": 6
+        },
+        {
+          "id": "css",
+          "name": "CSS",
           "n": 6
         },
         {
@@ -1174,11 +1179,6 @@
         {
           "id": "openapi",
           "name": "OpenAPI",
-          "n": 6
-        },
-        {
-          "id": "tailwind-css",
-          "name": "Tailwind CSS",
           "n": 6
         },
         {
@@ -1301,7 +1301,7 @@
         {
           "id": "postgresql",
           "name": "PostgreSQL",
-          "n": 4,
+          "n": 1,
           "declared": true
         },
         {
@@ -1505,11 +1505,31 @@
         {
           "id": "playwright",
           "name": "Playwright",
-          "n": 7
+          "n": 8
         },
         {
           "id": "github-pages",
           "name": "GitHub Pages",
+          "n": 7
+        },
+        {
+          "id": "tailwind-css",
+          "name": "Tailwind CSS",
+          "n": 7
+        },
+        {
+          "id": "alpine-js",
+          "name": "Alpine.js",
+          "n": 6
+        },
+        {
+          "id": "flowbite-pro",
+          "name": "Flowbite Pro",
+          "n": 6
+        },
+        {
+          "id": "github-actions",
+          "name": "GitHub Actions",
           "n": 6
         },
         {
@@ -1523,33 +1543,8 @@
           "n": 6
         },
         {
-          "id": "tailwind-css",
-          "name": "Tailwind CSS",
-          "n": 6
-        },
-        {
-          "id": "alpine-js",
-          "name": "Alpine.js",
-          "n": 5
-        },
-        {
-          "id": "flowbite-pro",
-          "name": "Flowbite Pro",
-          "n": 5
-        },
-        {
-          "id": "github-actions",
-          "name": "GitHub Actions",
-          "n": 5
-        },
-        {
           "id": "nodejs",
           "name": "Node.js",
-          "n": 5
-        },
-        {
-          "id": "rust",
-          "name": "Rust",
           "n": 5
         },
         {
@@ -1568,9 +1563,14 @@
           "n": 4
         },
         {
-          "id": "claude-code",
-          "name": "Claude Code",
-          "n": 2
+          "id": "apache-echarts",
+          "name": "Apache ECharts",
+          "n": 3
+        },
+        {
+          "id": "mcp",
+          "name": "MCP",
+          "n": 3
         }
       ],
       "related": [
@@ -3020,7 +3020,7 @@
         {
           "id": "mcp",
           "name": "MCP",
-          "n": 6,
+          "n": 9,
           "declared": true
         },
         {
@@ -3315,27 +3315,32 @@
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 21
+          "n": 22
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 20
+          "n": 21
         },
         {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 19
+          "n": 21
         },
         {
           "id": "playwright",
           "name": "Playwright",
-          "n": 19
+          "n": 21
         },
         {
           "id": "tailwind-css",
           "name": "Tailwind CSS",
-          "n": 19
+          "n": 21
+        },
+        {
+          "id": "github-pages",
+          "name": "GitHub Pages",
+          "n": 18
         },
         {
           "id": "shell",
@@ -3343,29 +3348,14 @@
           "n": 18
         },
         {
-          "id": "github-pages",
-          "name": "GitHub Pages",
-          "n": 16
-        },
-        {
           "id": "python",
           "name": "Python",
           "n": 15
         },
         {
-          "id": "rust",
-          "name": "Rust",
-          "n": 9
-        },
-        {
           "id": "apache-echarts",
           "name": "Apache ECharts",
-          "n": 6
-        },
-        {
-          "id": "axe-core",
-          "name": "axe-core",
-          "n": 6
+          "n": 9
         },
         {
           "id": "dockerfile",
@@ -3381,6 +3371,16 @@
           "id": "openapi",
           "name": "OpenAPI",
           "n": 6
+        },
+        {
+          "id": "rust",
+          "name": "Rust",
+          "n": 6
+        },
+        {
+          "id": "css",
+          "name": "CSS",
+          "n": 5
         }
       ],
       "related": [
@@ -3477,13 +3477,13 @@
         {
           "id": "rust",
           "name": "Rust",
-          "n": 16,
+          "n": 13,
           "declared": true
         },
         {
           "id": "mcp",
           "name": "MCP",
-          "n": 14,
+          "n": 17,
           "declared": true
         },
         {
@@ -3501,7 +3501,7 @@
         {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 27,
+          "n": 30,
           "declared": true
         }
       ],
@@ -3647,18 +3647,6 @@
           "skill": "llm-agents"
         },
         {
-          "name": "weapon",
-          "title": "weapon",
-          "score": 2.6,
-          "slug": "weapon",
-          "url": "https://github.com/korczis/weapon",
-          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
-          "category": "security",
-          "site": "https://korczis.github.io/weapon/",
-          "pushed": "2026-12-29",
-          "skill": "policy-as-code"
-        },
-        {
           "name": "algoglyph",
           "title": "algoglyph",
           "score": 2.6,
@@ -3667,6 +3655,18 @@
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
+          "pushed": "2026-12-29",
+          "skill": "policy-as-code"
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "score": 2.6,
+          "slug": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "category": "security",
+          "site": "https://korczis.github.io/weapon/",
           "pushed": "2026-12-29",
           "skill": "policy-as-code"
         },
@@ -3834,27 +3834,27 @@
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
+          "n": 31
+        },
+        {
+          "id": "github-pages",
+          "name": "GitHub Pages",
           "n": 30
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 28
-        },
-        {
-          "id": "github-pages",
-          "name": "GitHub Pages",
-          "n": 27
+          "n": 29
         },
         {
           "id": "playwright",
           "name": "Playwright",
-          "n": 26
+          "n": 29
         },
         {
           "id": "tailwind-css",
           "name": "Tailwind CSS",
-          "n": 26
+          "n": 29
         },
         {
           "id": "shell",
@@ -3864,12 +3864,7 @@
         {
           "id": "apache-echarts",
           "name": "Apache ECharts",
-          "n": 16
-        },
-        {
-          "id": "axe-core",
-          "name": "axe-core",
-          "n": 13
+          "n": 19
         },
         {
           "id": "openapi",
@@ -3879,12 +3874,17 @@
         {
           "id": "zola",
           "name": "Zola",
-          "n": 11
+          "n": 12
         },
         {
           "id": "python",
           "name": "Python",
           "n": 10
+        },
+        {
+          "id": "axe-core",
+          "name": "axe-core",
+          "n": 9
         },
         {
           "id": "css",
@@ -3897,9 +3897,9 @@
           "n": 5
         },
         {
-          "id": "dockerfile",
-          "name": "Dockerfile",
-          "n": 3
+          "id": "webassembly",
+          "name": "WebAssembly",
+          "n": 5
         }
       ],
       "related": [
@@ -3951,7 +3951,7 @@
           ]
         },
         {
-          "slug": "the-gate-that-demanded-the-leak",
+          "slug": "one-machine-more",
           "about": [
             "policy-as-code"
           ]
@@ -3996,7 +3996,7 @@
         {
           "id": "apache-echarts",
           "name": "Apache ECharts",
-          "n": 3,
+          "n": 7,
           "declared": true
         },
         {
@@ -4008,7 +4008,7 @@
         {
           "id": "p5-js",
           "name": "p5.js",
-          "n": 0,
+          "n": 4,
           "declared": true
         },
         {
@@ -4403,19 +4403,39 @@
           "n": 20
         },
         {
+          "id": "playwright",
+          "name": "Playwright",
+          "n": 17
+        },
+        {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 13
+          "n": 16
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
+          "n": 16
+        },
+        {
+          "id": "github-actions",
+          "name": "GitHub Actions",
+          "n": 15
+        },
+        {
+          "id": "github-pages",
+          "name": "GitHub Pages",
+          "n": 14
+        },
+        {
+          "id": "tailwind-css",
+          "name": "Tailwind CSS",
           "n": 13
         },
         {
-          "id": "playwright",
-          "name": "Playwright",
-          "n": 12
+          "id": "mcp",
+          "name": "MCP",
+          "n": 11
         },
         {
           "id": "nodejs",
@@ -4430,47 +4450,27 @@
         {
           "id": "dockerfile",
           "name": "Dockerfile",
-          "n": 10
-        },
-        {
-          "id": "github-actions",
-          "name": "GitHub Actions",
-          "n": 10
+          "n": 8
         },
         {
           "id": "rust",
           "name": "Rust",
-          "n": 9
+          "n": 7
+        },
+        {
+          "id": "cytoscape-js",
+          "name": "Cytoscape.js",
+          "n": 5
         },
         {
           "id": "elixir",
           "name": "Elixir",
-          "n": 7
-        },
-        {
-          "id": "github-pages",
-          "name": "GitHub Pages",
-          "n": 7
-        },
-        {
-          "id": "mcp",
-          "name": "MCP",
-          "n": 7
-        },
-        {
-          "id": "tailwind-css",
-          "name": "Tailwind CSS",
-          "n": 6
-        },
-        {
-          "id": "css",
-          "name": "CSS",
           "n": 5
         },
         {
-          "id": "python",
-          "name": "Python",
-          "n": 5
+          "id": "cheerio",
+          "name": "Cheerio",
+          "n": 4
         }
       ],
       "related": [
@@ -4514,7 +4514,7 @@
           ]
         },
         {
-          "slug": "six-push-ups-counted-as-fifteen",
+          "slug": "one-machine-more",
           "about": [
             "data-visualisation"
           ]
@@ -5099,6 +5099,21 @@
       ],
       "technologies": [
         {
+          "id": "alpine-js",
+          "name": "Alpine.js",
+          "n": 3
+        },
+        {
+          "id": "flowbite-pro",
+          "name": "Flowbite Pro",
+          "n": 3
+        },
+        {
+          "id": "github-actions",
+          "name": "GitHub Actions",
+          "n": 3
+        },
+        {
           "id": "html",
           "name": "HTML",
           "n": 3
@@ -5109,8 +5124,18 @@
           "n": 3
         },
         {
-          "id": "alpine-js",
-          "name": "Alpine.js",
+          "id": "playwright",
+          "name": "Playwright",
+          "n": 3
+        },
+        {
+          "id": "tailwind-css",
+          "name": "Tailwind CSS",
+          "n": 3
+        },
+        {
+          "id": "apache-echarts",
+          "name": "Apache ECharts",
           "n": 2
         },
         {
@@ -5119,13 +5144,8 @@
           "n": 2
         },
         {
-          "id": "flowbite-pro",
-          "name": "Flowbite Pro",
-          "n": 2
-        },
-        {
-          "id": "github-actions",
-          "name": "GitHub Actions",
+          "id": "github-pages",
+          "name": "GitHub Pages",
           "n": 2
         },
         {
@@ -5134,19 +5154,14 @@
           "n": 2
         },
         {
-          "id": "playwright",
-          "name": "Playwright",
+          "id": "nodejs",
+          "name": "Node.js",
           "n": 2
         },
         {
-          "id": "tailwind-css",
-          "name": "Tailwind CSS",
+          "id": "p5-js",
+          "name": "p5.js",
           "n": 2
-        },
-        {
-          "id": "apache-echarts",
-          "name": "Apache ECharts",
-          "n": 1
         },
         {
           "id": "axe-core",
@@ -5154,28 +5169,13 @@
           "n": 1
         },
         {
+          "id": "axum",
+          "name": "axum",
+          "n": 1
+        },
+        {
           "id": "claude-api",
           "name": "Claude API",
-          "n": 1
-        },
-        {
-          "id": "csharp",
-          "name": "C#",
-          "n": 1
-        },
-        {
-          "id": "cytoscape-js",
-          "name": "Cytoscape.js",
-          "n": 1
-        },
-        {
-          "id": "d3",
-          "name": "D3.js",
-          "n": 1
-        },
-        {
-          "id": "dotnet",
-          "name": ".NET",
           "n": 1
         }
       ]
@@ -5835,8 +5835,18 @@
           "n": 3
         },
         {
+          "id": "github-actions",
+          "name": "GitHub Actions",
+          "n": 3
+        },
+        {
           "id": "javascript",
           "name": "JavaScript",
+          "n": 3
+        },
+        {
+          "id": "playwright",
+          "name": "Playwright",
           "n": 3
         },
         {
@@ -5845,8 +5855,8 @@
           "n": 2
         },
         {
-          "id": "github-actions",
-          "name": "GitHub Actions",
+          "id": "github-pages",
+          "name": "GitHub Pages",
           "n": 2
         },
         {
@@ -5865,11 +5875,6 @@
           "n": 2
         },
         {
-          "id": "playwright",
-          "name": "Playwright",
-          "n": 2
-        },
-        {
           "id": "rust",
           "name": "Rust",
           "n": 2
@@ -5880,28 +5885,23 @@
           "n": 2
         },
         {
+          "id": "tailwind-css",
+          "name": "Tailwind CSS",
+          "n": 2
+        },
+        {
           "id": "apache-echarts",
           "name": "Apache ECharts",
           "n": 1
         },
         {
+          "id": "axum",
+          "name": "axum",
+          "n": 1
+        },
+        {
           "id": "c",
           "name": "C",
-          "n": 1
-        },
-        {
-          "id": "claude-api",
-          "name": "Claude API",
-          "n": 1
-        },
-        {
-          "id": "claude-code",
-          "name": "Claude Code",
-          "n": 1
-        },
-        {
-          "id": "css",
-          "name": "CSS",
           "n": 1
         }
       ]
@@ -6108,8 +6108,23 @@
           "n": 4
         },
         {
+          "id": "alpine-js",
+          "name": "Alpine.js",
+          "n": 3
+        },
+        {
           "id": "dockerfile",
           "name": "Dockerfile",
+          "n": 3
+        },
+        {
+          "id": "flowbite-pro",
+          "name": "Flowbite Pro",
+          "n": 3
+        },
+        {
+          "id": "github-actions",
+          "name": "GitHub Actions",
           "n": 3
         },
         {
@@ -6118,13 +6133,18 @@
           "n": 3
         },
         {
+          "id": "playwright",
+          "name": "Playwright",
+          "n": 3
+        },
+        {
           "id": "shell",
           "name": "Shell",
           "n": 3
         },
         {
-          "id": "alpine-js",
-          "name": "Alpine.js",
+          "id": "apache-echarts",
+          "name": "Apache ECharts",
           "n": 2
         },
         {
@@ -6133,38 +6153,18 @@
           "n": 2
         },
         {
-          "id": "flowbite-pro",
-          "name": "Flowbite Pro",
+          "id": "github-pages",
+          "name": "GitHub Pages",
           "n": 2
         },
         {
-          "id": "github-actions",
-          "name": "GitHub Actions",
-          "n": 2
-        },
-        {
-          "id": "playwright",
-          "name": "Playwright",
+          "id": "mcp",
+          "name": "MCP",
           "n": 2
         },
         {
           "id": "postgresql",
           "name": "PostgreSQL",
-          "n": 2
-        },
-        {
-          "id": "python",
-          "name": "Python",
-          "n": 2
-        },
-        {
-          "id": "rhai",
-          "name": "Rhai",
-          "n": 2
-        },
-        {
-          "id": "rust",
-          "name": "Rust",
           "n": 2
         }
       ]
@@ -6302,11 +6302,31 @@
         {
           "id": "playwright",
           "name": "Playwright",
-          "n": 6
+          "n": 7
         },
         {
           "id": "github-pages",
           "name": "GitHub Pages",
+          "n": 6
+        },
+        {
+          "id": "tailwind-css",
+          "name": "Tailwind CSS",
+          "n": 6
+        },
+        {
+          "id": "alpine-js",
+          "name": "Alpine.js",
+          "n": 5
+        },
+        {
+          "id": "flowbite-pro",
+          "name": "Flowbite Pro",
+          "n": 5
+        },
+        {
+          "id": "github-actions",
+          "name": "GitHub Actions",
           "n": 5
         },
         {
@@ -6320,26 +6340,6 @@
           "n": 5
         },
         {
-          "id": "tailwind-css",
-          "name": "Tailwind CSS",
-          "n": 5
-        },
-        {
-          "id": "alpine-js",
-          "name": "Alpine.js",
-          "n": 4
-        },
-        {
-          "id": "flowbite-pro",
-          "name": "Flowbite Pro",
-          "n": 4
-        },
-        {
-          "id": "github-actions",
-          "name": "GitHub Actions",
-          "n": 4
-        },
-        {
           "id": "majordomus",
           "name": "Majordomus",
           "n": 4
@@ -6350,23 +6350,23 @@
           "n": 4
         },
         {
+          "id": "apache-echarts",
+          "name": "Apache ECharts",
+          "n": 3
+        },
+        {
           "id": "css",
           "name": "CSS",
           "n": 3
         },
         {
+          "id": "mcp",
+          "name": "MCP",
+          "n": 3
+        },
+        {
           "id": "nodejs",
           "name": "Node.js",
-          "n": 3
-        },
-        {
-          "id": "postgresql",
-          "name": "PostgreSQL",
-          "n": 3
-        },
-        {
-          "id": "rust",
-          "name": "Rust",
           "n": 3
         }
       ]
@@ -6630,19 +6630,24 @@
           "n": 9
         },
         {
+          "id": "github-actions",
+          "name": "GitHub Actions",
+          "n": 9
+        },
+        {
           "id": "javascript",
           "name": "JavaScript",
           "n": 9
         },
         {
-          "id": "github-actions",
-          "name": "GitHub Actions",
+          "id": "github-pages",
+          "name": "GitHub Pages",
           "n": 8
         },
         {
-          "id": "github-pages",
-          "name": "GitHub Pages",
-          "n": 7
+          "id": "playwright",
+          "name": "Playwright",
+          "n": 8
         },
         {
           "id": "html",
@@ -6650,8 +6655,8 @@
           "n": 7
         },
         {
-          "id": "playwright",
-          "name": "Playwright",
+          "id": "tailwind-css",
+          "name": "Tailwind CSS",
           "n": 7
         },
         {
@@ -6675,11 +6680,6 @@
           "n": 6
         },
         {
-          "id": "tailwind-css",
-          "name": "Tailwind CSS",
-          "n": 6
-        },
-        {
           "id": "apache-echarts",
           "name": "Apache ECharts",
           "n": 5
@@ -6695,9 +6695,9 @@
           "n": 5
         },
         {
-          "id": "axe-core",
-          "name": "axe-core",
-          "n": 4
+          "id": "webassembly",
+          "name": "WebAssembly",
+          "n": 5
         }
       ]
     },
@@ -6922,6 +6922,11 @@
           "n": 1
         },
         {
+          "id": "ed25519",
+          "name": "Ed25519",
+          "n": 1
+        },
+        {
           "id": "fastapi",
           "name": "FastAPI",
           "n": 1
@@ -6934,11 +6939,6 @@
         {
           "id": "github-pages",
           "name": "GitHub Pages",
-          "n": 1
-        },
-        {
-          "id": "json-schema",
-          "name": "JSON Schema",
           "n": 1
         }
       ]
@@ -8035,17 +8035,6 @@
           "pushed": "2026-12-15"
         },
         {
-          "name": "weapon",
-          "title": "weapon",
-          "score": 2.6,
-          "slug": "weapon",
-          "url": "https://github.com/korczis/weapon",
-          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
-          "category": "security",
-          "site": "https://korczis.github.io/weapon/",
-          "pushed": "2026-12-29"
-        },
-        {
           "name": "algoglyph",
           "title": "algoglyph",
           "score": 2.6,
@@ -8054,6 +8043,17 @@
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
+          "pushed": "2026-12-29"
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "score": 2.6,
+          "slug": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "category": "security",
+          "site": "https://korczis.github.io/weapon/",
           "pushed": "2026-12-29"
         },
         {
@@ -8104,6 +8104,11 @@
       "engagements": [],
       "technologies": [
         {
+          "id": "github-pages",
+          "name": "GitHub Pages",
+          "n": 15
+        },
+        {
           "id": "javascript",
           "name": "JavaScript",
           "n": 15
@@ -8114,11 +8119,6 @@
           "n": 14
         },
         {
-          "id": "github-pages",
-          "name": "GitHub Pages",
-          "n": 14
-        },
-        {
           "id": "html",
           "name": "HTML",
           "n": 14
@@ -8126,21 +8126,21 @@
         {
           "id": "tailwind-css",
           "name": "Tailwind CSS",
+          "n": 14
+        },
+        {
+          "id": "github-actions",
+          "name": "GitHub Actions",
+          "n": 13
+        },
+        {
+          "id": "playwright",
+          "name": "Playwright",
           "n": 13
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 12
-        },
-        {
-          "id": "github-actions",
-          "name": "GitHub Actions",
-          "n": 12
-        },
-        {
-          "id": "playwright",
-          "name": "Playwright",
           "n": 12
         },
         {
@@ -8164,6 +8164,11 @@
           "n": 8
         },
         {
+          "id": "zola",
+          "name": "Zola",
+          "n": 8
+        },
+        {
           "id": "openapi",
           "name": "OpenAPI",
           "n": 7
@@ -8171,11 +8176,6 @@
         {
           "id": "rust",
           "name": "Rust",
-          "n": 7
-        },
-        {
-          "id": "zola",
-          "name": "Zola",
           "n": 7
         },
         {
@@ -8278,9 +8278,39 @@
           "n": 7
         },
         {
+          "id": "alpine-js",
+          "name": "Alpine.js",
+          "n": 6
+        },
+        {
+          "id": "flowbite-pro",
+          "name": "Flowbite Pro",
+          "n": 6
+        },
+        {
+          "id": "github-actions",
+          "name": "GitHub Actions",
+          "n": 6
+        },
+        {
+          "id": "github-pages",
+          "name": "GitHub Pages",
+          "n": 6
+        },
+        {
           "id": "html",
           "name": "HTML",
           "n": 6
+        },
+        {
+          "id": "playwright",
+          "name": "Playwright",
+          "n": 6
+        },
+        {
+          "id": "mcp",
+          "name": "MCP",
+          "n": 5
         },
         {
           "id": "rust",
@@ -8288,38 +8318,28 @@
           "n": 5
         },
         {
-          "id": "alpine-js",
-          "name": "Alpine.js",
+          "id": "tailwind-css",
+          "name": "Tailwind CSS",
+          "n": 5
+        },
+        {
+          "id": "apache-echarts",
+          "name": "Apache ECharts",
           "n": 4
-        },
-        {
-          "id": "flowbite-pro",
-          "name": "Flowbite Pro",
-          "n": 4
-        },
-        {
-          "id": "github-actions",
-          "name": "GitHub Actions",
-          "n": 3
-        },
-        {
-          "id": "github-pages",
-          "name": "GitHub Pages",
-          "n": 3
         },
         {
           "id": "lean",
           "name": "Lean",
-          "n": 3
+          "n": 4
         },
         {
-          "id": "mcp",
-          "name": "MCP",
-          "n": 3
+          "id": "p5-js",
+          "name": "p5.js",
+          "n": 4
         },
         {
-          "id": "playwright",
-          "name": "Playwright",
+          "id": "cytoscape-js",
+          "name": "Cytoscape.js",
           "n": 3
         },
         {
@@ -8328,29 +8348,9 @@
           "n": 3
         },
         {
-          "id": "apache-echarts",
-          "name": "Apache ECharts",
-          "n": 2
-        },
-        {
-          "id": "css",
-          "name": "CSS",
-          "n": 2
-        },
-        {
-          "id": "cytoscape-js",
-          "name": "Cytoscape.js",
-          "n": 2
-        },
-        {
-          "id": "dockerfile",
-          "name": "Dockerfile",
-          "n": 2
-        },
-        {
-          "id": "elixir",
-          "name": "Elixir",
-          "n": 2
+          "id": "webassembly",
+          "name": "WebAssembly",
+          "n": 3
         }
       ]
     },

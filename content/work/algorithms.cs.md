@@ -3,7 +3,7 @@
 title = "algorithms"
 description = "algorithms: archivní projekt z kategorie Věda a vizualizace, hlavní jazyk C++, 2014; poslední commit 23. srpna 2014."
 template = "work.html"
-weight = 181
+weight = 174
 updated = "2014-08-23T08:22:39Z"
 
 [taxonomies]
@@ -47,7 +47,7 @@ Zdrojový kód: [GitHub](https://github.com/korczis/algorithms) a [GitLab](https
 
 Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [algorithms-ruby](@/work/algorithms-ruby.cs.md) (2015), [big-png](@/work/big-png.cs.md) (2015), [haskell-world](@/work/haskell-world.cs.md) (2016) a [maze-js](@/work/maze-js.cs.md) (2016).
 
-Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algorithms-ruby](@/work/algorithms-ruby.cs.md), [maze](@/work/maze.cs.md), [skull-cpp](@/work/skull-cpp.cs.md) a [skull-java](@/work/skull-java.cs.md).
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algorithms-ruby](@/work/algorithms-ruby.cs.md), [maze](@/work/maze.cs.md), [maze-rs](@/work/maze-rs.cs.md), [skull-cpp](@/work/skull-cpp.cs.md) a [skull-java](@/work/skull-java.cs.md).
 
 Za související ho označují dossiery projektů [Rocnikac4](@/work/rocnikac4.cs.md), [algorithms-ruby](@/work/algorithms-ruby.cs.md), [korczis-github-com](@/work/korczis-github-com.cs.md), [maze-rs](@/work/maze-rs.cs.md), [skull-c](@/work/skull-c.cs.md) a [skull-java](@/work/skull-java.cs.md).
 

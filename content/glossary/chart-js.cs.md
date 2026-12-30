@@ -3,7 +3,7 @@
 title = "Chart.js"
 description = "Lehká knihovna pro běžné grafy (sloupce, čáry, prstence) na plátně HTML."
 template = "term.html"
-weight = 61
+weight = 62
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]
@@ -14,6 +14,8 @@ seo_title = "Chart.js (technologie)"
 term = "chart-js"
 kind = "technology"
 definition = "Lehká knihovna pro běžné grafy (sloupce, čáry, prstence) na plátně HTML."
+how = "Konfigurace jmenuje typ, datové sady a měřítka. Knihovna změří své místo, kreslí na plátno a na kurzor odpovídá popisky. Části se registrují po jedné, takže nepoužité typy grafů v balíku nejsou."
+limits = "Pokrývá běžné tvary; sítě, mapy a hierarchie patří jiným knihovnám. Desítky tisíc bodů je nejdřív třeba proředit. Plátno čtečce obrazovky nic nedá, pokud se nenapíše text."
 aliases = []
 reference = { title = "chartjs.org", url = "https://www.chartjs.org/docs/latest/" }
 pages = ["stack.cs.md"]

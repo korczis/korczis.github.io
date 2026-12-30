@@ -3,7 +3,7 @@
 title = "WebMCP"
 description = "Navrhované rozhraní prohlížeče, kterým webová stránka zaregistruje vlastní nástroje."
 template = "term.html"
-weight = 234
+weight = 238
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]
@@ -14,9 +14,11 @@ seo_title = "WebMCP (technologie)"
 term = "webmcp"
 kind = "technology"
 definition = "Navrhované rozhraní prohlížeče, kterým webová stránka zaregistruje vlastní nástroje, takže je AI agent v prohlížeči může volat přímo ve stránce místo čtení obrazovky."
+how = "Stránka přes nový objekt prohlížeče zaregistruje funkce se jménem, popisem a schématem vstupu. Agent ve stejném prohlížeči je vidí a jednu zavolá a kód stránky proběhne v relaci návštěvníka."
+limits = "Je to návrh dostupný jen na zkoušku a jeho podoba se stále mění. Kdo stránku neotevřel, tomu žádný nástroj nenabídne. Volání má práva přihlášeného člověka, takže co mění data, se ho má zeptat."
 aliases = []
 reference = { title = "WebMCP draft (W3C Web Machine Learning Community Group)", url = "https://github.com/webmachinelearning/webmcp" }
-pages = ["blog/every-flag-of-masscan-typed.cs.md", "work/algoglyph.cs.md", "work/masscan.cs.md", "work/waveglass.cs.md"]
+pages = ["blog/every-flag-of-masscan-typed.cs.md", "work/algoglyph.cs.md", "work/grand-finale.cs.md", "work/masscan.cs.md", "work/waveglass.cs.md"]
 related = ["mcp", "rust", "alpine-js", "apache-echarts", "commit", "flowbite-pro", "github-actions", "github-pages"]
 og_title = "WebMCP: slovník"
 og_image = "og/cs-glossary-webmcp.png"
@@ -40,12 +42,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-WebMCP je součástí 3 mých veřejných repozitářů, od roku 2014 do 2026.
+WebMCP je součástí 4 mých veřejných repozitářů, od roku 2014 do 2026.
 
-K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (2) a [Bezpečnost a OSINT](@/projects/security.cs.md) (1).
+K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (2) a [Bezpečnost a OSINT](@/projects/security.cs.md) (2).
 
-Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP; [masscan surfaces](@/work/masscan.cs.md): Fork programu masscan Roberta Grahama, který skenuje stejně jako originál. Jeden kontrakt, ověřovaný proti zdrojovému kódu masscanu v C, dává každé volbě a funkci typované HTTP API se Swagger UI, nástroje MCP, nástroje WebMCP v prohlížeči, GraphQL s GraphiQL, webovou stránku a příkazovou řádku, vše v jednom procesu, o který se může starat systemd. Síť a rychlost určuje provozovatel, dlouhé skeny jsou úlohy s událostmi a každá operace má své testy, příklad, benchmark a stránku.
+Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP; [Grand Finale](@/work/grand-finale.cs.md): Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.
 
-3 z těchto projektů běží jako živé weby.
+4 z těchto projektů běží jako živé weby.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak WebMCP používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje WebMCP s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

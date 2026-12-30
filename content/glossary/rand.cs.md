@@ -3,7 +3,7 @@
 title = "rand"
 description = "Standardní crate Rustu pro náhodná čísla: generátory, rozdělení a generátory s volitelným seedem, například ChaCha, takže stejný seed dá vždy stejnou posloupnost."
 template = "term.html"
-weight = 190
+weight = 194
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]
@@ -14,10 +14,12 @@ seo_title = "rand (technologie)"
 term = "rand"
 kind = "technology"
 definition = "Standardní crate Rustu pro náhodná čísla: generátory, rozdělení a generátory s volitelným seedem, například ChaCha, takže stejný seed dá vždy stejnou posloupnost."
+how = "Jeden trait popisuje zdroj náhodných bitů, další z bitů dělá hodnoty: číslo v rozsahu, zamíchaný seznam, výběr z rozdělení. Běžný generátor vlákna dostává semínko od systému a hodí se i pro tajemství. Generátor s pevným semínkem posloupnost zopakuje."
+limits = "Standardní generátor se s verzí může změnit a uložené semínko pak dá jiná čísla; pro trvalé opakování jmenujte algoritmus. Malé rychlé generátory lze předpovědět. Ve WebAssembly je třeba zdroj náhody zvolit."
 aliases = []
 reference = { title = "The Rust Rand Book", url = "https://rust-random.github.io/book/" }
 pages = ["blog/the-maze-that-filtered-itself-slow.cs.md", "work/maze-rs.cs.md", "work/skull-rust.cs.md"]
-related = ["rust", "commit", "open-source", "repository", "blog", "clap", "css", "data-visualisation"]
+related = ["rust", "commit", "open-source", "repository", "alpine-js", "axe-core", "blog", "clap"]
 og_title = "rand: slovník"
 og_image = "og/cs-glossary-rand.png"
 keywords = ["rand", "Technologie", "Slovník", "Tomáš Korčák"]

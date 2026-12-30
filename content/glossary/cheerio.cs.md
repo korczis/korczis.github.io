@@ -3,7 +3,7 @@
 title = "Cheerio"
 description = "Rychlý parser HTML pro Node.js s API podobným jQuery, používaný k vytěžování dat ze stažených stránek."
 template = "term.html"
-weight = 62
+weight = 63
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]
@@ -14,10 +14,12 @@ seo_title = "Cheerio (technologie)"
 term = "cheerio"
 kind = "technology"
 definition = "Rychlý parser HTML pro Node.js s API podobným jQuery, používaný k vytěžování dat ze stažených stránek."
+how = "HTML se rozebere na strom, který je jen data, a funkce známé z jQuery v něm vybírají, čtou a mění. Žádný prohlížeč se nespouští, takže tisíce stránek projdou rychle. Změněný strom lze vypsat zpět jako HTML."
+limits = "Skripty na stránce neběží, takže jimi přidaný obsah chybí; nejdřív se podívejte, zda ho stránka nenačítá z adresy, na kterou se lze zeptat. Selektor, který nic nenajde, vrátí prázdno, ne chybu."
 aliases = []
 reference = { title = "Cheerio", url = "https://cheerio.js.org/" }
 pages = ["skills/data-integration.cs.md", "skills/web-automation.cs.md", "work/microcrawler-crawler-sreality-cz.cs.md", "work/microcrawler-crawler-xkcd-com.cs.md", "work/microcrawler-crawler-yelp-com.cs.md", "work/microcrawler-js.cs.md", "work/microcrawler-ng.cs.md"]
-related = ["javascript", "nodejs", "commit", "gis", "open-source", "repository", "babel", "shell"]
+related = ["javascript", "nodejs", "commit", "gis", "open-source", "repository", "babel", "alpine-js"]
 og_title = "Cheerio: slovník"
 og_image = "og/cs-glossary-cheerio.png"
 keywords = ["Cheerio", "Technologie", "Slovník", "Tomáš Korčák"]
