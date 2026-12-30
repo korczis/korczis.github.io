@@ -1940,7 +1940,9 @@ async function checkHireReader(browser) {
         const hidden = [];
         const labelTip = (el) => {
           const tip = el.closest('[role="tooltip"][id]');
-          return tip && tip.textContent.trim().length <= 40 && document.querySelector(`button[data-tooltip-target="${tip.id}"]`)?.checkVisibility();
+          if (!tip || tip.textContent.trim().length > 40) return false;
+          const trigger = window.FlowbiteInstances?.getInstance('Tooltip', tip.id)?._triggerEl;
+          return trigger?.tagName === 'BUTTON' && trigger.checkVisibility();
         };
         let lastBlock = null;
         for (let n = walker.nextNode(); n; n = walker.nextNode()) {

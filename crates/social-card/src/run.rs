@@ -36,11 +36,22 @@ fn key(svg: &str) -> String {
     hash.iter().take(16).map(|b| format!("{b:02x}")).collect()
 }
 
+/// A picture is kept whole or drawn again: a PNG ends with its IEND chunk.
+fn whole(file: &Path) -> bool {
+    fs::read(file).is_ok_and(|bytes| bytes.ends_with(b"IEND\xaeB`\x82"))
+}
+
+/// The folder's name is only ever moved onto a finished link. Never copied over: the name may already
+/// be this very file, and copying a file onto itself empties it, in the store too.
 fn link(from: &Path, to: &Path) -> std::io::Result<()> {
-    if to.exists() {
-        fs::remove_file(to)?;
+    let part = to.with_extension(format!("{}.part", std::process::id()));
+    fs::hard_link(from, &part).or_else(|_| fs::copy(from, &part).map(|_| ()))?;
+    fs::rename(&part, to)?;
+    // Moving one link of a file onto another does nothing and leaves both.
+    if part.exists() {
+        fs::remove_file(&part)?;
     }
-    fs::hard_link(from, to).or_else(|_| fs::copy(from, to).map(|_| ()))
+    Ok(())
 }
 
 /// One picture into the store and the folder -> (bytes, drawn now).
@@ -50,7 +61,7 @@ fn one(card: &Card, format: &Format, place: Option<(&Path, &Path)>, used: &Mutex
     let name = format!("{}.png", key(&text));
     let kept = store.join(&name);
     let io = |e: std::io::Error| format!("{} ({}): {e}", card.name, format.id);
-    let known = kept.exists();
+    let known = whole(&kept);
     if !known {
         let part = store.join(format!("{name}.{}.part", std::process::id()));
         fs::write(&part, render(&text)?).map_err(io)?;

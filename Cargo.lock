@@ -768,6 +768,7 @@ dependencies = [
 name = "social-card"
 version = "0.1.0"
 dependencies = [
+ "libc",
  "png",
  "proptest",
  "resvg",

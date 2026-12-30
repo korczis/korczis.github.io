@@ -45,8 +45,8 @@ export function judge(ledger, benches, now) {
   return findings;
 }
 
-// One card drawn whole, from its text to its PNG, timed by the binary. It has only the
-// clock, so it gives the fastest of seven turns, the one its neighbours disturbed least.
+// One card drawn whole, from its text to its PNG, timed by the binary: the median
+// processor time of seven turns.
 function socialCard() {
   const file = join(mkdtempSync(join(tmpdir(), 'bench-')), 'card.json');
   const { formats, scenes: { repository: { scene, tone } } } = readToml('data/social.toml');
@@ -80,7 +80,7 @@ function registry() {
     { id: 'depth_page', budget: 20, code: 'crates/page-depth/src/lib.rs', measure: () => median(() => sample.forEach((request) => { const { error } = ask(core, request); if (error) throw new Error(`depth_page: ${error}`); }), 5) / sample.length },
     // Timed by the binary itself: a child's processor time is not this process's.
     { id: 'project_order', budget: 20, code: 'crates/project-order/src/lib.rs', measure: () => orderCore(ROOT, ['15']) },
-    { id: 'social_card', budget: 400, code: 'crates/social-card/src/lib.rs', measure: () => socialCard() },
+    { id: 'social_card', budget: 100, code: 'crates/social-card/src/lib.rs', measure: () => socialCard() },
     { id: 'release_version', budget: 20, code: 'crates/release-version/src/lib.rs', measure: () => releaseCore(shell, { tags: ['v1.0.0'], commits: Array.from({ length: 200 }, (_, i) => `fix(part): change ${i}`) }, ['15']) },
   ];
 }

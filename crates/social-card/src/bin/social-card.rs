@@ -1,22 +1,30 @@
 //! social-card REQUEST.json                    lay every card out and report what does not fit
 //! social-card REQUEST.json OUT STORE           draw them into OUT, keeping each under its hash in STORE
-//! social-card REQUEST.json --time N            the fastest of N turns of the first card, in ms
+//! social-card REQUEST.json --time N            the median of N turns of the first card, ms of processor time
 //! The report is one JSON line; exit 1 when it has findings, 2 when the request cannot be read.
 
 use social_card::{card, run};
 use std::path::Path;
 use std::process::ExitCode;
-use std::time::Instant;
+
+/// Processor time of this thread in ms: on a machine at a load of 200 the clock reads the neighbours.
+fn processor() -> f64 {
+    let mut t = libc::timespec { tv_sec: 0, tv_nsec: 0 };
+    // SAFETY: the call only writes the timespec it is given, which outlives it.
+    unsafe { libc::clock_gettime(libc::CLOCK_THREAD_CPUTIME_ID, &mut t) };
+    t.tv_sec as f64 * 1000.0 + t.tv_nsec as f64 / 1e6
+}
 
 fn time(request: &run::Request, rounds: usize) -> Result<f64, String> {
     let (card, format) = (request.cards.first().ok_or("no card")?, request.formats.first().ok_or("no format")?);
     let mut times = Vec::new();
     for _ in 0..rounds.max(1) {
-        let start = Instant::now();
+        let start = processor();
         card::render(&card::svg(card, format)?)?;
-        times.push(start.elapsed().as_secs_f64() * 1000.0);
+        times.push(processor() - start);
     }
-    Ok(times.into_iter().fold(f64::MAX, f64::min))
+    times.sort_by(f64::total_cmp);
+    Ok(times[times.len() / 2])
 }
 
 fn work(args: &[String]) -> Result<bool, String> {

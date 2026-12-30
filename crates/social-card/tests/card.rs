@@ -176,6 +176,12 @@ fn a_second_run_draws_only_what_changed_and_sweeps_the_rest() {
     assert_eq!(fs::read(out.join("a-2x3.png")).unwrap(), kept);
     assert!(!out.join("b.png").exists() && out.join("c.png").exists());
     assert_eq!(fs::read_dir(&store).unwrap().count(), 10);
+    // A picture cut short, by a full disk or a stopped run, is drawn again and not trusted.
+    fs::write(out.join("c-1x1.png"), "").unwrap();
+    let healed = all(&request(&["a", "c"], 1 << 30), Some((&out, &store)), 2).unwrap();
+    assert_eq!((healed.drawn, healed.findings.len()), (1, 0));
+    assert!(fs::read(out.join("c-1x1.png")).unwrap().len() > 1000);
+    assert_eq!((fs::read_dir(&out).unwrap().count(), fs::read_dir(&store).unwrap().count()), (10, 10));
     // Two pages with one card, too heavy in all, and one picture over its format.
     let mut bad = request(&["a", "a"], 10);
     bad.formats[0].max_bytes = 10;
