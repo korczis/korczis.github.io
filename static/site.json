@@ -2849,13 +2849,13 @@
   {
    "url": "https://korczis.github.io/cs/glossary/elk/",
    "lang": "cs",
-   "title": "ELK (Eclipse Layout Kernel)",
+   "title": "ELK (rozvržení diagramů)",
    "description": "Eclipse Layout Kernel, knihovna, která počítá, kde mají v diagramu stát uzly a hrany. Sama nic nekreslí.",
    "type": "term",
    "category": null,
    "og_image": "https://korczis.github.io/og/cs-glossary-elk.png",
    "keywords": [
-    "ELK (Eclipse Layout Kernel)",
+    "ELK (rozvržení diagramů)",
     "ELK",
     "Technologie",
     "Slovník",
@@ -12680,13 +12680,13 @@
   {
    "url": "https://korczis.github.io/glossary/elk/",
    "lang": "en",
-   "title": "ELK (Eclipse Layout Kernel)",
+   "title": "ELK (diagram layout)",
    "description": "The Eclipse Layout Kernel, a library that computes where the nodes and edges of a diagram stand. It draws nothing itself.",
    "type": "term",
    "category": null,
    "og_image": "https://korczis.github.io/og/glossary-elk.png",
    "keywords": [
-    "ELK (Eclipse Layout Kernel)",
+    "ELK (diagram layout)",
     "ELK",
     "Technology",
     "Glossary",

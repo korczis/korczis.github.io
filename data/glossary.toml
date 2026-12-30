@@ -2480,8 +2480,8 @@ reference = { title = "Latte documentation", url = "https://latte.nette.org/en/"
 [[terms]]
 id = "elk"
 term = "ELK"
-title = "ELK (Eclipse Layout Kernel)"
-title_cs = "ELK (Eclipse Layout Kernel)"
+title = "ELK (diagram layout)"
+title_cs = "ELK (rozvržení diagramů)"
 kind = "technology"
 claimed = false
 aliases = ["ELK", "elkjs", "Eclipse Layout Kernel"]
