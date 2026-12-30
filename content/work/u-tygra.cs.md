@@ -12,7 +12,7 @@ tags = ["Web", "JavaScript", "HTML", "TypeScript"]
 [extra]
 repo = "u-tygra"
 seo_title = "U Tygra: Web, JavaScript, 2024–2026 · Tomáš Korčák"
-og_title = "U Tygra: Web hospody s živou nabídkou piv, TV vývěskou a administrací pro personál"
+og_title = "U Tygra: Web hospody s živou nabídkou piv"
 og_description = "Web hospody s živou nabídkou piv, TV vývěskou a administrací pro personál. Živý web. Zdrojový kód: GitHub a GitLab. Pod dohledem Majordomu."
 og_image = "og/cs-work-u-tygra.png"
 schema = "project"

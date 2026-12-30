@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Cheerio (technology)"
+seo_title = "Cheerio: definition, sources and 5 projects · Tomas Korcak"
 term = "cheerio"
 kind = "technology"
 definition = "A fast HTML parser for Node.js with a jQuery-like API, used to extract data from fetched pages."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Cheerio", url = "https://cheerio.js.org/" }
 pages = ["skills/data-integration.md", "skills/web-automation.md", "work/microcrawler-crawler-sreality-cz.md", "work/microcrawler-crawler-xkcd-com.md", "work/microcrawler-crawler-yelp-com.md", "work/microcrawler-js.md", "work/microcrawler-ng.md"]
 related = ["javascript", "nodejs", "commit", "gis", "open-source", "repository", "babel", "alpine-js"]
-og_title = "Cheerio: glossary"
+og_title = "Cheerio: what it is, and its use in 5 projects"
+og_description = "A fast HTML parser for Node.js with a jQuery-like API, used to extract data from fetched pages. Appears beside JavaScript, Node.js and Commit."
 og_image = "og/glossary-cheerio.png"
 keywords = ["Cheerio", "Technology", "Glossary", "Tomas Korcak"]
 

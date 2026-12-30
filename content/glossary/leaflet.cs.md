@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Leaflet (technologie)"
+seo_title = "Leaflet: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "leaflet"
 kind = "technology"
 definition = "Malá JavaScriptová knihovna pro interaktivní mapy: dlaždicové vrstvy, značky, popupy a GeoJSON v prohlížeči."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Leaflet documentation", url = "https://leafletjs.com/reference.html" }
 pages = ["work/crisis-map.cs.md", "work/openttd-prismatic-bridge.cs.md"]
 related = ["commit", "flowbite-pro", "html", "javascript", "open-source", "repository", "shell", "tailwind-css"]
-og_title = "Leaflet: slovník"
+og_title = "Leaflet: co to je a použití v 2 projektech"
+og_description = "Malá JavaScriptová knihovna pro interaktivní mapy: dlaždicové vrstvy, značky, popupy a GeoJSON v prohlížeči. Objevuje se vedle: Commit, Flowbite Pro a HTML."
 og_image = "og/cs-glossary-leaflet.png"
 keywords = ["Leaflet", "Technologie", "Slovník", "Tomáš Korčák"]
 

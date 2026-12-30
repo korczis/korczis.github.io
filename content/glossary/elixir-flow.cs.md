@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Elixir Flow (technologie)"
+seo_title = "Elixir Flow: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "elixir-flow"
 kind = "technology"
 definition = "Paralelní rozdělené výpočty nad kolekcemi a proudy v Elixiru, postavené na GenStage."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Flow on HexDocs", url = "https://hexdocs.pm/flow/Flow.html" }
 pages = ["work/prismatic.cs.md"]
 related = ["broadway", "commit", "css", "ecto", "elixir", "finch", "genstage", "github-actions"]
-og_title = "Elixir Flow: slovník"
+og_title = "Elixir Flow: co to je a použití v 1 projektu"
+og_description = "Paralelní rozdělené výpočty nad kolekcemi a proudy v Elixiru, postavené na GenStage. Objevuje se vedle: Broadway, Commit a CSS."
 og_image = "og/cs-glossary-elixir-flow.png"
 keywords = ["Elixir Flow", "Technologie", "Slovník", "Tomáš Korčák"]
 

@@ -10,7 +10,7 @@ tags = ["Slovník", "Koncept"]
 
 [extra]
 schema = "term"
-seo_title = "JSON-LD (koncept)"
+seo_title = "JSON-LD: definice, zdroje a použití · Tomáš Korčák"
 term = "json-ld"
 kind = "concept"
 definition = "Propojená data ve formátu JSON vložená do stránky, která vyhledávačům a strojům říkají, o čem stránka je (schema.org)."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "json-ld.org", url = "https://json-ld.org/" }
 pages = ["_index.cs.md", "blog/daily-bilingual-blog.cs.md", "hire-machines.cs.md", "interfaces.cs.md", "quality.cs.md", "work/sonic-playground.cs.md", "work/vomaste-cz.cs.md"]
 related = ["commit", "open-graph", "repository", "zola", "ai-agent", "apache-echarts", "front-matter", "github-pages"]
-og_title = "JSON-LD: slovník"
+og_title = "JSON-LD: co to je a kde se používá"
+og_description = "Propojená data ve formátu JSON vložená do stránky, která vyhledávačům a strojům říkají, o čem stránka je (schema.org). Objevuje se vedle: Commit a Open Graph."
 og_image = "og/cs-glossary-json-ld.png"
 keywords = ["JSON-LD", "Koncept", "Slovník", "Tomáš Korčák"]
 

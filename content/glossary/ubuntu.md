@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Ubuntu (technology)"
+seo_title = "Ubuntu: definition, sources and 3 projects · Tomas Korcak"
 term = "ubuntu"
 kind = "technology"
 definition = "A Debian-based Linux distribution, common on servers, in containers and in CI runners."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Ubuntu documentation", url = "https://help.ubuntu.com/" }
 pages = ["blog/an-installer-that-runs-what-it-installs.md", "blog/three-programs-called-awk.md", "work/apollo-box.md", "work/docker-datasciencetoolbox.md", "work/docker-dstk.md"]
 related = ["shell", "commit", "open-source", "python", "repository", "blog", "dockerfile", "go"]
-og_title = "Ubuntu: glossary"
+og_title = "Ubuntu: what it is, and its use in 3 projects"
+og_description = "A Debian-based Linux distribution, common on servers, in containers and in CI runners. Appears beside Shell, Commit and Open source."
 og_image = "og/glossary-ubuntu.png"
 keywords = ["Ubuntu", "Technology", "Glossary", "Tomas Korcak"]
 

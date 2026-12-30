@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Solr (technologie)"
+seo_title = "Solr: definice, zdroje a 3 projekty · Tomáš Korčák"
 term = "solr"
 kind = "technology"
 definition = "Vyhledávací server Apache nad knihovnou Lucene: fulltextové vyhledávání, fasety a indexování za HTTP API."
@@ -20,7 +20,8 @@ aliases = ["Apache Solr"]
 reference = { title = "Apache Solr reference guide", url = "https://solr.apache.org/guide/" }
 pages = ["work/apollocrawler-com.cs.md", "work/craftsmen.cs.md", "work/solr-core-minimal.cs.md"]
 related = ["commit", "css", "javascript", "open-source", "repository", "ember-js", "express", "gis"]
-og_title = "Solr: slovník"
+og_title = "Solr: co to je a použití v 3 projektech"
+og_description = "Vyhledávací server Apache nad knihovnou Lucene: fulltextové vyhledávání, fasety a indexování za HTTP API. Objevuje se vedle: Commit, CSS a JavaScript."
 og_image = "og/cs-glossary-solr.png"
 keywords = ["Solr", "Technologie", "Slovník", "Tomáš Korčák"]
 

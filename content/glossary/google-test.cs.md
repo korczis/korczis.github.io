@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Google Test (technologie)"
+seo_title = "Google Test: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "google-test"
 kind = "technology"
 definition = "Testovací framework Googlu pro C++: testovací případy, fixtury, aserce a mocky (s Google Mock)."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "GoogleTest user's guide", url = "https://google.github.io/googletest/" }
 pages = ["work/algorithms.cs.md", "work/peacemaker.cs.md"]
 related = ["c", "cmake", "commit", "cpp", "open-source", "repository", "travis-ci", "audit-trail"]
-og_title = "Google Test: slovník"
+og_title = "Google Test: co to je a použití v 2 projektech"
+og_description = "Testovací framework Googlu pro C++: testovací případy, fixtury, aserce a mocky (s Google Mock). Objevuje se vedle: C, CMake a Commit."
 og_image = "og/cs-glossary-google-test.png"
 keywords = ["Google Test", "Technologie", "Slovník", "Tomáš Korčák"]
 

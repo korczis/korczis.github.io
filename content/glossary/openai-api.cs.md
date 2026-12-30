@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "OpenAI API (technologie)"
+seo_title = "OpenAI API: definice, zdroje a použití · Tomáš Korčák"
 term = "openai-api"
 kind = "technology"
 definition = "API společnosti OpenAI k jejím jazykovým a embeddingovým modelům, používané pro generování textu, extrakci a vyhledávání."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "OpenAI API documentation", url = "https://platform.openai.com/docs/overview" }
 pages = ["_index.cs.md"]
 related = []
-og_title = "OpenAI API: slovník"
+og_title = "OpenAI API: co to je a kde se používá"
+og_description = "API společnosti OpenAI k jejím jazykovým a embeddingovým modelům, používané pro generování textu, extrakci a vyhledávání."
 og_image = "og/cs-glossary-openai-api.png"
 keywords = ["OpenAI API", "Technologie", "Slovník", "Tomáš Korčák"]
 

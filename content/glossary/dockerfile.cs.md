@@ -10,7 +10,7 @@ tags = ["Slovník", "Programovací jazyk"]
 
 [extra]
 schema = "term"
-seo_title = "Dockerfile (programovací jazyk)"
+seo_title = "Dockerfile: definice, zdroje a 33 projektů · Tomáš Korčák"
 term = "dockerfile"
 kind = "language"
 definition = "Recept, který staví obraz kontejneru: základní systém, soubory a příkazy, reprodukovatelné kdekoli."
@@ -20,7 +20,8 @@ aliases = ["Docker", "docker", "Docker Compose"]
 reference = { title = "Dockerfile reference", url = "https://docs.docker.com/reference/dockerfile/" }
 pages = ["projects/media.cs.md", "projects/systems.cs.md", "projects/web.cs.md", "skills/ai-transformation.cs.md", "skills/chain-of-custody.cs.md", "skills/data-integration.cs.md", "skills/data-room.cs.md", "skills/document-extraction.cs.md", "skills/due-diligence.cs.md", "skills/geospatial-analysis.cs.md", "skills/insolvency-monitoring.cs.md", "skills/m-and-a-screening.cs.md", "skills/market-intelligence.cs.md", "skills/media-forensics.cs.md", "skills/risk-scoring.cs.md", "work/apollon.cs.md", "work/astudo.cs.md", "work/aws-lambda-docker.cs.md", "work/bcnode-extra-scripts.cs.md", "work/bcnode-old.cs.md", "work/docker-conf2015.cs.md", "work/docker-datasciencetoolbox.cs.md", "work/docker-dstk.cs.md", "work/docker-gooddata-ruby.cs.md", "work/docks.cs.md", "work/el-magico-cache.cs.md", "work/gh-exec-3000.cs.md", "work/gooddata-fs.cs.md", "work/gooddata-graphql.cs.md", "work/happ.cs.md", "work/hydra.cs.md", "work/k8s-orbis-pictus.cs.md", "work/kuzu-ex.cs.md", "work/microcrawler-js.cs.md", "work/microcrawler.cs.md", "work/nette-benchmark.cs.md", "work/pdf-renderer.cs.md", "work/prismatic-blog.cs.md", "work/server-ansible.cs.md", "work/server-archlinux.cs.md", "work/server-atomic.cs.md", "work/sig.cs.md", "work/simple-geocoder.cs.md", "work/test-elixir.cs.md", "work/tosh.cs.md", "work/web-spa.cs.md", "work/zaas.cs.md", "work/zdeny-docker.cs.md", "_index.cs.md"]
 related = ["repository", "commit", "open-source", "javascript", "shell", "html", "elixir", "alpine-js"]
-og_title = "Dockerfile: slovník"
+og_title = "Dockerfile: co to je a použití v 33 projektech"
+og_description = "Recept, který staví obraz kontejneru: základní systém, soubory a příkazy, reprodukovatelné kdekoli. Objevuje se vedle: Repozitář, Commit a Open source."
 og_image = "og/cs-glossary-dockerfile.png"
 keywords = ["Dockerfile", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
 

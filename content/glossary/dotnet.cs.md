@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = ".NET (technologie)"
+seo_title = ".NET: definice, zdroje a 3 projekty · Tomáš Korčák"
 term = "dotnet"
 kind = "technology"
 definition = "Běhové prostředí a knihovny Microsoftu pro C# a další jazyky na Windows, Linuxu i macOS."
@@ -20,7 +20,8 @@ aliases = ["System.Reflection"]
 reference = { title = ".NET documentation", url = "https://learn.microsoft.com/en-us/dotnet/" }
 pages = ["work/cs-benchmark.cs.md", "work/reflex.cs.md", "work/rocnikac4.cs.md"]
 related = ["commit", "csharp", "open-source", "repository", "xml"]
-og_title = ".NET: slovník"
+og_title = ".NET: co to je a použití v 3 projektech"
+og_description = "Běhové prostředí a knihovny Microsoftu pro C# a další jazyky na Windows, Linuxu i macOS. Objevuje se vedle: Commit, C# a Open source."
 og_image = "og/cs-glossary-dotnet.png"
 keywords = [".NET", "Technologie", "Slovník", "Tomáš Korčák"]
 

@@ -10,6 +10,8 @@
 /static/fonts/
 /static/wasm/
 /static/version.json
+/static/og/
+/data/social-cards.json
 
 # Local noise.
 .DS_Store

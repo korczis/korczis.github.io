@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "GraphQL (technology)"
+seo_title = "GraphQL: definition, sources and 6 projects · Tomas Korcak"
 term = "graphql"
 kind = "technology"
 definition = "A query language for APIs in which the client asks for exactly the fields it needs, against a typed schema."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "GraphQL", url = "https://graphql.org/learn/" }
 pages = ["blog/every-flag-of-masscan-typed.md", "projects/security.md", "work/babel-plugin-transform-graphql.md", "work/gooddata-graphql.md", "work/mapoffacts.md", "work/masscan.md", "work/the-scratch.md", "work/zaas.md"]
 related = ["javascript", "repository", "commit", "html", "open-source", "rust", "absinthe", "elixir"]
-og_title = "GraphQL: glossary"
+og_title = "GraphQL: what it is, and its use in 6 projects"
+og_description = "A query language for APIs in which the client asks for exactly the fields it needs, against a typed schema. Appears beside JavaScript, Repository and Commit."
 og_image = "og/glossary-graphql.png"
 keywords = ["GraphQL", "Technology", "Glossary", "Tomas Korcak"]
 

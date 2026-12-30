@@ -10,7 +10,7 @@ tags = ["Glossary", "Concept"]
 
 [extra]
 schema = "term"
-seo_title = "Decision support system (concept)"
+seo_title = "Decision support system: definition · Tomas Korcak"
 term = "decision-support-system"
 kind = "concept"
 definition = "Software that gathers data and analysis into reports and views that help people make a decision, rather than making it for them."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Decision support system (Wikipedia)", url = "https://en.wikipedia.org/wiki/Decision_support_system" }
 pages = ["blog/the-locomotive-without-power.md", "blog/when-the-docstring-is-wrong.md", "cases/_index.md", "cases/financial-group.md", "cases/real-estate.md", "projects/security.md", "services/_index.md", "services/decision-support-ai.md", "services/due-diligence.md", "services/interactive-data-products.md", "services/m-and-a.md", "services/reputation-intelligence.md", "skills/_index.md", "skills/decision-support.md", "work/grand-finale.md", "work/magic.md", "work/masscan.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/weapon.md", "work/zlown.md"]
 related = ["due-diligence", "risk-assessment", "audit-trail", "mergers-and-acquisitions", "osint", "record-linkage", "data-integration", "information-extraction"]
-og_title = "Decision support system: glossary"
+og_title = "Decision support system: what it is and where it is used"
+og_description = "Software that gathers data and analysis into reports and views that help people make a decision, rather than making it for them. Appears beside Due diligence."
 og_image = "og/glossary-decision-support-system.png"
 keywords = ["Decision support system", "Concept", "Glossary", "Tomas Korcak"]
 

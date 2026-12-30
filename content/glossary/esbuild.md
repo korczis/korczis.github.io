@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "esbuild (technology)"
+seo_title = "esbuild: definition, sources and 4 projects · Tomas Korcak"
 term = "esbuild"
 kind = "technology"
 definition = "An extremely fast JavaScript and CSS bundler and minifier written in Go; Phoenix builds its assets with it."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "esbuild documentation", url = "https://esbuild.github.io/" }
 pages = ["work/korczis-github-io.md", "work/oscilla.md", "work/prismatic-site.md", "work/vomaste-cz.md"]
 related = ["commit", "css", "github-pages", "html", "javascript", "open-source", "playwright", "repository"]
-og_title = "esbuild: glossary"
+og_title = "esbuild: what it is, and its use in 4 projects"
+og_description = "An extremely fast JavaScript and CSS bundler and minifier written in Go; Phoenix builds its assets with it. Appears beside Commit, CSS and GitHub Pages."
 og_image = "og/glossary-esbuild.png"
 keywords = ["esbuild", "Technology", "Glossary", "Tomas Korcak"]
 

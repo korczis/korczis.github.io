@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Django REST Framework (technologie)"
+seo_title = "Django REST Framework: definice, zdroje a použití · Tomáš Korčák"
 term = "django-rest-framework"
 kind = "technology"
 definition = "Sada nástrojů nad Djangem pro webová API: serializéry, viewsety, autentizace a procházitelné API."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Django REST framework", url = "https://www.django-rest-framework.org/" }
 pages = ["work/pdf-renderer.cs.md"]
 related = ["commit", "django", "dockerfile", "dramatiq", "makefile", "open-source", "poetry", "postgresql"]
-og_title = "Django REST Framework: slovník"
+og_title = "Django REST Framework: co to je a použití v 1 projektu"
+og_description = "Sada nástrojů nad Djangem pro webová API: serializéry, viewsety, autentizace a procházitelné API. Objevuje se vedle: Commit, Django a Dockerfile."
 og_image = "og/cs-glossary-django-rest-framework.png"
 keywords = ["Django REST Framework", "Technologie", "Slovník", "Tomáš Korčák"]
 

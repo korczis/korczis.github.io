@@ -1,0 +1,249 @@
+# What a shared link says beside its title: the description of its illustration (og:image:alt,
+# twitter:image:alt), the two facts under it (twitter:label1, data1) and the pills of the card
+# (scripts/lib/social.mjs). {name} is a value the generator passes.
+
+[social_alt_repository]
+en = "{title}. Illustration: a city seen from above, its towers in the colours of the languages the project is written in: {list}."
+cs = "{title}. Ilustrace: město při pohledu shora, věže mají barvy jazyků, kterými je projekt napsaný: {list}."
+
+[social_alt_repository_plain]
+en = "{title}. Illustration: a city seen from above, built of blocks around its tallest towers."
+cs = "{title}. Ilustrace: město při pohledu shora, postavené z bloků kolem svých nejvyšších věží."
+
+[social_alt_term]
+en = "{title}. Illustration: a constellation with the term in the middle and the pages that use it as stars around it."
+cs = "{title}. Ilustrace: souhvězdí s pojmem uprostřed a stránkami, které ho používají, jako hvězdami kolem."
+
+[social_alt_tag]
+en = "{title}. Illustration: a sunflower's seed head with a lit seed for every page that carries the tag."
+cs = "{title}. Ilustrace: slunečnicový terč, ve kterém svítí jedno semínko za každou stránku se štítkem."
+
+[social_alt_skill]
+en = "{title}. Illustration: concentric arcs around one point, one for each technology of the skill."
+cs = "{title}. Ilustrace: soustředné oblouky kolem jednoho bodu, jeden za každou technologii dovednosti."
+
+[social_alt_service]
+en = "{title}. Illustration: streams that enter apart and leave side by side, one for each thing delivered."
+cs = "{title}. Ilustrace: proudy, které vstupují odděleně a odcházejí bok po boku, jeden za každý výstup."
+
+[social_alt_case]
+en = "{title}. Illustration: a sun over mountain ridges, one behind the other."
+cs = "{title}. Ilustrace: slunce nad horskými hřebeny, jeden za druhým."
+
+[social_alt_category]
+en = "{title}. Illustration: a honeycomb with a filled cell for every repository of the category."
+cs = "{title}. Ilustrace: plástev, ve které je vyplněná jedna buňka za každý repozitář kategorie."
+
+[social_alt_lesson]
+en = "{title}. Illustration: a mosaic of discs, triangles and quarter circles."
+cs = "{title}. Ilustrace: mozaika z kruhů, trojúhelníků a čtvrtkruhů."
+
+[social_alt_brand]
+en = "{title}. Illustration: tiles with the angular glyphs of this site's alphabet."
+cs = "{title}. Ilustrace: dlaždice s lomenými znaky abecedy tohoto webu."
+
+[social_alt_lost]
+en = "{title}. Illustration: tiles with glyphs, more than half of them empty."
+cs = "{title}. Ilustrace: dlaždice se znaky, víc než polovina z nich prázdná."
+
+[social_alt_greeting]
+en = "{title}. Illustration: a clock with the face of a majordomus under fireworks."
+cs = "{title}. Ilustrace: hodiny s tváří majordoma pod ohňostrojem."
+
+[social_built]
+en = "Built with"
+cs = "Postaveno na"
+
+[social_state]
+en = "State"
+cs = "Stav"
+
+[social_kind]
+en = "Kind"
+cs = "Druh"
+
+[social_used]
+en = "Used on"
+cs = "Používá"
+
+[social_pages]
+en = "Pages"
+cs = "Stránky"
+
+[social_technologies]
+en = "Technologies"
+cs = "Technologie"
+
+[social_services]
+en = "Used in"
+cs = "Ve službách"
+
+[social_domains]
+en = "Fields"
+cs = "Obory"
+
+[social_time]
+en = "Time"
+cs = "Čas"
+
+[social_engagement]
+en = "Availability"
+cs = "Dostupnost"
+
+[social_repositories]
+en = "Repositories"
+cs = "Repozitáře"
+
+[social_live]
+en = "Live"
+cs = "Živě"
+
+[social_year]
+en = "Year"
+cs = "Rok"
+
+[social_n_pages__one]
+en = "{n} page"
+cs = "{n} stránka"
+
+[social_n_pages__few]
+en = "{n} pages"
+cs = "{n} stránky"
+
+[social_n_pages__other]
+en = "{n} pages"
+cs = "{n} stránek"
+
+[social_n_tags__one]
+en = "{n} tag"
+cs = "{n} štítek"
+
+[social_n_tags__few]
+en = "{n} tags"
+cs = "{n} štítky"
+
+[social_n_tags__other]
+en = "{n} tags"
+cs = "{n} štítků"
+
+[social_n_services__one]
+en = "{n} service"
+cs = "{n} služba"
+
+[social_n_services__few]
+en = "{n} services"
+cs = "{n} služby"
+
+[social_n_services__other]
+en = "{n} services"
+cs = "{n} služeb"
+
+[social_n_deliverables__one]
+en = "{n} deliverable"
+cs = "{n} výstup"
+
+[social_n_deliverables__few]
+en = "{n} deliverables"
+cs = "{n} výstupy"
+
+[social_n_deliverables__other]
+en = "{n} deliverables"
+cs = "{n} výstupů"
+
+[social_n_repositories__one]
+en = "{n} repository"
+cs = "{n} repozitář"
+
+[social_n_repositories__few]
+en = "{n} repositories"
+cs = "{n} repozitáře"
+
+[social_n_repositories__other]
+en = "{n} repositories"
+cs = "{n} repozitářů"
+
+[social_n_live__one]
+en = "{n} live project"
+cs = "{n} živý projekt"
+
+[social_n_live__few]
+en = "{n} live projects"
+cs = "{n} živé projekty"
+
+[social_n_live__other]
+en = "{n} live projects"
+cs = "{n} živých projektů"
+
+[social_n_minutes__one]
+en = "{n} minute"
+cs = "{n} minuta"
+
+[social_n_minutes__few]
+en = "{n} minutes"
+cs = "{n} minuty"
+
+[social_n_minutes__other]
+en = "{n} minutes"
+cs = "{n} minut"
+
+[social_lost_title]
+en = "This page is not here"
+cs = "Tato stránka tu není"
+
+[social_lost_description]
+en = "The address leads nowhere. The home page, the search and the list of projects do."
+cs = "Adresa nikam nevede. Úvodní stránka, hledání a seznam projektů ano."
+
+[tags_title]
+en = "Tags: every topic of the site"
+cs = "Štítky: všechna témata webu"
+
+# Search and sharing titles of glossary terms (scripts/build-glossary.mjs): the longest that fits.
+
+[derive_term_seo_projects__one]
+en = "{term}: definition, sources and {n} project · {author}"
+cs = "{term}: definice, zdroje a {n} projekt · {author}"
+
+[derive_term_seo_projects__few]
+en = "{term}: definition, sources and {n} projects · {author}"
+cs = "{term}: definice, zdroje a {n} projekty · {author}"
+
+[derive_term_seo_projects__other]
+en = "{term}: definition, sources and {n} projects · {author}"
+cs = "{term}: definice, zdroje a {n} projektů · {author}"
+
+[derive_term_seo]
+en = "{term}: definition, sources and use · {author}"
+cs = "{term}: definice, zdroje a použití · {author}"
+
+[derive_term_seo_short]
+en = "{term}: definition · {author}"
+cs = "{term}: definice · {author}"
+
+[derive_term_seo_bare]
+en = "{term} · {author}"
+cs = "{term} · {author}"
+
+[derive_term_og_projects__one]
+en = "{term}: what it is, and its use in {n} project"
+cs = "{term}: co to je a použití v {n} projektu"
+
+[derive_term_og_projects__few]
+en = "{term}: what it is, and its use in {n} projects"
+cs = "{term}: co to je a použití v {n} projektech"
+
+[derive_term_og_projects__other]
+en = "{term}: what it is, and its use in {n} projects"
+cs = "{term}: co to je a použití v {n} projektech"
+
+[derive_term_og]
+en = "{term}: what it is and where it is used"
+cs = "{term}: co to je a kde se používá"
+
+[derive_term_og_short]
+en = "{term}: what it is"
+cs = "{term}: co to je"
+
+[derive_term_og_related]
+en = "Appears beside {list}."
+cs = "Objevuje se vedle: {list}."

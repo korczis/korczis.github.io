@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Vite (technologie)"
+seo_title = "Vite: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "vite"
 kind = "technology"
 definition = "Front-endový build nástroj s vývojovým serverem nad nativními ES moduly a produkčními balíky z Rollupu."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Vite guide", url = "https://vite.dev/guide/" }
 pages = ["work/algoglyph.cs.md", "work/prismatic-boxer.cs.md"]
 related = ["alpine-js", "apache-echarts", "axe-core", "commit", "data-visualisation", "flowbite-pro", "github-actions", "github-pages"]
-og_title = "Vite: slovník"
+og_title = "Vite: co to je a použití v 2 projektech"
+og_description = "Front-endový build nástroj s vývojovým serverem nad nativními ES moduly a produkčními balíky z Rollupu. Objevuje se vedle: Alpine.js, Apache ECharts a axe-core."
 og_image = "og/cs-glossary-vite.png"
 keywords = ["Vite", "Technologie", "Slovník", "Tomáš Korčák"]
 

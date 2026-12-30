@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "axe-core (technologie)"
+seo_title = "axe-core: definice, zdroje a 15 projektů · Tomáš Korčák"
 term = "axe-core"
 kind = "technology"
 definition = "Engine pro testování přístupnosti, který kontroluje vykreslené stránky podle pravidel WCAG; spouští ho browser audit tohoto webu."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "axe-core on GitHub", url = "https://github.com/dequelabs/axe-core" }
 pages = ["skills/compliance-mapping.cs.md", "skills/entity-resolution.cs.md", "skills/narrative-analysis.cs.md", "skills/registry-intelligence.cs.md", "skills/web-automation.cs.md", "work/algoglyph.cs.md", "work/crisis-map.cs.md", "work/csv2psql.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/korczis-github-io.cs.md", "work/maze-rs.cs.md", "work/oscilla.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-site.cs.md", "work/sig.cs.md", "work/sonic-playground.cs.md", "work/u-tygra.cs.md", "work/waveglass.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
 related = ["html", "javascript", "alpine-js", "flowbite-pro", "github-actions", "github-pages", "playwright", "commit"]
-og_title = "axe-core: slovník"
+og_title = "axe-core: co to je a použití v 15 projektech"
+og_description = "Engine pro testování přístupnosti, který kontroluje vykreslené stránky podle pravidel WCAG; spouští ho browser audit tohoto webu. Objevuje se vedle: HTML."
 og_image = "og/cs-glossary-axe-core.png"
 keywords = ["axe-core", "Technologie", "Slovník", "Tomáš Korčák"]
 

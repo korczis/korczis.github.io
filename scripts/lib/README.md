@@ -36,6 +36,7 @@ What the scripts share, so none keeps its own copy.
 | `scratch.mjs` | The environment for git in a scratch repository that a test makes (scripts/check-boundary.mjs, scripts/check-pre-push.mjs, scripts/coverage.mjs) |
 | `services.mjs` | What the owner offers (data/services.toml |
 | `skills.mjs` | The evidence behind every language and technology the site names |
+| `social.mjs` | What a shared link of every page shows (rule project.seo-derived), derived from the page and data/ |
 | `strings.mjs` | The site's interface texts, grouped by feature |
 | `tags.mjs` | What a tag says about the pages that carry it (rule project.pages-are-papers), derived from the front matter of content/ alone |
 | `terms.mjs` | The glossary as a library |

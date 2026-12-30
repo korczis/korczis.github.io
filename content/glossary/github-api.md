@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "GitHub API (technology)"
+seo_title = "GitHub API: definition, sources and 1 project · Tomas Korcak"
 term = "github-api"
 kind = "technology"
 definition = "GitHub's REST and GraphQL APIs for repositories, issues, pull requests, users and events; this site reads its data from them."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "GitHub REST API documentation", url = "https://docs.github.com/en/rest" }
 pages = ["blog/ask-git-before-the-api.md", "work/github-extractor.md"]
 related = ["javascript", "blog", "commit", "gis", "git", "github-actions", "nodejs", "open-source"]
-og_title = "GitHub API: glossary"
+og_title = "GitHub API: what it is, and its use in 1 project"
+og_description = "GitHub's REST and GraphQL APIs for repositories, issues, pull requests, users and events; this site reads its data from them. Appears beside JavaScript."
 og_image = "og/glossary-github-api.png"
 keywords = ["GitHub API", "Technology", "Glossary", "Tomas Korcak"]
 

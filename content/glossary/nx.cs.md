@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Nx (technologie)"
+seo_title = "Nx: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "nx"
 kind = "technology"
 definition = "Numerický Elixir: vícerozměrné tenzory s kompilátory pro CPU a GPU, základ strojového učení na BEAM."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Nx on HexDocs", url = "https://hexdocs.pm/nx/Nx.html" }
 pages = ["work/prism.cs.md"]
 related = ["axon", "commit", "elixir", "kuzudb", "meilisearch", "open-source", "repository"]
-og_title = "Nx: slovník"
+og_title = "Nx: co to je a použití v 1 projektu"
+og_description = "Numerický Elixir: vícerozměrné tenzory s kompilátory pro CPU a GPU, základ strojového učení na BEAM. Objevuje se vedle: Axon, Commit a Elixir."
 og_image = "og/cs-glossary-nx.png"
 keywords = ["Nx", "Technologie", "Slovník", "Tomáš Korčák"]
 

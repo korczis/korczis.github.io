@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "XML (technology)"
+seo_title = "XML: definition, sources and 2 projects · Tomas Korcak"
 term = "xml"
 kind = "technology"
 definition = "The Extensible Markup Language: a tree of tagged elements and attributes, the exchange format of feeds, office documents and older APIs."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "W3C: Extensible Markup Language (XML)", url = "https://www.w3.org/XML/" }
 pages = ["work/rocnikac4.md", "work/solr-core-minimal.md"]
 related = ["commit", "open-source", "repository", "csharp", "css", "dotnet", "gis", "javascript"]
-og_title = "XML: glossary"
+og_title = "XML: what it is, and its use in 2 projects"
+og_description = "The Extensible Markup Language: a tree of tagged elements and attributes, the exchange format of feeds, office documents and older APIs. Appears beside Commit."
 og_image = "og/glossary-xml.png"
 keywords = ["XML", "Technology", "Glossary", "Tomas Korcak"]
 

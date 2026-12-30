@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Jason (technologie)"
+seo_title = "Jason: definice, zdroje a 4 projekty · Tomáš Korčák"
 term = "jason"
 kind = "technology"
 definition = "Parser a generátor JSON, který používá většina projektů v Elixiru včetně Phoenixu."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Jason documentation", url = "https://hexdocs.pm/jason/" }
 pages = ["skills/media-forensics.cs.md", "work/distance-calculator.cs.md", "work/job-processor.cs.md", "work/kuzu-ex.cs.md", "work/llm.cs.md"]
 related = ["elixir", "gitlab-ci", "commit", "open-source", "repository", "credo", "dockerfile", "ecto"]
-og_title = "Jason: slovník"
+og_title = "Jason: co to je a použití v 4 projektech"
+og_description = "Parser a generátor JSON, který používá většina projektů v Elixiru včetně Phoenixu. Objevuje se vedle: Elixir, GitLab CI a Commit."
 og_image = "og/cs-glossary-jason.png"
 keywords = ["Jason", "Technologie", "Slovník", "Tomáš Korčák"]
 

@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Guardian (technologie)"
+seo_title = "Guardian: definice, zdroje a 3 projekty · Tomáš Korčák"
 term = "guardian"
 kind = "technology"
 definition = "Knihovna pro autentizaci tokeny v Elixiru, nejčastěji vydávající JSON Web Tokeny."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Guardian documentation", url = "https://hexdocs.pm/guardian/" }
 pages = ["work/mapoffacts.cs.md", "work/maze.cs.md", "work/the-scratch.cs.md"]
 related = ["commit", "elixir", "html", "javascript", "open-source", "phoenix", "repository", "absinthe"]
-og_title = "Guardian: slovník"
+og_title = "Guardian: co to je a použití v 3 projektech"
+og_description = "Knihovna pro autentizaci tokeny v Elixiru, nejčastěji vydávající JSON Web Tokeny. Objevuje se vedle: Commit, Elixir a HTML."
 og_image = "og/cs-glossary-guardian.png"
 keywords = ["Guardian", "Technologie", "Slovník", "Tomáš Korčák"]
 

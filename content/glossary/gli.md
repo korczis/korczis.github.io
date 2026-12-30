@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "GLI (technology)"
+seo_title = "GLI: definition, sources and 5 projects · Tomas Korcak"
 term = "gli"
 kind = "technology"
 definition = "A Ruby library for building git-like command-line applications with commands, flags and help."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "GLI on GitHub", url = "https://github.com/davetron5000/gli" }
 pages = ["work/apollon.md", "work/cluster.md", "work/csv2psql.md", "work/esri.md", "work/grache.md"]
 related = ["commit", "open-source", "repository", "ruby", "aws", "rspec", "coreos", "github-pages"]
-og_title = "GLI: glossary"
+og_title = "GLI: what it is, and its use in 5 projects"
+og_description = "A Ruby library for building git-like command-line applications with commands, flags and help. Appears beside Commit, Open source and Repository."
 og_image = "og/glossary-gli.png"
 keywords = ["GLI", "Technology", "Glossary", "Tomas Korcak"]
 

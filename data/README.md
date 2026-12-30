@@ -25,7 +25,6 @@ The facts pages are derived from: measured snapshots (never edited by hand) and 
 | `integrations.toml` | Which of the public projects really work together, and the line of source that proves it |
 | `link-graph.json` |  |
 | `nav.toml` | The site's navigation, once |
-| `og.json` |  |
 | `order.json` |  |
 | `page-depth.json` |  |
 | `page-depth.rhai` | The floors every page of the site stands on (rule project.pages-are-papers), read by crates/page-depth |
@@ -46,6 +45,7 @@ The facts pages are derived from: measured snapshots (never edited by hand) and 
 | `services.toml` | What Tomas Korcak offers |
 | `site.toml` | Words of the site that are content, not interface |
 | `skills.json` |  |
+| `social.toml` | The pictures and facts a shared link shows (scripts/build-og.mjs, crates/social-card, rule project.seo-derived) |
 | `sources.toml` | The public sources and techniques the services read (data/services.toml, [[services.steps]] sources), each once |
 | `spotlight.json` |  |
 | `spotlight.toml` | The one project the landing spotlights (owner decision 2026-12-18 |

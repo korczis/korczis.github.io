@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "etcd (technology)"
+seo_title = "etcd: definition, sources and 3 projects · Tomas Korcak"
 term = "etcd"
 kind = "technology"
 definition = "A distributed, consistent key-value store (Raft) for configuration and service discovery; Kubernetes keeps its state in it."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "etcd documentation", url = "https://etcd.io/docs/" }
 pages = ["work/apollon.md", "work/cluster-kubernetes.md", "work/microcrawler.md"]
 related = ["commit", "open-source", "repository", "coreos", "dockerfile", "fleet", "kubernetes", "shell"]
-og_title = "etcd: glossary"
+og_title = "etcd: what it is, and its use in 3 projects"
+og_description = "A distributed, consistent key-value store (Raft) for configuration and service discovery; Kubernetes keeps its state in it. Appears beside Commit."
 og_image = "og/glossary-etcd.png"
 keywords = ["etcd", "Technology", "Glossary", "Tomas Korcak"]
 

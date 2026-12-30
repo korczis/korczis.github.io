@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "AVFoundation (technologie)"
+seo_title = "AVFoundation: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "avfoundation"
 kind = "technology"
 definition = "Framework Applu pro časová média: snímání z kamery, přehrávání, nahrávání a úpravy zvuku a videa."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "AVFoundation documentation", url = "https://developer.apple.com/documentation/avfoundation" }
 pages = ["work/minervaeye.cs.md", "work/readingphonenumbersinrealtime.cs.md"]
 related = ["apple-vision", "commit", "open-source", "repository", "swift", "uikit", "xcode", "core-data"]
-og_title = "AVFoundation: slovník"
+og_title = "AVFoundation: co to je a použití v 2 projektech"
+og_description = "Framework Applu pro časová média: snímání z kamery, přehrávání, nahrávání a úpravy zvuku a videa. Objevuje se vedle: Vision, Commit a Open source."
 og_image = "og/cs-glossary-avfoundation.png"
 keywords = ["AVFoundation", "Technologie", "Slovník", "Tomáš Korčák"]
 

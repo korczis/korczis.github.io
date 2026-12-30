@@ -12,7 +12,7 @@ tags = ["Systems and infrastructure", "JavaScript", "TypeScript", "CSS"]
 [extra]
 repo = "homenet-public"
 seo_title = "homenet: Systems and infrastructure, 2026 · Tomas Korcak"
-og_title = "homenet: A home and lab network generated from one inventory, published pseudonymised"
+og_title = "homenet: A home and lab network generated from one inventory"
 og_description = "A home and lab network generated from one inventory, published pseudonymised. Live site. Source on GitHub."
 og_image = "og/work-homenet-public.png"
 schema = "project"

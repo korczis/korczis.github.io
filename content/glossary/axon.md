@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Axon (technology)"
+seo_title = "Axon: definition, sources and 1 project · Tomas Korcak"
 term = "axon"
 kind = "technology"
 definition = "Neural networks for Elixir on Nx: model definition, training loops and inference."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Axon on HexDocs", url = "https://hexdocs.pm/axon/Axon.html" }
 pages = ["work/prism.md"]
 related = ["commit", "elixir", "kuzudb", "meilisearch", "nx", "open-source", "repository"]
-og_title = "Axon: glossary"
+og_title = "Axon: what it is, and its use in 1 project"
+og_description = "Neural networks for Elixir on Nx: model definition, training loops and inference. Appears beside Commit, Elixir and KuzuDB."
 og_image = "og/glossary-axon.png"
 keywords = ["Axon", "Technology", "Glossary", "Tomas Korcak"]
 

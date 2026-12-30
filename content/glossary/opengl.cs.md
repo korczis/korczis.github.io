@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "OpenGL (technologie)"
+seo_title = "OpenGL: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "opengl"
 kind = "technology"
 definition = "Multiplatformní grafické API pro 2D a 3D vykreslování na GPU, se shadery psanými v GLSL."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Khronos: OpenGL", url = "https://www.khronos.org/opengl/" }
 pages = ["work/happ.cs.md", "work/haskell-world.cs.md"]
 related = ["commit", "haskell", "open-source", "repository", "shell", "c", "cmake", "cpp"]
-og_title = "OpenGL: slovník"
+og_title = "OpenGL: co to je a použití v 2 projektech"
+og_description = "Multiplatformní grafické API pro 2D a 3D vykreslování na GPU, se shadery psanými v GLSL. Objevuje se vedle: Commit, Haskell a Open source."
 og_image = "og/cs-glossary-opengl.png"
 keywords = ["OpenGL", "Technologie", "Slovník", "Tomáš Korčák"]
 

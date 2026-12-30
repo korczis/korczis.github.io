@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "libp2p (technology)"
+seo_title = "libp2p: definition, sources and 3 projects · Tomas Korcak"
 term = "libp2p"
 kind = "technology"
 definition = "A modular networking stack for peer-to-peer applications: transports, discovery, routing and pub-sub."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "libp2p documentation", url = "https://docs.libp2p.io/" }
 pages = ["skills/chain-of-custody.md", "work/bcnode-extra-scripts.md", "work/bcnode-old.md", "work/js-libp2p-umbrella.md"]
 related = ["commit", "dockerfile", "javascript", "open-source", "repository", "babel", "flow", "grpc"]
-og_title = "libp2p: glossary"
+og_title = "libp2p: what it is, and its use in 3 projects"
+og_description = "A modular networking stack for peer-to-peer applications: transports, discovery, routing and pub-sub. Appears beside Commit, Dockerfile and JavaScript."
 og_image = "og/glossary-libp2p.png"
 keywords = ["libp2p", "Technology", "Glossary", "Tomas Korcak"]
 

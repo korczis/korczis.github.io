@@ -10,7 +10,7 @@ tags = ["Slovník", "Koncept"]
 
 [extra]
 schema = "term"
-seo_title = "Skutečné vlastnictví (koncept)"
+seo_title = "Skutečné vlastnictví: definice, zdroje a použití · Tomáš Korčák"
 term = "beneficial-ownership"
 kind = "concept"
 definition = "Fyzická osoba, která firmu v konečném důsledku vlastní nebo ovládá, často za vrstvami dalších firem; odhalí ji rejstříky a řetězce podílů."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "FATF: beneficial ownership", url = "https://www.fatf-gafi.org/en/topics/beneficial-ownership.html" }
 pages = ["services/_index.cs.md", "services/compliance-screening.cs.md", "services/digital-investigation.cs.md", "services/due-diligence.cs.md", "services/m-and-a.cs.md", "skills/_index.cs.md", "skills/ownership-analysis.cs.md"]
 related = ["service", "record-linkage", "risk-assessment", "contestability", "decision-support-system", "due-diligence", "elixir", "financial-statement-analysis"]
-og_title = "Skutečné vlastnictví: slovník"
+og_title = "Skutečné vlastnictví: co to je a kde se používá"
+og_description = "Fyzická osoba, která firmu v konečném důsledku vlastní nebo ovládá, často za vrstvami dalších firem; odhalí ji rejstříky a řetězce podílů."
 og_image = "og/cs-glossary-beneficial-ownership.png"
 keywords = ["Skutečné vlastnictví", "Beneficial ownership", "Koncept", "Slovník", "Tomáš Korčák"]
 

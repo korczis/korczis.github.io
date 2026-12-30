@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Next.js (technologie)"
+seo_title = "Next.js: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "nextjs"
 kind = "technology"
 definition = "Framework pro React, který stránky renderuje předem; statický export jsou obyčejné soubory, které obslouží jakýkoli hosting bez vlastního serveru."
@@ -20,7 +20,8 @@ aliases = ["NextJS"]
 reference = { title = "Next.js documentation", url = "https://nextjs.org/docs" }
 pages = ["projects/systems.cs.md", "work/homenet-public.cs.md"]
 related = ["apache-echarts", "javascript", "mcp", "react", "repository", "shell", "commit", "css"]
-og_title = "Next.js: slovník"
+og_title = "Next.js: co to je a použití v 1 projektu"
+og_description = "Framework pro React, který stránky renderuje předem; statický export jsou obyčejné soubory, které obslouží jakýkoli hosting bez vlastního serveru."
 og_image = "og/cs-glossary-nextjs.png"
 keywords = ["Next.js", "Technologie", "Slovník", "Tomáš Korčák"]
 

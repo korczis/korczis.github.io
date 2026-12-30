@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Dialyzer (technology)"
+seo_title = "Dialyzer: definition, sources and 1 project · Tomas Korcak"
 term = "dialyzer"
 kind = "technology"
 definition = "The static analysis tool of Erlang/OTP that finds type errors and dead code through success typing."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Erlang/OTP: Dialyzer", url = "https://www.erlang.org/doc/apps/dialyzer/dialyzer.html" }
 pages = ["work/job-processor.md"]
 related = ["commit", "cowboy", "credo", "elixir", "erlang", "exdoc", "gitlab-ci", "jason"]
-og_title = "Dialyzer: glossary"
+og_title = "Dialyzer: what it is, and its use in 1 project"
+og_description = "The static analysis tool of Erlang/OTP that finds type errors and dead code through success typing. Appears beside Commit, Cowboy and Credo."
 og_image = "og/glossary-dialyzer.png"
 keywords = ["Dialyzer", "Technology", "Glossary", "Tomas Korcak"]
 

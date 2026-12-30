@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Prettier (technology)"
+seo_title = "Prettier: definition, sources and 2 projects · Tomas Korcak"
 term = "prettier"
 kind = "technology"
 definition = "An opinionated code formatter for JavaScript, CSS, Markdown and more: one style, no debate."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Prettier documentation", url = "https://prettier.io/docs/" }
 pages = ["work/dispatcher.md", "work/znojemska-trzni-ochrana.md"]
 related = ["commit", "javascript", "open-source", "repository", "ai-agent", "alpine-js", "apache-echarts", "axe-core"]
-og_title = "Prettier: glossary"
+og_title = "Prettier: what it is, and its use in 2 projects"
+og_description = "An opinionated code formatter for JavaScript, CSS, Markdown and more: one style, no debate. Appears beside Commit, JavaScript and Open source."
 og_image = "og/glossary-prettier.png"
 keywords = ["Prettier", "Technology", "Glossary", "Tomas Korcak"]
 

@@ -12,7 +12,7 @@ tags = ["Nástroje", "Python", "HTML", "TypeScript"]
 [extra]
 repo = "astronomists"
 seo_title = "astronomists: Nástroje, Python, 2026 · Tomáš Korčák"
-og_title = "astronomists: Brand & web pro hnutí Astronautisté — „Myslíme na hvězdy"
+og_title = "astronomists: Brand & web pro hnutí Astronautisté"
 og_description = "Brand & web pro hnutí Astronautisté — „Myslíme na hvězdy, jednáme vědecky.\" Veřejný web: astronautiste.cz. Živý web. Zdrojový kód: GitHub."
 og_image = "og/cs-work-astronomists.png"
 schema = "project"

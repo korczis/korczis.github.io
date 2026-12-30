@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "fleet (technology)"
+seo_title = "fleet: definition, sources and 2 projects · Tomas Korcak"
 term = "fleet"
 kind = "technology"
 definition = "CoreOS's distributed init system: it scheduled systemd units across a cluster of machines, a predecessor of Kubernetes scheduling."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "fleet on GitHub (archived)", url = "https://github.com/coreos/fleet" }
 pages = ["work/apollon.md", "work/microcrawler.md"]
 related = ["commit", "coreos", "dockerfile", "etcd", "open-source", "repository", "aws", "digitalocean"]
-og_title = "fleet: glossary"
+og_title = "fleet: what it is, and its use in 2 projects"
+og_description = "CoreOS's distributed init system: it scheduled systemd units across a cluster of machines, a predecessor of Kubernetes scheduling. Appears beside Commit."
 og_image = "og/glossary-fleet.png"
 keywords = ["fleet", "Technology", "Glossary", "Tomas Korcak"]
 

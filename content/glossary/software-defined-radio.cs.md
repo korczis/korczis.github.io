@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Software-defined radio (technologie)"
+seo_title = "Software-defined radio: definice, zdroje a použití · Tomáš Korčák"
 term = "software-defined-radio"
 kind = "technology"
 definition = "Rádio, ve kterém filtrování a demodulace běží v softwaru nad surovými vzorky z levných přijímačů jako RTL-SDR a HackRF."
@@ -20,7 +20,8 @@ aliases = ["SDR", "HackRF", "RTL-SDR", "liquid-dsp"]
 reference = { title = "GNU Radio: what is SDR", url = "https://wiki.gnuradio.org/index.php/What_Is_GNU_Radio" }
 pages = ["blog/one-wrong-bit-makes-two.cs.md", "work/magic.cs.md", "work/waveglass.cs.md"]
 related = ["rust", "commit", "javascript", "open-source", "repository", "webassembly", "alpine-js", "apache-echarts"]
-og_title = "Software-defined radio: slovník"
+og_title = "Software-defined radio: co to je a použití v 2 projektech"
+og_description = "Rádio, ve kterém filtrování a demodulace běží v softwaru nad surovými vzorky z levných přijímačů jako RTL-SDR a HackRF. Objevuje se vedle: Rust a Commit."
 og_image = "og/cs-glossary-software-defined-radio.png"
 keywords = ["Software-defined radio", "Technologie", "Slovník", "Tomáš Korčák"]
 

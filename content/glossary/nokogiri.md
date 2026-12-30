@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Nokogiri (technology)"
+seo_title = "Nokogiri: definition, sources and 2 projects · Tomas Korcak"
 term = "nokogiri"
 kind = "technology"
 definition = "Ruby's HTML and XML parser on libxml2: CSS and XPath queries over a document tree, the base of most Ruby scrapers."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Nokogiri", url = "https://nokogiri.org/" }
 pages = ["work/esri.md", "work/zeman-ucet.md"]
 related = ["commit", "open-source", "repository", "ruby", "csv", "gis", "gli", "json"]
-og_title = "Nokogiri: glossary"
+og_title = "Nokogiri: what it is, and its use in 2 projects"
+og_description = "Ruby's HTML and XML parser on libxml2: CSS and XPath queries over a document tree, the base of most Ruby scrapers. Appears beside Commit and Open source."
 og_image = "og/glossary-nokogiri.png"
 keywords = ["Nokogiri", "Technology", "Glossary", "Tomas Korcak"]
 

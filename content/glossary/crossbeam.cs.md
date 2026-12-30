@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Crossbeam (technologie)"
+seo_title = "Crossbeam: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "crossbeam"
 kind = "technology"
 definition = "Nástroje pro souběžné programování v Rustu: kanály, vlákna s rozsahem, fronty bez zámků a uvolňování paměti podle epoch."
@@ -20,7 +20,8 @@ aliases = ["crossbeam"]
 reference = { title = "Crossbeam on docs.rs", url = "https://docs.rs/crossbeam/" }
 pages = ["skills/change-monitoring.cs.md", "work/streamflow.cs.md"]
 related = ["clap", "csv", "bootstrap", "bower", "change-detection", "commit", "couchdb", "css"]
-og_title = "Crossbeam: slovník"
+og_title = "Crossbeam: co to je a použití v 1 projektu"
+og_description = "Nástroje pro souběžné programování v Rustu: kanály, vlákna s rozsahem, fronty bez zámků a uvolňování paměti podle epoch. Objevuje se vedle: clap a CSV."
 og_image = "og/cs-glossary-crossbeam.png"
 keywords = ["Crossbeam", "Technologie", "Slovník", "Tomáš Korčák"]
 

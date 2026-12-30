@@ -10,7 +10,7 @@ tags = ["Slovník", "Programovací jazyk"]
 
 [extra]
 schema = "term"
-seo_title = "Cypher (programovací jazyk)"
+seo_title = "Cypher: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "cypher"
 kind = "language"
 definition = "Deklarativní dotazovací jazyk pro grafy s vlastnostmi: vzory uzlů a vztahů zapsané jako ASCII art."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "openCypher", url = "https://opencypher.org/" }
 pages = ["work/kuzu-ex.cs.md"]
 related = ["commit", "credo", "dockerfile", "elixir", "gis", "gitlab-ci", "jason", "kuzudb"]
-og_title = "Cypher: slovník"
+og_title = "Cypher: co to je a použití v 1 projektu"
+og_description = "Deklarativní dotazovací jazyk pro grafy s vlastnostmi: vzory uzlů a vztahů zapsané jako ASCII art. Objevuje se vedle: Commit, Credo a Dockerfile."
 og_image = "og/cs-glossary-cypher.png"
 keywords = ["Cypher", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
 

@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Cytoscape.js (technology)"
+seo_title = "Cytoscape.js: definition, sources and 9 projects · Tomas Korcak"
 term = "cytoscape-js"
 kind = "technology"
 definition = "A library for drawing and analysing graphs (networks of nodes and edges) in the browser."
@@ -20,7 +20,8 @@ aliases = ["Cytoscape"]
 reference = { title = "js.cytoscape.org", url = "https://js.cytoscape.org/" }
 pages = ["projects/knowledge.md", "projects/security.md", "services/digital-investigation.md", "skills/orchestration.md", "stack.md", "work/grand-finale.md", "work/homenet-public.md", "work/kompendium-epistemicke-anihilace.md", "work/majordomus-reel.md", "work/masscan.md", "work/prismatic-majordomus.md", "work/waveglass.md", "work/weapon.md"]
 related = ["flowbite-pro", "alpine-js", "apache-echarts", "github-pages", "javascript", "repository", "html", "tailwind-css"]
-og_title = "Cytoscape.js: glossary"
+og_title = "Cytoscape.js: what it is, and its use in 9 projects"
+og_description = "A library for drawing and analysing graphs (networks of nodes and edges) in the browser. Appears beside Flowbite Pro, Alpine.js and Apache ECharts."
 og_image = "og/glossary-cytoscape-js.png"
 keywords = ["Cytoscape.js", "Technology", "Glossary", "Tomas Korcak"]
 

@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Yeoman (technologie)"
+seo_title = "Yeoman: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "yeoman"
 kind = "technology"
 definition = "Nástroj pro generování kostry webových projektů: generátory vytvářejí ze šablony soubory projektu, nastavení buildu a konvence."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Yeoman", url = "https://yeoman.io/" }
 pages = ["work/generator-microscratch.cs.md", "work/generator-the-scratch.cs.md"]
 related = ["commit", "javascript", "mocha", "nodejs", "open-source", "repository", "travis-ci", "bower"]
-og_title = "Yeoman: slovník"
+og_title = "Yeoman: co to je a použití v 2 projektech"
+og_description = "Nástroj pro generování kostry webových projektů: generátory vytvářejí ze šablony soubory projektu, nastavení buildu a konvence. Objevuje se vedle: Commit."
 og_image = "og/cs-glossary-yeoman.png"
 keywords = ["Yeoman", "Technologie", "Slovník", "Tomáš Korčák"]
 

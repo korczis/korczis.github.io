@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Jasmine (technology)"
+seo_title = "Jasmine: definition, sources and 1 project · Tomas Korcak"
 term = "jasmine"
 kind = "technology"
 definition = "A behaviour-driven JavaScript test framework with describe/it specs, matchers and spies, without other dependencies."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Jasmine documentation", url = "https://jasmine.github.io/" }
 pages = ["work/lola.md"]
 related = ["commit", "javascript", "nodejs", "open-source", "repository", "travis-ci"]
-og_title = "Jasmine: glossary"
+og_title = "Jasmine: what it is, and its use in 1 project"
+og_description = "A behaviour-driven JavaScript test framework with describe/it specs, matchers and spies, without other dependencies. Appears beside Commit and JavaScript."
 og_image = "og/glossary-jasmine.png"
 keywords = ["Jasmine", "Technology", "Glossary", "Tomas Korcak"]
 

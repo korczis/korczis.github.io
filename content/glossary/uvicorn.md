@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Uvicorn (technology)"
+seo_title = "Uvicorn: definition, sources and 1 project · Tomas Korcak"
 term = "uvicorn"
 kind = "technology"
 definition = "An ASGI web server for Python that serves asynchronous apps such as FastAPI and Starlette."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Uvicorn", url = "https://www.uvicorn.org/" }
 pages = ["work/openttd-prismatic-bridge.md"]
 related = ["commit", "data-visualisation", "fastapi", "flowbite-pro", "html", "httpx", "javascript", "leaflet"]
-og_title = "Uvicorn: glossary"
+og_title = "Uvicorn: what it is, and its use in 1 project"
+og_description = "An ASGI web server for Python that serves asynchronous apps such as FastAPI and Starlette. Appears beside Commit, Data visualisation and FastAPI."
 og_image = "og/glossary-uvicorn.png"
 keywords = ["Uvicorn", "Technology", "Glossary", "Tomas Korcak"]
 

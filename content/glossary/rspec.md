@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "RSpec (technology)"
+seo_title = "RSpec: definition, sources and 4 projects · Tomas Korcak"
 term = "rspec"
 kind = "technology"
 definition = "A behaviour-driven testing framework for Ruby, with specs that read close to plain English."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "RSpec", url = "https://rspec.info/" }
 pages = ["work/apollon.md", "work/csv2psql.md", "work/esri.md", "work/gooddata-connectors-metadata.md"]
 related = ["commit", "open-source", "repository", "ruby", "gli", "gis", "github-pages", "postgresql"]
-og_title = "RSpec: glossary"
+og_title = "RSpec: what it is, and its use in 4 projects"
+og_description = "A behaviour-driven testing framework for Ruby, with specs that read close to plain English. Appears beside Commit, Open source and Repository."
 og_image = "og/glossary-rspec.png"
 keywords = ["RSpec", "Technology", "Glossary", "Tomas Korcak"]
 

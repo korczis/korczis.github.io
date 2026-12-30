@@ -10,7 +10,7 @@ tags = ["Slovník", "Koncept"]
 
 [extra]
 schema = "term"
-seo_title = "Insolvence (koncept)"
+seo_title = "Insolvence: definice, zdroje a použití · Tomáš Korčák"
 term = "insolvency"
 kind = "concept"
 definition = "Stav dlužníka, který nedokáže splácet své dluhy; insolvenční řízení a přihlášky věřitelů v nich se zapisují do veřejných rejstříků."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Insolvency (Wikipedia)", url = "https://en.wikipedia.org/wiki/Insolvency" }
 pages = ["cases/_index.cs.md", "cases/real-estate.cs.md", "projects/security.cs.md", "services/_index.cs.md", "services/continuous-monitoring.cs.md", "skills/_index.cs.md", "skills/insolvency-monitoring.cs.md", "work/grand-finale.cs.md", "work/magic.cs.md", "work/masscan.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/peacemaker.cs.md", "work/prismatic-site.cs.md", "work/ratnet.cs.md", "work/weapon.cs.md", "work/zlown.cs.md"]
 related = ["orchestration", "record-linkage", "risk-assessment", "audit-trail", "data-integration", "decision-support-system", "due-diligence", "information-extraction"]
-og_title = "Insolvence: slovník"
+og_title = "Insolvence: co to je a kde se používá"
+og_description = "Stav dlužníka, který nedokáže splácet své dluhy; insolvenční řízení a přihlášky věřitelů v nich se zapisují do veřejných rejstříků."
 og_image = "og/cs-glossary-insolvency.png"
 keywords = ["Insolvence", "Insolvency", "Koncept", "Slovník", "Tomáš Korčák"]
 

@@ -10,7 +10,7 @@ tags = ["Slovník", "Koncept"]
 
 [extra]
 schema = "term"
-seo_title = "Hodnocení rizik (koncept)"
+seo_title = "Hodnocení rizik: definice, zdroje a použití · Tomáš Korčák"
 term = "risk-assessment"
 kind = "concept"
 definition = "Určení rizik, odhad jejich pravděpodobnosti a závažnosti a jejich seřazení, aby práce začala tím nejdůležitějším."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "ISO 31000: risk management", url = "https://www.iso.org/iso-31000-risk-management.html" }
 pages = ["blog/unknown-is-not-silence.cs.md", "blog/when-the-docstring-is-wrong.cs.md", "blog/withheld-until-it-is-safe.cs.md", "cases/_index.cs.md", "cases/real-estate.cs.md", "projects/security.cs.md", "services/_index.cs.md", "services/attack-surface.cs.md", "services/compliance-screening.cs.md", "services/continuous-monitoring.cs.md", "services/due-diligence.cs.md", "services/m-and-a.cs.md", "skills/_index.cs.md", "skills/risk-scoring.cs.md", "work/grand-finale.cs.md", "work/magic.cs.md", "work/masscan.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/peacemaker.cs.md", "work/prismatic-site.cs.md", "work/ratnet.cs.md", "work/weapon.cs.md", "work/zlown.cs.md"]
 related = ["decision-support-system", "record-linkage", "due-diligence", "audit-trail", "insolvency", "market-intelligence", "mergers-and-acquisitions", "orchestration"]
-og_title = "Hodnocení rizik: slovník"
+og_title = "Hodnocení rizik: co to je a kde se používá"
+og_description = "Určení rizik, odhad jejich pravděpodobnosti a závažnosti a jejich seřazení, aby práce začala tím nejdůležitějším."
 og_image = "og/cs-glossary-risk-assessment.png"
 keywords = ["Hodnocení rizik", "Risk assessment", "Koncept", "Slovník", "Tomáš Korčák"]
 

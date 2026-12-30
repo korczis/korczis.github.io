@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Ueberauth (technology)"
+seo_title = "Ueberauth: definition, sources and 3 projects · Tomas Korcak"
 term = "ueberauth"
 kind = "technology"
 definition = "An authentication framework for Elixir with strategies for OAuth providers."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Ueberauth documentation", url = "https://hexdocs.pm/ueberauth/" }
 pages = ["work/mapoffacts.md", "work/the-scratch.md", "work/web-spa.md"]
 related = ["commit", "elixir", "elm", "html", "javascript", "open-source", "phoenix", "repository"]
-og_title = "Ueberauth: glossary"
+og_title = "Ueberauth: what it is, and its use in 3 projects"
+og_description = "An authentication framework for Elixir with strategies for OAuth providers. Appears beside Commit, Elixir and Elm."
 og_image = "og/glossary-ueberauth.png"
 keywords = ["Ueberauth", "Technology", "Glossary", "Tomas Korcak"]
 

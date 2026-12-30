@@ -7,7 +7,7 @@ description: content/blog/ holds the blog, newest first; each post is <slug>.md 
 statement: Start a post with npm run post (scripts/new-post.mjs) or write the same front matter by hand; publish it only in every language of the site, with one date that is not ahead, equal tag counts in the same order, equal terms that include blog, template post.html, schema post and og_image og/<prefix>blog-<slug>.png; link each translation's pages in its language; leave no DRAFT:; date no page but a blog post (the Atom feeds hold every dated page); and keep the blog, front-matter, glossary, og, seo, i18n and audit gates passing.
 status: active
 class: blocking
-depends_on: [project.i18n-everywhere@1, project.front-matter-contract@2, project.pages-are-articles@1, project.seo-derived@2, project.everything-interlinked@1, project.ui-uses-flowbite-pro@1, project.new-code-tested@1]
+depends_on: [project.i18n-everywhere@1, project.front-matter-contract@2, project.pages-are-articles@1, project.seo-derived@3, project.everything-interlinked@1, project.ui-uses-flowbite-pro@1, project.new-code-tested@1]
 tags: [content, blog, i18n, seo, links]
 
 x-majordomus:

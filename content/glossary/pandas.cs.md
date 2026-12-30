@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "pandas (technologie)"
+seo_title = "pandas: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "pandas"
 kind = "technology"
 definition = "Knihovna Pythonu pro tabulková data: datové rámce k načtení, čištění, spojování, seskupování a sumarizaci datových sad."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "pandas documentation", url = "https://pandas.pydata.org/docs/" }
 pages = ["work/apollo-box.cs.md", "work/docker-datasciencetoolbox.cs.md"]
 related = ["commit", "go", "jq", "nodejs", "numpy", "open-source", "python", "repository"]
-og_title = "pandas: slovník"
+og_title = "pandas: co to je a použití v 2 projektech"
+og_description = "Knihovna Pythonu pro tabulková data: datové rámce k načtení, čištění, spojování, seskupování a sumarizaci datových sad. Objevuje se vedle: Commit, Go a jq."
 og_image = "og/cs-glossary-pandas.png"
 keywords = ["pandas", "Technologie", "Slovník", "Tomáš Korčák"]
 

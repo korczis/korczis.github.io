@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Mongoose (technologie)"
+seo_title = "Mongoose: definice, zdroje a 3 projekty · Tomáš Korčák"
 term = "mongoose"
 kind = "technology"
 definition = "Objektově-dokumentový mapper pro MongoDB v Node.js se schématy, validací a dotazy."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Mongoose", url = "https://mongoosejs.com/docs/" }
 pages = ["work/apollocrawler-com.cs.md", "work/craftsmen.cs.md", "work/lethe-it.cs.md"]
 related = ["commit", "css", "ember-js", "express", "javascript", "mongodb", "nodejs", "open-source"]
-og_title = "Mongoose: slovník"
+og_title = "Mongoose: co to je a použití v 3 projektech"
+og_description = "Objektově-dokumentový mapper pro MongoDB v Node.js se schématy, validací a dotazy. Objevuje se vedle: Commit, CSS a Ember.js."
 og_image = "og/cs-glossary-mongoose.png"
 keywords = ["Mongoose", "Technologie", "Slovník", "Tomáš Korčák"]
 

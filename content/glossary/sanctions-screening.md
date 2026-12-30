@@ -10,7 +10,7 @@ tags = ["Glossary", "Concept"]
 
 [extra]
 schema = "term"
-seo_title = "Sanctions screening (concept)"
+seo_title = "Sanctions screening: definition, sources and use · Tomas Korcak"
 term = "sanctions-screening"
 kind = "concept"
 definition = "Checking people and companies against sanctions lists and politically exposed persons before a business relationship, as anti-money-laundering rules require."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "OpenSanctions documentation", url = "https://www.opensanctions.org/docs/" }
 pages = ["services/_index.md", "services/compliance-screening.md", "skills/_index.md", "skills/sanctions-screening.md"]
 related = ["beneficial-ownership", "contestability", "record-linkage", "regulatory-compliance", "risk-assessment", "service", "skill", "ai-agent"]
-og_title = "Sanctions screening: glossary"
+og_title = "Sanctions screening: what it is and where it is used"
+og_description = "Checking people and companies against sanctions lists and politically exposed persons before a business relationship, as anti-money-laundering rules require."
 og_image = "og/glossary-sanctions-screening.png"
 keywords = ["Sanctions screening", "Concept", "Glossary", "Tomas Korcak"]
 

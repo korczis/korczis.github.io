@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Django (technologie)"
+seo_title = "Django: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "django"
 kind = "technology"
 definition = "Webový framework pro Python, který přináší ORM, migrace, administraci a šablony."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Django documentation", url = "https://docs.djangoproject.com/" }
 pages = ["work/pdf-renderer.cs.md"]
 related = ["commit", "django-rest-framework", "dockerfile", "dramatiq", "makefile", "open-source", "poetry", "postgresql"]
-og_title = "Django: slovník"
+og_title = "Django: co to je a použití v 1 projektu"
+og_description = "Webový framework pro Python, který přináší ORM, migrace, administraci a šablony. Objevuje se vedle: Commit, Django REST Framework a Dockerfile."
 og_image = "og/cs-glossary-django.png"
 keywords = ["Django", "Technologie", "Slovník", "Tomáš Korčák"]
 

@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Node.js (technology)"
+seo_title = "Node.js: definition, sources and 46 projects · Tomas Korcak"
 term = "nodejs"
 kind = "technology"
 definition = "The JavaScript runtime outside the browser, with npm, its package registry and installer; servers, crawlers and command-line tools are written in it."
@@ -20,7 +20,8 @@ aliases = ["npm", "Node"]
 reference = { title = "Node.js documentation", url = "https://nodejs.org/en/docs" }
 pages = ["academy/picture-from-text.md", "academy/property-that-bites.md", "blog/a-count-that-agrees-with-its-word.md", "projects/security.md", "skills/chain-of-custody.md", "skills/data-integration.md", "skills/web-automation.md", "work/annasabatova-cz.md", "work/apollo-box.md", "work/apollocrawler-com.md", "work/bcnode-old.md", "work/brepta.md", "work/craftsmen.md", "work/csv2psql.md", "work/docker-conf2015.md", "work/docker-datasciencetoolbox.md", "work/generator-microscratch.md", "work/generator-the-scratch.md", "work/gh-exec-3000.md", "work/github-extractor.md", "work/gooddata-proxy.md", "work/happ.md", "work/korczis-github-io.md", "work/lethe-it.md", "work/lola.md", "work/majordomus-reel.md", "work/masscan.md", "work/maze-rs.md", "work/microcrawler-crawler-all.md", "work/microcrawler-crawler-bam-brno-cz.md", "work/microcrawler-crawler-base.md", "work/microcrawler-crawler-craiglist-com.md", "work/microcrawler-crawler-firmy-cz.md", "work/microcrawler-crawler-google-com.md", "work/microcrawler-crawler-heureka-cz.md", "work/microcrawler-crawler-news-ycombinator-com.md", "work/microcrawler-crawler-sreality-cz.md", "work/microcrawler-crawler-xkcd-com.md", "work/microcrawler-crawler-yelp-com.md", "work/microcrawler-js.md", "work/microcrawler-ng.md", "work/microscratch.md", "work/nette-benchmark.md", "work/node-proxy-upload.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peg-loader.md", "work/prismatic-site.md", "work/ratnet.md", "work/sig.md", "work/skull-nodejs.md", "work/talkie.md", "work/vomaste-cz.md", "work/znojemska-trzni-ochrana.md"]
 related = ["repository", "commit", "open-source", "javascript", "shell", "gis", "css", "html"]
-og_title = "Node.js: glossary"
+og_title = "Node.js: what it is, and its use in 46 projects"
+og_description = "The JavaScript runtime outside the browser, with npm, its package registry and installer; servers, crawlers and command-line tools are written in it."
 og_image = "og/glossary-nodejs.png"
 keywords = ["Node.js", "Technology", "Glossary", "Tomas Korcak"]
 

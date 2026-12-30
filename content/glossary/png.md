@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "PNG (technology)"
+seo_title = "PNG: definition, sources and 2 projects · Tomas Korcak"
 term = "png"
 kind = "technology"
 definition = "Portable Network Graphics: a lossless raster image format made of chunks, with DEFLATE compression and an alpha channel."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "W3C: PNG specification", url = "https://www.w3.org/TR/png/" }
 pages = ["pf.md", "work/big-png.md", "work/social-icons.md"]
 related = ["commit", "open-source", "repository", "ai-agent", "data-visualisation", "majordomus", "open-graph", "python"]
-og_title = "PNG: glossary"
+og_title = "PNG: what it is, and its use in 2 projects"
+og_description = "Portable Network Graphics: a lossless raster image format made of chunks, with DEFLATE compression and an alpha channel. Appears beside Commit and Open source."
 og_image = "og/glossary-png.png"
 keywords = ["PNG", "Technology", "Glossary", "Tomas Korcak"]
 

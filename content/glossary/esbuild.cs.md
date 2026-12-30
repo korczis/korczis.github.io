@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "esbuild (technologie)"
+seo_title = "esbuild: definice, zdroje a 4 projekty · Tomáš Korčák"
 term = "esbuild"
 kind = "technology"
 definition = "Extrémně rychlý bundler a minifikátor JavaScriptu a CSS napsaný v Go; Phoenix s ním sestavuje své assety."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "esbuild documentation", url = "https://esbuild.github.io/" }
 pages = ["work/korczis-github-io.cs.md", "work/oscilla.cs.md", "work/prismatic-site.cs.md", "work/vomaste-cz.cs.md"]
 related = ["commit", "css", "github-pages", "html", "javascript", "open-source", "playwright", "repository"]
-og_title = "esbuild: slovník"
+og_title = "esbuild: co to je a použití v 4 projektech"
+og_description = "Extrémně rychlý bundler a minifikátor JavaScriptu a CSS napsaný v Go; Phoenix s ním sestavuje své assety. Objevuje se vedle: Commit, CSS a GitHub Pages."
 og_image = "og/cs-glossary-esbuild.png"
 keywords = ["esbuild", "Technologie", "Slovník", "Tomáš Korčák"]
 

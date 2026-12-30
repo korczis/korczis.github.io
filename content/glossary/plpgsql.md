@@ -10,7 +10,7 @@ tags = ["Glossary", "Programming language"]
 
 [extra]
 schema = "term"
-seo_title = "PL/pgSQL (programming language)"
+seo_title = "PL/pgSQL: definition, sources and 1 project · Tomas Korcak"
 term = "plpgsql"
 kind = "language"
 definition = "PostgreSQL's procedural language: functions and triggers that run SQL with variables, loops and conditions inside the database."
@@ -20,7 +20,8 @@ aliases = ["PLpgSQL"]
 reference = { title = "PostgreSQL: PL/pgSQL", url = "https://www.postgresql.org/docs/current/plpgsql.html" }
 pages = ["work/data-atlas.md"]
 related = ["commit", "gis", "github-pages", "html", "javascript", "just", "mcp", "open-source"]
-og_title = "PL/pgSQL: glossary"
+og_title = "PL/pgSQL: what it is, and its use in 1 project"
+og_description = "PostgreSQL's procedural language: functions and triggers that run SQL with variables, loops and conditions inside the database. Appears beside Commit and GIS."
 og_image = "og/glossary-plpgsql.png"
 keywords = ["PL/pgSQL", "Programming language", "Glossary", "Tomas Korcak"]
 

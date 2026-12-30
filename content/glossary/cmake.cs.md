@@ -10,7 +10,7 @@ tags = ["Slovník", "Programovací jazyk"]
 
 [extra]
 schema = "term"
-seo_title = "CMake (programovací jazyk)"
+seo_title = "CMake: definice, zdroje a 5 projektů · Tomáš Korčák"
 term = "cmake"
 kind = "language"
 definition = "Generátor buildovacích systémů pro C a C++: jeden popis projektu vytvoří Makefile, soubory Ninja nebo projekty IDE na libovolné platformě."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "CMake documentation", url = "https://cmake.org/cmake/help/latest/" }
 pages = ["projects/learning.cs.md", "skills/infrastructure-osint.cs.md", "work/algorithms.cs.md", "work/happ.cs.md", "work/peacemaker.cs.md", "work/skull-c.cs.md", "work/skull-cpp.cs.md"]
 related = ["c", "repository", "commit", "cpp", "open-source", "travis-ci", "elixir", "google-test"]
-og_title = "CMake: slovník"
+og_title = "CMake: co to je a použití v 5 projektech"
+og_description = "Generátor buildovacích systémů pro C a C++: jeden popis projektu vytvoří Makefile, soubory Ninja nebo projekty IDE na libovolné platformě. Objevuje se vedle: C."
 og_image = "og/cs-glossary-cmake.png"
 keywords = ["CMake", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
 

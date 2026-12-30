@@ -1,8 +1,9 @@
 #!/usr/bin/env node
 // SEO gate over the built site (rule project.seo-derived): every indexable page has a unique title
-// (at most 70 characters), a unique description of 50-165 characters, a unique og:description, an absolute canonical URL listed in
-// the sitemap, Open Graph and Twitter tags whose image exists in the build at 1200x630, valid
-// JSON-LD, exactly one <h1> and a lang attribute; 404.html is noindex. Reads public/ (or SITE_DIR).
+// and a unique description, both within the lengths of the front-matter schema, a unique
+// og:description and picture description, an absolute canonical URL listed in the sitemap, Open Graph
+// tags X repeats, a fact for the preview, an image that exists in the build, valid JSON-LD with the
+// page's picture in every shape data/social.toml marks for search, exactly one <h1> and a lang attribute; 404.html is noindex. Reads public/ (or SITE_DIR).
 //
 // Structured data states only what the page shows, and only what data/ holds:
 //   - Person.knowsAbout is exactly the measured skills (data/index.json skills) and the client-work
@@ -39,6 +40,7 @@ const SITE = process.env.SITE_DIR || join(ROOT, 'public');
 const BASE = identity().base;
 const LIMITS = limits();
 const { width: OG_W, height: OG_H } = LIMITS.og;
+const SHAPES = readToml('data/social.toml').formats.filter((f) => f.jsonld);
 const findings = [];
 const SERVICES = readToml('data/services.toml').services.length;
 let servicePages = 0;
@@ -202,6 +204,7 @@ const stated = new Map(JSON.parse(readFileSync(join(SITE, 'site.json'), 'utf8'))
 const titles = new Map();
 const descriptions = new Map();
 const ogDescriptions = new Map();
+const alts = new Map();
 const alternates = new Map(); // canonical -> {rel, lang -> href}
 let pages = 0;
 for (const file of html(SITE)) {
@@ -224,7 +227,8 @@ for (const file of html(SITE)) {
     if (sitemap.includes(`<loc>${here}</loc>`)) fail(rel, 'noindex but listed in sitemap.xml');
     continue;
   }
-  if (title.length > LIMITS.title.max) fail(rel, `title is ${title.length} > ${LIMITS.title.max} characters`);
+  const within = (what, value, { min, max }) => { if (value.length < min || value.length > max) fail(rel, `${what} is ${value.length} characters, not ${min}-${max}: "${value}"`); };
+  within('title', decode(title), LIMITS.title);
   if (titles.has(title)) fail(rel, `title duplicates ${titles.get(title)}`);
   titles.set(title, rel);
   const said = stated.get(`${BASE}/${rel.replace(/index\.html$/, '')}`);
@@ -238,8 +242,19 @@ for (const file of html(SITE)) {
     seen.set(value, rel);
     if (!ended(value)) fail(rel, `${key} stops in the middle of a thought: "${value.slice(-40)}"`);
   }
-  const { min, max } = LIMITS.description;
-  if (description.length < min || description.length > max) fail(rel, `description is ${description.length} characters, not ${min}-${max}`);
+  within('description', decode(description), LIMITS.description);
+  within('og:description', decode(meta(text, 'og:description') ?? ''), LIMITS.description);
+  within('og:title', decode(meta(text, 'og:title') ?? ''), LIMITS.ogTitle);
+  // X shows what Open Graph states, the picture is described in words of its own, and a preview has a
+  // fact to print under the text.
+  for (const key of ['title', 'description', 'image', 'image:alt']) {
+    if (meta(text, `twitter:${key}`) !== meta(text, `og:${key}`)) fail(rel, `twitter:${key} is not og:${key}`);
+  }
+  const alt = meta(text, 'og:image:alt') ?? '';
+  if (alts.has(alt)) fail(rel, `og:image:alt duplicates ${alts.get(alt)}`);
+  alts.set(alt, rel);
+  for (const key of ['twitter:label1', 'twitter:data1']) if (!meta(text, key)) fail(rel, `no ${key}`);
+  if (/property="article:/.test(text) !== (meta(text, 'og:type') === 'article')) fail(rel, `og:type is ${meta(text, 'og:type')}, but article: tags ${/property="article:/.test(text) ? 'are' : 'are not'} on the page`);
   const canonical = (text.match(/<link rel="canonical" href="([^"]*)"/) || [])[1];
   if (!canonical || !canonical.startsWith(`${BASE}/`)) fail(rel, `canonical ${canonical} is not absolute under ${BASE}`);
   else if (!sitemap.includes(`<loc>${canonical}</loc>`)) fail(rel, `canonical ${canonical} is not in sitemap.xml`);
@@ -275,6 +290,10 @@ for (const file of html(SITE)) {
       const hit = SUMMARIES.find((x) => x.first.length > 20 && value.includes(x.first));
       if (hit) fail(rel, `${key} carries the inferred summary of the ${hit.repo} dossier (${hit.lang}); descriptions stay measured`);
     }
+    // The page's picture in the shapes Google asks for, each one the head names too.
+    const pictures = (graph ?? []).find((n) => n.primaryImageOfPage)?.image ?? [];
+    const shapes = SHAPES.filter((f) => pictures.some((p) => p.width === f.width && p.height === f.height && p.caption && text.includes(`<meta property="og:image" content="${p.url}">`)));
+    if (shapes.length !== SHAPES.length) fail(rel, `JSON-LD image holds ${shapes.length} of the ${SHAPES.length} shapes data/social.toml marks jsonld`);
     const person = Array.isArray(graph) ? graph.find((n) => n['@type'] === 'Person') : null;
     // The Person is the same node on every page; check it where it is the page's subject.
     if (person && meta(text, 'og:type') === 'profile') checkPerson(rel, lang, person);

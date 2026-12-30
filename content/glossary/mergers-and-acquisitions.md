@@ -10,7 +10,7 @@ tags = ["Glossary", "Concept"]
 
 [extra]
 schema = "term"
-seo_title = "Mergers and acquisitions (concept)"
+seo_title = "Mergers and acquisitions: definition · Tomas Korcak"
 term = "mergers-and-acquisitions"
 kind = "concept"
 definition = "Transactions in which companies combine or one buys another; each is prepared by screening the target, its parties and its financing."
@@ -20,7 +20,8 @@ aliases = ["M&A"]
 reference = { title = "Mergers and acquisitions (Wikipedia)", url = "https://en.wikipedia.org/wiki/Mergers_and_acquisitions" }
 pages = ["cases/_index.md", "cases/financial-group.md", "cases/real-estate.md", "hire.md", "projects/security.md", "services/_index.md", "services/m-and-a.md", "skills/_index.md", "skills/m-and-a-screening.md", "work/grand-finale.md", "work/magic.md", "work/masscan.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/weapon.md", "work/zlown.md"]
 related = ["due-diligence", "decision-support-system", "osint", "audit-trail", "market-intelligence", "record-linkage", "risk-assessment", "virtual-data-room"]
-og_title = "Mergers and acquisitions: glossary"
+og_title = "Mergers and acquisitions: what it is and where it is used"
+og_description = "Transactions in which companies combine or one buys another; each is prepared by screening the target, its parties and its financing."
 og_image = "og/glossary-mergers-and-acquisitions.png"
 keywords = ["Mergers and acquisitions", "Concept", "Glossary", "Tomas Korcak"]
 

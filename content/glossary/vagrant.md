@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Vagrant (technology)"
+seo_title = "Vagrant: definition, sources and 3 projects · Tomas Korcak"
 term = "vagrant"
 kind = "technology"
 definition = "A tool that builds reproducible development virtual machines from a Vagrantfile."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Vagrant documentation", url = "https://developer.hashicorp.com/vagrant/docs" }
 pages = ["work/apollo-box.md", "work/k8s-orbis-pictus.md", "work/server-archlinux.md"]
 related = ["commit", "open-source", "repository", "ansible", "dockerfile", "shell", "virtualbox", "arch-linux"]
-og_title = "Vagrant: glossary"
+og_title = "Vagrant: what it is, and its use in 3 projects"
+og_description = "A tool that builds reproducible development virtual machines from a Vagrantfile. Appears beside Commit, Open source and Repository."
 og_image = "og/glossary-vagrant.png"
 keywords = ["Vagrant", "Technology", "Glossary", "Tomas Korcak"]
 

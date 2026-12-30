@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "p5.js (technologie)"
+seo_title = "p5.js: definice, zdroje a 11 projektů · Tomáš Korčák"
 term = "p5-js"
 kind = "technology"
 definition = "Knihovna pro kreativní programování odvozená z Processingu, pro kreslení a simulace v prohlížeči."
@@ -20,7 +20,8 @@ aliases = ["p5js"]
 reference = { title = "p5js.org", url = "https://p5js.org/" }
 pages = ["projects/science.cs.md", "services/interactive-data-products.cs.md", "stack.cs.md", "work/algoglyph.cs.md", "work/astronomists.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/korczis-github-io.cs.md", "work/majordomus-reel.cs.md", "work/masscan.cs.md", "work/nette-benchmark.cs.md", "work/oscilla.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/sonic-playground.cs.md"]
 related = ["flowbite-pro", "apache-echarts", "github-pages", "javascript", "repository", "alpine-js", "commit", "html"]
-og_title = "p5.js: slovník"
+og_title = "p5.js: co to je a použití v 11 projektech"
+og_description = "Knihovna pro kreativní programování odvozená z Processingu, pro kreslení a simulace v prohlížeči. Objevuje se vedle: Flowbite Pro a Apache ECharts."
 og_image = "og/cs-glossary-p5-js.png"
 keywords = ["p5.js", "Technologie", "Slovník", "Tomáš Korčák"]
 

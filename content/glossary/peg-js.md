@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "PEG.js (technology)"
+seo_title = "PEG.js: definition, sources and 2 projects · Tomas Korcak"
 term = "peg-js"
 kind = "technology"
 definition = "A parser generator for JavaScript: a grammar in parsing-expression form becomes a fast parser with good error messages."
@@ -20,7 +20,8 @@ aliases = ["Peggy"]
 reference = { title = "Peggy (the maintained PEG.js)", url = "https://peggyjs.org/" }
 pages = ["work/peg-loader.md", "work/peg-parser.md"]
 related = ["commit", "javascript", "open-source", "repository", "webpack", "babel", "eslint", "html"]
-og_title = "PEG.js: glossary"
+og_title = "PEG.js: what it is, and its use in 2 projects"
+og_description = "A parser generator for JavaScript: a grammar in parsing-expression form becomes a fast parser with good error messages. Appears beside Commit and JavaScript."
 og_image = "og/glossary-peg-js.png"
 keywords = ["PEG.js", "Technology", "Glossary", "Tomas Korcak"]
 

@@ -6,7 +6,7 @@ page_template = "lesson.html"
 sort_by = "weight"
 
 [extra]
-og_title = "Academy: lessons on software that checks itself, with live demonstrations"
+og_title = "Academy: live lessons on software that checks itself"
 og_image = "og/academy.png"
 schema = "collection"
 terms = ["markdown", "javascript", "rust", "rhai", "webassembly", "lean"]

@@ -10,7 +10,7 @@ tags = ["Slovník", "Programovací jazyk"]
 
 [extra]
 schema = "term"
-seo_title = "Java (programovací jazyk)"
+seo_title = "Java: definice, zdroje a 5 projektů · Tomáš Korčák"
 term = "java"
 kind = "language"
 definition = "Objektově orientovaný jazyk nad Java Virtual Machine, dlouho výchozí volba podnikového softwaru."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "dev.java", url = "https://dev.java/learn/" }
 pages = ["projects/learning.cs.md", "work/ares-api.cs.md", "work/docker-datasciencetoolbox.cs.md", "work/docker-dstk.cs.md", "work/magic.cs.md", "work/skull-java.cs.md"]
 related = ["repository", "commit", "open-source", "c", "dockerfile", "elixir", "javascript", "python"]
-og_title = "Java: slovník"
+og_title = "Java: co to je a použití v 5 projektech"
+og_description = "Objektově orientovaný jazyk nad Java Virtual Machine, dlouho výchozí volba podnikového softwaru. Objevuje se vedle: Repozitář, Commit a Open source."
 og_image = "og/cs-glossary-java.png"
 keywords = ["Java", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
 

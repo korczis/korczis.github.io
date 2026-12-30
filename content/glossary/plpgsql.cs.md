@@ -10,7 +10,7 @@ tags = ["Slovník", "Programovací jazyk"]
 
 [extra]
 schema = "term"
-seo_title = "PL/pgSQL (programovací jazyk)"
+seo_title = "PL/pgSQL: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "plpgsql"
 kind = "language"
 definition = "Procedurální jazyk PostgreSQL: funkce a triggery, které uvnitř databáze spouštějí SQL s proměnnými, cykly a podmínkami."
@@ -20,7 +20,8 @@ aliases = ["PLpgSQL"]
 reference = { title = "PostgreSQL: PL/pgSQL", url = "https://www.postgresql.org/docs/current/plpgsql.html" }
 pages = ["work/data-atlas.cs.md"]
 related = ["commit", "gis", "github-pages", "html", "javascript", "just", "mcp", "open-source"]
-og_title = "PL/pgSQL: slovník"
+og_title = "PL/pgSQL: co to je a použití v 1 projektu"
+og_description = "Procedurální jazyk PostgreSQL: funkce a triggery, které uvnitř databáze spouštějí SQL s proměnnými, cykly a podmínkami. Objevuje se vedle: Commit a GIS."
 og_image = "og/cs-glossary-plpgsql.png"
 keywords = ["PL/pgSQL", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
 

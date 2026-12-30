@@ -12,7 +12,7 @@ tags = ["Bezpečnost a OSINT", "JavaScript", "Rust"]
 [extra]
 repo = "masscan"
 seo_title = "masscan surfaces: Bezpečnost a OSINT, C, 2014–2026 · Tomáš Korčák"
-og_title = "masscan surfaces: Skener portů masscan, každá funkce typovaně přes HTTP, MCP"
+og_title = "masscan surfaces: Skener portů masscan"
 og_description = "Skener portů masscan, každá funkce typovaně přes HTTP, MCP, WebMCP a GraphQL. Živý web. Zdrojový kód: GitHub a GitLab. Pod dohledem Majordomu. 1 hvězda."
 og_image = "og/cs-work-masscan.png"
 schema = "project"

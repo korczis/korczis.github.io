@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Xcode (technology)"
+seo_title = "Xcode: definition, sources and 3 projects · Tomas Korcak"
 term = "xcode"
 kind = "technology"
 definition = "Apple's development environment for building, testing and shipping apps for its platforms."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Xcode documentation", url = "https://developer.apple.com/documentation/xcode" }
 pages = ["work/bc-apple.md", "work/minervaeye.md", "work/readingphonenumbersinrealtime.md"]
 related = ["commit", "open-source", "repository", "swift", "uikit", "apple-vision", "avfoundation", "core-data"]
-og_title = "Xcode: glossary"
+og_title = "Xcode: what it is, and its use in 3 projects"
+og_description = "Apple's development environment for building, testing and shipping apps for its platforms. Appears beside Commit, Open source and Repository."
 og_image = "og/glossary-xcode.png"
 keywords = ["Xcode", "Technology", "Glossary", "Tomas Korcak"]
 

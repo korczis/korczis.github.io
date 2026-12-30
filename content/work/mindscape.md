@@ -12,7 +12,7 @@ tags = ["Tools"]
 [extra]
 repo = "MindScape"
 seo_title = "MindScape: Tools, 2023 · Tomas Korcak"
-og_title = "MindScape: MindScape is an AI-powered platform for mental health diagnosis and treatment"
+og_title = "MindScape: Tools"
 og_description = "MindScape is an AI-powered platform for mental health diagnosis and treatment. MindScape: Tools, 2023, active in the last 48 months. Source on GitHub."
 og_image = "og/work-mindscape.png"
 schema = "project"

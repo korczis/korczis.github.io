@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Arch Linux (technology)"
+seo_title = "Arch Linux: definition, sources and 1 project · Tomas Korcak"
 term = "arch-linux"
 kind = "technology"
 definition = "A minimal, rolling-release Linux distribution configured by hand, with the pacman package manager."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "ArchWiki", url = "https://wiki.archlinux.org/" }
 pages = ["skills/ai-transformation.md", "work/server-archlinux.md"]
 related = ["ansible", "cockpit", "dockerfile", "shell", "ai-agent", "alpine-js", "claude-api", "commit"]
-og_title = "Arch Linux: glossary"
+og_title = "Arch Linux: what it is, and its use in 1 project"
+og_description = "A minimal, rolling-release Linux distribution configured by hand, with the pacman package manager. Appears beside Ansible, Cockpit and Dockerfile."
 og_image = "og/glossary-arch-linux.png"
 keywords = ["Arch Linux", "Technology", "Glossary", "Tomas Korcak"]
 

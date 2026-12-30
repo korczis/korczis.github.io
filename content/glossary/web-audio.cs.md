@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Web Audio (technologie)"
+seo_title = "Web Audio: definice, zdroje a 4 projekty · Tomáš Korčák"
 term = "web-audio"
 kind = "technology"
 definition = "Rozhraní prohlížeče pro generování, zpracování a analýzu zvuku v reálném čase."
@@ -20,7 +20,8 @@ aliases = ["Web Audio API"]
 reference = { title = "MDN Web Docs: Web Audio API", url = "https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API" }
 pages = ["blog/a-grammar-from-music-to-picture.cs.md", "blog/the-sound-that-survives-a-page.cs.md", "blog/wait-for-the-thing-not-the-time.cs.md", "projects/science.cs.md", "services/interactive-data-products.cs.md", "work/oscilla.cs.md", "work/prismatic-boxer.cs.md", "work/sonic-playground.cs.md", "work/waveglass.cs.md"]
 related = ["javascript", "data-visualisation", "playwright", "alpine-js", "apache-echarts", "flowbite-pro", "p5-js", "repository"]
-og_title = "Web Audio: slovník"
+og_title = "Web Audio: co to je a použití v 4 projektech"
+og_description = "Rozhraní prohlížeče pro generování, zpracování a analýzu zvuku v reálném čase. Objevuje se vedle: JavaScript, Vizualizace dat a Playwright."
 og_image = "og/cs-glossary-web-audio.png"
 keywords = ["Web Audio", "Technologie", "Slovník", "Tomáš Korčák"]
 

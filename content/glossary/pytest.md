@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "pytest (technology)"
+seo_title = "pytest: definition, sources and 2 projects · Tomas Korcak"
 term = "pytest"
 kind = "technology"
 definition = "The Python test framework where a test is a plain function with a plain assert, extended by fixtures and plugins."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "pytest documentation", url = "https://docs.pytest.org/" }
 pages = ["work/catharsis-as-a-service.md", "work/openttd-prismatic-bridge.md"]
 related = ["commit", "data-visualisation", "flowbite-pro", "html", "javascript", "open-source", "python", "repository"]
-og_title = "pytest: glossary"
+og_title = "pytest: what it is, and its use in 2 projects"
+og_description = "The Python test framework where a test is a plain function with a plain assert, extended by fixtures and plugins. Appears beside Commit and Data visualisation."
 og_image = "og/glossary-pytest.png"
 keywords = ["pytest", "Technology", "Glossary", "Tomas Korcak"]
 

@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "PNG (technologie)"
+seo_title = "PNG: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "png"
 kind = "technology"
 definition = "Portable Network Graphics: bezztrátový rastrový formát obrázků složený z bloků, s kompresí DEFLATE a alfa kanálem."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "W3C: PNG specification", url = "https://www.w3.org/TR/png/" }
 pages = ["pf.cs.md", "work/big-png.cs.md", "work/social-icons.cs.md"]
 related = ["commit", "open-source", "repository", "ai-agent", "data-visualisation", "majordomus", "open-graph", "python"]
-og_title = "PNG: slovník"
+og_title = "PNG: co to je a použití v 2 projektech"
+og_description = "Portable Network Graphics: bezztrátový rastrový formát obrázků složený z bloků, s kompresí DEFLATE a alfa kanálem. Objevuje se vedle: Commit a Open source."
 og_image = "og/cs-glossary-png.png"
 keywords = ["PNG", "Technologie", "Slovník", "Tomáš Korčák"]
 

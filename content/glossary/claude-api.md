@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Claude API (technology)"
+seo_title = "Claude API: definition, sources and 1 project · Tomas Korcak"
 term = "claude-api"
 kind = "technology"
 definition = "Anthropic's API to the Claude models: messages, tool use and agents that read, reason and act."
@@ -20,7 +20,8 @@ aliases = ["claude-code", "Claude"]
 reference = { title = "Claude API documentation", url = "https://docs.anthropic.com/" }
 pages = ["services/ai-engineering-governance.md", "services/decision-support-ai.md", "services/reputation-intelligence.md", "skills/ai-transformation.md", "skills/data-room.md", "skills/document-extraction.md", "skills/due-diligence.md", "skills/insolvency-monitoring.md", "skills/m-and-a-screening.md", "skills/media-forensics.md", "skills/risk-scoring.md", "_index.md"]
 related = ["dockerfile", "skill", "alpine-js", "fastapi", "github-actions", "html", "javascript", "flowbite-pro"]
-og_title = "Claude API: glossary"
+og_title = "Claude API: what it is, and its use in 1 project"
+og_description = "Anthropic's API to the Claude models: messages, tool use and agents that read, reason and act. Appears beside Dockerfile, Skill and Alpine.js."
 og_image = "og/glossary-claude-api.png"
 keywords = ["Claude API", "Technology", "Glossary", "Tomas Korcak"]
 

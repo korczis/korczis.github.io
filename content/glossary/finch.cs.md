@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Finch (technologie)"
+seo_title = "Finch: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "finch"
 kind = "technology"
 definition = "Rychlý HTTP klient pro Elixir s poolem spojení, postavený na Mint a NimblePool."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Finch on HexDocs", url = "https://hexdocs.pm/finch/Finch.html" }
 pages = ["work/prismatic.cs.md"]
 related = ["broadway", "commit", "css", "ecto", "elixir", "elixir-flow", "genstage", "github-actions"]
-og_title = "Finch: slovník"
+og_title = "Finch: co to je a použití v 1 projektu"
+og_description = "Rychlý HTTP klient pro Elixir s poolem spojení, postavený na Mint a NimblePool. Objevuje se vedle: Broadway, Commit a CSS."
 og_image = "og/cs-glossary-finch.png"
 keywords = ["Finch", "Technologie", "Slovník", "Tomáš Korčák"]
 

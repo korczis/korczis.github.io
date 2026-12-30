@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "RabbitMQ (technology)"
+seo_title = "RabbitMQ: definition, sources and 7 projects · Tomas Korcak"
 term = "rabbitmq"
 kind = "technology"
 definition = "A message broker that routes messages between producers and consumers through exchanges and queues (AMQP)."
@@ -20,7 +20,8 @@ aliases = ["AMQP"]
 reference = { title = "RabbitMQ documentation", url = "https://www.rabbitmq.com/docs" }
 pages = ["work/apollo-crawler.md", "work/ares.md", "work/cluster-kubernetes.md", "work/docks.md", "work/microcrawler-elixir.md", "work/microcrawler-js.md", "work/pdf-renderer.md"]
 related = ["commit", "open-source", "repository", "couchbase", "elasticsearch", "shell", "dockerfile", "gis"]
-og_title = "RabbitMQ: glossary"
+og_title = "RabbitMQ: what it is, and its use in 7 projects"
+og_description = "A message broker that routes messages between producers and consumers through exchanges and queues (AMQP). Appears beside Commit, Open source and Repository."
 og_image = "og/glossary-rabbitmq.png"
 keywords = ["RabbitMQ", "Technology", "Glossary", "Tomas Korcak"]
 

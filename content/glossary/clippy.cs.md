@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Clippy (technologie)"
+seo_title = "Clippy: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "clippy"
 kind = "technology"
 definition = "Linter pro Rust: stovky kontrol, které chytají chyby a navrhují idiomatičtější kód."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Clippy documentation", url = "https://doc.rust-lang.org/clippy/" }
 pages = ["work/rustas.cs.md"]
 related = ["commit", "data-visualisation", "open-source", "repository", "rust", "travis-ci"]
-og_title = "Clippy: slovník"
+og_title = "Clippy: co to je a použití v 1 projektu"
+og_description = "Linter pro Rust: stovky kontrol, které chytají chyby a navrhují idiomatičtější kód. Objevuje se vedle: Commit, Vizualizace dat a Open source."
 og_image = "og/cs-glossary-clippy.png"
 keywords = ["Clippy", "Technologie", "Slovník", "Tomáš Korčák"]
 

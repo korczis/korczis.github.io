@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Finch (technology)"
+seo_title = "Finch: definition, sources and 1 project · Tomas Korcak"
 term = "finch"
 kind = "technology"
 definition = "A fast HTTP client for Elixir with connection pools, built on Mint and NimblePool."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Finch on HexDocs", url = "https://hexdocs.pm/finch/Finch.html" }
 pages = ["work/prismatic.md"]
 related = ["broadway", "commit", "css", "ecto", "elixir", "elixir-flow", "genstage", "github-actions"]
-og_title = "Finch: glossary"
+og_title = "Finch: what it is, and its use in 1 project"
+og_description = "A fast HTTP client for Elixir with connection pools, built on Mint and NimblePool. Appears beside Broadway, Commit and CSS."
 og_image = "og/glossary-finch.png"
 keywords = ["Finch", "Technology", "Glossary", "Tomas Korcak"]
 

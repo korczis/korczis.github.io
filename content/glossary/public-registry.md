@@ -10,7 +10,7 @@ tags = ["Glossary", "Concept"]
 
 [extra]
 schema = "term"
-seo_title = "Public registry (concept)"
+seo_title = "Public registry: definition, sources and use · Tomas Korcak"
 term = "public-registry"
 kind = "concept"
 definition = "An official register a state keeps open to the public: companies, insolvencies, property, beneficial owners; the primary source of a due diligence."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Open Ownership: registers", url = "https://www.openownership.org/en/topics/beneficial-ownership-registers/" }
 pages = ["services/_index.md", "services/continuous-monitoring.md", "services/digital-investigation.md", "services/due-diligence.md", "skills/_index.md", "skills/registry-intelligence.md"]
 related = ["record-linkage", "service", "beneficial-ownership", "change-detection", "elixir", "playwright", "risk-assessment", "alpine-js"]
-og_title = "Public registry: glossary"
+og_title = "Public registry: what it is and where it is used"
+og_description = "An official register a state keeps open to the public: companies, insolvencies, property, beneficial owners; the primary source of a due diligence."
 og_image = "og/glossary-public-registry.png"
 keywords = ["Public registry", "Concept", "Glossary", "Tomas Korcak"]
 

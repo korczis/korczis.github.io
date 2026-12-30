@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "MediaPipe (technologie)"
+seo_title = "MediaPipe: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "mediapipe"
 kind = "technology"
 definition = "Strojové učení od Googlu, které běží přímo v zařízení; jeho Pose Landmarker najde v obrazu z kamery 33 bodů těla, v prohlížeči přes WebAssembly a GPU."
@@ -20,7 +20,8 @@ aliases = ["Pose Landmarker", "BlazePose"]
 reference = { title = "MediaPipe Pose Landmarker", url = "https://ai.google.dev/edge/mediapipe/solutions/vision/pose_landmarker" }
 pages = ["blog/read-the-punch-before-the-filter.cs.md", "blog/six-push-ups-counted-as-fifteen.cs.md", "projects/science.cs.md", "work/prismatic-boxer.cs.md"]
 related = ["data-visualisation", "webassembly", "alpine-js", "apache-echarts", "blog", "flowbite-pro", "javascript", "p5-js"]
-og_title = "MediaPipe: slovník"
+og_title = "MediaPipe: co to je a použití v 1 projektu"
+og_description = "Strojové učení od Googlu, které běží přímo v zařízení; jeho Pose Landmarker najde v obrazu z kamery 33 bodů těla, v prohlížeči přes WebAssembly a GPU."
 og_image = "og/cs-glossary-mediapipe.png"
 keywords = ["MediaPipe", "Technologie", "Slovník", "Tomáš Korčák"]
 

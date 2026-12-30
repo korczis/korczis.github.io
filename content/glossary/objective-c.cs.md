@@ -10,7 +10,7 @@ tags = ["Slovník", "Programovací jazyk"]
 
 [extra]
 schema = "term"
-seo_title = "Objective-C (programovací jazyk)"
+seo_title = "Objective-C: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "objective-c"
 kind = "language"
 definition = "Jazyk C rozšířený o objekty a zprávy ve stylu Smalltalku; jazyk platforem Apple před příchodem Swiftu."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Programming with Objective-C (Apple)", url = "https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/Introduction/Introduction.html" }
 pages = ["work/happ.cs.md"]
 related = ["c", "cmake", "commit", "cpp", "dockerfile", "elasticsearch", "elixir", "gitlab-ci"]
-og_title = "Objective-C: slovník"
+og_title = "Objective-C: co to je a použití v 1 projektu"
+og_description = "Jazyk C rozšířený o objekty a zprávy ve stylu Smalltalku; jazyk platforem Apple před příchodem Swiftu. Objevuje se vedle: C, CMake a Commit."
 og_image = "og/cs-glossary-objective-c.png"
 keywords = ["Objective-C", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
 

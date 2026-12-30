@@ -10,7 +10,7 @@ tags = ["Glossary", "Programming language"]
 
 [extra]
 schema = "term"
-seo_title = "PHP (programming language)"
+seo_title = "PHP: definition, sources and 2 projects · Tomas Korcak"
 term = "php"
 kind = "language"
 definition = "A scripting language made for the web, run on the server to produce pages."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "php.net", url = "https://www.php.net/" }
 pages = ["projects/web.md", "work/docks.md", "work/nette-benchmark.md"]
 related = ["dockerfile", "repository", "alpine-js", "commit", "elixir", "flowbite-pro", "html", "javascript"]
-og_title = "PHP: glossary"
+og_title = "PHP: what it is, and its use in 2 projects"
+og_description = "A scripting language made for the web, run on the server to produce pages. Appears beside Dockerfile, Repository and Alpine.js."
 og_image = "og/glossary-php.png"
 keywords = ["PHP", "Programming language", "Glossary", "Tomas Korcak"]
 

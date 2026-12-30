@@ -10,7 +10,7 @@ tags = ["Glossary", "Programming language"]
 
 [extra]
 schema = "term"
-seo_title = "EEx and HEEx (programming language)"
+seo_title = "EEx and HEEx: definition, sources and 5 projects · Tomas Korcak"
 term = "eex"
 kind = "language"
 definition = "Elixir's embedded templates: EEx puts Elixir in text, HEEx in HTML that Phoenix LiveView checks and renders."
@@ -20,7 +20,8 @@ aliases = ["HTML+EEX", "EEx", "HEEx"]
 reference = { title = "Phoenix.Component and HEEx", url = "https://hexdocs.pm/phoenix_live_view/Phoenix.Component.html" }
 pages = ["work/korczis-gitlab-io.md", "work/nette-benchmark.md", "work/rustler-mix.md", "work/simple-geocoder.md", "work/the-psycho.md"]
 related = ["commit", "elixir", "open-source", "repository", "rust", "tailwind-css", "css", "dockerfile"]
-og_title = "EEx and HEEx: glossary"
+og_title = "EEx and HEEx: what it is, and its use in 5 projects"
+og_description = "Elixir's embedded templates: EEx puts Elixir in text, HEEx in HTML that Phoenix LiveView checks and renders. Appears beside Commit, Elixir and Open source."
 og_image = "og/glossary-eex.png"
 keywords = ["EEx and HEEx", "Programming language", "Glossary", "Tomas Korcak"]
 

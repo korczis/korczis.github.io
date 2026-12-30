@@ -12,7 +12,7 @@ tags = ["Web", "JavaScript", "CSS"]
 [extra]
 repo = "microscratch"
 seo_title = "microscratch: Web in JavaScript, 2014–2015 · Tomas Korcak"
-og_title = "microscratch: Light Weight Web Framework using node.js, mongo, sockets (2014–2015)"
+og_title = "microscratch: Light Weight Web Framework using node.js (2014–2015)"
 og_description = "Light Weight Web Framework using node.js, mongo, sockets, ember.js . microscratch: Web in JavaScript and CSS, 2014–2015, archive. Source on GitHub and GitLab."
 og_image = "og/work-microscratch.png"
 schema = "project"

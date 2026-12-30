@@ -10,7 +10,7 @@ tags = ["Slovník", "Koncept"]
 
 [extra]
 schema = "term"
-seo_title = "Blog (koncept)"
+seo_title = "Blog: definice, zdroje a použití · Tomáš Korčák"
 term = "blog"
 kind = "concept"
 definition = "Řada datovaných článků od nejnovějšího, každý krátký text na jedno téma; tady každý článek existuje česky i anglicky a nese štítky."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Wikipedia: Blog", url = "https://en.wikipedia.org/wiki/Blog" }
 pages = ["blog/_index.cs.md", "blog/a-count-that-agrees-with-its-word.cs.md", "blog/a-grammar-from-music-to-picture.cs.md", "blog/a-proof-with-a-hole-is-a-goal.cs.md", "blog/a-receptionist-that-cites-and-waits.cs.md", "blog/agents-that-leave-records.cs.md", "blog/an-installer-that-runs-what-it-installs.cs.md", "blog/ask-git-before-the-api.cs.md", "blog/daily-bilingual-blog.cs.md", "blog/every-flag-of-masscan-typed.cs.md", "blog/guess-first-then-run-both.cs.md", "blog/one-machine-more.cs.md", "blog/one-paragraph-on-sixty-pages.cs.md", "blog/one-wrong-bit-makes-two.cs.md", "blog/perfect-recall-on-five-punches.cs.md", "blog/read-the-punch-before-the-filter.cs.md", "blog/six-push-ups-counted-as-fifteen.cs.md", "blog/the-build-nobody-tested.cs.md", "blog/the-checker-that-read-another-source.cs.md", "blog/the-font-nobody-had-ever-seen.cs.md", "blog/the-gate-that-demanded-the-leak.cs.md", "blog/the-lock-that-forgot-who-was-alive.cs.md", "blog/the-locomotive-without-power.cs.md", "blog/the-maze-that-filtered-itself-slow.cs.md", "blog/the-pages-nobody-could-reach.cs.md", "blog/the-property-nobody-waited-for.cs.md", "blog/the-sound-that-survives-a-page.cs.md", "blog/three-programs-called-awk.cs.md", "blog/unknown-is-not-silence.cs.md", "blog/wait-for-the-thing-not-the-time.cs.md", "blog/waiting-for-the-right-newline.cs.md", "blog/when-silence-means-consent.cs.md", "blog/when-the-docstring-is-wrong.cs.md", "blog/why-would-your-time-be-worth-more.cs.md", "blog/withheld-until-it-is-safe.cs.md"]
 related = ["rust", "javascript", "majordomus", "github-actions", "static-site-generator", "data-visualisation", "i18n", "markdown"]
-og_title = "Blog: slovník"
+og_title = "Blog: co to je a kde se používá"
+og_description = "Řada datovaných článků od nejnovějšího, každý krátký text na jedno téma; tady každý článek existuje česky i anglicky a nese štítky. Objevuje se vedle: Rust."
 og_image = "og/cs-glossary-blog.png"
 keywords = ["Blog", "Koncept", "Slovník", "Tomáš Korčák"]
 

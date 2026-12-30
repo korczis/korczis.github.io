@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Flow (technology)"
+seo_title = "Flow: definition, sources and 1 project · Tomas Korcak"
 term = "flow"
 kind = "technology"
 definition = "A static type checker for JavaScript from Meta: type annotations checked before the code runs and stripped at build time."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Flow documentation", url = "https://flow.org/en/docs/" }
 pages = ["skills/chain-of-custody.md", "work/bcnode-old.md"]
 related = ["babel", "dockerfile", "grpc", "javascript", "jest", "libp2p", "nodejs", "protobuf"]
-og_title = "Flow: glossary"
+og_title = "Flow: what it is, and its use in 1 project"
+og_description = "A static type checker for JavaScript from Meta: type annotations checked before the code runs and stripped at build time. Appears beside Babel and Dockerfile."
 og_image = "og/glossary-flow.png"
 keywords = ["Flow", "Technology", "Glossary", "Tomas Korcak"]
 

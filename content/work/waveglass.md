@@ -12,7 +12,7 @@ tags = ["Science and visualisation", "JavaScript", "Rust", "Lean"]
 [extra]
 repo = "waveglass"
 seo_title = "waveglass: Science and visualisation, 2026 · Tomas Korcak"
-og_title = "waveglass: A software-defined radio in the browser: WFM, NFM and AM you can hear"
+og_title = "waveglass: A software-defined radio in the browser: WFM"
 og_description = "A software-defined radio in the browser: WFM, NFM and AM you can hear. Live site. Source on GitHub. Supervised by Majordomus."
 og_image = "og/work-waveglass.png"
 schema = "project"

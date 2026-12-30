@@ -18,7 +18,7 @@
     {%- endif -%}
   {%- endif -%}
 {%- elif term is defined -%}{%- set t = trans(key="tagged", lang=lang) | replace(from="{tag}", to=term.name) ~ " · " ~ config.title -%}
-{%- elif terms is defined -%}{%- set t = trans(key="tags", lang=lang) ~ " · " ~ config.title -%}
+{%- elif terms is defined -%}{%- set t = trans(key="tags_title", lang=lang) ~ " · " ~ config.title -%}
 {%- else -%}{%- set t = trans(key="page_not_found", lang=lang) ~ " · " ~ config.title -%}{%- endif -%}
 {%- if fm and fm.description -%}{%- set d = fm.description -%}
 {%- elif term is defined -%}{%- set d = trans(key="tag_description", lang=lang) | replace(from="{tag}", to=term.name) | replace(from="{n}", to=term.pages | length ~ "") -%}
@@ -26,7 +26,9 @@
 {%- else -%}{%- set d = config.description -%}{%- endif -%}
 {#- A tag with a single page is thin: it repeats that page, so it stays out of the index (and the sitemap). #}
 {%- set indexable = fm or (term is defined and term.pages | length > 1) or terms is defined -%}
-{%- if fm and fm.extra.og_title is defined -%}{%- set og_t = fm.extra.og_title -%}{%- else -%}{%- set og_t = t -%}{%- endif -%}
+{%- if fm and fm.extra.og_title is defined -%}{%- set og_t = fm.extra.og_title -%}
+{%- elif term is defined or terms is defined -%}{%- set og_t = t | replace(from=" · " ~ config.title, to="") -%}
+{%- else -%}{%- set og_t = t -%}{%- endif -%}
 {%- if fm and fm.extra.og_description is defined -%}{%- set og_d = fm.extra.og_description -%}{%- else -%}{%- set og_d = d -%}{%- endif -%}
 {%- if fm and fm.extra.og_image is defined -%}{%- set og_img = fm.extra.og_image -%}
 {%- elif term is defined -%}
@@ -35,20 +37,28 @@
 {%- elif terms is defined -%}
 {%- set og_img = "og/" -%}{% if lang == "cs" %}{% set og_img = og_img ~ "cs-" %}{% endif %}
 {%- set og_img = og_img ~ "tags.png" -%}
-{%- elif lang == "cs" -%}
-{%- set og_img = "og/cs-home.png" -%}
 {%- else -%}
-{%- set og_img = "og/home.png" -%}
+{%- set og_img = "og/404.png" -%}
 {%- endif -%}
 {%- if fm and fm.extra.schema is defined -%}{%- set schema = fm.extra.schema -%}{%- else -%}{%- set schema = "none" -%}{%- endif -%}
 {%- set url = config.base_url ~ here -%}
-{#- What the card shows, in words: a post's from its own figure (data/posts.json), else its title. -#}
-{%- set img_alt = og_t ~ " " ~ config.extra.author ~ ", " ~ (config.base_url | replace(from="https://", to="")) -%}
+{#- The page's card (scripts/build-og.mjs, every build): what its picture shows, in words, and the facts
+    a preview prints under it. The formats it is drawn in are data/social.toml's. -#}
+{%- set cards = load_data(path="data/social-cards.json") -%}
+{%- set card_name = og_img | replace(from="og/", to="") | replace(from=".png", to="") -%}
+{%- set card = cards.cards[card_name] -%}
+{%- set img_alt = card.alt -%}
+{%- set formats = load_data(path="data/social.toml") -%}
 {%- if schema == "post" -%}
 {%- set pdata = load_data(path="data/posts.json") %}{% set post_slug = fm.relative_path | split(pat="/") | last | split(pat=".") | first %}{% set pmeta = pdata.posts[post_slug] -%}
-{%- set img_alt = og_t ~ ". " ~ pmeta.langs[lang].alt -%}
 {%- endif -%}
 {%- set img = config.base_url ~ "/" ~ og_img -%}
+{#- The page's picture for structured data: the shapes Google asks for (1:1, 4:3, 16:9), then the card. -#}
+{%- set_global ld_images = "" -%}
+{%- for f in formats.formats -%}{%- if f.jsonld is defined -%}
+{%- set_global ld_images = ld_images ~ '{"@type": "ImageObject", "url": ' ~ (img | replace(from=".png", to=f.suffix ~ ".png") | json_encode) ~ ', "width": ' ~ f.width ~ ', "height": ' ~ f.height ~ ', "caption": ' ~ (img_alt | json_encode) ~ '}, ' -%}
+{%- endif -%}{%- endfor -%}
+{%- set ld_images = "[" ~ ld_images ~ '{"@type": "ImageObject", "url": ' ~ (img | json_encode) ~ ', "width": ' ~ formats.formats[0].width ~ ', "height": ' ~ formats.formats[0].height ~ ', "caption": ' ~ (img_alt | json_encode) ~ '}]' -%}
 {#- A technical note in the source (ADR 0010): where the page's facts come from and where the
     machine-readable profile is. No instruction, keyword or pitch aimed at a model; what a reader,
     a recruiter or a model needs is on the visible page and in the published files. #}
@@ -78,7 +88,7 @@
   {%- endfor %}
   {%- endif %}
   {%- if page is defined and page.updated %}
-  <meta property="article:modified_time" content="{{ page.updated }}">
+  <meta property="{% if schema == 'post' %}article:modified_time{% else %}og:updated_time{% endif %}" content="{{ page.updated }}">
   {%- endif %}
   {%- if schema == "post" %}
   {#- A blog post (rule project.blog-bilingual): the Open Graph article, its date, author, section
@@ -100,11 +110,13 @@
   <meta property="og:title" content="{{ og_t }}">
   <meta property="og:description" content="{{ og_d }}">
   <meta property="og:url" content="{{ url }}">
-  <meta property="og:image" content="{{ img }}">
+  {%- for f in formats.formats %}
+  <meta property="og:image" content="{{ img | replace(from='.png', to=f.suffix ~ '.png') }}">
   <meta property="og:image:type" content="image/png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
+  <meta property="og:image:width" content="{{ f.width }}">
+  <meta property="og:image:height" content="{{ f.height }}">
   <meta property="og:image:alt" content="{{ img_alt }}">
+  {%- endfor %}
   {%- if schema == "home" or schema == "profile" or schema == "hire" %}
   {%- set name_parts = config.extra.author | split(pat=" ") %}
   <meta property="profile:first_name" content="{{ name_parts | first }}">
@@ -115,13 +127,19 @@
   <meta name="twitter:title" content="{{ og_t }}">
   <meta name="twitter:description" content="{{ og_d }}">
   <meta name="twitter:image" content="{{ img }}">
-  <meta name="twitter:image:alt" content="{% if schema == 'post' %}{{ img_alt }}{% else %}{{ og_t }}{% endif %}">
+  <meta name="twitter:image:alt" content="{{ img_alt }}">
+  {#- The facts a preview prints under the text (Slack, Discord): a post's reading time and topics, any
+      other page's own two. #}
   {%- if schema == "post" %}
-  {#- The two facts a preview prints under a post (Slack, Discord): its reading time and its topics. #}
   <meta name="twitter:label1" content="{{ trans(key='blog_reading', lang=lang) }}">
   <meta name="twitter:data1" content="{{ trans(key='blog_minutes', lang=lang) | replace(from='{n}', to=fm.reading_time ~ '') }}">
   <meta name="twitter:label2" content="{{ trans(key='blog_topics', lang=lang) }}">
   <meta name="twitter:data2" content="{{ fm.taxonomies.tags | default(value=[]) | join(sep=', ') }}">
+  {%- else %}
+  {%- for fact in card.facts %}
+  <meta name="twitter:label{{ loop.index }}" content="{{ fact[0] }}">
+  <meta name="twitter:data{{ loop.index }}" content="{{ fact[1] }}">
+  {%- endfor %}
   {%- endif %}
   <link rel="sitemap" type="application/xml" href="{{ get_url(path='sitemap.xml') }}">
   {#- API discovery (RFC 8631, RFC 9727): the description of the published files, the Majordomus
@@ -217,7 +235,8 @@
     {"@type": {% if term is defined or terms is defined %}"CollectionPage"{% elif schema == "project" or schema == "post" %}"ItemPage"{% elif schema == "collection" or schema == "index" or schema == "glossary" or schema == "blog" %}"CollectionPage"{% elif schema == "about" %}"AboutPage"{% elif schema == "home" or schema == "profile" or schema == "hire" %}"ProfilePage"{% else %}"WebPage"{% endif %},
      "@id": {{ (url ~ "#webpage") | json_encode | safe }}, "url": {{ url | json_encode | safe }}, "name": {{ t | json_encode | safe }},
      "description": {{ d | json_encode | safe }}, "isPartOf": {"@id": {{ website | json_encode | safe }}},
-     "primaryImageOfPage": {"@type": "ImageObject", "url": {{ img | json_encode | safe }}, "width": 1200, "height": 630},
+     "primaryImageOfPage": {"@id": {{ (url ~ "#card") | json_encode | safe }}, "@type": "ImageObject", "url": {{ img | json_encode | safe }}, "width": {{ formats.formats[0].width }}, "height": {{ formats.formats[0].height }}, "caption": {{ img_alt | json_encode | safe }}},
+     "image": {{ ld_images | safe }},
      {%- if schema == "home" or schema == "profile" or schema == "hire" %}
      "mainEntity": {"@id": {{ person | json_encode | safe }}}, "dateModified": {{ sx.generated_at | json_encode | safe }},
      {%- endif %}
@@ -270,7 +289,7 @@
       "headline": {{ fm.title | json_encode | safe }}, "description": {{ d | json_encode | safe }},
       "datePublished": {{ fm.date | json_encode | safe }}, "dateModified": {% if fm.updated %}{{ fm.updated | json_encode | safe }}{% else %}{{ fm.date | json_encode | safe }}{% endif %},
       "author": {"@id": {{ person | json_encode | safe }}}, "publisher": {"@id": {{ person | json_encode | safe }}},
-      "image": {"@type": "ImageObject", "url": {{ img | json_encode | safe }}, "width": 1200, "height": 630, "caption": {{ pmeta.langs[lang].alt | json_encode | safe }}},
+      "image": {{ ld_images | safe }},
       {#- The projects the post links are what it is about; the commits it links are its sources. #}
       {%- if pmeta.works | length > 0 %} "about": [{% for w in pmeta.works %}{"@type": "SoftwareSourceCode", "@id": {{ (config.base_url ~ lp ~ "/work/" ~ w ~ "/#code") | json_encode | safe }}, "url": {{ (config.base_url ~ lp ~ "/work/" ~ w ~ "/") | json_encode | safe }}, "name": {{ w | json_encode | safe }}}{% if not loop.last %}, {% endif %}{% endfor %}],{% endif %}
       {%- if pmeta.commits | length > 0 %} "citation": [{% for c in pmeta.commits %}{{ c | json_encode | safe }}{% if not loop.last %}, {% endif %}{% endfor %}],{% endif %}

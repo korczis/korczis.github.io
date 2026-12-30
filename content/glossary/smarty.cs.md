@@ -10,7 +10,7 @@ tags = ["Slovník", "Programovací jazyk"]
 
 [extra]
 schema = "term"
-seo_title = "Smarty (programovací jazyk)"
+seo_title = "Smarty: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "smarty"
 kind = "language"
 definition = "Šablonovací systém pro PHP, který odděluje prezentaci od aplikační logiky."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "smarty.net", url = "https://www.smarty.net/" }
 pages = ["work/cluster-kubernetes.cs.md"]
 related = ["commit", "couchbase", "elasticsearch", "etcd", "fluentd", "grafana", "helm", "kibana"]
-og_title = "Smarty: slovník"
+og_title = "Smarty: co to je a použití v 1 projektu"
+og_description = "Šablonovací systém pro PHP, který odděluje prezentaci od aplikační logiky. Objevuje se vedle: Commit, Couchbase a Elasticsearch."
 og_image = "og/cs-glossary-smarty.png"
 keywords = ["Smarty", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
 

@@ -10,7 +10,7 @@ tags = ["Glossary", "Programming language"]
 
 [extra]
 schema = "term"
-seo_title = "C++ (programming language)"
+seo_title = "C++: definition, sources and 8 projects · Tomas Korcak"
 term = "cpp"
 kind = "language"
 definition = "C with classes, templates and abstractions that cost nothing at run time; used where speed matters."
@@ -20,7 +20,8 @@ aliases = ["C++11"]
 reference = { title = "cppreference.com", url = "https://en.cppreference.com/" }
 pages = ["projects/learning.md", "projects/science.md", "projects/security.md", "projects/tools.md", "work/algorithms-ruby.md", "work/algorithms.md", "work/happ.md", "work/icave.md", "work/nosqlight.md", "work/peacemaker.md", "work/skull-cpp.md", "work/skull-emscripten.md"]
 related = ["repository", "open-source", "commit", "c", "cmake", "javascript", "rust", "elixir"]
-og_title = "C++: glossary"
+og_title = "C++: what it is, and its use in 8 projects"
+og_description = "C with classes, templates and abstractions that cost nothing at run time; used where speed matters. Appears beside Repository, Open source and Commit."
 og_image = "og/glossary-cpp.png"
 keywords = ["C++", "Programming language", "Glossary", "Tomas Korcak"]
 

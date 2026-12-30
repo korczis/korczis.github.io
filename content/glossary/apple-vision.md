@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Vision, Apple's computer-vision framework"
+seo_title = "Vision, Apple's computer-vision framework · Tomas Korcak"
 term = "apple-vision"
 kind = "technology"
 definition = "Apple's on-device computer-vision framework: text recognition, barcode and face detection, image analysis without a server."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Vision documentation", url = "https://developer.apple.com/documentation/vision" }
 pages = ["work/minervaeye.md", "work/readingphonenumbersinrealtime.md"]
 related = ["avfoundation", "commit", "open-source", "repository", "swift", "uikit", "xcode", "core-data"]
-og_title = "Vision: glossary"
+og_title = "Vision: what it is, and its use in 2 projects"
+og_description = "Apple's on-device computer-vision framework: text recognition, barcode and face detection, image analysis without a server. Appears beside AVFoundation."
 og_image = "og/glossary-apple-vision.png"
 keywords = ["Vision, Apple's computer-vision framework", "Vision", "Technology", "Glossary", "Tomas Korcak"]
 

@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "SQLite (technology)"
+seo_title = "SQLite: definition, sources and 3 projects · Tomas Korcak"
 term = "sqlite"
 kind = "technology"
 definition = "An embedded SQL database in a single file, with no server: the most widely deployed database engine."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "SQLite documentation", url = "https://www.sqlite.org/docs.html" }
 pages = ["work/apollo-crawler.md", "work/gooddata-rails-app.md", "work/korczis-gitlab-io.md"]
 related = ["commit", "open-source", "repository", "css", "gis", "ruby", "scss", "coffeescript"]
-og_title = "SQLite: glossary"
+og_title = "SQLite: what it is, and its use in 3 projects"
+og_description = "An embedded SQL database in a single file, with no server: the most widely deployed database engine. Appears beside Commit, Open source and Repository."
 og_image = "og/glossary-sqlite.png"
 keywords = ["SQLite", "Technology", "Glossary", "Tomas Korcak"]
 

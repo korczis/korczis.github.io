@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "OAuth (technologie)"
+seo_title = "OAuth: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "oauth"
 kind = "technology"
 definition = "Autorizační rámec, díky kterému aplikace jedná jménem uživatele s omezeným tokenem místo hesla."
@@ -20,7 +20,8 @@ aliases = ["OAuth 2.0"]
 reference = { title = "OAuth 2.0", url = "https://oauth.net/2/" }
 pages = ["work/sandbox.cs.md"]
 related = ["commit", "open-source", "postgresql", "repository", "ruby"]
-og_title = "OAuth: slovník"
+og_title = "OAuth: co to je a použití v 1 projektu"
+og_description = "Autorizační rámec, díky kterému aplikace jedná jménem uživatele s omezeným tokenem místo hesla. Objevuje se vedle: Commit, Open source a PostgreSQL."
 og_image = "og/cs-glossary-oauth.png"
 keywords = ["OAuth", "Technologie", "Slovník", "Tomáš Korčák"]
 

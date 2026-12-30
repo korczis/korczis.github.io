@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Tesla (technologie)"
+seo_title = "Tesla: definice, zdroje a 3 projekty · Tomáš Korčák"
 term = "tesla"
 kind = "technology"
 definition = "HTTP klient pro Elixir složený z middleware, s vyměnitelnými adaptéry."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Tesla documentation", url = "https://hexdocs.pm/tesla/" }
 pages = ["work/distance-calculator.cs.md", "work/kuzu-ex.cs.md", "work/simple-geocoder.cs.md"]
 related = ["commit", "elixir", "open-source", "repository", "csv", "dockerfile", "erlang", "gitlab-ci"]
-og_title = "Tesla: slovník"
+og_title = "Tesla: co to je a použití v 3 projektech"
+og_description = "HTTP klient pro Elixir složený z middleware, s vyměnitelnými adaptéry. Objevuje se vedle: Commit, Elixir a Open source."
 og_image = "og/cs-glossary-tesla.png"
 keywords = ["Tesla", "Technologie", "Slovník", "Tomáš Korčák"]
 

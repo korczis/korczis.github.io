@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "OpenGL (technology)"
+seo_title = "OpenGL: definition, sources and 2 projects · Tomas Korcak"
 term = "opengl"
 kind = "technology"
 definition = "The cross-platform graphics API for 2D and 3D rendering on the GPU, with shaders written in GLSL."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Khronos: OpenGL", url = "https://www.khronos.org/opengl/" }
 pages = ["work/happ.md", "work/haskell-world.md"]
 related = ["commit", "haskell", "open-source", "repository", "shell", "c", "cmake", "cpp"]
-og_title = "OpenGL: glossary"
+og_title = "OpenGL: what it is, and its use in 2 projects"
+og_description = "The cross-platform graphics API for 2D and 3D rendering on the GPU, with shaders written in GLSL. Appears beside Commit, Haskell and Open source."
 og_image = "og/glossary-opengl.png"
 keywords = ["OpenGL", "Technology", "Glossary", "Tomas Korcak"]
 

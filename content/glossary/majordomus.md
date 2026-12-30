@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Majordomus (technology)"
+seo_title = "Majordomus: definition, sources and 7 projects · Tomas Korcak"
 term = "majordomus"
 kind = "technology"
 definition = "The owner's supervisory layer for AI-assisted work: one policy for every coding agent, scoped tasks, and finishes that must be proven."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "majordomus.dev", url = "https://majordomus.dev" }
 pages = ["about.md", "blog/agents-that-leave-records.md", "blog/an-installer-that-runs-what-it-installs.md", "blog/daily-bilingual-blog.md", "blog/the-checker-that-read-another-source.md", "blog/the-lock-that-forgot-who-was-alive.md", "blog/three-programs-called-awk.md", "blog/when-silence-means-consent.md", "hire.md", "interfaces.md", "pf.md", "production.md", "quality.md", "services/ai-engineering-governance.md", "skills/data-room.md", "skills/insolvency-monitoring.md", "skills/knowledge-graph.md", "skills/risk-scoring.md", "stack.md", "_index.md"]
 related = ["github-actions", "ai-agent", "blog", "rust", "alpine-js", "flowbite-pro", "javascript", "mcp"]
-og_title = "Majordomus: glossary"
+og_title = "Majordomus: what it is, and its use in 7 projects"
+og_description = "The owner's supervisory layer for AI-assisted work: one policy for every coding agent, scoped tasks, and finishes that must be proven."
 og_image = "og/glossary-majordomus.png"
 keywords = ["Majordomus", "Technology", "Glossary", "Tomas Korcak"]
 

@@ -10,7 +10,7 @@ tags = ["Slovník", "Programovací jazyk"]
 
 [extra]
 schema = "term"
-seo_title = "Nix (programovací jazyk)"
+seo_title = "Nix: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "nix"
 kind = "language"
 definition = "Jazyk a správce balíčků pro reprodukovatelnou, deklarativní konfiguraci systému."
@@ -20,7 +20,8 @@ aliases = ["NixOS"]
 reference = { title = "nix.dev", url = "https://nix.dev/" }
 pages = ["work/el-magico-cache.cs.md", "work/server-nixos.cs.md"]
 related = ["commit", "open-source", "repository", "shell", "ansible", "cowboy", "dockerfile", "elixir"]
-og_title = "Nix: slovník"
+og_title = "Nix: co to je a použití v 2 projektech"
+og_description = "Jazyk a správce balíčků pro reprodukovatelnou, deklarativní konfiguraci systému. Objevuje se vedle: Commit, Open source a Repozitář."
 og_image = "og/cs-glossary-nix.png"
 keywords = ["Nix", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
 

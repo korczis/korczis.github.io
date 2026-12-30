@@ -10,7 +10,7 @@ tags = ["Slovník", "Programovací jazyk"]
 
 [extra]
 schema = "term"
-seo_title = "TeX (programovací jazyk)"
+seo_title = "TeX: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "tex"
 kind = "language"
 definition = "Sázecí jazyk pro dokumenty a matematiku; LaTeX je balík maker, ve kterém je napsaná většina dokumentů."
@@ -20,7 +20,8 @@ aliases = ["LaTeX"]
 reference = { title = "LaTeX project", url = "https://www.latex-project.org/about/" }
 pages = ["projects/tools.cs.md", "work/corvidae.cs.md"]
 related = ["elixir", "open-source", "repository", "shell", "commit", "cpp", "csharp", "geojson"]
-og_title = "TeX: slovník"
+og_title = "TeX: co to je a použití v 1 projektu"
+og_description = "Sázecí jazyk pro dokumenty a matematiku; LaTeX je balík maker, ve kterém je napsaná většina dokumentů. Objevuje se vedle: Elixir, Open source a Repozitář."
 og_image = "og/cs-glossary-tex.png"
 keywords = ["TeX", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
 

@@ -54,9 +54,9 @@ const EPS = 1e-9;
 // | glossary.evidenced | up     | warn | 0         | evidence is measured in outside repositories |
 // | live.answering     | up     | warn | 0         | the project sites are served elsewhere       |
 // | seo.jsonld         | up     | hard | 0         | JSON-LD comes from front matter and templates|
-// | og.present         | up     | hard | 0         | every card is rendered here (npm run og)     |
-// | og.own             | up     | warn | 0         | 404 shares the home card, every page else has|
-// |                    |        |      |           | its own (gate og-site refuses a shared one)  |
+// | og.present         | up     | hard | 0         | every card is drawn here by every build      |
+// | og.own             | up     | warn | 0         | every page has its own, 404 too              |
+// |                    |        |      |           | (gate og-site refuses a shared one)          |
 // | i18n.parity        | up     | hard | 0         | every page is written here in every language |
 // | pages.total        | up     | warn | 0         | the index decides how many pages exist       |
 export const METRICS = [
@@ -81,9 +81,9 @@ export const METRICS = [
   { id: 'seo.jsonld', better: 'up', gate: 'hard', unit: 'share', tolerance: 0, margin: 0,
     why: 'Every page carries JSON-LD derived from its front matter by the templates here.' },
   { id: 'og.present', better: 'up', gate: 'hard', unit: 'share', tolerance: 0, margin: 0,
-    why: 'Every Open Graph card is rendered here from front matter (npm run og).' },
+    why: 'Every Open Graph card is drawn here by every build, from the data of its page.' },
   { id: 'og.own', better: 'up', gate: 'warn', unit: 'share', tolerance: 0, margin: 0,
-    why: 'Every indexable page has a card of its own; only pages outside the sitemap may share one.' },
+    why: 'Every indexable page has a card of its own, the not-found page too.' },
   { id: 'i18n.parity', better: 'up', gate: 'hard', unit: 'share', tolerance: 0, margin: 0,
     why: 'Every page is written or generated here in every language of the site.' },
   { id: 'pages.total', better: 'up', gate: 'warn', unit: 'count', tolerance: 0, margin: 0,

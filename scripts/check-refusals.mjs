@@ -155,6 +155,33 @@ const CASES = [
     expect: ['about/index.html: description stops in the middle of a thought', 'about/index.html: og:description stops in the middle of a thought'],
   },
   {
+    // A shared link that says less than its page: a bare title, a picture without its own words, X
+    // telling another story, no fact, no shape for search, an article tag on a page that is none.
+    id: 'seo-social',
+    gate: ['scripts/check-seo.mjs'],
+    site: { 'about/index.html': (html) => html
+      .replace(/<title>[^<]*/, '<title>About')
+      .replace(/(<meta name="twitter:title" content=")[^"]*/, '$1Another')
+      .replace(/<meta name="twitter:(?:label|data)1"[^>]*>/g, '')
+      .replace('</head>', '<meta property="article:author" content="x"></head>')
+      .replace(/"image": \[[^\]]*\]/, '"image": []') },
+    expect: ['about/index.html: title is 5 characters, not 25-65', 'twitter:title is not og:title', 'no twitter:label1',
+      'og:type is profile, but article: tags are on the page', 'JSON-LD image holds 0 of the 3 shapes'],
+  },
+  {
+    // One format gone from the head, another said at a size it is not.
+    id: 'og-site-formats',
+    gate: ['scripts/build-og.mjs', '--check', '--site', '{work}/site'],
+    site: { 'about/index.html': (html) => html.replace(/<meta property="og:image" content="[^"]*about-2x3\.png">/, '').replace(/(about-1x1\.png">\s*<meta property="og:image:type" content="image\/png">\s*<meta property="og:image:width" content=")1200/, '$1600') },
+    expect: ['about/index.html: names 4 pictures, not 5', 'og/about-1x1.png is declared image/png 600x1200, not image/png 1200x1200'],
+  },
+  {
+    id: 'og-site-no-build',
+    gate: ['scripts/build-og.mjs', '--check', '--site', '{work}/no-build'],
+    status: 2,
+    expect: ['build-og.mjs: no built site at '],
+  },
+  {
     id: 'work-pages-related',
     gate: ['scripts/check-work-pages.mjs'],
     site: { [page(related)]: (html) => html.replace(/<a href="[^"]*"[^>]*\sdata-related="[^"]*"[^>]*>/, '<a>') },

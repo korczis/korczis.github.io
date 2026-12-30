@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Grafana (technology)"
+seo_title = "Grafana: definition, sources and 3 projects · Tomas Korcak"
 term = "grafana"
 kind = "technology"
 definition = "An observability dashboard over metrics, logs and traces from many data sources."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Grafana documentation", url = "https://grafana.com/docs/grafana/latest/" }
 pages = ["work/bcnode-extra-scripts.md", "work/cluster-kubernetes.md", "work/server-ansible.md"]
 related = ["commit", "open-source", "repository", "shell", "dockerfile", "elasticsearch", "kibana", "postgresql"]
-og_title = "Grafana: glossary"
+og_title = "Grafana: what it is, and its use in 3 projects"
+og_description = "An observability dashboard over metrics, logs and traces from many data sources. Appears beside Commit, Open source and Repository."
 og_image = "og/glossary-grafana.png"
 keywords = ["Grafana", "Technology", "Glossary", "Tomas Korcak"]
 

@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Fly.io (technologie)"
+seo_title = "Fly.io: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "fly-io"
 kind = "technology"
 definition = "Platforma, která spouští aplikace jako mikro-VM blízko uživatelům, nasazované z Dockerfile."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Fly.io documentation", url = "https://fly.io/docs/" }
 pages = ["work/el-magico-cache.cs.md", "work/korczis-gitlab-io.cs.md"]
 related = ["commit", "elixir", "html", "open-source", "repository", "cowboy", "css", "dockerfile"]
-og_title = "Fly.io: slovník"
+og_title = "Fly.io: co to je a použití v 2 projektech"
+og_description = "Platforma, která spouští aplikace jako mikro-VM blízko uživatelům, nasazované z Dockerfile. Objevuje se vedle: Commit, Elixir a HTML."
 og_image = "og/cs-glossary-fly-io.png"
 keywords = ["Fly.io", "Technologie", "Slovník", "Tomáš Korčák"]
 

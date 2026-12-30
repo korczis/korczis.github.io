@@ -10,7 +10,7 @@ tags = ["Glossary", "Concept"]
 
 [extra]
 schema = "term"
-seo_title = "Audit trail (concept)"
+seo_title = "Audit trail: definition, sources and use · Tomas Korcak"
 term = "audit-trail"
 kind = "concept"
 definition = "A chronological record of who did what and on which evidence, kept so that the work can be checked and retraced later."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Audit trail (Wikipedia)", url = "https://en.wikipedia.org/wiki/Audit_trail" }
 pages = ["_index.md", "blog/agents-that-leave-records.md", "blog/unknown-is-not-silence.md", "cases/_index.md", "cases/financial-group.md", "cases/real-estate.md", "projects/security.md", "services/_index.md", "services/ai-engineering-governance.md", "services/decision-support-ai.md", "services/digital-forensics.md", "skills/_index.md", "skills/audit-trail.md", "work/grand-finale.md", "work/magic.md", "work/masscan.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/weapon.md", "work/zlown.md"]
 related = ["orchestration", "decision-support-system", "due-diligence", "osint", "information-extraction", "mergers-and-acquisitions", "record-linkage", "risk-assessment"]
-og_title = "Audit trail: glossary"
+og_title = "Audit trail: what it is and where it is used"
+og_description = "A chronological record of who did what and on which evidence, kept so that the work can be checked and retraced later. Appears beside Orchestration."
 og_image = "og/glossary-audit-trail.png"
 keywords = ["Audit trail", "Concept", "Glossary", "Tomas Korcak"]
 

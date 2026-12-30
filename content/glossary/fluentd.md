@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Fluentd (technology)"
+seo_title = "Fluentd: definition, sources and 1 project · Tomas Korcak"
 term = "fluentd"
 kind = "technology"
 definition = "A log collector that unifies logging: it gathers events from many sources, buffers them and routes them to stores."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Fluentd documentation", url = "https://docs.fluentd.org/" }
 pages = ["work/cluster-kubernetes.md"]
 related = ["commit", "couchbase", "elasticsearch", "etcd", "grafana", "helm", "kibana", "kubernetes"]
-og_title = "Fluentd: glossary"
+og_title = "Fluentd: what it is, and its use in 1 project"
+og_description = "A log collector that unifies logging: it gathers events from many sources, buffers them and routes them to stores. Appears beside Commit and Couchbase."
 og_image = "og/glossary-fluentd.png"
 keywords = ["Fluentd", "Technology", "Glossary", "Tomas Korcak"]
 

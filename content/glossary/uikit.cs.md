@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "UIKit (technologie)"
+seo_title = "UIKit: definice, zdroje a 3 projekty · Tomáš Korčák"
 term = "uikit"
 kind = "technology"
 definition = "Framework Applu pro uživatelské rozhraní aplikací pro iOS: pohledy, kontrolery, události."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "UIKit documentation", url = "https://developer.apple.com/documentation/uikit" }
 pages = ["work/bc-apple.cs.md", "work/minervaeye.cs.md", "work/readingphonenumbersinrealtime.cs.md"]
 related = ["commit", "open-source", "repository", "swift", "xcode", "apple-vision", "avfoundation", "core-data"]
-og_title = "UIKit: slovník"
+og_title = "UIKit: co to je a použití v 3 projektech"
+og_description = "Framework Applu pro uživatelské rozhraní aplikací pro iOS: pohledy, kontrolery, události. Objevuje se vedle: Commit, Open source a Repozitář."
 og_image = "og/cs-glossary-uikit.png"
 keywords = ["UIKit", "Technologie", "Slovník", "Tomáš Korčák"]
 

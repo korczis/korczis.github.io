@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Cowboy (technology)"
+seo_title = "Cowboy: definition, sources and 4 projects · Tomas Korcak"
 term = "cowboy"
 kind = "technology"
 definition = "An HTTP and WebSocket server for Erlang and Elixir; Phoenix serves its requests through it."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Cowboy User Guide", url = "https://ninenines.eu/docs/en/cowboy/2.12/guide/" }
 pages = ["work/el-magico-cache.md", "work/job-processor.md", "work/kanec.md", "work/rest-hello-world-benchmark.md"]
 related = ["commit", "elixir", "open-source", "repository", "html", "plug", "css", "erlang"]
-og_title = "Cowboy: glossary"
+og_title = "Cowboy: what it is, and its use in 4 projects"
+og_description = "An HTTP and WebSocket server for Erlang and Elixir; Phoenix serves its requests through it. Appears beside Commit, Elixir and Open source."
 og_image = "og/glossary-cowboy.png"
 keywords = ["Cowboy", "Technology", "Glossary", "Tomas Korcak"]
 

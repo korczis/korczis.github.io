@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "GenStage (technologie)"
+seo_title = "GenStage: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "genstage"
 kind = "technology"
 definition = "Chování v Elixiru pro producenty a konzumenty, kteří si předávají události se zpětným tlakem; stojí na něm Broadway a Flow."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "GenStage on HexDocs", url = "https://hexdocs.pm/gen_stage/GenStage.html" }
 pages = ["work/prismatic.cs.md"]
 related = ["broadway", "commit", "css", "ecto", "elixir", "elixir-flow", "finch", "github-actions"]
-og_title = "GenStage: slovník"
+og_title = "GenStage: co to je a použití v 1 projektu"
+og_description = "Chování v Elixiru pro producenty a konzumenty, kteří si předávají události se zpětným tlakem; stojí na něm Broadway a Flow. Objevuje se vedle: Broadway."
 og_image = "og/cs-glossary-genstage.png"
 keywords = ["GenStage", "Technologie", "Slovník", "Tomáš Korčák"]
 

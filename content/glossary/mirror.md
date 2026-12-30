@@ -10,7 +10,7 @@ tags = ["Glossary", "Concept"]
 
 [extra]
 schema = "term"
-seo_title = "Mirror (concept)"
+seo_title = "Mirror: definition, sources and use · Tomas Korcak"
 term = "mirror"
 kind = "concept"
 definition = "A repository that copies another project's code; here a repository counts as original only when the owner wrote at least half of its commits."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Git: mirroring a repository", url = "https://docs.github.com/en/repositories/creating-and-managing-repositories/duplicating-a-repository" }
 pages = ["_index.md", "repositories/_index.md", "work/_index.md"]
 related = ["commit", "fork", "repository", "open-source", "ai-agent", "apache-echarts", "audit-trail", "d3"]
-og_title = "Mirror: glossary"
+og_title = "Mirror: what it is and where it is used"
+og_description = "A repository that copies another project's code; here a repository counts as original only when the owner wrote at least half of its commits."
 og_image = "og/glossary-mirror.png"
 keywords = ["Mirror", "Concept", "Glossary", "Tomas Korcak"]
 

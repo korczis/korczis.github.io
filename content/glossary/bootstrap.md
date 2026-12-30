@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Bootstrap (technology)"
+seo_title = "Bootstrap: definition, sources and 7 projects · Tomas Korcak"
 term = "bootstrap"
 kind = "technology"
 definition = "A CSS framework of a responsive grid and ready-made components for building web pages quickly."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Bootstrap documentation", url = "https://getbootstrap.com/docs/" }
 pages = ["skills/change-monitoring.md", "work/craftsmen.md", "work/korczis-com.md", "work/lethe-it.md", "work/microcrawler-couchapp.md", "work/microscratch.md", "work/pavian-eu.md", "work/web-spa.md"]
 related = ["javascript", "commit", "css", "open-source", "repository", "bower", "ember-js", "static-site-generator"]
-og_title = "Bootstrap: glossary"
+og_title = "Bootstrap: what it is, and its use in 7 projects"
+og_description = "A CSS framework of a responsive grid and ready-made components for building web pages quickly. Appears beside JavaScript, Commit and CSS."
 og_image = "og/glossary-bootstrap.png"
 keywords = ["Bootstrap", "Technology", "Glossary", "Tomas Korcak"]
 

@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "SwiftUI (technologie)"
+seo_title = "SwiftUI: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "swiftui"
 kind = "technology"
 definition = "Deklarativní framework Applu pro uživatelské rozhraní ve Swiftu: pohled je funkcí stavu a framework překreslí, co se změnilo."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "SwiftUI documentation", url = "https://developer.apple.com/documentation/swiftui" }
 pages = ["work/happ.cs.md", "work/minervaeye.cs.md"]
 related = ["commit", "open-source", "repository", "shell", "swift", "apple-vision", "avfoundation", "c"]
-og_title = "SwiftUI: slovník"
+og_title = "SwiftUI: co to je a použití v 2 projektech"
+og_description = "Deklarativní framework Applu pro uživatelské rozhraní ve Swiftu: pohled je funkcí stavu a framework překreslí, co se změnilo. Objevuje se vedle: Commit."
 og_image = "og/cs-glossary-swiftui.png"
 keywords = ["SwiftUI", "Technologie", "Slovník", "Tomáš Korčák"]
 

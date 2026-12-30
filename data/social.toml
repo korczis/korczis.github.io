@@ -1,0 +1,90 @@
+# The pictures and facts a shared link shows (scripts/build-og.mjs, crates/social-card, rule
+# project.seo-derived). What a page's picture is drawn from is derived; here is only how: the formats
+# a preview reads, the scene each kind of page has and the colour each group of pages wears.
+
+# The most every picture may weigh together, and the most the whole built site may: GitHub Pages
+# publishes no more than 1 GB (docs.github.com, "GitHub Pages limits").
+max_total_bytes = 300_000_000
+max_site_bytes = 900_000_000
+
+# The first format is the card og:image and twitter:image name first; the rest follow it in the
+# head, and the ones marked jsonld are the three shapes Google asks of an image of a page.
+[[formats]]
+id = "card"
+suffix = ""
+width = 1200
+height = 630
+max_bytes = 65_536
+readers = "Facebook, LinkedIn, X, Slack, Discord, WhatsApp, iMessage"
+
+[[formats]]
+id = "square"
+suffix = "-1x1"
+width = 1200
+height = 1200
+max_bytes = 81_920
+jsonld = true
+readers = "Google 1:1, WhatsApp and Telegram thumbnails"
+
+[[formats]]
+id = "classic"
+suffix = "-4x3"
+width = 1200
+height = 900
+max_bytes = 81_920
+jsonld = true
+readers = "Google 4:3"
+
+[[formats]]
+id = "wide"
+suffix = "-16x9"
+width = 1200
+height = 675
+max_bytes = 65_536
+jsonld = true
+readers = "Google 16:9, Google Discover"
+
+[[formats]]
+id = "pin"
+suffix = "-2x3"
+width = 1000
+height = 1500
+max_bytes = 98_304
+readers = "Pinterest"
+
+# The scene (crates/social-card/src/art.rs) and colour of each kind of page. A repository wears the
+# colour of its category, a term that of its kind, a page of its own one of `pages` by its address.
+[scenes]
+term = { scene = "term", tone = "violet" }
+tag = { scene = "tag", tone = "amber" }
+skill = { scene = "skill", tone = "emerald" }
+service = { scene = "service", tone = "cyan" }
+case = { scene = "case", tone = "orange" }
+category = { scene = "category", tone = "blue" }
+repository = { scene = "repository", tone = "sky" }
+lesson = { scene = "lesson", tone = "teal" }
+post = { scene = "figure", tone = "indigo" }
+greeting = { scene = "figure", tone = "indigo" }
+lost = { scene = "lost", tone = "indigo" }
+page = { scene = "brand", tone = "blue" }
+
+[tones]
+pages = ["blue", "indigo", "teal", "sky", "violet", "emerald"]
+
+[tones.terms]
+language = "fuchsia"
+technology = "violet"
+concept = "teal"
+
+[tones.categories]
+ai = "violet"
+data = "blue"
+knowledge = "amber"
+learning = "lime"
+libraries = "indigo"
+media = "fuchsia"
+science = "sky"
+security = "rose"
+systems = "teal"
+tools = "orange"
+web = "cyan"

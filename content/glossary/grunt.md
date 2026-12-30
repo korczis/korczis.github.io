@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Grunt (technology)"
+seo_title = "Grunt: definition, sources and 3 projects · Tomas Korcak"
 term = "grunt"
 kind = "technology"
 definition = "An early JavaScript task runner configured by a Gruntfile: concatenation, minification, tests."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Grunt", url = "https://gruntjs.com/" }
 pages = ["work/apollocrawler-com.md", "work/craftsmen.md", "work/microcrawler-couchapp.md"]
 related = ["commit", "css", "ember-js", "handlebars", "javascript", "open-source", "repository", "shell"]
-og_title = "Grunt: glossary"
+og_title = "Grunt: what it is, and its use in 3 projects"
+og_description = "An early JavaScript task runner configured by a Gruntfile: concatenation, minification, tests. Appears beside Commit, CSS and Ember.js."
 og_image = "og/glossary-grunt.png"
 keywords = ["Grunt", "Technology", "Glossary", "Tomas Korcak"]
 

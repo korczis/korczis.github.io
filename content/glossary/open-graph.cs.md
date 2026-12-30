@@ -10,7 +10,7 @@ tags = ["Slovník", "Koncept"]
 
 [extra]
 schema = "term"
-seo_title = "Open Graph (koncept)"
+seo_title = "Open Graph: definice, zdroje a použití · Tomáš Korčák"
 term = "open-graph"
 kind = "concept"
 definition = "Meta tagy, které sociálním sítím říkají, jak zobrazit náhled odkazu: titulek, popis a obrázek."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "ogp.me", url = "https://ogp.me/" }
 pages = ["_index.cs.md", "academy/picture-from-text.cs.md", "blog/daily-bilingual-blog.cs.md", "hire-machines.cs.md", "pf.cs.md", "quality.cs.md"]
 related = ["json-ld", "ai-agent", "front-matter", "majordomus", "apache-echarts", "commit", "i18n", "markdown"]
-og_title = "Open Graph: slovník"
+og_title = "Open Graph: co to je a kde se používá"
+og_description = "Meta tagy, které sociálním sítím říkají, jak zobrazit náhled odkazu: titulek, popis a obrázek. Objevuje se vedle: JSON-LD, AI agent a Front matter."
 og_image = "og/cs-glossary-open-graph.png"
 keywords = ["Open Graph", "Koncept", "Slovník", "Tomáš Korčák"]
 

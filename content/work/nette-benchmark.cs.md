@@ -12,7 +12,7 @@ tags = ["Web", "JavaScript", "Latte", "HTML"]
 [extra]
 repo = "nette-benchmark"
 seo_title = "Nette benchmark: Web, JavaScript, 2026 · Tomáš Korčák"
-og_title = "Nette benchmark: Kolik stojí vykreslit stránku při každém požadavku: změřeno, ne odhadnuto"
+og_title = "Nette benchmark: Kolik stojí vykreslit stránku při každém požadavku"
 og_description = "Kolik stojí vykreslit stránku při každém požadavku: změřeno, ne odhadnuto. Živý web. Zdrojový kód: GitHub."
 og_image = "og/cs-work-nette-benchmark.png"
 schema = "project"

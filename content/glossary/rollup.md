@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Rollup (technology)"
+seo_title = "Rollup: definition, sources and 1 project · Tomas Korcak"
 term = "rollup"
 kind = "technology"
 definition = "A JavaScript module bundler that tree-shakes ES modules into compact bundles, common for libraries."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Rollup documentation", url = "https://rollupjs.org/introduction/" }
 pages = ["work/dispatcher.md"]
 related = ["commit", "eslint", "gitlab-ci", "javascript", "open-source", "prettier", "repository", "typescript"]
-og_title = "Rollup: glossary"
+og_title = "Rollup: what it is, and its use in 1 project"
+og_description = "A JavaScript module bundler that tree-shakes ES modules into compact bundles, common for libraries. Appears beside Commit, ESLint and GitLab CI."
 og_image = "og/glossary-rollup.png"
 keywords = ["Rollup", "Technology", "Glossary", "Tomas Korcak"]
 

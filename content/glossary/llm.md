@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Large language models"
+seo_title = "Large language models: definition, sources and use · Tomas Korcak"
 term = "llm"
 kind = "technology"
 definition = "Large language models: neural networks trained on text that generate, summarise, classify and extract from natural language, used through prompts and tools."
@@ -20,7 +20,8 @@ aliases = ["LLM prompting", "large language model"]
 reference = { title = "Anthropic: Claude documentation", url = "https://docs.anthropic.com/" }
 pages = ["hire-machines.md", "skills/media-forensics.md", "work/comtesse.md", "work/edna.md", "work/past.md"]
 related = ["commit", "open-source", "repository", "ai-agent", "elixir", "claude-api", "claude-code", "digital-forensics"]
-og_title = "LLM: glossary"
+og_title = "LLM: what it is, and its use in 5 projects"
+og_description = "Large language models: neural networks trained on text that generate, summarise, classify and extract from natural language, used through prompts and tools."
 og_image = "og/glossary-llm.png"
 keywords = ["Large language models", "LLM", "Technology", "Glossary", "Tomas Korcak"]
 

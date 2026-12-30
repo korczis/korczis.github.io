@@ -12,7 +12,7 @@ tags = ["Bezpečnost a OSINT", "Rust", "JavaScript", "HTML"]
 [extra]
 repo = "grand-finale"
 seo_title = "Grand Finale: Bezpečnost a OSINT, Rust, 2026 · Tomáš Korčák"
-og_title = "Grand Finale: Akce schválené předem, spuštěné po ztrátě kontaktu, celé simulované"
+og_title = "Grand Finale: Akce schválené předem, spuštěné po ztrátě kontaktu"
 og_description = "Akce schválené předem, spuštěné po ztrátě kontaktu, celé simulované. Živý web. Zdrojový kód: GitHub. Pod dohledem Majordomu."
 og_image = "og/cs-work-grand-finale.png"
 schema = "project"

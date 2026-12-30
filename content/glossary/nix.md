@@ -10,7 +10,7 @@ tags = ["Glossary", "Programming language"]
 
 [extra]
 schema = "term"
-seo_title = "Nix (programming language)"
+seo_title = "Nix: definition, sources and 2 projects · Tomas Korcak"
 term = "nix"
 kind = "language"
 definition = "A language and package manager for reproducible, declarative system configuration."
@@ -20,7 +20,8 @@ aliases = ["NixOS"]
 reference = { title = "nix.dev", url = "https://nix.dev/" }
 pages = ["work/el-magico-cache.md", "work/server-nixos.md"]
 related = ["commit", "open-source", "repository", "shell", "ansible", "cowboy", "dockerfile", "elixir"]
-og_title = "Nix: glossary"
+og_title = "Nix: what it is, and its use in 2 projects"
+og_description = "A language and package manager for reproducible, declarative system configuration. Appears beside Commit, Open source and Repository."
 og_image = "og/glossary-nix.png"
 keywords = ["Nix", "Programming language", "Glossary", "Tomas Korcak"]
 

@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "superagent (technology)"
+seo_title = "superagent: definition, sources and 2 projects · Tomas Korcak"
 term = "superagent"
 kind = "technology"
 definition = "A small HTTP client for Node.js and browsers with a chainable API for requests, headers and responses."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "superagent documentation", url = "https://ladjs.github.io/superagent/" }
 pages = ["work/microcrawler-js.md", "work/microcrawler-ng.md"]
 related = ["babel", "cheerio", "commit", "gis", "javascript", "nodejs", "open-source", "repository"]
-og_title = "superagent: glossary"
+og_title = "superagent: what it is, and its use in 2 projects"
+og_description = "A small HTTP client for Node.js and browsers with a chainable API for requests, headers and responses. Appears beside Babel, Cheerio and Commit."
 og_image = "og/glossary-superagent.png"
 keywords = ["superagent", "Technology", "Glossary", "Tomas Korcak"]
 

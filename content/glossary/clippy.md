@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Clippy (technology)"
+seo_title = "Clippy: definition, sources and 1 project · Tomas Korcak"
 term = "clippy"
 kind = "technology"
 definition = "The Rust linter: hundreds of lints that catch mistakes and suggest more idiomatic code."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Clippy documentation", url = "https://doc.rust-lang.org/clippy/" }
 pages = ["work/rustas.md"]
 related = ["commit", "data-visualisation", "open-source", "repository", "rust", "travis-ci"]
-og_title = "Clippy: glossary"
+og_title = "Clippy: what it is, and its use in 1 project"
+og_description = "The Rust linter: hundreds of lints that catch mistakes and suggest more idiomatic code. Appears beside Commit, Data visualisation and Open source."
 og_image = "og/glossary-clippy.png"
 keywords = ["Clippy", "Technology", "Glossary", "Tomas Korcak"]
 

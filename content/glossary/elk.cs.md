@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "ELK (rozvržení diagramů)"
+seo_title = "ELK (rozvržení diagramů): definice · Tomáš Korčák"
 term = "elk"
 kind = "technology"
 definition = "Eclipse Layout Kernel, knihovna, která počítá, kde mají v diagramu stát uzly a hrany. Sama nic nekreslí."
@@ -20,7 +20,8 @@ aliases = ["elkjs", "Eclipse Layout Kernel"]
 reference = { title = "Eclipse Layout Kernel", url = "https://eclipse.dev/elk/" }
 pages = ["work/grand-finale.cs.md", "work/homenet-public.cs.md", "work/tosh.cs.md", "work/waveglass.cs.md", "work/weapon.cs.md"]
 related = ["commit", "css", "javascript", "open-source", "repository", "cytoscape-js", "flowbite-pro", "github-actions"]
-og_title = "ELK: slovník"
+og_title = "ELK: co to je a použití v 5 projektech"
+og_description = "Eclipse Layout Kernel, knihovna, která počítá, kde mají v diagramu stát uzly a hrany. Sama nic nekreslí. Objevuje se vedle: Commit, CSS a JavaScript."
 og_image = "og/cs-glossary-elk.png"
 keywords = ["ELK (rozvržení diagramů)", "ELK", "Technologie", "Slovník", "Tomáš Korčák"]
 

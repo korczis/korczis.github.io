@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Alpine.js (technology)"
+seo_title = "Alpine.js: definition, sources and 21 projects · Tomas Korcak"
 term = "alpine-js"
 kind = "technology"
 definition = "A small JavaScript framework that adds behaviour to HTML in its own attributes; here the filters, drawers and palette."
@@ -20,7 +20,8 @@ aliases = ["alpinejs"]
 reference = { title = "alpinejs.dev", url = "https://alpinejs.dev/" }
 pages = ["blog/the-sound-that-survives-a-page.md", "projects/knowledge.md", "projects/science.md", "projects/security.md", "projects/web.md", "services/_index.md", "skills/_index.md", "skills/ai-transformation.md", "skills/audit-trail.md", "skills/compliance-mapping.md", "skills/data-integration.md", "skills/data-room.md", "skills/decision-support.md", "skills/document-extraction.md", "skills/due-diligence.md", "skills/entity-resolution.md", "skills/insolvency-monitoring.md", "skills/interactive-visualisation.md", "skills/knowledge-graph.md", "skills/llm-agents.md", "skills/m-and-a-screening.md", "skills/market-intelligence.md", "skills/narrative-analysis.md", "skills/orchestration.md", "skills/osint-investigation.md", "skills/policy-as-code.md", "skills/registry-intelligence.md", "skills/risk-scoring.md", "skills/web-automation.md", "stack.md", "work/algoglyph.md", "work/astronomists.md", "work/catharsis-as-a-service.md", "work/crisis-map.md", "work/csv2psql.md", "work/grand-finale.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/masscan.md", "work/maze-rs.md", "work/nette-benchmark.md", "work/oscilla.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/prismatic-site.md", "work/sig.md", "work/u-tygra.md", "work/waveglass.md", "work/weapon.md", "work/znojemska-trzni-ochrana.md", "_index.md"]
 related = ["javascript", "flowbite-pro", "html", "github-actions", "playwright", "github-pages", "tailwind-css", "shell"]
-og_title = "Alpine.js: glossary"
+og_title = "Alpine.js: what it is, and its use in 21 projects"
+og_description = "A small JavaScript framework that adds behaviour to HTML in its own attributes; here the filters, drawers and palette. Appears beside JavaScript."
 og_image = "og/glossary-alpine-js.png"
 keywords = ["Alpine.js", "Technology", "Glossary", "Tomas Korcak"]
 

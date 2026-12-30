@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "OpenStreetMap (technologie)"
+seo_title = "OpenStreetMap: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "openstreetmap"
 kind = "technology"
 definition = "Svobodná editovatelná mapa světa tvořená dobrovolníky, s otevřenými daty pro geokódování, směrování a dlaždice."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "OpenStreetMap wiki", url = "https://wiki.openstreetmap.org/" }
 pages = ["work/simple-geocoder.cs.md"]
 related = ["cachex", "commit", "csv", "dockerfile", "eex", "elixir", "erlang", "nominatim"]
-og_title = "OpenStreetMap: slovník"
+og_title = "OpenStreetMap: co to je a použití v 2 projektech"
+og_description = "Svobodná editovatelná mapa světa tvořená dobrovolníky, s otevřenými daty pro geokódování, směrování a dlaždice. Objevuje se vedle: Cachex, Commit a CSV."
 og_image = "og/cs-glossary-openstreetmap.png"
 keywords = ["OpenStreetMap", "Technologie", "Slovník", "Tomáš Korčák"]
 

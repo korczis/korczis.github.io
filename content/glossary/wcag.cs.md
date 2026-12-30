@@ -10,7 +10,7 @@ tags = ["Slovník", "Koncept"]
 
 [extra]
 schema = "term"
-seo_title = "WCAG (koncept)"
+seo_title = "WCAG: definice, zdroje a použití · Tomáš Korčák"
 term = "wcag"
 kind = "concept"
 definition = "Web Content Accessibility Guidelines; každá stránka tady se před nasazením kontroluje proti WCAG 2.2, úrovni AA."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "W3C: WCAG 2.2", url = "https://www.w3.org/TR/WCAG22/" }
 pages = ["_index.cs.md", "blog/withheld-until-it-is-safe.cs.md", "hire-machines.cs.md"]
 related = ["ai-agent", "front-matter", "json-ld", "open-graph", "apache-echarts", "audit-trail", "blog", "commit"]
-og_title = "WCAG: slovník"
+og_title = "WCAG: co to je a kde se používá"
+og_description = "Web Content Accessibility Guidelines; každá stránka tady se před nasazením kontroluje proti WCAG 2.2, úrovni AA. Objevuje se vedle: AI agent a Front matter."
 og_image = "og/cs-glossary-wcag.png"
 keywords = ["WCAG", "Koncept", "Slovník", "Tomáš Korčák"]
 

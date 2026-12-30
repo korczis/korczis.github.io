@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Ansible (technologie)"
+seo_title = "Ansible: definice, zdroje a 5 projektů · Tomáš Korčák"
 term = "ansible"
 kind = "technology"
 definition = "Nástroj pro automatizaci bez agentů, který konfiguruje servery přes SSH podle deklarativních playbooků v YAML."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Ansible documentation", url = "https://docs.ansible.com/" }
 pages = ["skills/ai-transformation.cs.md", "work/k8s-orbis-pictus.cs.md", "work/server-ansible.cs.md", "work/server-archlinux.cs.md", "work/server-atomic.cs.md", "work/server-nixos.cs.md"]
 related = ["commit", "dockerfile", "open-source", "repository", "shell", "cockpit", "arch-linux", "fail2ban"]
-og_title = "Ansible: slovník"
+og_title = "Ansible: co to je a použití v 5 projektech"
+og_description = "Nástroj pro automatizaci bez agentů, který konfiguruje servery přes SSH podle deklarativních playbooků v YAML. Objevuje se vedle: Commit a Dockerfile."
 og_image = "og/cs-glossary-ansible.png"
 keywords = ["Ansible", "Technologie", "Slovník", "Tomáš Korčák"]
 

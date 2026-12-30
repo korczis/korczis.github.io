@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Ember.js (technology)"
+seo_title = "Ember.js: definition, sources and 5 projects · Tomas Korcak"
 term = "ember-js"
 kind = "technology"
 definition = "A JavaScript framework for ambitious single-page applications, with conventions for routing, data and templates."
@@ -20,7 +20,8 @@ aliases = ["Ember", "Ember Data"]
 reference = { title = "Ember.js Guides", url = "https://guides.emberjs.com/" }
 pages = ["skills/change-monitoring.md", "work/apollocrawler-com.md", "work/craftsmen.md", "work/lethe-it.md", "work/microcrawler-couchapp.md", "work/microscratch.md"]
 related = ["css", "javascript", "bootstrap", "commit", "handlebars", "open-source", "repository", "express"]
-og_title = "Ember.js: glossary"
+og_title = "Ember.js: what it is, and its use in 5 projects"
+og_description = "A JavaScript framework for ambitious single-page applications, with conventions for routing, data and templates. Appears beside CSS, JavaScript and Bootstrap."
 og_image = "og/glossary-ember-js.png"
 keywords = ["Ember.js", "Technology", "Glossary", "Tomas Korcak"]
 

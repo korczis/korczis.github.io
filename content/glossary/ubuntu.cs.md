@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Ubuntu (technologie)"
+seo_title = "Ubuntu: definice, zdroje a 3 projekty · Tomáš Korčák"
 term = "ubuntu"
 kind = "technology"
 definition = "Distribuce Linuxu založená na Debianu, běžná na serverech, v kontejnerech a v CI runnerech."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Ubuntu documentation", url = "https://help.ubuntu.com/" }
 pages = ["blog/an-installer-that-runs-what-it-installs.cs.md", "blog/three-programs-called-awk.cs.md", "work/apollo-box.cs.md", "work/docker-datasciencetoolbox.cs.md", "work/docker-dstk.cs.md"]
 related = ["shell", "commit", "open-source", "python", "repository", "blog", "dockerfile", "go"]
-og_title = "Ubuntu: slovník"
+og_title = "Ubuntu: co to je a použití v 3 projektech"
+og_description = "Distribuce Linuxu založená na Debianu, běžná na serverech, v kontejnerech a v CI runnerech. Objevuje se vedle: Shell, Commit a Open source."
 og_image = "og/cs-glossary-ubuntu.png"
 keywords = ["Ubuntu", "Technologie", "Slovník", "Tomáš Korčák"]
 

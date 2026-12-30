@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Next.js (technology)"
+seo_title = "Next.js: definition, sources and 1 project · Tomas Korcak"
 term = "nextjs"
 kind = "technology"
 definition = "A React framework that renders pages ahead of time; a static export is plain files any host serves, with no server of its own."
@@ -20,7 +20,8 @@ aliases = ["NextJS"]
 reference = { title = "Next.js documentation", url = "https://nextjs.org/docs" }
 pages = ["projects/systems.md", "work/homenet-public.md"]
 related = ["apache-echarts", "javascript", "mcp", "react", "repository", "shell", "commit", "css"]
-og_title = "Next.js: glossary"
+og_title = "Next.js: what it is, and its use in 1 project"
+og_description = "A React framework that renders pages ahead of time; a static export is plain files any host serves, with no server of its own. Appears beside Apache ECharts."
 og_image = "og/glossary-nextjs.png"
 keywords = ["Next.js", "Technology", "Glossary", "Tomas Korcak"]
 

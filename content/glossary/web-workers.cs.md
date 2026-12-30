@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Web Workers (technologie)"
+seo_title = "Web Workers: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "web-workers"
 kind = "technology"
 definition = "Vlákna prohlížeče, která spouštějí JavaScript nebo WebAssembly mimo hlavní vlákno stránky, takže náročný výpočet nezamrazí rozhraní."
@@ -20,7 +20,8 @@ aliases = ["Web Worker"]
 reference = { title = "MDN Web Docs: Web Workers API", url = "https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API" }
 pages = ["work/oscilla.cs.md", "work/waveglass.cs.md"]
 related = ["alpine-js", "axe-core", "commit", "css", "data-visualisation", "flowbite-pro", "github-actions", "github-pages"]
-og_title = "Web Workers: slovník"
+og_title = "Web Workers: co to je a použití v 2 projektech"
+og_description = "Vlákna prohlížeče, která spouštějí JavaScript nebo WebAssembly mimo hlavní vlákno stránky, takže náročný výpočet nezamrazí rozhraní."
 og_image = "og/cs-glossary-web-workers.png"
 keywords = ["Web Workers", "Technologie", "Slovník", "Tomáš Korčák"]
 

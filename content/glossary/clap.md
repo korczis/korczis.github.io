@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "clap (technology)"
+seo_title = "clap: definition, sources and 6 projects · Tomas Korcak"
 term = "clap"
 kind = "technology"
 definition = "Rust's command-line argument parser: subcommands, flags, validation and generated help from a typed definition."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "clap documentation", url = "https://docs.rs/clap/" }
 pages = ["skills/change-monitoring.md", "work/charon.md", "work/graph-flow.md", "work/maze-rs.md", "work/sli2dli.md", "work/streamflow.md", "work/wims.md"]
 related = ["commit", "open-source", "repository", "rust", "csv", "env-logger", "makefile", "serde"]
-og_title = "clap: glossary"
+og_title = "clap: what it is, and its use in 6 projects"
+og_description = "Rust's command-line argument parser: subcommands, flags, validation and generated help from a typed definition. Appears beside Commit and Open source."
 og_image = "og/glossary-clap.png"
 keywords = ["clap", "Technology", "Glossary", "Tomas Korcak"]
 

@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Apache ECharts (technology)"
+seo_title = "Apache ECharts: definition, sources and use · Tomas Korcak"
 term = "apache-echarts"
 kind = "technology"
 definition = "An Apache project for interactive charts: calendars, sunbursts, maps and large data sets."
@@ -20,7 +20,8 @@ aliases = ["ECharts", "echarts"]
 reference = { title = "echarts.apache.org", url = "https://echarts.apache.org/en/index.html" }
 pages = ["_index.md", "projects/knowledge.md", "projects/science.md", "projects/security.md", "projects/systems.md", "quality.md", "services/interactive-data-products.md", "skills/compliance-mapping.md", "skills/data-integration.md", "skills/entity-resolution.md", "skills/interactive-visualisation.md", "skills/knowledge-graph.md", "skills/market-intelligence.md", "skills/policy-as-code.md", "stack.md", "work/algoglyph.md", "work/grand-finale.md", "work/homenet-public.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/majordomus-reel.md", "work/masscan.md", "work/nette-benchmark.md", "work/prismatic-boxer.md", "work/prismatic-flipperzero.md", "work/prismatic-majordomus.md", "work/prismatic-site.md", "work/sig.md", "work/sonic-playground.md", "work/waveglass.md", "work/znojemska-trzni-ochrana.md"]
 related = ["flowbite-pro", "javascript", "alpine-js", "github-actions", "html", "repository", "github-pages", "playwright"]
-og_title = "Apache ECharts: glossary"
+og_title = "Apache ECharts: what it is, and its use in 16 projects"
+og_description = "An Apache project for interactive charts: calendars, sunbursts, maps and large data sets. Appears beside Flowbite Pro, JavaScript and Alpine.js."
 og_image = "og/glossary-apache-echarts.png"
 keywords = ["Apache ECharts", "Technology", "Glossary", "Tomas Korcak"]
 

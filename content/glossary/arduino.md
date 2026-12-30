@@ -10,7 +10,7 @@ tags = ["Glossary", "Programming language"]
 
 [extra]
 schema = "term"
-seo_title = "Arduino (programming language)"
+seo_title = "Arduino: definition, sources and 1 project · Tomas Korcak"
 term = "arduino"
 kind = "language"
 definition = "The C++ dialect and libraries of the Arduino microcontroller platform, written as sketches."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Arduino Language Reference", url = "https://docs.arduino.cc/language-reference/" }
 pages = ["work/icave.md"]
 related = ["c", "commit", "cpp", "open-source", "repository"]
-og_title = "Arduino: glossary"
+og_title = "Arduino: what it is, and its use in 1 project"
+og_description = "The C++ dialect and libraries of the Arduino microcontroller platform, written as sketches. Appears beside C, Commit and C++."
 og_image = "og/glossary-arduino.png"
 keywords = ["Arduino", "Programming language", "Glossary", "Tomas Korcak"]
 

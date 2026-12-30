@@ -10,7 +10,7 @@ tags = ["Glossary", "Concept"]
 
 [extra]
 schema = "term"
-seo_title = "Knowledge graph (concept)"
+seo_title = "Knowledge graph: definition, sources and use · Tomas Korcak"
 term = "knowledge-graph"
 kind = "concept"
 definition = "Knowledge stored as entities and the relations between them, so a question can follow links (who owns what, who sits where) instead of joining tables."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Knowledge graph (Wikipedia)", url = "https://en.wikipedia.org/wiki/Knowledge_graph" }
 pages = ["cases/_index.md", "cases/real-estate.md", "projects/security.md", "services/_index.md", "services/digital-investigation.md", "services/interactive-data-products.md", "skills/_index.md", "skills/knowledge-graph.md", "work/grand-finale.md", "work/magic.md", "work/masscan.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/weapon.md", "work/zlown.md"]
 related = ["data-integration", "decision-support-system", "osint", "record-linkage", "audit-trail", "due-diligence", "information-extraction", "insolvency"]
-og_title = "Knowledge graph: glossary"
+og_title = "Knowledge graph: what it is and where it is used"
+og_description = "Knowledge stored as entities and the relations between them, so a question can follow links (who owns what, who sits where) instead of joining tables."
 og_image = "og/glossary-knowledge-graph.png"
 keywords = ["Knowledge graph", "Concept", "Glossary", "Tomas Korcak"]
 

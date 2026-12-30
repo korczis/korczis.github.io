@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "libp2p (technologie)"
+seo_title = "libp2p: definice, zdroje a 3 projekty · Tomáš Korčák"
 term = "libp2p"
 kind = "technology"
 definition = "Modulární síťová vrstva pro aplikace peer-to-peer: transporty, vyhledávání, směrování a pub-sub."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "libp2p documentation", url = "https://docs.libp2p.io/" }
 pages = ["skills/chain-of-custody.cs.md", "work/bcnode-extra-scripts.cs.md", "work/bcnode-old.cs.md", "work/js-libp2p-umbrella.cs.md"]
 related = ["commit", "dockerfile", "javascript", "open-source", "repository", "babel", "flow", "grpc"]
-og_title = "libp2p: slovník"
+og_title = "libp2p: co to je a použití v 3 projektech"
+og_description = "Modulární síťová vrstva pro aplikace peer-to-peer: transporty, vyhledávání, směrování a pub-sub. Objevuje se vedle: Commit, Dockerfile a JavaScript."
 og_image = "og/cs-glossary-libp2p.png"
 keywords = ["libp2p", "Technologie", "Slovník", "Tomáš Korčák"]
 

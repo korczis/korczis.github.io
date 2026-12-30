@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Qt (technologie)"
+seo_title = "Qt: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "qt"
 kind = "technology"
 definition = "Multiplatformní framework pro grafické aplikace v C++: widgety, QML, signály a sloty."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Qt documentation", url = "https://doc.qt.io/" }
 pages = ["work/happ.cs.md"]
 related = ["c", "cmake", "commit", "cpp", "dockerfile", "elasticsearch", "elixir", "gitlab-ci"]
-og_title = "Qt: slovník"
+og_title = "Qt: co to je a použití v 1 projektu"
+og_description = "Multiplatformní framework pro grafické aplikace v C++: widgety, QML, signály a sloty. Objevuje se vedle: C, CMake a Commit."
 og_image = "og/cs-glossary-qt.png"
 keywords = ["Qt", "Technologie", "Slovník", "Tomáš Korčák"]
 

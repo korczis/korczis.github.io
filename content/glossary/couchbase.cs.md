@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Couchbase (technologie)"
+seo_title = "Couchbase: definice, zdroje a 8 projektů · Tomáš Korčák"
 term = "couchbase"
 kind = "technology"
 definition = "Distribuovaná dokumentová databáze s mezipamětí v operační paměti a dotazovacím jazykem N1QL podobným SQL."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Couchbase documentation", url = "https://docs.couchbase.com/home/index.html" }
 pages = ["skills/web-automation.cs.md", "work/cluster-kubernetes.cs.md", "work/docks.cs.md", "work/gauc-ex.cs.md", "work/jetel.cs.md", "work/microcrawler-elixir.cs.md", "work/microcrawler-js.cs.md", "work/the-scratch.cs.md", "work/wangsta.cs.md"]
 related = ["commit", "open-source", "repository", "shell", "elasticsearch", "rabbitmq", "elixir", "gis"]
-og_title = "Couchbase: slovník"
+og_title = "Couchbase: co to je a použití v 8 projektech"
+og_description = "Distribuovaná dokumentová databáze s mezipamětí v operační paměti a dotazovacím jazykem N1QL podobným SQL. Objevuje se vedle: Commit, Open source a Repozitář."
 og_image = "og/cs-glossary-couchbase.png"
 keywords = ["Couchbase", "Technologie", "Slovník", "Tomáš Korčák"]
 

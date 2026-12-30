@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "WebSocket (technology)"
+seo_title = "WebSocket: definition, sources and 1 project · Tomas Korcak"
 term = "websocket"
 kind = "technology"
 definition = "A protocol for a persistent, two-way connection between browser and server over a single TCP socket."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "MDN: The WebSocket API", url = "https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API" }
 pages = ["work/openttd-prismatic-bridge.md"]
 related = ["commit", "data-visualisation", "fastapi", "flowbite-pro", "html", "httpx", "javascript", "leaflet"]
-og_title = "WebSocket: glossary"
+og_title = "WebSocket: what it is, and its use in 1 project"
+og_description = "A protocol for a persistent, two-way connection between browser and server over a single TCP socket. Appears beside Commit, Data visualisation and FastAPI."
 og_image = "og/glossary-websocket.png"
 keywords = ["WebSocket", "Technology", "Glossary", "Tomas Korcak"]
 

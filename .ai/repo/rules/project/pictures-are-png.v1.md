@@ -7,7 +7,7 @@ description: No tracked file is a JPEG and no source names one; every picture a 
 statement: Keep every picture of the site a PNG (or an SVG) in this repository, never a JPEG by name, by first bytes or by media type; name a picture of another project only as this site's own copy (scripts/spotlight.mjs copies the spotlight's card to static/spotlight/<lang>.png); show a picture of another host only when data/pictures.toml lists the host with its reason, and remove the entry when no page needs it; and keep scripts/pictures.mjs, its --site check of the build and scripts/check-pictures.mjs passing.
 status: active
 class: blocking
-depends_on: [project.seo-derived@2, project.landing-contract@1, project.new-code-tested@1]
+depends_on: [project.seo-derived@3, project.landing-contract@1, project.new-code-tested@1]
 tags: [pictures, png, open-graph, landing, enforcement]
 
 x-majordomus:

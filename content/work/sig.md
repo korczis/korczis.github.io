@@ -12,7 +12,7 @@ tags = ["AI engineering", "Rust", "JavaScript", "TypeScript"]
 [extra]
 repo = "sig"
 seo_title = "SIG: AI engineering in Rust, 2026 · Tomas Korcak"
-og_title = "SIG: A receptionist that answers from the projects' own records, every fact with its file"
+og_title = "SIG: A receptionist that answers from the projects' own records"
 og_description = "A receptionist that answers from the projects' own records, every fact with its file. Live site. Source on GitHub. Supervised by Majordomus."
 og_image = "og/work-sig.png"
 schema = "project"

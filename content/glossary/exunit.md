@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "ExUnit (technology)"
+seo_title = "ExUnit: definition, sources and 1 project · Tomas Korcak"
 term = "exunit"
 kind = "technology"
 definition = "Elixir's built-in test framework: test cases, assertions, async tests and doctests."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "ExUnit on HexDocs", url = "https://hexdocs.pm/ex_unit/ExUnit.html" }
 pages = ["work/skull-elixir.md"]
 related = ["commit", "elixir", "open-source", "repository", "shell", "travis-ci"]
-og_title = "ExUnit: glossary"
+og_title = "ExUnit: what it is, and its use in 1 project"
+og_description = "Elixir's built-in test framework: test cases, assertions, async tests and doctests. Appears beside Commit, Elixir and Open source."
 og_image = "og/glossary-exunit.png"
 keywords = ["ExUnit", "Technology", "Glossary", "Tomas Korcak"]
 

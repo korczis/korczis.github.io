@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Three.js (technology)"
+seo_title = "Three.js: definition, sources and 5 projects · Tomas Korcak"
 term = "three-js"
 kind = "technology"
 definition = "A JavaScript 3D library over WebGL: scenes, cameras, meshes, materials and lights in the browser."
@@ -20,7 +20,8 @@ aliases = ["three.js"]
 reference = { title = "three.js manual", url = "https://threejs.org/manual/" }
 pages = ["work/algoglyph.md", "work/ctu-cz.md", "work/maze.md", "work/prismatic-boxer.md", "work/sonic-playground.md"]
 related = ["commit", "html", "javascript", "open-source", "repository", "data-visualisation", "apache-echarts", "axe-core"]
-og_title = "Three.js: glossary"
+og_title = "Three.js: what it is, and its use in 5 projects"
+og_description = "A JavaScript 3D library over WebGL: scenes, cameras, meshes, materials and lights in the browser. Appears beside Commit, HTML and JavaScript."
 og_image = "og/glossary-three-js.png"
 keywords = ["Three.js", "Technology", "Glossary", "Tomas Korcak"]
 

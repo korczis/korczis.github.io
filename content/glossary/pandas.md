@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "pandas (technology)"
+seo_title = "pandas: definition, sources and 2 projects · Tomas Korcak"
 term = "pandas"
 kind = "technology"
 definition = "The Python library for tabular data: data frames to load, clean, join, group and summarise datasets."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "pandas documentation", url = "https://pandas.pydata.org/docs/" }
 pages = ["work/apollo-box.md", "work/docker-datasciencetoolbox.md"]
 related = ["commit", "go", "jq", "nodejs", "numpy", "open-source", "python", "repository"]
-og_title = "pandas: glossary"
+og_title = "pandas: what it is, and its use in 2 projects"
+og_description = "The Python library for tabular data: data frames to load, clean, join, group and summarise datasets. Appears beside Commit, Go and jq."
 og_image = "og/glossary-pandas.png"
 keywords = ["pandas", "Technology", "Glossary", "Tomas Korcak"]
 

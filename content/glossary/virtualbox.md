@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "VirtualBox (technology)"
+seo_title = "VirtualBox: definition, sources and 2 projects · Tomas Korcak"
 term = "virtualbox"
 kind = "technology"
 definition = "Oracle's open-source hypervisor for desktop machines: virtual machines for development and testing, often driven by Vagrant."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "VirtualBox manual", url = "https://www.virtualbox.org/manual/" }
 pages = ["work/k8s-orbis-pictus.md", "work/server-archlinux.md"]
 related = ["ansible", "commit", "dockerfile", "open-source", "repository", "vagrant", "arch-linux", "cockpit"]
-og_title = "VirtualBox: glossary"
+og_title = "VirtualBox: what it is, and its use in 2 projects"
+og_description = "Oracle's open-source hypervisor for desktop machines: virtual machines for development and testing, often driven by Vagrant. Appears beside Ansible and Commit."
 og_image = "og/glossary-virtualbox.png"
 keywords = ["VirtualBox", "Technology", "Glossary", "Tomas Korcak"]
 

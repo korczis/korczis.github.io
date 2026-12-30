@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "ExDoc (technologie)"
+seo_title = "ExDoc: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "exdoc"
 kind = "technology"
 definition = "Generátor dokumentace pro Elixir: z dokumentace modulů a průvodců dělá HTML a EPUB dokumentaci na HexDocs."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "ExDoc on HexDocs", url = "https://hexdocs.pm/ex_doc/readme.html" }
 pages = ["work/distance-calculator.cs.md", "work/job-processor.cs.md"]
 related = ["commit", "elixir", "erlang", "gitlab-ci", "jason", "open-source", "repository", "cowboy"]
-og_title = "ExDoc: slovník"
+og_title = "ExDoc: co to je a použití v 2 projektech"
+og_description = "Generátor dokumentace pro Elixir: z dokumentace modulů a průvodců dělá HTML a EPUB dokumentaci na HexDocs. Objevuje se vedle: Commit, Elixir a Erlang."
 og_image = "og/cs-glossary-exdoc.png"
 keywords = ["ExDoc", "Technologie", "Slovník", "Tomáš Korčák"]
 

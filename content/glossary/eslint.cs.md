@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "ESLint (technologie)"
+seo_title = "ESLint: definice, zdroje a 3 projekty · Tomáš Korčák"
 term = "eslint"
 kind = "technology"
 definition = "Konfigurovatelný linter, který hledá chyby a vynucuje styl v kódu JavaScriptu a TypeScriptu."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "ESLint", url = "https://eslint.org/docs/latest/" }
 pages = ["work/babel-plugin-transform-graphql.cs.md", "work/dispatcher.cs.md", "work/peg-parser.cs.md"]
 related = ["commit", "javascript", "open-source", "repository", "babel", "gitlab-ci", "graphql", "html"]
-og_title = "ESLint: slovník"
+og_title = "ESLint: co to je a použití v 3 projektech"
+og_description = "Konfigurovatelný linter, který hledá chyby a vynucuje styl v kódu JavaScriptu a TypeScriptu. Objevuje se vedle: Commit, JavaScript a Open source."
 og_image = "og/cs-glossary-eslint.png"
 keywords = ["ESLint", "Technologie", "Slovník", "Tomáš Korčák"]
 

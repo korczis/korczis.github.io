@@ -10,7 +10,7 @@ tags = ["Slovník", "Koncept"]
 
 [extra]
 schema = "term"
-seo_title = "Web scraping (koncept)"
+seo_title = "Web scraping: definice, zdroje a použití · Tomáš Korčák"
 term = "web-scraping"
 kind = "concept"
 definition = "Programové získávání dat z webových stránek, od jednoduchých požadavků po řízený prohlížeč, v mezích podmínek webu a zákona."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Wikipedia: web scraping", url = "https://en.wikipedia.org/wiki/Web_scraping" }
 pages = ["services/_index.cs.md", "services/attack-surface.cs.md", "services/digital-investigation.cs.md", "skills/_index.cs.md", "skills/web-automation.cs.md"]
 related = ["attack-surface", "change-detection", "service", "alpine-js", "beneficial-ownership", "digital-forensics", "html", "javascript"]
-og_title = "Web scraping: slovník"
+og_title = "Web scraping: co to je a kde se používá"
+og_description = "Programové získávání dat z webových stránek, od jednoduchých požadavků po řízený prohlížeč, v mezích podmínek webu a zákona. Objevuje se vedle: Útočná plocha."
 og_image = "og/cs-glossary-web-scraping.png"
 keywords = ["Web scraping", "Koncept", "Slovník", "Tomáš Korčák"]
 

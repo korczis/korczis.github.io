@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Dialyzer (technologie)"
+seo_title = "Dialyzer: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "dialyzer"
 kind = "technology"
 definition = "Nástroj statické analýzy z Erlang/OTP, který pomocí success typingu nachází typové chyby a mrtvý kód."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Erlang/OTP: Dialyzer", url = "https://www.erlang.org/doc/apps/dialyzer/dialyzer.html" }
 pages = ["work/job-processor.cs.md"]
 related = ["commit", "cowboy", "credo", "elixir", "erlang", "exdoc", "gitlab-ci", "jason"]
-og_title = "Dialyzer: slovník"
+og_title = "Dialyzer: co to je a použití v 1 projektu"
+og_description = "Nástroj statické analýzy z Erlang/OTP, který pomocí success typingu nachází typové chyby a mrtvý kód. Objevuje se vedle: Commit, Cowboy a Credo."
 og_image = "og/cs-glossary-dialyzer.png"
 keywords = ["Dialyzer", "Technologie", "Slovník", "Tomáš Korčák"]
 

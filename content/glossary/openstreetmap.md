@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "OpenStreetMap (technology)"
+seo_title = "OpenStreetMap: definition, sources and 2 projects · Tomas Korcak"
 term = "openstreetmap"
 kind = "technology"
 definition = "The free, editable map of the world built by volunteers, with open data for geocoding, routing and tiles."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "OpenStreetMap wiki", url = "https://wiki.openstreetmap.org/" }
 pages = ["work/simple-geocoder.md"]
 related = ["cachex", "commit", "csv", "dockerfile", "eex", "elixir", "erlang", "nominatim"]
-og_title = "OpenStreetMap: glossary"
+og_title = "OpenStreetMap: what it is, and its use in 2 projects"
+og_description = "The free, editable map of the world built by volunteers, with open data for geocoding, routing and tiles. Appears beside Cachex, Commit and CSV."
 og_image = "og/glossary-openstreetmap.png"
 keywords = ["OpenStreetMap", "Technology", "Glossary", "Tomas Korcak"]
 

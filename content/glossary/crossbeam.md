@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Crossbeam (technology)"
+seo_title = "Crossbeam: definition, sources and 1 project · Tomas Korcak"
 term = "crossbeam"
 kind = "technology"
 definition = "Rust tools for concurrent programming: channels, scoped threads, lock-free queues and epoch-based memory reclamation."
@@ -20,7 +20,8 @@ aliases = ["crossbeam"]
 reference = { title = "Crossbeam on docs.rs", url = "https://docs.rs/crossbeam/" }
 pages = ["skills/change-monitoring.md", "work/streamflow.md"]
 related = ["clap", "csv", "bootstrap", "bower", "change-detection", "commit", "couchdb", "css"]
-og_title = "Crossbeam: glossary"
+og_title = "Crossbeam: what it is, and its use in 1 project"
+og_description = "Rust tools for concurrent programming: channels, scoped threads, lock-free queues and epoch-based memory reclamation. Appears beside clap, CSV and Bootstrap."
 og_image = "og/glossary-crossbeam.png"
 keywords = ["Crossbeam", "Technology", "Glossary", "Tomas Korcak"]
 

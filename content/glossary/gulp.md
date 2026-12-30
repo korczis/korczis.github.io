@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "gulp (technology)"
+seo_title = "gulp: definition, sources and 3 projects · Tomas Korcak"
 term = "gulp"
 kind = "technology"
 definition = "A streaming JavaScript build system whose tasks are code: files flow through plugins."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "gulp.js", url = "https://gulpjs.com/docs/en/getting-started/quick-start" }
 pages = ["work/lethe-it.md", "work/microcrawler-browser.md", "work/microscratch.md"]
 related = ["commit", "javascript", "open-source", "repository", "bootstrap", "css", "ember-js", "express"]
-og_title = "gulp: glossary"
+og_title = "gulp: what it is, and its use in 3 projects"
+og_description = "A streaming JavaScript build system whose tasks are code: files flow through plugins. Appears beside Commit, JavaScript and Open source."
 og_image = "og/glossary-gulp.png"
 keywords = ["gulp", "Technology", "Glossary", "Tomas Korcak"]
 

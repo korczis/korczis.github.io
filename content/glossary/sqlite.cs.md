@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "SQLite (technologie)"
+seo_title = "SQLite: definice, zdroje a 3 projekty · Tomáš Korčák"
 term = "sqlite"
 kind = "technology"
 definition = "Vestavěná SQL databáze v jediném souboru, bez serveru: nejrozšířenější databázový engine."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "SQLite documentation", url = "https://www.sqlite.org/docs.html" }
 pages = ["work/apollo-crawler.cs.md", "work/gooddata-rails-app.cs.md", "work/korczis-gitlab-io.cs.md"]
 related = ["commit", "open-source", "repository", "css", "gis", "ruby", "scss", "coffeescript"]
-og_title = "SQLite: slovník"
+og_title = "SQLite: co to je a použití v 3 projektech"
+og_description = "Vestavěná SQL databáze v jediném souboru, bez serveru: nejrozšířenější databázový engine. Objevuje se vedle: Commit, Open source a Repozitář."
 og_image = "og/cs-glossary-sqlite.png"
 keywords = ["SQLite", "Technologie", "Slovník", "Tomáš Korčák"]
 

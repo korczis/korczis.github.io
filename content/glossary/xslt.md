@@ -10,7 +10,7 @@ tags = ["Glossary", "Programming language"]
 
 [extra]
 schema = "term"
-seo_title = "XSLT (programming language)"
+seo_title = "XSLT: definition, sources and 1 project · Tomas Korcak"
 term = "xslt"
 kind = "language"
 definition = "A language that transforms XML documents into other XML, HTML or text by templates matched against the input tree."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "W3C XSLT 3.0", url = "https://www.w3.org/TR/xslt-30/" }
 pages = ["projects/data.md", "work/solr-core-minimal.md"]
 related = ["gis", "javascript", "repository", "commit", "css", "elixir", "html", "mcp"]
-og_title = "XSLT: glossary"
+og_title = "XSLT: what it is, and its use in 1 project"
+og_description = "A language that transforms XML documents into other XML, HTML or text by templates matched against the input tree. Appears beside GIS and JavaScript."
 og_image = "og/glossary-xslt.png"
 keywords = ["XSLT", "Programming language", "Glossary", "Tomas Korcak"]
 

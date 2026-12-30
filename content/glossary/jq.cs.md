@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "jq (technologie)"
+seo_title = "jq: definice, zdroje a 3 projekty · Tomáš Korčák"
 term = "jq"
 kind = "technology"
 definition = "Procesor pro příkazovou řádku, který filtruje a transformuje JSON malým funkcionálním jazykem."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "jq manual", url = "https://jqlang.github.io/jq/manual/" }
 pages = ["skills/narrative-analysis.cs.md", "work/apollo-box.cs.md", "work/docker-datasciencetoolbox.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md"]
 related = ["commit", "nodejs", "open-source", "python", "repository", "alpine-js", "axe-core", "claude-code"]
-og_title = "jq: slovník"
+og_title = "jq: co to je a použití v 3 projektech"
+og_description = "Procesor pro příkazovou řádku, který filtruje a transformuje JSON malým funkcionálním jazykem. Objevuje se vedle: Commit, Node.js a Open source."
 og_image = "og/cs-glossary-jq.png"
 keywords = ["jq", "Technologie", "Slovník", "Tomáš Korčák"]
 

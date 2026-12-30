@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Cockpit (technology)"
+seo_title = "Cockpit: definition, sources and 2 projects · Tomas Korcak"
 term = "cockpit"
 kind = "technology"
 definition = "A web console for Linux servers: services, logs, storage, networking and containers administered from the browser."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Cockpit project", url = "https://cockpit-project.org/" }
 pages = ["skills/ai-transformation.md", "work/server-archlinux.md", "work/server-atomic.md"]
 related = ["ansible", "dockerfile", "shell", "arch-linux", "commit", "open-source", "repository", "ai-agent"]
-og_title = "Cockpit: glossary"
+og_title = "Cockpit: what it is, and its use in 2 projects"
+og_description = "A web console for Linux servers: services, logs, storage, networking and containers administered from the browser. Appears beside Ansible, Dockerfile and Shell."
 og_image = "og/glossary-cockpit.png"
 keywords = ["Cockpit", "Technology", "Glossary", "Tomas Korcak"]
 

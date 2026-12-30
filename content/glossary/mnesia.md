@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Mnesia (technology)"
+seo_title = "Mnesia: definition, sources and 1 project · Tomas Korcak"
 term = "mnesia"
 kind = "technology"
 definition = "The distributed database built into Erlang/OTP: tables of Erlang terms, in memory or on disk, replicated across nodes with transactions."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Erlang/OTP: Mnesia user's guide", url = "https://www.erlang.org/doc/apps/mnesia/mnesia_overview.html" }
 pages = ["work/edna.md"]
 related = ["ai-agent", "commit", "elixir", "erlang", "llm", "open-source", "phoenix", "postgresql"]
-og_title = "Mnesia: glossary"
+og_title = "Mnesia: what it is, and its use in 1 project"
+og_description = "The distributed database built into Erlang/OTP: tables of Erlang terms, in memory or on disk, replicated across nodes with transactions."
 og_image = "og/glossary-mnesia.png"
 keywords = ["Mnesia", "Technology", "Glossary", "Tomas Korcak"]
 

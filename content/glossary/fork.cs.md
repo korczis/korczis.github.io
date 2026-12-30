@@ -10,7 +10,7 @@ tags = ["Slovník", "Koncept"]
 
 [extra]
 schema = "term"
-seo_title = "Fork (koncept)"
+seo_title = "Fork: definice, zdroje a použití · Tomáš Korčák"
 term = "fork"
 kind = "concept"
 definition = "Kopie cizího repozitáře pod vlastním účtem. Tento web vypíše fork jen tehdy, když svůj upstream rozšiřuje a jmenuje, a počítá jen to, co přidal."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "GitHub Docs: about forks", url = "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/about-forks" }
 pages = ["_index.cs.md", "blog/every-flag-of-masscan-typed.cs.md", "repositories/_index.cs.md", "work/_index.cs.md"]
 related = ["commit", "mirror", "repository", "mcp", "open-source", "rust", "ai-agent", "apache-echarts"]
-og_title = "Fork: slovník"
+og_title = "Fork: co to je a kde se používá"
+og_description = "Kopie cizího repozitáře pod vlastním účtem. Tento web vypíše fork jen tehdy, když svůj upstream rozšiřuje a jmenuje, a počítá jen to, co přidal."
 og_image = "og/cs-glossary-fork.png"
 keywords = ["Fork", "Koncept", "Slovník", "Tomáš Korčák"]
 

@@ -5,7 +5,7 @@ template = "lesson.html"
 weight = 1
 
 [extra]
-og_title = "Lekce: obrázek, který nikdo nekreslí, vzniká z textu, vedle něhož stojí"
+og_title = "Lekce: obrázek, který nikdo nekreslí, vzniká z textu vedle sebe"
 og_image = "og/cs-academy-picture-from-text.png"
 schema = "lesson"
 demo = "picture"

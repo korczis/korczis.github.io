@@ -10,7 +10,7 @@ tags = ["Glossary", "Concept"]
 
 [extra]
 schema = "term"
-seo_title = "Data visualisation (concept)"
+seo_title = "Data visualisation: definition, sources and use · Tomas Korcak"
 term = "data-visualisation"
 kind = "concept"
 definition = "Turning numbers into pictures people can read at a glance: here spirals, bubbles, streams and graphs, each drawn from measured data."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Data visualization (Wikipedia)", url = "https://en.wikipedia.org/wiki/Data_and_information_visualization" }
 pages = ["_index.md", "blog/a-grammar-from-music-to-picture.md", "blog/guess-first-then-run-both.md", "blog/one-machine-more.md", "blog/six-push-ups-counted-as-fifteen.md", "projects/_index.md", "projects/media.md", "projects/science.md", "services/_index.md", "services/interactive-data-products.md", "skills/_index.md", "skills/interactive-visualisation.md", "work/algoglyph.md", "work/algorithms-ruby.md", "work/algorithms.md", "work/big-png.md", "work/brepta.md", "work/catharsis-as-a-service.md", "work/distance-calculator.md", "work/dj-schnapps.md", "work/graph-flow.md", "work/haskell-world.md", "work/majordomus-reel.md", "work/maze-js.md", "work/maze-rs.md", "work/maze.md", "work/openttd-prismatic-bridge.md", "work/oscilla.md", "work/prismatic-blog.md", "work/prismatic-boxer.md", "work/rustas.md", "work/sonic-playground.md", "work/talkie.md", "work/waveglass.md"]
 related = ["repository", "commit", "open-source", "javascript", "html", "flowbite-pro", "github-actions", "github-pages"]
-og_title = "Data visualisation: glossary"
+og_title = "Data visualisation: what it is and where it is used"
+og_description = "Turning numbers into pictures people can read at a glance: here spirals, bubbles, streams and graphs, each drawn from measured data. Appears beside Repository."
 og_image = "og/glossary-data-visualisation.png"
 keywords = ["Data visualisation", "Concept", "Glossary", "Tomas Korcak"]
 

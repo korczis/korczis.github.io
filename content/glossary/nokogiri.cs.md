@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Nokogiri (technologie)"
+seo_title = "Nokogiri: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "nokogiri"
 kind = "technology"
 definition = "Parser HTML a XML pro Ruby nad libxml2: dotazy CSS a XPath nad stromem dokumentu, základ většiny scraperů v Ruby."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Nokogiri", url = "https://nokogiri.org/" }
 pages = ["work/esri.cs.md", "work/zeman-ucet.cs.md"]
 related = ["commit", "open-source", "repository", "ruby", "csv", "gis", "gli", "json"]
-og_title = "Nokogiri: slovník"
+og_title = "Nokogiri: co to je a použití v 2 projektech"
+og_description = "Parser HTML a XML pro Ruby nad libxml2: dotazy CSS a XPath nad stromem dokumentu, základ většiny scraperů v Ruby. Objevuje se vedle: Commit a Open source."
 og_image = "og/cs-glossary-nokogiri.png"
 keywords = ["Nokogiri", "Technologie", "Slovník", "Tomáš Korčák"]
 

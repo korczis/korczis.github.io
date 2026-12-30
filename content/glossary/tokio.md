@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Tokio (technology)"
+seo_title = "Tokio: definition, sources and 2 projects · Tomas Korcak"
 term = "tokio"
 kind = "technology"
 definition = "The asynchronous runtime for Rust: an event loop, tasks, timers and non-blocking I/O for network services."
@@ -20,7 +20,8 @@ aliases = ["tokio"]
 reference = { title = "Tokio tutorial", url = "https://tokio.rs/tokio/tutorial" }
 pages = ["work/astudo.md", "work/streamflow.md"]
 related = ["commit", "open-source", "repository", "rust", "clap", "crossbeam", "css", "csv"]
-og_title = "Tokio: glossary"
+og_title = "Tokio: what it is, and its use in 2 projects"
+og_description = "The asynchronous runtime for Rust: an event loop, tasks, timers and non-blocking I/O for network services. Appears beside Commit, Open source and Repository."
 og_image = "og/glossary-tokio.png"
 keywords = ["Tokio", "Technology", "Glossary", "Tomas Korcak"]
 

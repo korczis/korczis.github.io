@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Helm (technologie)"
+seo_title = "Helm: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "helm"
 kind = "technology"
 definition = "Správce balíčků pro Kubernetes: charty, které šablonují, verzují a instalují sady prostředků clusteru."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Helm documentation", url = "https://helm.sh/docs/" }
 pages = ["work/cluster-kubernetes.cs.md"]
 related = ["commit", "couchbase", "elasticsearch", "etcd", "fluentd", "grafana", "kibana", "kubernetes"]
-og_title = "Helm: slovník"
+og_title = "Helm: co to je a použití v 1 projektu"
+og_description = "Správce balíčků pro Kubernetes: charty, které šablonují, verzují a instalují sady prostředků clusteru. Objevuje se vedle: Commit, Couchbase a Elasticsearch."
 og_image = "og/cs-glossary-helm.png"
 keywords = ["Helm", "Technologie", "Slovník", "Tomáš Korčák"]
 

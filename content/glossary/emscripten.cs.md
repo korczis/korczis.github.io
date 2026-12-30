@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Emscripten (technologie)"
+seo_title = "Emscripten: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "emscripten"
 kind = "technology"
 definition = "Kompilátorová sada, která převádí C a C++ do WebAssembly a JavaScriptu pro prohlížeč."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Emscripten documentation", url = "https://emscripten.org/docs/" }
 pages = ["work/skull-emscripten.cs.md"]
 related = ["commit", "cpp", "javascript", "makefile", "open-source", "repository"]
-og_title = "Emscripten: slovník"
+og_title = "Emscripten: co to je a použití v 1 projektu"
+og_description = "Kompilátorová sada, která převádí C a C++ do WebAssembly a JavaScriptu pro prohlížeč. Objevuje se vedle: Commit, C++ a JavaScript."
 og_image = "og/cs-glossary-emscripten.png"
 keywords = ["Emscripten", "Technologie", "Slovník", "Tomáš Korčák"]
 

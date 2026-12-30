@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Travis CI (technology)"
+seo_title = "Travis CI: definition, sources and 24 projects · Tomas Korcak"
 term = "travis-ci"
 kind = "technology"
 definition = "A hosted continuous-integration service that built and tested open-source repositories on every push, configured by a .travis.yml file."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Travis CI documentation", url = "https://docs.travis-ci.com/" }
 pages = ["skills/infrastructure-osint.md", "work/algorithms.md", "work/apollocrawler-com.md", "work/charon.md", "work/esri.md", "work/generator-microscratch.md", "work/generator-the-scratch.md", "work/gooddata-connectors-metadata.md", "work/gooddata-ruby-examples.md", "work/grache.md", "work/lola.md", "work/magic.md", "work/peacemaker.md", "work/rustas.md", "work/rustler-test.md", "work/skull-c.md", "work/skull-cpp.md", "work/skull-elixir.md", "work/skull-erlang.md", "work/skull-haskell.md", "work/skull-java.md", "work/skull-nodejs.md", "work/skull-ruby.md", "work/skull.md", "work/web-spa.md"]
 related = ["commit", "open-source", "repository", "javascript", "ruby", "c", "cmake", "nodejs"]
-og_title = "Travis CI: glossary"
+og_title = "Travis CI: what it is, and its use in 24 projects"
+og_description = "A hosted continuous-integration service that built and tested open-source repositories on every push, configured by a .travis.yml file. Appears beside Commit."
 og_image = "og/glossary-travis-ci.png"
 keywords = ["Travis CI", "Technology", "Glossary", "Tomas Korcak"]
 

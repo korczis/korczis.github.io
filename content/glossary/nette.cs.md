@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Nette (technologie)"
+seo_title = "Nette: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "nette"
 kind = "technology"
 definition = "PHP framework z Česka pro webové aplikace vykreslované na serveru: presentery odpovídají na požadavky, kontejner propojuje služby a stránky vykresluje Latte."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Nette documentation", url = "https://doc.nette.org/en/" }
 pages = ["projects/web.cs.md", "work/nette-benchmark.cs.md"]
 related = ["alpine-js", "dockerfile", "elixir", "flowbite-pro", "html", "javascript", "php", "playwright"]
-og_title = "Nette: slovník"
+og_title = "Nette: co to je a použití v 1 projektu"
+og_description = "PHP framework z Česka pro webové aplikace vykreslované na serveru: presentery odpovídají na požadavky, kontejner propojuje služby a stránky vykresluje Latte."
 og_image = "og/cs-glossary-nette.png"
 keywords = ["Nette", "Technologie", "Slovník", "Tomáš Korčák"]
 

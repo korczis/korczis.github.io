@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Raspberry Pi (technology)"
+seo_title = "Raspberry Pi: definition, sources and 1 project · Tomas Korcak"
 term = "raspberry-pi"
 kind = "technology"
 definition = "A credit-card-sized single-board Linux computer with GPIO pins, used for hardware projects and small servers."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Raspberry Pi documentation", url = "https://www.raspberrypi.com/documentation/" }
 pages = ["work/malina.md"]
 related = ["commit", "open-source", "repository", "shell"]
-og_title = "Raspberry Pi: glossary"
+og_title = "Raspberry Pi: what it is, and its use in 1 project"
+og_description = "A credit-card-sized single-board Linux computer with GPIO pins, used for hardware projects and small servers. Appears beside Commit, Open source and Repository."
 og_image = "og/glossary-raspberry-pi.png"
 keywords = ["Raspberry Pi", "Technology", "Glossary", "Tomas Korcak"]
 

@@ -1,8 +1,8 @@
 {
   "schema": "korczis-hub-quality/v1",
   "about": "The quality ratchet of the site (scripts/quality.mjs, rule project.quality-ratchet): each metric's bar is the best value written; the gate fails when a hard metric falls below it. Written by node scripts/quality.mjs --write, never by hand.",
-  "measured_at": "2026-12-30T09:50:51.383Z",
-  "commit": "a17af73a17bafd3e15c66d2fd98e502052c115f0",
+  "measured_at": "2026-12-30T12:13:41.083Z",
+  "commit": "36c4354fac3295d42a41850a8bd3ba38512f3668",
   "metrics": [
     {
       "id": "dossiers.count",
@@ -101,7 +101,7 @@
       "unit": "share",
       "tolerance": 0,
       "margin": 0,
-      "why": "Every Open Graph card is rendered here from front matter (npm run og)."
+      "why": "Every Open Graph card is drawn here by every build, from the data of its page."
     },
     {
       "id": "og.own",
@@ -110,7 +110,7 @@
       "unit": "share",
       "tolerance": 0,
       "margin": 0,
-      "why": "Every indexable page has a card of its own; only pages outside the sitemap may share one."
+      "why": "Every indexable page has a card of its own, the not-found page too."
     },
     {
       "id": "i18n.parity",

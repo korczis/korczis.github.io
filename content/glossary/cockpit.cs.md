@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Cockpit (technologie)"
+seo_title = "Cockpit: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "cockpit"
 kind = "technology"
 definition = "Webová konzole pro linuxové servery: služby, logy, úložiště, síť a kontejnery spravované z prohlížeče."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Cockpit project", url = "https://cockpit-project.org/" }
 pages = ["skills/ai-transformation.cs.md", "work/server-archlinux.cs.md", "work/server-atomic.cs.md"]
 related = ["ansible", "dockerfile", "shell", "arch-linux", "commit", "open-source", "repository", "ai-agent"]
-og_title = "Cockpit: slovník"
+og_title = "Cockpit: co to je a použití v 2 projektech"
+og_description = "Webová konzole pro linuxové servery: služby, logy, úložiště, síť a kontejnery spravované z prohlížeče. Objevuje se vedle: Ansible, Dockerfile a Shell."
 og_image = "og/cs-glossary-cockpit.png"
 keywords = ["Cockpit", "Technologie", "Slovník", "Tomáš Korčák"]
 

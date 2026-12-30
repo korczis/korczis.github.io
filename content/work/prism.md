@@ -12,7 +12,7 @@ tags = ["Tools"]
 [extra]
 repo = "prism"
 seo_title = "prism: Tools, 2024–2026 · Tomas Korcak"
-og_title = "prism: PRISM is an advanced system for behavioral analysis, pattern recognition"
+og_title = "prism: PRISM is an advanced system for behavioral analysis"
 og_description = "prism: Tools, 2024–2026, active in the last 12 months. Source on GitLab."
 og_image = "og/work-prism.png"
 schema = "project"

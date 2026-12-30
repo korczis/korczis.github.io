@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Absinthe (technology)"
+seo_title = "Absinthe: definition, sources and 4 projects · Tomas Korcak"
 term = "absinthe"
 kind = "technology"
 definition = "The GraphQL toolkit for Elixir: a schema in Elixir code that resolves queries, mutations and subscriptions."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Absinthe documentation", url = "https://hexdocs.pm/absinthe/" }
 pages = ["work/gooddata-graphql.md", "work/mapoffacts.md", "work/the-scratch.md", "work/zaas.md"]
 related = ["commit", "elixir", "graphql", "html", "javascript", "open-source", "phoenix", "repository"]
-og_title = "Absinthe: glossary"
+og_title = "Absinthe: what it is, and its use in 4 projects"
+og_description = "The GraphQL toolkit for Elixir: a schema in Elixir code that resolves queries, mutations and subscriptions. Appears beside Commit, Elixir and GraphQL."
 og_image = "og/glossary-absinthe.png"
 keywords = ["Absinthe", "Technology", "Glossary", "Tomas Korcak"]
 

@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Elasticsearch (technology)"
+seo_title = "Elasticsearch: definition, sources and 8 projects · Tomas Korcak"
 term = "elasticsearch"
 kind = "technology"
 definition = "A distributed search and analytics engine over JSON documents, with full-text search and aggregations."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Elasticsearch Guide", url = "https://www.elastic.co/guide/en/elasticsearch/reference/current/index.html" }
 pages = ["work/cluster-kubernetes.md", "work/docks.md", "work/happ.md", "work/jetel.md", "work/microcrawler-elixir.md", "work/microcrawler-js.md", "work/server-ansible.md", "work/test-elixir.md"]
 related = ["commit", "open-source", "repository", "shell", "couchbase", "dockerfile", "kibana", "postgresql"]
-og_title = "Elasticsearch: glossary"
+og_title = "Elasticsearch: what it is, and its use in 8 projects"
+og_description = "A distributed search and analytics engine over JSON documents, with full-text search and aggregations. Appears beside Commit, Open source and Repository."
 og_image = "og/glossary-elasticsearch.png"
 keywords = ["Elasticsearch", "Technology", "Glossary", "Tomas Korcak"]
 

@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "WebGL (technologie)"
+seo_title = "WebGL: definice, zdroje a 3 projekty · Tomáš Korčák"
 term = "webgl"
 kind = "technology"
 definition = "API prohlížeče pro 2D a 3D grafiku akcelerovanou GPU, založené na OpenGL ES a kreslené do canvasu."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "MDN: WebGL", url = "https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API" }
 pages = ["blog/a-grammar-from-music-to-picture.cs.md", "blog/withheld-until-it-is-safe.cs.md", "work/maze.cs.md", "work/sonic-playground.cs.md"]
 related = ["javascript", "data-visualisation", "blog", "commit", "css", "elixir", "html", "open-source"]
-og_title = "WebGL: slovník"
+og_title = "WebGL: co to je a použití v 3 projektech"
+og_description = "API prohlížeče pro 2D a 3D grafiku akcelerovanou GPU, založené na OpenGL ES a kreslené do canvasu. Objevuje se vedle: JavaScript, Vizualizace dat a Blog."
 og_image = "og/cs-glossary-webgl.png"
 keywords = ["WebGL", "Technologie", "Slovník", "Tomáš Korčák"]
 

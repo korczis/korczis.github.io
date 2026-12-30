@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Qt (technology)"
+seo_title = "Qt: definition, sources and 1 project · Tomas Korcak"
 term = "qt"
 kind = "technology"
 definition = "A cross-platform C++ framework for graphical applications: widgets, QML, signals and slots."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Qt documentation", url = "https://doc.qt.io/" }
 pages = ["work/happ.md"]
 related = ["c", "cmake", "commit", "cpp", "dockerfile", "elasticsearch", "elixir", "gitlab-ci"]
-og_title = "Qt: glossary"
+og_title = "Qt: what it is, and its use in 1 project"
+og_description = "A cross-platform C++ framework for graphical applications: widgets, QML, signals and slots. Appears beside C, CMake and Commit."
 og_image = "og/glossary-qt.png"
 keywords = ["Qt", "Technology", "Glossary", "Tomas Korcak"]
 

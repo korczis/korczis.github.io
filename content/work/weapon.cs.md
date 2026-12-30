@@ -12,7 +12,7 @@ tags = ["Bezpečnost a OSINT", "Rust", "JavaScript", "HTML"]
 [extra]
 repo = "weapon"
 seo_title = "weapon: Bezpečnost a OSINT, Rust, 2026 · Tomáš Korčák"
-og_title = "weapon: Nástroj pro penetrační testy v Rustu, jehož příkaz scan drží dohodnutý rozsah"
+og_title = "weapon: Nástroj pro penetrační testy v Rustu"
 og_description = "Nástroj pro penetrační testy v Rustu, jehož příkaz scan drží dohodnutý rozsah. Živý web. Zdrojový kód: GitHub. Pod dohledem Majordomu."
 og_image = "og/cs-work-weapon.png"
 schema = "project"

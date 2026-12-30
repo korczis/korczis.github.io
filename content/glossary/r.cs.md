@@ -10,7 +10,7 @@ tags = ["Slovník", "Programovací jazyk"]
 
 [extra]
 schema = "term"
-seo_title = "R (programovací jazyk)"
+seo_title = "R (programovací jazyk): definice, zdroje a použití · Tomáš Korčák"
 term = "r"
 kind = "language"
 definition = "Jazyk a prostředí pro statistiku a analýzu dat, s grafy a rozsáhlou knihovnou statistických metod."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "The R Project", url = "https://www.r-project.org/about.html" }
 pages = ["projects/data.cs.md", "work/apollo-box.cs.md", "work/datascience.cs.md", "work/zeman-ucet.cs.md"]
 related = ["repository", "commit", "gis", "open-source", "shell", "python", "ruby", "csv"]
-og_title = "R: slovník"
+og_title = "R: co to je a použití v 3 projektech"
+og_description = "Jazyk a prostředí pro statistiku a analýzu dat, s grafy a rozsáhlou knihovnou statistických metod. Objevuje se vedle: Repozitář, Commit a GIS."
 og_image = "og/cs-glossary-r.png"
 keywords = ["R (programovací jazyk)", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
 

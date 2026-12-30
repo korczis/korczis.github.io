@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "gulp (technologie)"
+seo_title = "gulp: definice, zdroje a 3 projekty · Tomáš Korčák"
 term = "gulp"
 kind = "technology"
 definition = "Streamovací build systém pro JavaScript, jehož úlohy jsou kód: soubory proudí přes pluginy."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "gulp.js", url = "https://gulpjs.com/docs/en/getting-started/quick-start" }
 pages = ["work/lethe-it.cs.md", "work/microcrawler-browser.cs.md", "work/microscratch.cs.md"]
 related = ["commit", "javascript", "open-source", "repository", "bootstrap", "css", "ember-js", "express"]
-og_title = "gulp: slovník"
+og_title = "gulp: co to je a použití v 3 projektech"
+og_description = "Streamovací build systém pro JavaScript, jehož úlohy jsou kód: soubory proudí přes pluginy. Objevuje se vedle: Commit, JavaScript a Open source."
 og_image = "og/cs-glossary-gulp.png"
 keywords = ["gulp", "Technologie", "Slovník", "Tomáš Korčák"]
 

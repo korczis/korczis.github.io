@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "ESLint (technology)"
+seo_title = "ESLint: definition, sources and 3 projects · Tomas Korcak"
 term = "eslint"
 kind = "technology"
 definition = "A configurable linter that finds problems and enforces style in JavaScript and TypeScript code."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "ESLint", url = "https://eslint.org/docs/latest/" }
 pages = ["work/babel-plugin-transform-graphql.md", "work/dispatcher.md", "work/peg-parser.md"]
 related = ["commit", "javascript", "open-source", "repository", "babel", "gitlab-ci", "graphql", "html"]
-og_title = "ESLint: glossary"
+og_title = "ESLint: what it is, and its use in 3 projects"
+og_description = "A configurable linter that finds problems and enforces style in JavaScript and TypeScript code. Appears beside Commit, JavaScript and Open source."
 og_image = "og/glossary-eslint.png"
 keywords = ["ESLint", "Technology", "Glossary", "Tomas Korcak"]
 

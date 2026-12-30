@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Jest (technology)"
+seo_title = "Jest: definition, sources and 2 projects · Tomas Korcak"
 term = "jest"
 kind = "technology"
 definition = "A JavaScript test framework with assertions, mocks and snapshot tests in one package."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Jest documentation", url = "https://jestjs.io/docs/getting-started" }
 pages = ["skills/chain-of-custody.md", "work/bcnode-old.md", "work/peg-parser.md"]
 related = ["babel", "javascript", "commit", "dockerfile", "flow", "grpc", "libp2p", "nodejs"]
-og_title = "Jest: glossary"
+og_title = "Jest: what it is, and its use in 2 projects"
+og_description = "A JavaScript test framework with assertions, mocks and snapshot tests in one package. Appears beside Babel, JavaScript and Commit."
 og_image = "og/glossary-jest.png"
 keywords = ["Jest", "Technology", "Glossary", "Tomas Korcak"]
 

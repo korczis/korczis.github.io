@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Ollama (technology)"
+seo_title = "Ollama: definition, sources and use · Tomas Korcak"
 term = "ollama"
 kind = "technology"
 definition = "A runtime that serves open language models on local hardware, so sensitive material never leaves the machine."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Ollama", url = "https://ollama.com/" }
 pages = ["services/decision-support-ai.md", "services/reputation-intelligence.md"]
 related = ["claude-api", "decision-support-system", "elixir", "phoenix", "service", "ai-agent", "audit-trail", "broadway"]
-og_title = "Ollama: glossary"
+og_title = "Ollama: what it is and where it is used"
+og_description = "A runtime that serves open language models on local hardware, so sensitive material never leaves the machine. Appears beside Claude API."
 og_image = "og/glossary-ollama.png"
 keywords = ["Ollama", "Technology", "Glossary", "Tomas Korcak"]
 

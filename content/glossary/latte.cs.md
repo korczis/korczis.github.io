@@ -10,7 +10,7 @@ tags = ["Slovník", "Programovací jazyk"]
 
 [extra]
 schema = "term"
-seo_title = "Latte (programovací jazyk)"
+seo_title = "Latte: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "latte"
 kind = "language"
 definition = "Šablonovací jazyk frameworku Nette. Šablony kompiluje do PHP a každou vypsanou hodnotu ošetřuje podle toho, kde v HTML stojí."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Latte documentation", url = "https://latte.nette.org/en/" }
 pages = ["work/nette-benchmark.cs.md"]
 related = ["alpine-js", "apache-echarts", "axum", "commit", "dockerfile", "eex", "elixir", "flowbite-pro"]
-og_title = "Latte: slovník"
+og_title = "Latte: co to je a použití v 1 projektu"
+og_description = "Šablonovací jazyk frameworku Nette. Šablony kompiluje do PHP a každou vypsanou hodnotu ošetřuje podle toho, kde v HTML stojí. Objevuje se vedle: Alpine.js."
 og_image = "og/cs-glossary-latte.png"
 keywords = ["Latte", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
 

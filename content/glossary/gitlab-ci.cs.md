@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "GitLab CI (technologie)"
+seo_title = "GitLab CI: definice, zdroje a 12 projektů · Tomáš Korčák"
 term = "gitlab-ci"
 kind = "technology"
 definition = "Pipeline vestavěné v GitLabu: úlohy popsané v .gitlab-ci.yml běží při každém pushi a merge requestu."
@@ -20,7 +20,8 @@ aliases = ["GitLab CI/CD"]
 reference = { title = "GitLab CI/CD", url = "https://docs.gitlab.com/ee/ci/" }
 pages = ["skills/media-forensics.cs.md", "work/dispatcher.cs.md", "work/distance-calculator.cs.md", "work/dj-schnapps.cs.md", "work/happ.cs.md", "work/hydra.cs.md", "work/job-processor.cs.md", "work/korczis-gitlab-io.cs.md", "work/kuzu-ex.cs.md", "work/llm.cs.md", "work/meili-rsex.cs.md", "work/prismatic.cs.md", "work/u-tygra.cs.md"]
 related = ["commit", "open-source", "repository", "elixir", "css", "jason", "javascript", "phoenix"]
-og_title = "GitLab CI: slovník"
+og_title = "GitLab CI: co to je a použití v 12 projektech"
+og_description = "Pipeline vestavěné v GitLabu: úlohy popsané v .gitlab-ci.yml běží při každém pushi a merge requestu. Objevuje se vedle: Commit, Open source a Repozitář."
 og_image = "og/cs-glossary-gitlab-ci.png"
 keywords = ["GitLab CI", "Technologie", "Slovník", "Tomáš Korčák"]
 

@@ -10,7 +10,7 @@ tags = ["Slovník", "Koncept"]
 
 [extra]
 schema = "term"
-seo_title = "Digitální forenzní analýza (koncept)"
+seo_title = "Digitální forenzní analýza: definice · Tomáš Korčák"
 term = "digital-forensics"
 kind = "concept"
 definition = "Získávání a zkoumání digitálních důkazů tak, aby to, co ukazují, i způsob, jak byly získány, obstály při zpochybnění."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "NIST: digital forensics", url = "https://www.nist.gov/digital-evidence" }
 pages = ["services/_index.cs.md", "services/digital-forensics.cs.md", "services/digital-investigation.cs.md", "skills/_index.cs.md", "skills/media-forensics.cs.md"]
 related = ["attack-surface", "service", "audit-trail", "beneficial-ownership", "chain-of-custody", "change-detection", "elixir", "knowledge-graph"]
-og_title = "Digitální forenzní analýza: slovník"
+og_title = "Digitální forenzní analýza: co to je a kde se používá"
+og_description = "Získávání a zkoumání digitálních důkazů tak, aby to, co ukazují, i způsob, jak byly získány, obstály při zpochybnění. Objevuje se vedle: Útočná plocha a Služba."
 og_image = "og/cs-glossary-digital-forensics.png"
 keywords = ["Digitální forenzní analýza", "Digital forensics", "Koncept", "Slovník", "Tomáš Korčák"]
 

@@ -10,7 +10,7 @@ tags = ["Glossary", "Concept"]
 
 [extra]
 schema = "term"
-seo_title = "WCAG (concept)"
+seo_title = "WCAG: definition, sources and use · Tomas Korcak"
 term = "wcag"
 kind = "concept"
 definition = "The Web Content Accessibility Guidelines; every page here is checked against WCAG 2.2 level AA before it ships."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "W3C: WCAG 2.2", url = "https://www.w3.org/TR/WCAG22/" }
 pages = ["_index.md", "blog/withheld-until-it-is-safe.md", "hire-machines.md"]
 related = ["ai-agent", "front-matter", "json-ld", "open-graph", "apache-echarts", "audit-trail", "blog", "commit"]
-og_title = "WCAG: glossary"
+og_title = "WCAG: what it is and where it is used"
+og_description = "The Web Content Accessibility Guidelines; every page here is checked against WCAG 2.2 level AA before it ships. Appears beside AI agent and Front matter."
 og_image = "og/glossary-wcag.png"
 keywords = ["WCAG", "Concept", "Glossary", "Tomas Korcak"]
 

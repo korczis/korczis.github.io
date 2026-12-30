@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "JSON Schema (technology)"
+seo_title = "JSON Schema: definition, sources and 4 projects · Tomas Korcak"
 term = "json-schema"
 kind = "technology"
 definition = "A vocabulary for describing and validating the structure of JSON documents."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "JSON Schema", url = "https://json-schema.org/" }
 pages = ["work/comtesse.md", "work/prismatic-majordomus.md", "work/sonic-playground.md", "work/vomaste-cz.md"]
 related = ["commit", "open-source", "repository", "shell", "css", "github-pages", "html", "javascript"]
-og_title = "JSON Schema: glossary"
+og_title = "JSON Schema: what it is, and its use in 4 projects"
+og_description = "A vocabulary for describing and validating the structure of JSON documents. Appears beside Commit, Open source and Repository."
 og_image = "og/glossary-json-schema.png"
 keywords = ["JSON Schema", "Technology", "Glossary", "Tomas Korcak"]
 

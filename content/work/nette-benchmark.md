@@ -12,7 +12,7 @@ tags = ["Web", "JavaScript", "Latte", "HTML"]
 [extra]
 repo = "nette-benchmark"
 seo_title = "Nette benchmark: Web in JavaScript, 2026 · Tomas Korcak"
-og_title = "Nette benchmark: What rendering a page on every request costs, measured instead of argued"
+og_title = "Nette benchmark: What rendering a page on every request costs"
 og_description = "What rendering a page on every request costs, measured instead of argued. Live site. Source on GitHub."
 og_image = "og/work-nette-benchmark.png"
 schema = "project"

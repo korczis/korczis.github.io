@@ -165,7 +165,7 @@ export function ownCards(site, base, routes, heads) {
 // Every tag a page's head must carry, whatever its kind: a link preview needs all of them.
 export const HEAD_TAGS = ['description', 'robots', 'og:title', 'og:description', 'og:url', 'og:type', 'og:site_name',
   'og:locale', 'og:image', 'og:image:alt', 'og:image:type', 'og:image:width', 'og:image:height', 'twitter:card',
-  'twitter:title', 'twitter:description', 'twitter:image', 'twitter:image:alt', 'theme-color'];
+  'twitter:title', 'twitter:description', 'twitter:image', 'twitter:image:alt', 'twitter:label1', 'twitter:data1', 'theme-color'];
 const CARD = { width: 1200, height: 630 };
 
 // The findings of one route as the browser saw it. tests/e2e/routes.spec.mjs gathers `seen`:
@@ -178,10 +178,10 @@ const CARD = { width: 1200, height: 630 };
 //   pictures   every picture that did not load        errors   console and page errors, failed
 //              requests to this site
 // `heads` is what every built head says (headsOf), `owners` how many pages name each card
-// (cardOwners), `home` the landing's { image, lang }: GitHub Pages answers every missing address with
-// the one 404.html, so the not-found page's head (its card, its og:locale) is the default language's
-// in every language; its text and <html lang> follow the address (site.js localise404).
-export function judgePage(seen, route, { base, heads, owners, home }) {
+// (cardOwners), `home` the landing's { lang }, `lost` the not-found page's card: GitHub Pages answers
+// every missing address with the one 404.html, so its head (its card, its og:locale) is the default
+// language's in every language; its text and <html lang> follow the address (site.js localise404).
+export function judgePage(seen, route, { base, heads, owners, home, lost }) {
   const f = [];
   const want = route.kind === 'not-found' ? 404 : 200;
   if (seen.status !== want) f.push(`HTTP ${seen.status ?? 'no answer'}, not ${want}`);
@@ -203,6 +203,12 @@ export function judgePage(seen, route, { base, heads, owners, home }) {
     f.push(`og:image is declared ${one('og:image:type')} ${one('og:image:width')}x${one('og:image:height')}, not image/png ${CARD.width}x${CARD.height}`);
   }
   if (image && (!image.startsWith(base) || !image.split(/[?#]/)[0].endsWith('.png'))) f.push(`og:image ${image} is not a PNG of this site`);
+  // Every picture states its own size and words: Open Graph hangs them on the og:image before them.
+  const pictures = (head.metas['og:image'] ?? []).length;
+  for (const key of ['type', 'width', 'height', 'alt']) {
+    const n = (head.metas[`og:image:${key}`] ?? []).length;
+    if (n !== pictures) f.push(`${pictures} og:image but ${n} og:image:${key}`);
+  }
   const { card } = seen;
   if (image && (card.status !== 200 || card.type !== 'image/png' || card.width !== CARD.width || card.height !== CARD.height)) {
     f.push(`og:image ${image} answers ${card.status} ${card.type} ${card.width ?? 'no PNG'}x${card.height ?? ''}, not 200 image/png ${CARD.width}x${CARD.height}`);
@@ -213,7 +219,7 @@ export function judgePage(seen, route, { base, heads, owners, home }) {
   if (built && image !== built.image) f.push(`og:image ${image} is not the built page's ${built.image}: the page served is not this build`);
   const robots = one('robots');
   if (route.kind === 'not-found') {
-    if (image !== home.image) f.push(`og:image ${image} is not the landing's card ${home.image}`);
+    if (image !== lost) f.push(`og:image ${image} is not the not-found page's card ${lost}`);
   } else if (owners.get(image) !== 1) {
     f.push(owners.get(image) ? `og:image ${image} is not this page's own: ${owners.get(image) - 1} other page(s) name it too` : `og:image ${image} is no card of this build`);
   }

@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Chart.js (technologie)"
+seo_title = "Chart.js: definice, zdroje a použití · Tomáš Korčák"
 term = "chart-js"
 kind = "technology"
 definition = "Lehká knihovna pro běžné grafy (sloupce, čáry, prstence) na plátně HTML."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "chartjs.org", url = "https://www.chartjs.org/docs/latest/" }
 pages = ["stack.cs.md"]
 related = ["alpine-js", "apache-echarts", "cytoscape-js", "d3", "flowbite-pro", "github-pages", "i18n", "majordomus"]
-og_title = "Chart.js: slovník"
+og_title = "Chart.js: co to je a kde se používá"
+og_description = "Lehká knihovna pro běžné grafy (sloupce, čáry, prstence) na plátně HTML. Objevuje se vedle: Alpine.js, Apache ECharts a Cytoscape.js."
 og_image = "og/cs-glossary-chart-js.png"
 keywords = ["Chart.js", "Technologie", "Slovník", "Tomáš Korčák"]
 

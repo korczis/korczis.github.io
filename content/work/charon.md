@@ -12,7 +12,7 @@ tags = ["Tools", "Rust", "Makefile"]
 [extra]
 repo = "charon"
 seo_title = "charon: Tools in Rust, 2016 · Tomas Korcak"
-og_title = "charon: Ferryman who carries other people connections to other side (2016)"
+og_title = "charon: Tools in Rust (2016)"
 og_description = "Ferryman who carries other people connections to other side. charon: Tools in Rust and Makefile, 2016, archive. Source on GitHub and GitLab."
 og_image = "og/work-charon.png"
 schema = "project"

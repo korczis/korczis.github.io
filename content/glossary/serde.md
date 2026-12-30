@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "serde (technology)"
+seo_title = "serde: definition, sources and 4 projects · Tomas Korcak"
 term = "serde"
 kind = "technology"
 definition = "Rust's framework for serialising and deserialising data structures to JSON, TOML, YAML and other formats."
@@ -20,7 +20,8 @@ aliases = ["serde_json"]
 reference = { title = "serde", url = "https://serde.rs/" }
 pages = ["work/maze-rs.md", "work/rocksdb-indexer.md", "work/sli2dli.md", "work/wims.md"]
 related = ["commit", "open-source", "repository", "rust", "clap", "env-logger", "alpine-js", "axe-core"]
-og_title = "serde: glossary"
+og_title = "serde: what it is, and its use in 4 projects"
+og_description = "Rust's framework for serialising and deserialising data structures to JSON, TOML, YAML and other formats. Appears beside Commit, Open source and Repository."
 og_image = "og/glossary-serde.png"
 keywords = ["serde", "Technology", "Glossary", "Tomas Korcak"]
 

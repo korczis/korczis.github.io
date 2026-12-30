@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Chart.js (technology)"
+seo_title = "Chart.js: definition, sources and use · Tomas Korcak"
 term = "chart-js"
 kind = "technology"
 definition = "A light library for common charts (bars, lines, doughnuts) on an HTML canvas."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "chartjs.org", url = "https://www.chartjs.org/docs/latest/" }
 pages = ["stack.md"]
 related = ["alpine-js", "apache-echarts", "cytoscape-js", "d3", "flowbite-pro", "github-pages", "i18n", "majordomus"]
-og_title = "Chart.js: glossary"
+og_title = "Chart.js: what it is and where it is used"
+og_description = "A light library for common charts (bars, lines, doughnuts) on an HTML canvas. Appears beside Alpine.js, Apache ECharts and Cytoscape.js."
 og_image = "og/glossary-chart-js.png"
 keywords = ["Chart.js", "Technology", "Glossary", "Tomas Korcak"]
 

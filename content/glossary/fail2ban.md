@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "fail2ban (technology)"
+seo_title = "fail2ban: definition, sources and 2 projects · Tomas Korcak"
 term = "fail2ban"
 kind = "technology"
 definition = "An intrusion-prevention daemon: it reads server logs and bans addresses that keep failing to authenticate."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "fail2ban on GitHub", url = "https://github.com/fail2ban/fail2ban" }
 pages = ["work/server-ansible.md", "work/server-atomic.md"]
 related = ["ansible", "commit", "dockerfile", "open-source", "repository", "shell", "cockpit", "elasticsearch"]
-og_title = "fail2ban: glossary"
+og_title = "fail2ban: what it is, and its use in 2 projects"
+og_description = "An intrusion-prevention daemon: it reads server logs and bans addresses that keep failing to authenticate. Appears beside Ansible, Commit and Dockerfile."
 og_image = "og/glossary-fail2ban.png"
 keywords = ["fail2ban", "Technology", "Glossary", "Tomas Korcak"]
 

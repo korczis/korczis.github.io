@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Kibana (technology)"
+seo_title = "Kibana: definition, sources and 5 projects · Tomas Korcak"
 term = "kibana"
 kind = "technology"
 definition = "The dashboard and exploration interface of the Elastic stack, over data stored in Elasticsearch."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Kibana Guide", url = "https://www.elastic.co/guide/en/kibana/current/index.html" }
 pages = ["work/cluster-kubernetes.md", "work/happ.md", "work/microcrawler-js.md", "work/server-ansible.md", "work/test-elixir.md"]
 related = ["commit", "elasticsearch", "open-source", "repository", "dockerfile", "postgresql", "shell", "couchbase"]
-og_title = "Kibana: glossary"
+og_title = "Kibana: what it is, and its use in 5 projects"
+og_description = "The dashboard and exploration interface of the Elastic stack, over data stored in Elasticsearch. Appears beside Commit, Elasticsearch and Open source."
 og_image = "og/glossary-kibana.png"
 keywords = ["Kibana", "Technology", "Glossary", "Tomas Korcak"]
 

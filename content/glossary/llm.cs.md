@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Velké jazykové modely"
+seo_title = "Velké jazykové modely: definice, zdroje a použití · Tomáš Korčák"
 term = "llm"
 kind = "technology"
 definition = "Velké jazykové modely: neuronové sítě trénované na textu, které generují, shrnují, klasifikují a vytěžují přirozený jazyk, používané přes prompty a nástroje."
@@ -20,7 +20,8 @@ aliases = ["LLM prompting", "large language model"]
 reference = { title = "Anthropic: Claude documentation", url = "https://docs.anthropic.com/" }
 pages = ["hire-machines.cs.md", "skills/media-forensics.cs.md", "work/comtesse.cs.md", "work/edna.cs.md", "work/past.cs.md"]
 related = ["commit", "open-source", "repository", "ai-agent", "elixir", "claude-api", "claude-code", "digital-forensics"]
-og_title = "LLM: slovník"
+og_title = "LLM: co to je a použití v 5 projektech"
+og_description = "Velké jazykové modely: neuronové sítě trénované na textu, které generují, shrnují, klasifikují a vytěžují přirozený jazyk, používané přes prompty a nástroje."
 og_image = "og/cs-glossary-llm.png"
 keywords = ["Velké jazykové modely", "LLM", "Technologie", "Slovník", "Tomáš Korčák"]
 

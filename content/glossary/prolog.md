@@ -10,7 +10,7 @@ tags = ["Glossary", "Programming language"]
 
 [extra]
 schema = "term"
-seo_title = "Prolog (programming language)"
+seo_title = "Prolog: definition, sources and 2 projects · Tomas Korcak"
 term = "prolog"
 kind = "language"
 definition = "A logic programming language: a program is a set of facts and rules, and running it means asking a question the system proves by search and unification."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "SWI-Prolog manual", url = "https://www.swi-prolog.org/pldoc/doc_for?object=manual" }
 pages = ["work/happ.md", "work/mindscape.md"]
 related = ["commit", "elixir", "open-source", "phoenix", "repository", "rust", "c", "cmake"]
-og_title = "Prolog: glossary"
+og_title = "Prolog: what it is, and its use in 2 projects"
+og_description = "A logic programming language: a program is a set of facts and rules, and running it means asking a question the system proves by search and unification."
 og_image = "og/glossary-prolog.png"
 keywords = ["Prolog", "Programming language", "Glossary", "Tomas Korcak"]
 

@@ -10,7 +10,7 @@ tags = ["Slovník", "Koncept"]
 
 [extra]
 schema = "term"
-seo_title = "Vytěžování informací (koncept)"
+seo_title = "Vytěžování informací: definice, zdroje a použití · Tomáš Korčák"
 term = "information-extraction"
 kind = "concept"
 definition = "Převod dokumentů (skenů, PDF, volného textu) na strukturovaná pole, jako jsou jména, data a částky, pomocí OCR a jazykových nebo obrazových modelů."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Information extraction (Wikipedia)", url = "https://en.wikipedia.org/wiki/Information_extraction" }
 pages = ["cases/_index.cs.md", "cases/real-estate.cs.md", "projects/security.cs.md", "services/_index.cs.md", "services/decision-support-ai.cs.md", "skills/_index.cs.md", "skills/document-extraction.cs.md", "work/grand-finale.cs.md", "work/magic.cs.md", "work/masscan.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/peacemaker.cs.md", "work/prismatic-site.cs.md", "work/ratnet.cs.md", "work/weapon.cs.md", "work/zlown.cs.md"]
 related = ["audit-trail", "decision-support-system", "orchestration", "data-integration", "due-diligence", "insolvency", "knowledge-graph", "market-intelligence"]
-og_title = "Vytěžování informací: slovník"
+og_title = "Vytěžování informací: co to je a kde se používá"
+og_description = "Převod dokumentů (skenů, PDF, volného textu) na strukturovaná pole, jako jsou jména, data a částky, pomocí OCR a jazykových nebo obrazových modelů."
 og_image = "og/cs-glossary-information-extraction.png"
 keywords = ["Vytěžování informací", "Information extraction", "Koncept", "Slovník", "Tomáš Korčák"]
 

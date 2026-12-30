@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Playwright (technology)"
+seo_title = "Playwright: definition, sources and 25 projects · Tomas Korcak"
 term = "playwright"
 kind = "technology"
 definition = "A browser automation library that drives Chromium, Firefox and WebKit for end-to-end tests and audits."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Playwright documentation", url = "https://playwright.dev/docs/intro" }
 pages = ["blog/the-font-nobody-had-ever-seen.md", "blog/the-sound-that-survives-a-page.md", "blog/wait-for-the-thing-not-the-time.md", "blog/withheld-until-it-is-safe.md", "production.md", "projects/web.md", "services/_index.md", "services/digital-investigation.md", "services/due-diligence.md", "skills/_index.md", "skills/audit-trail.md", "skills/compliance-mapping.md", "skills/data-integration.md", "skills/decision-support.md", "skills/document-extraction.md", "skills/due-diligence.md", "skills/entity-resolution.md", "skills/interactive-visualisation.md", "skills/knowledge-graph.md", "skills/llm-agents.md", "skills/market-intelligence.md", "skills/osint-investigation.md", "skills/policy-as-code.md", "work/algoglyph.md", "work/astronomists.md", "work/catharsis-as-a-service.md", "work/crisis-map.md", "work/csv2psql.md", "work/data-atlas.md", "work/grand-finale.md", "work/homenet-public.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/masscan.md", "work/maze-rs.md", "work/nette-benchmark.md", "work/oscilla.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/prismatic-boxer.md", "work/prismatic-flipperzero.md", "work/prismatic-site.md", "work/sig.md", "work/sonic-playground.md", "work/u-tygra.md", "work/vomaste-cz.md", "work/waveglass.md", "work/weapon.md", "work/znojemska-trzni-ochrana.md", "_index.md"]
 related = ["javascript", "html", "alpine-js", "flowbite-pro", "github-actions", "github-pages", "tailwind-css", "shell"]
-og_title = "Playwright: glossary"
+og_title = "Playwright: what it is, and its use in 25 projects"
+og_description = "A browser automation library that drives Chromium, Firefox and WebKit for end-to-end tests and audits. Appears beside JavaScript, HTML and Alpine.js."
 og_image = "og/glossary-playwright.png"
 keywords = ["Playwright", "Technology", "Glossary", "Tomas Korcak"]
 

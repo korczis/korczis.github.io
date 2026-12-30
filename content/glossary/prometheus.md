@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Prometheus (technology)"
+seo_title = "Prometheus: definition, sources and 2 projects · Tomas Korcak"
 term = "prometheus"
 kind = "technology"
 definition = "A monitoring system and time-series database: it scrapes metrics over HTTP, stores them and evaluates queries and alerts in PromQL."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Prometheus documentation", url = "https://prometheus.io/docs/introduction/overview/" }
 pages = ["work/bcnode-extra-scripts.md", "work/cluster-kubernetes.md"]
 related = ["commit", "grafana", "open-source", "repository", "shell", "couchbase", "dockerfile", "elasticsearch"]
-og_title = "Prometheus: glossary"
+og_title = "Prometheus: what it is, and its use in 2 projects"
+og_description = "A monitoring system and time-series database: it scrapes metrics over HTTP, stores them and evaluates queries and alerts in PromQL. Appears beside Commit."
 og_image = "og/glossary-prometheus.png"
 keywords = ["Prometheus", "Technology", "Glossary", "Tomas Korcak"]
 

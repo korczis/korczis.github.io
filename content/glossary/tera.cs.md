@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Tera (technologie)"
+seo_title = "Tera: definice, zdroje a 4 projekty · Tomáš Korčák"
 term = "tera"
 kind = "technology"
 definition = "Šablonovací engine pro Rust inspirovaný Jinja2: dědičnost, makra, filtry; statický generátor Zola s ním vykresluje stránky."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Tera documentation", url = "https://keats.github.io/tera/docs/" }
 pages = ["blog/one-paragraph-on-sixty-pages.cs.md", "work/korczis-github-io.cs.md", "work/prismatic-site.cs.md", "work/u-tygra.cs.md", "work/vomaste-cz.cs.md"]
 related = ["zola", "commit", "css", "github-pages", "html", "javascript", "open-source", "playwright"]
-og_title = "Tera: slovník"
+og_title = "Tera: co to je a použití v 4 projektech"
+og_description = "Šablonovací engine pro Rust inspirovaný Jinja2: dědičnost, makra, filtry; statický generátor Zola s ním vykresluje stránky. Objevuje se vedle: Zola a Commit."
 og_image = "og/cs-glossary-tera.png"
 keywords = ["Tera", "Technologie", "Slovník", "Tomáš Korčák"]
 

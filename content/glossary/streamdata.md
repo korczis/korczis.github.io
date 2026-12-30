@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "StreamData (technology)"
+seo_title = "StreamData: definition, sources and 1 project · Tomas Korcak"
 term = "streamdata"
 kind = "technology"
 definition = "Property-based testing for Elixir: generators produce many inputs and failing cases shrink to the smallest example."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "StreamData on HexDocs", url = "https://hexdocs.pm/stream_data/StreamData.html" }
 pages = ["work/llm.md"]
 related = ["ai-agent", "commit", "ecto", "elixir", "gitlab-ci", "jason", "open-source", "postgresql"]
-og_title = "StreamData: glossary"
+og_title = "StreamData: what it is, and its use in 1 project"
+og_description = "Property-based testing for Elixir: generators produce many inputs and failing cases shrink to the smallest example. Appears beside AI agent, Commit and Ecto."
 og_image = "og/glossary-streamdata.png"
 keywords = ["StreamData", "Technology", "Glossary", "Tomas Korcak"]
 

@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Brunch (technologie)"
+seo_title = "Brunch: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "brunch"
 kind = "technology"
 definition = "Rychlý front-endový build nástroj řízený konvencemi; Phoenix ho používal pro assety před esbuildem."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Brunch", url = "https://brunch.io/" }
 pages = ["work/gooddata-graphql.cs.md", "work/maze.cs.md"]
 related = ["commit", "css", "elixir", "html", "javascript", "open-source", "phoenix", "react"]
-og_title = "Brunch: slovník"
+og_title = "Brunch: co to je a použití v 2 projektech"
+og_description = "Rychlý front-endový build nástroj řízený konvencemi; Phoenix ho používal pro assety před esbuildem. Objevuje se vedle: Commit, CSS a Elixir."
 og_image = "og/cs-glossary-brunch.png"
 keywords = ["Brunch", "Technologie", "Slovník", "Tomáš Korčák"]
 

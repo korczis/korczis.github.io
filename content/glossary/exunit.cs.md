@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "ExUnit (technologie)"
+seo_title = "ExUnit: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "exunit"
 kind = "technology"
 definition = "Vestavěný testovací framework Elixiru: testovací případy, aserce, asynchronní testy a doctesty."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "ExUnit on HexDocs", url = "https://hexdocs.pm/ex_unit/ExUnit.html" }
 pages = ["work/skull-elixir.cs.md"]
 related = ["commit", "elixir", "open-source", "repository", "shell", "travis-ci"]
-og_title = "ExUnit: slovník"
+og_title = "ExUnit: co to je a použití v 1 projektu"
+og_description = "Vestavěný testovací framework Elixiru: testovací případy, aserce, asynchronní testy a doctesty. Objevuje se vedle: Commit, Elixir a Open source."
 og_image = "og/cs-glossary-exunit.png"
 keywords = ["ExUnit", "Technologie", "Slovník", "Tomáš Korčák"]
 

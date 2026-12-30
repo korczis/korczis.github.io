@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "GenStage (technology)"
+seo_title = "GenStage: definition, sources and 1 project · Tomas Korcak"
 term = "genstage"
 kind = "technology"
 definition = "Elixir behaviours for producer and consumer stages that exchange events with back-pressure; Broadway and Flow build on it."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "GenStage on HexDocs", url = "https://hexdocs.pm/gen_stage/GenStage.html" }
 pages = ["work/prismatic.md"]
 related = ["broadway", "commit", "css", "ecto", "elixir", "elixir-flow", "finch", "github-actions"]
-og_title = "GenStage: glossary"
+og_title = "GenStage: what it is, and its use in 1 project"
+og_description = "Elixir behaviours for producer and consumer stages that exchange events with back-pressure; Broadway and Flow build on it. Appears beside Broadway and Commit."
 og_image = "og/glossary-genstage.png"
 keywords = ["GenStage", "Technology", "Glossary", "Tomas Korcak"]
 

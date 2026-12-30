@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Elixir Flow (technology)"
+seo_title = "Elixir Flow: definition, sources and 1 project · Tomas Korcak"
 term = "elixir-flow"
 kind = "technology"
 definition = "Parallel, partitioned computations over collections and streams in Elixir, on top of GenStage."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Flow on HexDocs", url = "https://hexdocs.pm/flow/Flow.html" }
 pages = ["work/prismatic.md"]
 related = ["broadway", "commit", "css", "ecto", "elixir", "finch", "genstage", "github-actions"]
-og_title = "Elixir Flow: glossary"
+og_title = "Elixir Flow: what it is, and its use in 1 project"
+og_description = "Parallel, partitioned computations over collections and streams in Elixir, on top of GenStage. Appears beside Broadway, Commit and CSS."
 og_image = "og/glossary-elixir-flow.png"
 keywords = ["Elixir Flow", "Technology", "Glossary", "Tomas Korcak"]
 

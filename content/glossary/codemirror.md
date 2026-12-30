@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "CodeMirror (technology)"
+seo_title = "CodeMirror: definition, sources and 2 projects · Tomas Korcak"
 term = "codemirror"
 kind = "technology"
 definition = "A code editor for web pages, put together from extensions: highlighting, line numbers, search and key bindings are added as needed."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "codemirror.net", url = "https://codemirror.net/" }
 pages = ["work/algoglyph.md", "work/weapon.md"]
 related = ["alpine-js", "commit", "flowbite-pro", "github-actions", "github-pages", "html", "javascript", "lean"]
-og_title = "CodeMirror: glossary"
+og_title = "CodeMirror: what it is, and its use in 2 projects"
+og_description = "A code editor for web pages, put together from extensions: highlighting, line numbers, search and key bindings are added as needed. Appears beside Alpine.js."
 og_image = "og/glossary-codemirror.png"
 keywords = ["CodeMirror", "Technology", "Glossary", "Tomas Korcak"]
 

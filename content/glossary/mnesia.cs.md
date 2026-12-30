@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Mnesia (technologie)"
+seo_title = "Mnesia: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "mnesia"
 kind = "technology"
 definition = "Distribuovaná databáze vestavěná v Erlang/OTP: tabulky erlangových termů v paměti nebo na disku, replikované mezi uzly s transakcemi."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Erlang/OTP: Mnesia user's guide", url = "https://www.erlang.org/doc/apps/mnesia/mnesia_overview.html" }
 pages = ["work/edna.cs.md"]
 related = ["ai-agent", "commit", "elixir", "erlang", "llm", "open-source", "phoenix", "postgresql"]
-og_title = "Mnesia: slovník"
+og_title = "Mnesia: co to je a použití v 1 projektu"
+og_description = "Distribuovaná databáze vestavěná v Erlang/OTP: tabulky erlangových termů v paměti nebo na disku, replikované mezi uzly s transakcemi."
 og_image = "og/cs-glossary-mnesia.png"
 keywords = ["Mnesia", "Technologie", "Slovník", "Tomáš Korčák"]
 

@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Web Workers (technology)"
+seo_title = "Web Workers: definition, sources and 2 projects · Tomas Korcak"
 term = "web-workers"
 kind = "technology"
 definition = "Browser threads that run JavaScript or WebAssembly off the page's main thread, so heavy computation does not freeze the interface."
@@ -20,7 +20,8 @@ aliases = ["Web Worker"]
 reference = { title = "MDN Web Docs: Web Workers API", url = "https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API" }
 pages = ["work/oscilla.md", "work/waveglass.md"]
 related = ["alpine-js", "axe-core", "commit", "css", "data-visualisation", "flowbite-pro", "github-actions", "github-pages"]
-og_title = "Web Workers: glossary"
+og_title = "Web Workers: what it is, and its use in 2 projects"
+og_description = "Browser threads that run JavaScript or WebAssembly off the page's main thread, so heavy computation does not freeze the interface. Appears beside Alpine.js."
 og_image = "og/glossary-web-workers.png"
 keywords = ["Web Workers", "Technology", "Glossary", "Tomas Korcak"]
 

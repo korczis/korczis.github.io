@@ -10,7 +10,7 @@ tags = ["Glossary", "Concept"]
 
 [extra]
 schema = "term"
-seo_title = "Front matter (concept)"
+seo_title = "Front matter: definition, sources and use · Tomas Korcak"
 term = "front-matter"
 kind = "concept"
 definition = "Structured data at the top of a content file (here TOML) that describes the page to the generator and to machines."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Zola: page front matter", url = "https://www.getzola.org/documentation/content/page/#front-matter" }
 pages = ["_index.md", "blog/daily-bilingual-blog.md", "hire-machines.md"]
 related = ["json-ld", "open-graph", "ai-agent", "static-site-generator", "wcag", "zola", "apache-echarts", "audit-trail"]
-og_title = "Front matter: glossary"
+og_title = "Front matter: what it is and where it is used"
+og_description = "Structured data at the top of a content file (here TOML) that describes the page to the generator and to machines. Appears beside JSON-LD and Open Graph."
 og_image = "og/glossary-front-matter.png"
 keywords = ["Front matter", "Concept", "Glossary", "Tomas Korcak"]
 

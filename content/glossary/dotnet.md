@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = ".NET (technology)"
+seo_title = ".NET: definition, sources and 3 projects · Tomas Korcak"
 term = "dotnet"
 kind = "technology"
 definition = "Microsoft's runtime and libraries for C# and other languages, across Windows, Linux and macOS."
@@ -20,7 +20,8 @@ aliases = ["System.Reflection"]
 reference = { title = ".NET documentation", url = "https://learn.microsoft.com/en-us/dotnet/" }
 pages = ["work/cs-benchmark.md", "work/reflex.md", "work/rocnikac4.md"]
 related = ["commit", "csharp", "open-source", "repository", "xml"]
-og_title = ".NET: glossary"
+og_title = ".NET: what it is, and its use in 3 projects"
+og_description = "Microsoft's runtime and libraries for C# and other languages, across Windows, Linux and macOS. Appears beside Commit, C# and Open source."
 og_image = "og/glossary-dotnet.png"
 keywords = [".NET", "Technology", "Glossary", "Tomas Korcak"]
 

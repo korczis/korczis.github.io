@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Boost (technologie)"
+seo_title = "Boost: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "boost"
 kind = "technology"
 definition = "Recenzované knihovny pro C++ pro kontejnery, algoritmy, souběžnost a další; několik z nich se stalo součástí standardu."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Boost documentation", url = "https://www.boost.org/doc/" }
 pages = ["work/peacemaker.cs.md"]
 related = ["audit-trail", "c", "cmake", "commit", "cpp", "data-integration", "decision-support-system", "due-diligence"]
-og_title = "Boost: slovník"
+og_title = "Boost: co to je a použití v 1 projektu"
+og_description = "Recenzované knihovny pro C++ pro kontejnery, algoritmy, souběžnost a další; několik z nich se stalo součástí standardu. Objevuje se vedle: Auditní stopa a C."
 og_image = "og/cs-glossary-boost.png"
 keywords = ["Boost", "Technologie", "Slovník", "Tomáš Korčák"]
 

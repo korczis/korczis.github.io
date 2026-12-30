@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Dramatiq (technology)"
+seo_title = "Dramatiq: definition, sources and 1 project · Tomas Korcak"
 term = "dramatiq"
 kind = "technology"
 definition = "A background-task library for Python over RabbitMQ or Redis, with retries and rate limits."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Dramatiq documentation", url = "https://dramatiq.io/" }
 pages = ["work/pdf-renderer.md"]
 related = ["commit", "django", "django-rest-framework", "dockerfile", "makefile", "open-source", "poetry", "postgresql"]
-og_title = "Dramatiq: glossary"
+og_title = "Dramatiq: what it is, and its use in 1 project"
+og_description = "A background-task library for Python over RabbitMQ or Redis, with retries and rate limits. Appears beside Commit, Django and Django REST Framework."
 og_image = "og/glossary-dramatiq.png"
 keywords = ["Dramatiq", "Technology", "Glossary", "Tomas Korcak"]
 

@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Brunch (technology)"
+seo_title = "Brunch: definition, sources and 2 projects · Tomas Korcak"
 term = "brunch"
 kind = "technology"
 definition = "A fast front-end build tool driven by conventions; Phoenix used it for assets before esbuild."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Brunch", url = "https://brunch.io/" }
 pages = ["work/gooddata-graphql.md", "work/maze.md"]
 related = ["commit", "css", "elixir", "html", "javascript", "open-source", "phoenix", "react"]
-og_title = "Brunch: glossary"
+og_title = "Brunch: what it is, and its use in 2 projects"
+og_description = "A fast front-end build tool driven by conventions; Phoenix used it for assets before esbuild. Appears beside Commit, CSS and Elixir."
 og_image = "og/glossary-brunch.png"
 keywords = ["Brunch", "Technology", "Glossary", "Tomas Korcak"]
 

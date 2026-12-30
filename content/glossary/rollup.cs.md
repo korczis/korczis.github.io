@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Rollup (technologie)"
+seo_title = "Rollup: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "rollup"
 kind = "technology"
 definition = "Bundler JavaScriptových modulů, který tree-shakingem skládá ES moduly do kompaktních balíků, častý u knihoven."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Rollup documentation", url = "https://rollupjs.org/introduction/" }
 pages = ["work/dispatcher.cs.md"]
 related = ["commit", "eslint", "gitlab-ci", "javascript", "open-source", "prettier", "repository", "typescript"]
-og_title = "Rollup: slovník"
+og_title = "Rollup: co to je a použití v 1 projektu"
+og_description = "Bundler JavaScriptových modulů, který tree-shakingem skládá ES moduly do kompaktních balíků, častý u knihoven. Objevuje se vedle: Commit, ESLint a GitLab CI."
 og_image = "og/cs-glossary-rollup.png"
 keywords = ["Rollup", "Technologie", "Slovník", "Tomáš Korčák"]
 

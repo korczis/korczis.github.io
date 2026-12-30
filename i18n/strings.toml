@@ -1387,8 +1387,8 @@ en = "Show as a list"
 cs = "Zobrazit jako seznam"
 
 [glossary_term_pad]
-en = "A term of the glossary."
-cs = "Pojem ze slovníku."
+en = "Defined, sourced and linked in the glossary."
+cs = "Výklad, zdroj a souvislosti ve slovníku."
 
 [contact_email]
 en = "Email"

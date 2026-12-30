@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Uvicorn (technologie)"
+seo_title = "Uvicorn: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "uvicorn"
 kind = "technology"
 definition = "ASGI webový server pro Python, který servíruje asynchronní aplikace jako FastAPI a Starlette."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Uvicorn", url = "https://www.uvicorn.org/" }
 pages = ["work/openttd-prismatic-bridge.cs.md"]
 related = ["commit", "data-visualisation", "fastapi", "flowbite-pro", "html", "httpx", "javascript", "leaflet"]
-og_title = "Uvicorn: slovník"
+og_title = "Uvicorn: co to je a použití v 1 projektu"
+og_description = "ASGI webový server pro Python, který servíruje asynchronní aplikace jako FastAPI a Starlette. Objevuje se vedle: Commit, Vizualizace dat a FastAPI."
 og_image = "og/cs-glossary-uvicorn.png"
 keywords = ["Uvicorn", "Technologie", "Slovník", "Tomáš Korčák"]
 

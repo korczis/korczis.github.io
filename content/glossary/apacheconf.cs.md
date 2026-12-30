@@ -10,7 +10,7 @@ tags = ["Slovník", "Programovací jazyk"]
 
 [extra]
 schema = "term"
-seo_title = "ApacheConf (programovací jazyk)"
+seo_title = "ApacheConf: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "apacheconf"
 kind = "language"
 definition = "Konfigurační jazyk webového serveru Apache HTTP: virtuální hosty, přepisovací pravidla a řízení přístupu."
@@ -20,7 +20,8 @@ aliases = ["Apache"]
 reference = { title = "Apache HTTP Server documentation", url = "https://httpd.apache.org/docs/current/" }
 pages = ["projects/web.cs.md", "work/pavian-eu.cs.md"]
 related = ["css", "html", "javascript", "repository", "static-site-generator", "alpine-js", "bootstrap", "bower"]
-og_title = "ApacheConf: slovník"
+og_title = "ApacheConf: co to je a použití v 1 projektu"
+og_description = "Konfigurační jazyk webového serveru Apache HTTP: virtuální hosty, přepisovací pravidla a řízení přístupu. Objevuje se vedle: CSS, HTML a JavaScript."
 og_image = "og/cs-glossary-apacheconf.png"
 keywords = ["ApacheConf", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
 

@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "HTTPX (technologie)"
+seo_title = "HTTPX: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "httpx"
 kind = "technology"
 definition = "HTTP klient pro Python se synchronním i asynchronním API a podporou HTTP/2."
@@ -20,7 +20,8 @@ aliases = ["httpx"]
 reference = { title = "HTTPX", url = "https://www.python-httpx.org/" }
 pages = ["work/openttd-prismatic-bridge.cs.md"]
 related = ["commit", "data-visualisation", "fastapi", "flowbite-pro", "html", "javascript", "leaflet", "open-source"]
-og_title = "HTTPX: slovník"
+og_title = "HTTPX: co to je a použití v 1 projektu"
+og_description = "HTTP klient pro Python se synchronním i asynchronním API a podporou HTTP/2. Objevuje se vedle: Commit, Vizualizace dat a FastAPI."
 og_image = "og/cs-glossary-httpx.png"
 keywords = ["HTTPX", "Technologie", "Slovník", "Tomáš Korčák"]
 

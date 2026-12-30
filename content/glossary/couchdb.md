@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "CouchDB (technology)"
+seo_title = "CouchDB: definition, sources and 2 projects · Tomas Korcak"
 term = "couchdb"
 kind = "technology"
 definition = "Apache's document database: JSON documents over HTTP, MapReduce views and multi-master replication."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Apache CouchDB documentation", url = "https://docs.couchdb.org/" }
 pages = ["skills/change-monitoring.md", "work/microcrawler-couchapp.md", "work/microscratch.md"]
 related = ["bootstrap", "bower", "css", "ember-js", "handlebars", "javascript", "commit", "open-source"]
-og_title = "CouchDB: glossary"
+og_title = "CouchDB: what it is, and its use in 2 projects"
+og_description = "Apache's document database: JSON documents over HTTP, MapReduce views and multi-master replication. Appears beside Bootstrap, Bower and CSS."
 og_image = "og/glossary-couchdb.png"
 keywords = ["CouchDB", "Technology", "Glossary", "Tomas Korcak"]
 

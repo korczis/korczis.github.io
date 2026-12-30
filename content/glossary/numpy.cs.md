@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "NumPy (technologie)"
+seo_title = "NumPy: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "numpy"
 kind = "technology"
 definition = "Knihovna polí pod vědeckým Pythonem: n-rozměrná pole a vektorizovaná matematika, která běží jako kompilovaný kód."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "NumPy documentation", url = "https://numpy.org/doc/stable/" }
 pages = ["work/apollo-box.cs.md", "work/docker-datasciencetoolbox.cs.md"]
 related = ["commit", "go", "jq", "nodejs", "open-source", "pandas", "python", "repository"]
-og_title = "NumPy: slovník"
+og_title = "NumPy: co to je a použití v 2 projektech"
+og_description = "Knihovna polí pod vědeckým Pythonem: n-rozměrná pole a vektorizovaná matematika, která běží jako kompilovaný kód. Objevuje se vedle: Commit, Go a jq."
 og_image = "og/cs-glossary-numpy.png"
 keywords = ["NumPy", "Technologie", "Slovník", "Tomáš Korčák"]
 

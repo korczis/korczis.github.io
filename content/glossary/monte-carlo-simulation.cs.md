@@ -10,7 +10,7 @@ tags = ["Slovník", "Koncept"]
 
 [extra]
 schema = "term"
-seo_title = "Monte Carlo simulation (koncept)"
+seo_title = "Monte Carlo simulation: definice, zdroje a použití · Tomáš Korčák"
 term = "monte-carlo-simulation"
 kind = "concept"
 definition = "Odhad nejistého výsledku opakovaným vzorkováním vstupů a čtením rozdělení výsledků."
@@ -20,7 +20,8 @@ aliases = ["Monte Carlo"]
 reference = { title = "Wikipedia: Monte Carlo method", url = "https://en.wikipedia.org/wiki/Monte_Carlo_method" }
 pages = ["blog/perfect-recall-on-five-punches.cs.md", "blog/the-maze-that-filtered-itself-slow.cs.md", "services/m-and-a.cs.md"]
 related = ["blog", "beneficial-ownership", "contestability", "decision-support-system", "due-diligence", "elixir", "financial-statement-analysis", "market-intelligence"]
-og_title = "Monte Carlo simulation: slovník"
+og_title = "Monte Carlo simulation: co to je a kde se používá"
+og_description = "Odhad nejistého výsledku opakovaným vzorkováním vstupů a čtením rozdělení výsledků. Objevuje se vedle: Blog, Skutečné vlastnictví a Napadnutelnost."
 og_image = "og/cs-glossary-monte-carlo-simulation.png"
 keywords = ["Monte Carlo simulation", "Koncept", "Slovník", "Tomáš Korčák"]
 

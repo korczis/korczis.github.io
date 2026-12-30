@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Grafana (technologie)"
+seo_title = "Grafana: definice, zdroje a 3 projekty · Tomáš Korčák"
 term = "grafana"
 kind = "technology"
 definition = "Dashboard pro pozorovatelnost nad metrikami, logy a trasami z mnoha datových zdrojů."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Grafana documentation", url = "https://grafana.com/docs/grafana/latest/" }
 pages = ["work/bcnode-extra-scripts.cs.md", "work/cluster-kubernetes.cs.md", "work/server-ansible.cs.md"]
 related = ["commit", "open-source", "repository", "shell", "dockerfile", "elasticsearch", "kibana", "postgresql"]
-og_title = "Grafana: slovník"
+og_title = "Grafana: co to je a použití v 3 projektech"
+og_description = "Dashboard pro pozorovatelnost nad metrikami, logy a trasami z mnoha datových zdrojů. Objevuje se vedle: Commit, Open source a Repozitář."
 og_image = "og/cs-glossary-grafana.png"
 keywords = ["Grafana", "Technologie", "Slovník", "Tomáš Korčák"]
 

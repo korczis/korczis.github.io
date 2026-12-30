@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Prometheus (technologie)"
+seo_title = "Prometheus: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "prometheus"
 kind = "technology"
 definition = "Monitorovací systém a databáze časových řad: stahuje metriky přes HTTP, ukládá je a vyhodnocuje dotazy a alerty v PromQL."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Prometheus documentation", url = "https://prometheus.io/docs/introduction/overview/" }
 pages = ["work/bcnode-extra-scripts.cs.md", "work/cluster-kubernetes.cs.md"]
 related = ["commit", "grafana", "open-source", "repository", "shell", "couchbase", "dockerfile", "elasticsearch"]
-og_title = "Prometheus: slovník"
+og_title = "Prometheus: co to je a použití v 2 projektech"
+og_description = "Monitorovací systém a databáze časových řad: stahuje metriky přes HTTP, ukládá je a vyhodnocuje dotazy a alerty v PromQL. Objevuje se vedle: Commit a Grafana."
 og_image = "og/cs-glossary-prometheus.png"
 keywords = ["Prometheus", "Technologie", "Slovník", "Tomáš Korčák"]
 

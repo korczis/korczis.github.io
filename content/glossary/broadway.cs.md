@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Broadway (technologie)"
+seo_title = "Broadway: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "broadway"
 kind = "technology"
 definition = "Knihovna Elixiru pro souběžné vícestupňové datové pipeline s back-pressure, dávkováním a řízeným selháním."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Broadway on HexDocs", url = "https://hexdocs.pm/broadway/" }
 pages = ["services/continuous-monitoring.cs.md", "services/digital-investigation.cs.md", "services/reputation-intelligence.cs.md", "work/prismatic.cs.md"]
 related = ["elixir", "change-detection", "phoenix", "postgresql", "service", "osint", "public-registry", "record-linkage"]
-og_title = "Broadway: slovník"
+og_title = "Broadway: co to je a použití v 1 projektu"
+og_description = "Knihovna Elixiru pro souběžné vícestupňové datové pipeline s back-pressure, dávkováním a řízeným selháním. Objevuje se vedle: Elixir, Detekce změn a Phoenix."
 og_image = "og/cs-glossary-broadway.png"
 keywords = ["Broadway", "Technologie", "Slovník", "Tomáš Korčák"]
 

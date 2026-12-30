@@ -10,7 +10,7 @@ tags = ["Slovník", "Koncept"]
 
 [extra]
 schema = "term"
-seo_title = "Dovednost (koncept)"
+seo_title = "Dovednost: definice, zdroje a použití · Tomáš Korčák"
 term = "skill"
 kind = "concept"
 definition = "Schopnost, kterou vlastník praktikuje, doložená veřejnou prací a případy užití z klientské práce, a ze které čerpají služby."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Schema.org: knowsAbout", url = "https://schema.org/knowsAbout" }
 pages = ["services/_index.cs.md", "skills/_index.cs.md", "skills/ai-transformation.cs.md", "skills/audit-trail.cs.md", "skills/chain-of-custody.cs.md", "skills/change-monitoring.cs.md", "skills/compliance-mapping.cs.md", "skills/contestable-decisions.cs.md", "skills/data-integration.cs.md", "skills/data-room.cs.md", "skills/decision-support.cs.md", "skills/document-extraction.cs.md", "skills/due-diligence.cs.md", "skills/entity-resolution.cs.md", "skills/financial-analysis.cs.md", "skills/geospatial-analysis.cs.md", "skills/infrastructure-osint.cs.md", "skills/insolvency-monitoring.cs.md", "skills/interactive-visualisation.cs.md", "skills/knowledge-graph.cs.md", "skills/llm-agents.cs.md", "skills/m-and-a-screening.cs.md", "skills/market-intelligence.cs.md", "skills/media-forensics.cs.md", "skills/narrative-analysis.cs.md", "skills/orchestration.cs.md", "skills/osint-investigation.cs.md", "skills/ownership-analysis.cs.md", "skills/policy-as-code.cs.md", "skills/registry-intelligence.cs.md", "skills/risk-scoring.cs.md", "skills/sanctions-screening.cs.md", "skills/source-reliability.cs.md", "skills/web-automation.cs.md"]
 related = ["javascript", "alpine-js", "html", "flowbite-pro", "github-actions", "playwright", "github-pages", "tailwind-css"]
-og_title = "Dovednost: slovník"
+og_title = "Dovednost: co to je a kde se používá"
+og_description = "Schopnost, kterou vlastník praktikuje, doložená veřejnou prací a případy užití z klientské práce, a ze které čerpají služby. Objevuje se vedle: JavaScript."
 og_image = "og/cs-glossary-skill.png"
 keywords = ["Dovednost", "Skill", "Koncept", "Slovník", "Tomáš Korčák"]
 

@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Webový feed (Atom) (technologie)"
+seo_title = "Webový feed (Atom): definice, zdroje a použití · Tomáš Korčák"
 term = "web-feed"
 kind = "technology"
 definition = "Strojově čitelný seznam nejnovějších záznamů webu, který čtečka pravidelně stahuje, takže čtenář web sleduje, aniž by ho navštěvoval; tento blog vydává jeden Atom feed pro každý jazyk."
@@ -20,7 +20,8 @@ aliases = ["Atom", "RSS", "Atom feed"]
 reference = { title = "RFC 4287: The Atom Syndication Format", url = "https://www.rfc-editor.org/rfc/rfc4287" }
 pages = ["blog/_index.cs.md", "blog/daily-bilingual-blog.cs.md"]
 related = ["blog", "i18n", "markdown", "front-matter", "json-ld", "majordomus", "mermaid", "open-graph"]
-og_title = "Webový feed (Atom): slovník"
+og_title = "Webový feed (Atom): co to je a kde se používá"
+og_description = "Strojově čitelný seznam nejnovějších záznamů webu, který čtečka pravidelně stahuje, takže čtenář web sleduje, aniž by ho navštěvoval."
 og_image = "og/cs-glossary-web-feed.png"
 keywords = ["Webový feed (Atom)", "Web feed (Atom)", "Technologie", "Slovník", "Tomáš Korčák"]
 

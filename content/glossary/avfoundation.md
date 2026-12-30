@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "AVFoundation (technology)"
+seo_title = "AVFoundation: definition, sources and 2 projects · Tomas Korcak"
 term = "avfoundation"
 kind = "technology"
 definition = "Apple's framework for time-based media: camera capture, audio and video playback, recording and editing."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "AVFoundation documentation", url = "https://developer.apple.com/documentation/avfoundation" }
 pages = ["work/minervaeye.md", "work/readingphonenumbersinrealtime.md"]
 related = ["apple-vision", "commit", "open-source", "repository", "swift", "uikit", "xcode", "core-data"]
-og_title = "AVFoundation: glossary"
+og_title = "AVFoundation: what it is, and its use in 2 projects"
+og_description = "Apple's framework for time-based media: camera capture, audio and video playback, recording and editing. Appears beside Vision, Commit and Open source."
 og_image = "og/glossary-avfoundation.png"
 keywords = ["AVFoundation", "Technology", "Glossary", "Tomas Korcak"]
 

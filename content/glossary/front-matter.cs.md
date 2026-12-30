@@ -10,7 +10,7 @@ tags = ["Slovník", "Koncept"]
 
 [extra]
 schema = "term"
-seo_title = "Front matter (koncept)"
+seo_title = "Front matter: definice, zdroje a použití · Tomáš Korčák"
 term = "front-matter"
 kind = "concept"
 definition = "Strukturovaná data na začátku obsahového souboru (tady TOML), která popisují stránku generátoru i strojům."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Zola: page front matter", url = "https://www.getzola.org/documentation/content/page/#front-matter" }
 pages = ["_index.cs.md", "blog/daily-bilingual-blog.cs.md", "hire-machines.cs.md"]
 related = ["json-ld", "open-graph", "ai-agent", "static-site-generator", "wcag", "zola", "apache-echarts", "audit-trail"]
-og_title = "Front matter: slovník"
+og_title = "Front matter: co to je a kde se používá"
+og_description = "Strukturovaná data na začátku obsahového souboru (tady TOML), která popisují stránku generátoru i strojům. Objevuje se vedle: JSON-LD, Open Graph a AI agent."
 og_image = "og/cs-glossary-front-matter.png"
 keywords = ["Front matter", "Koncept", "Slovník", "Tomáš Korčák"]
 

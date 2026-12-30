@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Emscripten (technology)"
+seo_title = "Emscripten: definition, sources and 1 project · Tomas Korcak"
 term = "emscripten"
 kind = "technology"
 definition = "The compiler toolchain that turns C and C++ into WebAssembly and JavaScript for the browser."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Emscripten documentation", url = "https://emscripten.org/docs/" }
 pages = ["work/skull-emscripten.md"]
 related = ["commit", "cpp", "javascript", "makefile", "open-source", "repository"]
-og_title = "Emscripten: glossary"
+og_title = "Emscripten: what it is, and its use in 1 project"
+og_description = "The compiler toolchain that turns C and C++ into WebAssembly and JavaScript for the browser. Appears beside Commit, C++ and JavaScript."
 og_image = "og/glossary-emscripten.png"
 keywords = ["Emscripten", "Technology", "Glossary", "Tomas Korcak"]
 

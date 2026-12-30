@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Helm (technology)"
+seo_title = "Helm: definition, sources and 1 project · Tomas Korcak"
 term = "helm"
 kind = "technology"
 definition = "The package manager for Kubernetes: charts that template, version and install sets of cluster resources."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Helm documentation", url = "https://helm.sh/docs/" }
 pages = ["work/cluster-kubernetes.md"]
 related = ["commit", "couchbase", "elasticsearch", "etcd", "fluentd", "grafana", "kibana", "kubernetes"]
-og_title = "Helm: glossary"
+og_title = "Helm: what it is, and its use in 1 project"
+og_description = "The package manager for Kubernetes: charts that template, version and install sets of cluster resources. Appears beside Commit, Couchbase and Elasticsearch."
 og_image = "og/glossary-helm.png"
 keywords = ["Helm", "Technology", "Glossary", "Tomas Korcak"]
 

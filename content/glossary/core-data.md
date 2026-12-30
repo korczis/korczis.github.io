@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Core Data (technology)"
+seo_title = "Core Data: definition, sources and 1 project · Tomas Korcak"
 term = "core-data"
 kind = "technology"
 definition = "Apple's framework for an app's object graph and its persistence, usually in SQLite."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Core Data documentation", url = "https://developer.apple.com/documentation/coredata" }
 pages = ["work/minervaeye.md"]
 related = ["apple-vision", "avfoundation", "commit", "open-source", "repository", "shell", "swift", "swiftui"]
-og_title = "Core Data: glossary"
+og_title = "Core Data: what it is, and its use in 1 project"
+og_description = "Apple's framework for an app's object graph and its persistence, usually in SQLite. Appears beside Vision, AVFoundation and Commit."
 og_image = "og/glossary-core-data.png"
 keywords = ["Core Data", "Technology", "Glossary", "Tomas Korcak"]
 

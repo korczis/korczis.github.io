@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Amazon Web Services"
+seo_title = "Amazon Web Services: definition, sources and use · Tomas Korcak"
 term = "aws"
 kind = "technology"
 definition = "Amazon's cloud platform: compute (EC2, Lambda), storage (S3), DNS (Route 53) and hundreds of managed services behind one API."
@@ -20,7 +20,8 @@ aliases = ["Amazon Web Services", "AWS EC2", "AWS Route 53", "AWS Lambda", "AWS 
 reference = { title = "AWS documentation", url = "https://docs.aws.amazon.com/" }
 pages = ["work/apollon.md", "work/aws-lambda-docker.md", "work/cluster.md", "work/grache.md", "work/magicbiz.md"]
 related = ["commit", "open-source", "repository", "gli", "ruby", "coreos", "dockerfile", "kubernetes"]
-og_title = "AWS: glossary"
+og_title = "AWS: what it is, and its use in 5 projects"
+og_description = "Amazon's cloud platform: compute (EC2, Lambda), storage (S3), DNS (Route 53) and hundreds of managed services behind one API. Appears beside Commit."
 og_image = "og/glossary-aws.png"
 keywords = ["Amazon Web Services", "AWS", "Technology", "Glossary", "Tomas Korcak"]
 

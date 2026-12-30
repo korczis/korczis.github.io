@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Markdown (technology)"
+seo_title = "Markdown: definition, sources and 10 projects · Tomas Korcak"
 term = "markdown"
 kind = "technology"
 definition = "A plain-text format whose light marks (headings, lists, links) render as HTML; READMEs and this site's pages are written in it."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "CommonMark", url = "https://commonmark.org/" }
 pages = ["academy/_index.md", "academy/picture-from-text.md", "blog/_index.md", "blog/daily-bilingual-blog.md", "blog/one-paragraph-on-sixty-pages.md", "blog/three-programs-called-awk.md", "work/books.md", "work/corvidae.md", "work/datasciencecoursera.md", "work/ght.md", "work/ideas.md", "work/marketing-ideas.md", "work/past.md", "work/prismatic-blog.md", "work/reading.md", "work/tinder-nomics.md"]
 related = ["commit", "open-source", "repository", "blog", "zola", "github-actions", "i18n", "javascript"]
-og_title = "Markdown: glossary"
+og_title = "Markdown: what it is, and its use in 10 projects"
+og_description = "A plain-text format whose light marks (headings, lists, links) render as HTML; READMEs and this site's pages are written in it. Appears beside Commit."
 og_image = "og/glossary-markdown.png"
 keywords = ["Markdown", "Technology", "Glossary", "Tomas Korcak"]
 

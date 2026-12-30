@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Credo (technology)"
+seo_title = "Credo: definition, sources and 2 projects · Tomas Korcak"
 term = "credo"
 kind = "technology"
 definition = "A static analysis tool for Elixir focused on consistency and teaching: it flags readability, design and refactoring issues."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Credo on HexDocs", url = "https://hexdocs.pm/credo/overview.html" }
 pages = ["work/job-processor.md", "work/kuzu-ex.md"]
 related = ["commit", "elixir", "gitlab-ci", "jason", "open-source", "repository", "cowboy", "cypher"]
-og_title = "Credo: glossary"
+og_title = "Credo: what it is, and its use in 2 projects"
+og_description = "A static analysis tool for Elixir focused on consistency and teaching: it flags readability, design and refactoring issues. Appears beside Commit and Elixir."
 og_image = "og/glossary-credo.png"
 keywords = ["Credo", "Technology", "Glossary", "Tomas Korcak"]
 

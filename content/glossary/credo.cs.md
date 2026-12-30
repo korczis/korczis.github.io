@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Credo (technologie)"
+seo_title = "Credo: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "credo"
 kind = "technology"
 definition = "Nástroj statické analýzy pro Elixir zaměřený na konzistenci a výuku: upozorňuje na problémy čitelnosti, návrhu a refaktoringu."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Credo on HexDocs", url = "https://hexdocs.pm/credo/overview.html" }
 pages = ["work/job-processor.cs.md", "work/kuzu-ex.cs.md"]
 related = ["commit", "elixir", "gitlab-ci", "jason", "open-source", "repository", "cowboy", "cypher"]
-og_title = "Credo: slovník"
+og_title = "Credo: co to je a použití v 2 projektech"
+og_description = "Nástroj statické analýzy pro Elixir zaměřený na konzistenci a výuku: upozorňuje na problémy čitelnosti, návrhu a refaktoringu. Objevuje se vedle: Commit."
 og_image = "og/cs-glossary-credo.png"
 keywords = ["Credo", "Technologie", "Slovník", "Tomáš Korčák"]
 

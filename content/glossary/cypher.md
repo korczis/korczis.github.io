@@ -10,7 +10,7 @@ tags = ["Glossary", "Programming language"]
 
 [extra]
 schema = "term"
-seo_title = "Cypher (programming language)"
+seo_title = "Cypher: definition, sources and 1 project · Tomas Korcak"
 term = "cypher"
 kind = "language"
 definition = "A declarative query language for property graphs: patterns of nodes and relationships drawn as ASCII art."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "openCypher", url = "https://opencypher.org/" }
 pages = ["work/kuzu-ex.md"]
 related = ["commit", "credo", "dockerfile", "elixir", "gis", "gitlab-ci", "jason", "kuzudb"]
-og_title = "Cypher: glossary"
+og_title = "Cypher: what it is, and its use in 1 project"
+og_description = "A declarative query language for property graphs: patterns of nodes and relationships drawn as ASCII art. Appears beside Commit, Credo and Dockerfile."
 og_image = "og/glossary-cypher.png"
 keywords = ["Cypher", "Programming language", "Glossary", "Tomas Korcak"]
 

@@ -10,7 +10,7 @@ tags = ["Glossary", "Programming language"]
 
 [extra]
 schema = "term"
-seo_title = "TypeScript (programming language)"
+seo_title = "TypeScript: definition, sources and 11 projects · Tomas Korcak"
 term = "typescript"
 kind = "language"
 definition = "JavaScript with static types, checked before the code runs and compiled to plain JavaScript."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "TypeScript handbook", url = "https://www.typescriptlang.org/docs/" }
 pages = ["projects/science.md", "projects/tools.md", "work/algoglyph.md", "work/astronomists.md", "work/dispatcher.md", "work/homenet-public.md", "work/korczis-github-io.md", "work/majordomus-reel.md", "work/prismatic-boxer.md", "work/prismatic-flipperzero.md", "work/sig.md", "work/sonic-playground.md", "work/ts-logger.md", "work/u-tygra.md", "_index.md"]
 related = ["repository", "javascript", "open-source", "commit", "flowbite-pro", "github-actions", "github-pages", "apache-echarts"]
-og_title = "TypeScript: glossary"
+og_title = "TypeScript: what it is, and its use in 11 projects"
+og_description = "JavaScript with static types, checked before the code runs and compiled to plain JavaScript. Appears beside Repository, JavaScript and Open source."
 og_image = "og/glossary-typescript.png"
 keywords = ["TypeScript", "Programming language", "Glossary", "Tomas Korcak"]
 

@@ -36,7 +36,7 @@ The hooks need `majordomus`, and the gates need Zola. Install both the way
 `.github/workflows/refresh.yml` and `.github/actions/setup/action.yml` do: majordomus at the
 pinned `MAJORDOMUS_VERSION` through `https://majordomus.dev/install.sh` (read the script before
 you run it), and Zola at the version in `.zola-version`, checked against the SHA-256 in the setup
-action. `npm run derive` renders Open Graph cards with `rsvg-convert` and `pngquant`
+action. `npm run derive` renders the New Year pictures with `rsvg-convert` and `pngquant`
 (`apt-get install librsvg2-bin pngquant`). If you cannot install a tool, do not work around its
 hook or gate: report it in the pull request, or in the run's output when nothing could be
 committed.

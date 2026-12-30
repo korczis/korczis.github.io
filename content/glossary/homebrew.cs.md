@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Homebrew (technologie)"
+seo_title = "Homebrew: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "homebrew"
 kind = "technology"
 definition = "Správce balíčků pro macOS (a Linux): formule a casky, které instalují nástroje příkazové řádky a aplikace."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Homebrew documentation", url = "https://docs.brew.sh/" }
 pages = ["work/bcnode-extra-scripts.cs.md", "work/home.cs.md"]
 related = ["commit", "open-source", "repository", "shell", "dockerfile", "grafana", "libp2p", "prometheus"]
-og_title = "Homebrew: slovník"
+og_title = "Homebrew: co to je a použití v 2 projektech"
+og_description = "Správce balíčků pro macOS (a Linux): formule a casky, které instalují nástroje příkazové řádky a aplikace. Objevuje se vedle: Commit, Open source a Repozitář."
 og_image = "og/cs-glossary-homebrew.png"
 keywords = ["Homebrew", "Technologie", "Slovník", "Tomáš Korčák"]
 

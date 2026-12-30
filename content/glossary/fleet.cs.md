@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "fleet (technologie)"
+seo_title = "fleet: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "fleet"
 kind = "technology"
 definition = "Distribuovaný init systém CoreOS: plánoval jednotky systemd napříč clusterem strojů, předchůdce plánování v Kubernetes."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "fleet on GitHub (archived)", url = "https://github.com/coreos/fleet" }
 pages = ["work/apollon.cs.md", "work/microcrawler.cs.md"]
 related = ["commit", "coreos", "dockerfile", "etcd", "open-source", "repository", "aws", "digitalocean"]
-og_title = "fleet: slovník"
+og_title = "fleet: co to je a použití v 2 projektech"
+og_description = "Distribuovaný init systém CoreOS: plánoval jednotky systemd napříč clusterem strojů, předchůdce plánování v Kubernetes. Objevuje se vedle: Commit a CoreOS."
 og_image = "og/cs-glossary-fleet.png"
 keywords = ["fleet", "Technologie", "Slovník", "Tomáš Korčák"]
 

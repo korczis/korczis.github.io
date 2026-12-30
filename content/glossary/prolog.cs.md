@@ -10,7 +10,7 @@ tags = ["Slovník", "Programovací jazyk"]
 
 [extra]
 schema = "term"
-seo_title = "Prolog (programovací jazyk)"
+seo_title = "Prolog: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "prolog"
 kind = "language"
 definition = "Jazyk logického programování: program je množina faktů a pravidel a spustit ho znamená položit dotaz, který systém dokáže prohledáváním a unifikací."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "SWI-Prolog manual", url = "https://www.swi-prolog.org/pldoc/doc_for?object=manual" }
 pages = ["work/happ.cs.md", "work/mindscape.cs.md"]
 related = ["commit", "elixir", "open-source", "phoenix", "repository", "rust", "c", "cmake"]
-og_title = "Prolog: slovník"
+og_title = "Prolog: co to je a použití v 2 projektech"
+og_description = "Jazyk logického programování: program je množina faktů a pravidel a spustit ho znamená položit dotaz, který systém dokáže prohledáváním a unifikací."
 og_image = "og/cs-glossary-prolog.png"
 keywords = ["Prolog", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
 

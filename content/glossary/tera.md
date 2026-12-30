@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Tera (technology)"
+seo_title = "Tera: definition, sources and 4 projects · Tomas Korcak"
 term = "tera"
 kind = "technology"
 definition = "A template engine for Rust inspired by Jinja2: inheritance, macros, filters; the static-site generator Zola renders its pages with it."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Tera documentation", url = "https://keats.github.io/tera/docs/" }
 pages = ["blog/one-paragraph-on-sixty-pages.md", "work/korczis-github-io.md", "work/prismatic-site.md", "work/u-tygra.md", "work/vomaste-cz.md"]
 related = ["zola", "commit", "css", "github-pages", "html", "javascript", "open-source", "playwright"]
-og_title = "Tera: glossary"
+og_title = "Tera: what it is, and its use in 4 projects"
+og_description = "A template engine for Rust inspired by Jinja2: inheritance, macros, filters; the static-site generator Zola renders its pages with it. Appears beside Zola."
 og_image = "og/glossary-tera.png"
 keywords = ["Tera", "Technology", "Glossary", "Tomas Korcak"]
 

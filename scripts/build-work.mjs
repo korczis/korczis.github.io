@@ -120,7 +120,7 @@ function describe(r, lang) {
   const language = mainLanguage(r);
   const vars = {
     name, text: words[0]?.replace(/[.!]+$/, '') ?? name, period: r.period, years: years(r), author: me.nameIn(lang),
-    category: categoryName(r, lang), lower: categoryName(r, lang).toLowerCase(),
+    category: categoryName(r, lang), lower: categoryName(r, lang).replace(/^\p{Lu}(?=\p{Ll})/u, (x) => x.toLowerCase()),
     language: language ? t('derive_work_description_language', lang, { language }) : '',
     last: date(lastAt(r), lang),
   };

@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Koa (technologie)"
+seo_title = "Koa: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "koa"
 kind = "technology"
 definition = "Minimalistický webový framework pro Node.js od autorů Expressu, postavený na asynchronních middlewarech."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Koa", url = "https://koajs.com/" }
 pages = ["work/brepta.cs.md"]
 related = ["commit", "data-visualisation", "javascript", "nodejs", "open-source", "repository"]
-og_title = "Koa: slovník"
+og_title = "Koa: co to je a použití v 1 projektu"
+og_description = "Minimalistický webový framework pro Node.js od autorů Expressu, postavený na asynchronních middlewarech. Objevuje se vedle: Commit a Vizualizace dat."
 og_image = "og/cs-glossary-koa.png"
 keywords = ["Koa", "Technologie", "Slovník", "Tomáš Korčák"]
 

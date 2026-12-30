@@ -10,7 +10,7 @@ tags = ["Slovník", "Programovací jazyk"]
 
 [extra]
 schema = "term"
-seo_title = "Haskell (programovací jazyk)"
+seo_title = "Haskell: definice, zdroje a 3 projekty · Tomáš Korčák"
 term = "haskell"
 kind = "language"
 definition = "Čistě funkcionální jazyk s líným vyhodnocováním a silným typovým systémem; místo, kde se učí myslet v typech."
@@ -20,7 +20,8 @@ aliases = ["Cabal"]
 reference = { title = "haskell.org", url = "https://www.haskell.org/" }
 pages = ["projects/learning.cs.md", "projects/science.cs.md", "work/happ.cs.md", "work/haskell-world.cs.md", "work/skull-haskell.cs.md"]
 related = ["repository", "commit", "cpp", "elixir", "open-source", "rust", "shell", "c"]
-og_title = "Haskell: slovník"
+og_title = "Haskell: co to je a použití v 3 projektech"
+og_description = "Čistě funkcionální jazyk s líným vyhodnocováním a silným typovým systémem; místo, kde se učí myslet v typech. Objevuje se vedle: Repozitář, Commit a C++."
 og_image = "og/cs-glossary-haskell.png"
 keywords = ["Haskell", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
 

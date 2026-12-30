@@ -10,7 +10,7 @@ tags = ["Slovník", "Koncept"]
 
 [extra]
 schema = "term"
-seo_title = "Virtuální datová místnost (koncept)"
+seo_title = "Virtuální datová místnost: definice · Tomáš Korčák"
 term = "virtual-data-room"
 kind = "concept"
 definition = "Zabezpečené online úložiště, kde se dokumenty transakce sdílejí se stranami, které je smějí vidět, a každý přístup se zaznamená."
@@ -20,7 +20,8 @@ aliases = ["data room"]
 reference = { title = "Virtual data room (Wikipedia)", url = "https://en.wikipedia.org/wiki/Virtual_data_room" }
 pages = ["cases/_index.cs.md", "cases/real-estate.cs.md", "projects/security.cs.md", "services/_index.cs.md", "services/m-and-a.cs.md", "skills/_index.cs.md", "skills/data-room.cs.md", "work/grand-finale.cs.md", "work/magic.cs.md", "work/masscan.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/peacemaker.cs.md", "work/prismatic-site.cs.md", "work/ratnet.cs.md", "work/weapon.cs.md", "work/zlown.cs.md"]
 related = ["decision-support-system", "due-diligence", "market-intelligence", "mergers-and-acquisitions", "risk-assessment", "audit-trail", "data-integration", "information-extraction"]
-og_title = "Virtuální datová místnost: slovník"
+og_title = "Virtuální datová místnost: co to je a kde se používá"
+og_description = "Zabezpečené online úložiště, kde se dokumenty transakce sdílejí se stranami, které je smějí vidět, a každý přístup se zaznamená."
 og_image = "og/cs-glossary-virtual-data-room.png"
 keywords = ["Virtuální datová místnost", "Virtual data room", "Koncept", "Slovník", "Tomáš Korčák"]
 

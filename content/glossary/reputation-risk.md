@@ -10,7 +10,7 @@ tags = ["Glossary", "Concept"]
 
 [extra]
 schema = "term"
-seo_title = "Reputation risk (concept)"
+seo_title = "Reputation risk: definition, sources and use · Tomas Korcak"
 term = "reputation-risk"
 kind = "concept"
 definition = "The risk that what is said about an organisation or a person, true or not, costs it trust, customers or value; monitored through adverse media."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Wikipedia: reputational risk", url = "https://en.wikipedia.org/wiki/Reputational_risk" }
 pages = ["services/_index.md", "services/digital-forensics.md", "services/reputation-intelligence.md", "skills/_index.md", "skills/narrative-analysis.md"]
 related = ["service", "source-criticism", "alpine-js", "attack-surface", "audit-trail", "chain-of-custody", "change-detection", "decision-support-system"]
-og_title = "Reputation risk: glossary"
+og_title = "Reputation risk: what it is and where it is used"
+og_description = "The risk that what is said about an organisation or a person, true or not, costs it trust, customers or value; monitored through adverse media."
 og_image = "og/glossary-reputation-risk.png"
 keywords = ["Reputation risk", "Concept", "Glossary", "Tomas Korcak"]
 

@@ -10,7 +10,7 @@ tags = ["Slovník", "Programovací jazyk"]
 
 [extra]
 schema = "term"
-seo_title = "Erlang (programovací jazyk)"
+seo_title = "Erlang: definice, zdroje a 11 projektů · Tomáš Korčák"
 term = "erlang"
 kind = "language"
 definition = "Jazyk a běhové prostředí z telekomunikací, navržené pro systémy, které musí běžet, i když jejich části selhávají."
@@ -20,7 +20,8 @@ aliases = ["OTP", "ETS", "Erlang/OTP", "Erlang NIF", "DETS"]
 reference = { title = "erlang.org", url = "https://www.erlang.org/" }
 pages = ["projects/learning.cs.md", "work/distance-calculator.cs.md", "work/edna.cs.md", "work/el-magico-cache.cs.md", "work/hydra.cs.md", "work/job-processor.cs.md", "work/maze.cs.md", "work/microcrawler-elixir.cs.md", "work/rustler-mix.cs.md", "work/rustler-test.cs.md", "work/simple-geocoder.cs.md", "work/skull-erlang.cs.md"]
 related = ["repository", "commit", "elixir", "open-source", "shell", "makefile", "dockerfile", "gitlab-ci"]
-og_title = "Erlang: slovník"
+og_title = "Erlang: co to je a použití v 11 projektech"
+og_description = "Jazyk a běhové prostředí z telekomunikací, navržené pro systémy, které musí běžet, i když jejich části selhávají. Objevuje se vedle: Repozitář, Commit a Elixir."
 og_image = "og/cs-glossary-erlang.png"
 keywords = ["Erlang", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
 

@@ -12,7 +12,7 @@ tags = ["Znalosti", "Python", "JavaScript"]
 [extra]
 repo = "prismatic-flipperzero"
 seo_title = "Prismatic Pocket: Znalosti, C, 2026 · Tomáš Korčák"
-og_title = "Prismatic Pocket: Kniha o epistemické sebeobraně zkompilovaná do aplikace pro Flipper Zero"
+og_title = "Prismatic Pocket: Znalosti, C"
 og_description = "Kniha o epistemické sebeobraně zkompilovaná do aplikace pro Flipper Zero. Živý web. Zdrojový kód: GitHub. Pod dohledem Majordomu."
 og_image = "og/cs-work-prismatic-flipperzero.png"
 schema = "project"

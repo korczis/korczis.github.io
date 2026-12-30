@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "libpcap (technologie)"
+seo_title = "libpcap: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "libpcap"
 kind = "technology"
 definition = "Knihovna v C pro zachytávání paketů, na které stojí tcpdump a Wireshark: čte surový síťový provoz a filtruje ho výrazy BPF."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "tcpdump and libpcap", url = "https://www.tcpdump.org/" }
 pages = ["work/charon.cs.md", "work/peacemaker.cs.md"]
 related = ["commit", "open-source", "repository", "travis-ci", "audit-trail", "boost", "c", "clap"]
-og_title = "libpcap: slovník"
+og_title = "libpcap: co to je a použití v 2 projektech"
+og_description = "Knihovna v C pro zachytávání paketů, na které stojí tcpdump a Wireshark: čte surový síťový provoz a filtruje ho výrazy BPF. Objevuje se vedle: Commit."
 og_image = "og/cs-glossary-libpcap.png"
 keywords = ["libpcap", "Technologie", "Slovník", "Tomáš Korčák"]
 

@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "FFmpeg (technologie)"
+seo_title = "FFmpeg: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "ffmpeg"
 kind = "technology"
 definition = "Nástroje příkazové řádky a knihovny pro nahrávání, převod a streamování zvuku a videa téměř v jakémkoli formátu."
@@ -20,7 +20,8 @@ aliases = ["ffmpeg"]
 reference = { title = "FFmpeg documentation", url = "https://ffmpeg.org/documentation.html" }
 pages = ["work/majordomus-reel.cs.md"]
 related = ["apache-echarts", "commit", "css", "cytoscape-js", "data-visualisation", "flowbite-pro", "github-actions", "github-pages"]
-og_title = "FFmpeg: slovník"
+og_title = "FFmpeg: co to je a použití v 1 projektu"
+og_description = "Nástroje příkazové řádky a knihovny pro nahrávání, převod a streamování zvuku a videa téměř v jakémkoli formátu. Objevuje se vedle: Apache ECharts a Commit."
 og_image = "og/cs-glossary-ffmpeg.png"
 keywords = ["FFmpeg", "Technologie", "Slovník", "Tomáš Korčák"]
 

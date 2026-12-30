@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Three.js (technologie)"
+seo_title = "Three.js: definice, zdroje a 5 projektů · Tomáš Korčák"
 term = "three-js"
 kind = "technology"
 definition = "JavaScriptová 3D knihovna nad WebGL: scény, kamery, sítě, materiály a světla v prohlížeči."
@@ -20,7 +20,8 @@ aliases = ["three.js"]
 reference = { title = "three.js manual", url = "https://threejs.org/manual/" }
 pages = ["work/algoglyph.cs.md", "work/ctu-cz.cs.md", "work/maze.cs.md", "work/prismatic-boxer.cs.md", "work/sonic-playground.cs.md"]
 related = ["commit", "html", "javascript", "open-source", "repository", "data-visualisation", "apache-echarts", "axe-core"]
-og_title = "Three.js: slovník"
+og_title = "Three.js: co to je a použití v 5 projektech"
+og_description = "JavaScriptová 3D knihovna nad WebGL: scény, kamery, sítě, materiály a světla v prohlížeči. Objevuje se vedle: Commit, HTML a JavaScript."
 og_image = "og/cs-glossary-three-js.png"
 keywords = ["Three.js", "Technologie", "Slovník", "Tomáš Korčák"]
 

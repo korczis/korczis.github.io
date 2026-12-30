@@ -10,7 +10,7 @@ tags = ["Glossary", "Concept"]
 
 [extra]
 schema = "term"
-seo_title = "Data integration (concept)"
+seo_title = "Data integration: definition, sources and use · Tomas Korcak"
 term = "data-integration"
 kind = "concept"
 definition = "Combining data from many sources (registers, APIs, files) into one consistent view, with each record keeping where it came from."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Data integration (Wikipedia)", url = "https://en.wikipedia.org/wiki/Data_integration" }
 pages = ["cases/_index.md", "cases/real-estate.md", "projects/security.md", "services/_index.md", "services/interactive-data-products.md", "skills/_index.md", "skills/data-integration.md", "work/grand-finale.md", "work/magic.md", "work/masscan.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/weapon.md", "work/zlown.md"]
 related = ["decision-support-system", "knowledge-graph", "audit-trail", "due-diligence", "information-extraction", "insolvency", "market-intelligence", "mergers-and-acquisitions"]
-og_title = "Data integration: glossary"
+og_title = "Data integration: what it is and where it is used"
+og_description = "Combining data from many sources (registers, APIs, files) into one consistent view, with each record keeping where it came from."
 og_image = "og/glossary-data-integration.png"
 keywords = ["Data integration", "Concept", "Glossary", "Tomas Korcak"]
 

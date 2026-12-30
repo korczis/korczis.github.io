@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Couchbase (technology)"
+seo_title = "Couchbase: definition, sources and 8 projects · Tomas Korcak"
 term = "couchbase"
 kind = "technology"
 definition = "A distributed document database with a memory-first cache and a SQL-like query language, N1QL."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Couchbase documentation", url = "https://docs.couchbase.com/home/index.html" }
 pages = ["skills/web-automation.md", "work/cluster-kubernetes.md", "work/docks.md", "work/gauc-ex.md", "work/jetel.md", "work/microcrawler-elixir.md", "work/microcrawler-js.md", "work/the-scratch.md", "work/wangsta.md"]
 related = ["commit", "open-source", "repository", "shell", "elasticsearch", "rabbitmq", "elixir", "gis"]
-og_title = "Couchbase: glossary"
+og_title = "Couchbase: what it is, and its use in 8 projects"
+og_description = "A distributed document database with a memory-first cache and a SQL-like query language, N1QL. Appears beside Commit, Open source and Repository."
 og_image = "og/glossary-couchbase.png"
 keywords = ["Couchbase", "Technology", "Glossary", "Tomas Korcak"]
 

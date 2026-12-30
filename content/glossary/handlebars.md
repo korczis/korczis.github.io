@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Handlebars (technology)"
+seo_title = "Handlebars: definition, sources and 4 projects · Tomas Korcak"
 term = "handlebars"
 kind = "technology"
 definition = "A logic-less templating language that fills HTML templates from data with {{expressions}}."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Handlebars", url = "https://handlebarsjs.com/" }
 pages = ["skills/change-monitoring.md", "work/apollocrawler-com.md", "work/craftsmen.md", "work/microcrawler-couchapp.md", "work/microscratch.md"]
 related = ["css", "ember-js", "javascript", "bootstrap", "commit", "open-source", "repository", "bower"]
-og_title = "Handlebars: glossary"
+og_title = "Handlebars: what it is, and its use in 4 projects"
+og_description = "A logic-less templating language that fills HTML templates from data with {{expressions}}. Appears beside CSS, Ember.js and JavaScript."
 og_image = "og/glossary-handlebars.png"
 keywords = ["Handlebars", "Technology", "Glossary", "Tomas Korcak"]
 

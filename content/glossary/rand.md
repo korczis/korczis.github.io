@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "rand (technology)"
+seo_title = "rand: definition, sources and 2 projects · Tomas Korcak"
 term = "rand"
 kind = "technology"
 definition = "Rust's standard crate for random numbers: generators, distributions and seedable generators such as ChaCha, so that a seed always gives the same sequence."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "The Rust Rand Book", url = "https://rust-random.github.io/book/" }
 pages = ["blog/the-maze-that-filtered-itself-slow.md", "work/maze-rs.md", "work/skull-rust.md"]
 related = ["rust", "commit", "open-source", "repository", "alpine-js", "axe-core", "blog", "clap"]
-og_title = "rand: glossary"
+og_title = "rand: what it is, and its use in 2 projects"
+og_description = "Rust's standard crate for random numbers: generators, distributions and seedable generators such as ChaCha, so that a seed always gives the same sequence."
 og_image = "og/glossary-rand.png"
 keywords = ["rand", "Technology", "Glossary", "Tomas Korcak"]
 

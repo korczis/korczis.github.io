@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "CoreOS (technology)"
+seo_title = "CoreOS: definition, sources and 4 projects · Tomas Korcak"
 term = "coreos"
 kind = "technology"
 definition = "A minimal Linux distribution built to run containers, with automatic updates and etcd for cluster configuration."
@@ -20,7 +20,8 @@ aliases = ["Container Linux"]
 reference = { title = "Fedora CoreOS documentation", url = "https://docs.fedoraproject.org/en-US/fedora-coreos/" }
 pages = ["work/apollon.md", "work/cluster.md", "work/microcrawler.md", "work/server-coreos.md"]
 related = ["commit", "open-source", "repository", "aws", "dockerfile", "etcd", "fleet", "gli"]
-og_title = "CoreOS: glossary"
+og_title = "CoreOS: what it is, and its use in 4 projects"
+og_description = "A minimal Linux distribution built to run containers, with automatic updates and etcd for cluster configuration. Appears beside Commit and Open source."
 og_image = "og/glossary-coreos.png"
 keywords = ["CoreOS", "Technology", "Glossary", "Tomas Korcak"]
 

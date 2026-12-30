@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "HTML5 Boilerplate (technology)"
+seo_title = "HTML5 Boilerplate: definition, sources and use · Tomas Korcak"
 term = "html5-boilerplate"
 kind = "technology"
 definition = "A front-end starter template: a tested baseline of HTML, CSS defaults and server configuration for a new site."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "HTML5 Boilerplate", url = "https://html5boilerplate.com/" }
 pages = ["work/annasabatova-cz.md", "work/nestravenkam.md"]
 related = ["commit", "css", "javascript", "jquery", "open-source", "repository", "static-site-generator", "express"]
-og_title = "HTML5 Boilerplate: glossary"
+og_title = "HTML5 Boilerplate: what it is, and its use in 2 projects"
+og_description = "A front-end starter template: a tested baseline of HTML, CSS defaults and server configuration for a new site. Appears beside Commit, CSS and JavaScript."
 og_image = "og/glossary-html5-boilerplate.png"
 keywords = ["HTML5 Boilerplate", "Technology", "Glossary", "Tomas Korcak"]
 

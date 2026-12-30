@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Tor (technologie)"
+seo_title = "Tor: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "tor"
 kind = "technology"
 definition = "Síť cibulového směrování, která přeposílá provoz přes dobrovolnické uzly a skrývá, kdo s kým komunikuje."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Tor Project support", url = "https://support.torproject.org/" }
 pages = ["work/magicbiz.cs.md"]
 related = ["aws", "commit", "open-source", "repository"]
-og_title = "Tor: slovník"
+og_title = "Tor: co to je a použití v 1 projektu"
+og_description = "Síť cibulového směrování, která přeposílá provoz přes dobrovolnické uzly a skrývá, kdo s kým komunikuje. Objevuje se vedle: AWS, Commit a Open source."
 og_image = "og/cs-glossary-tor.png"
 keywords = ["Tor", "Technologie", "Slovník", "Tomáš Korčák"]
 

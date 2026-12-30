@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Bower (technologie)"
+seo_title = "Bower: definice, zdroje a 6 projektů · Tomáš Korčák"
 term = "bower"
 kind = "technology"
 definition = "Raný správce balíčků pro frontendové knihovny, dnes nahrazený npm a bundlery."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Bower", url = "https://bower.io/" }
 pages = ["skills/change-monitoring.cs.md", "work/generator-microscratch.cs.md", "work/korczis-com.cs.md", "work/microcrawler-couchapp.cs.md", "work/microscratch.cs.md", "work/pavian-eu.cs.md", "work/web-spa.cs.md"]
 related = ["javascript", "bootstrap", "commit", "open-source", "repository", "css", "static-site-generator", "couchdb"]
-og_title = "Bower: slovník"
+og_title = "Bower: co to je a použití v 6 projektech"
+og_description = "Raný správce balíčků pro frontendové knihovny, dnes nahrazený npm a bundlery. Objevuje se vedle: JavaScript, Bootstrap a Commit."
 og_image = "og/cs-glossary-bower.png"
 keywords = ["Bower", "Technologie", "Slovník", "Tomáš Korčák"]
 

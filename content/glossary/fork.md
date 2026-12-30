@@ -10,7 +10,7 @@ tags = ["Glossary", "Concept"]
 
 [extra]
 schema = "term"
-seo_title = "Fork (concept)"
+seo_title = "Fork: definition, sources and use · Tomas Korcak"
 term = "fork"
 kind = "concept"
 definition = "A copy of someone else's repository under your account. This site lists a fork only when it extends its upstream, names it, and counts only what the fork adds."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "GitHub Docs: about forks", url = "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/about-forks" }
 pages = ["_index.md", "blog/every-flag-of-masscan-typed.md", "repositories/_index.md", "work/_index.md"]
 related = ["commit", "mirror", "repository", "mcp", "open-source", "rust", "ai-agent", "apache-echarts"]
-og_title = "Fork: glossary"
+og_title = "Fork: what it is and where it is used"
+og_description = "A copy of someone else's repository under your account. This site lists a fork only when it extends its upstream, names it, and counts only what the fork adds."
 og_image = "og/glossary-fork.png"
 keywords = ["Fork", "Concept", "Glossary", "Tomas Korcak"]
 
