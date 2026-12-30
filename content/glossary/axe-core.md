@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "axe-core (technology)"
+seo_title = "axe-core: definition, sources and 15 projects · Tomas Korcak"
 term = "axe-core"
 kind = "technology"
 definition = "An accessibility testing engine that checks rendered pages against WCAG rules; this site's browser audit runs it."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "axe-core on GitHub", url = "https://github.com/dequelabs/axe-core" }
 pages = ["skills/compliance-mapping.md", "skills/entity-resolution.md", "skills/narrative-analysis.md", "skills/registry-intelligence.md", "skills/web-automation.md", "work/algoglyph.md", "work/crisis-map.md", "work/csv2psql.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/maze-rs.md", "work/oscilla.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/prismatic-boxer.md", "work/prismatic-site.md", "work/sig.md", "work/sonic-playground.md", "work/u-tygra.md", "work/waveglass.md", "work/znojemska-trzni-ochrana.md"]
 related = ["html", "javascript", "alpine-js", "flowbite-pro", "github-actions", "github-pages", "playwright", "commit"]
-og_title = "axe-core: glossary"
+og_title = "axe-core: what it is, and its use in 15 projects"
+og_description = "An accessibility testing engine that checks rendered pages against WCAG rules; this site's browser audit runs it. Appears beside HTML, JavaScript and Alpine.js."
 og_image = "og/glossary-axe-core.png"
 keywords = ["axe-core", "Technology", "Glossary", "Tomas Korcak"]
 

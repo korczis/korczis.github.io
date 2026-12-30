@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "p5.js (technology)"
+seo_title = "p5.js: definition, sources and 11 projects · Tomas Korcak"
 term = "p5-js"
 kind = "technology"
 definition = "A creative-coding library descended from Processing, for drawing and simulation in the browser."
@@ -20,7 +20,8 @@ aliases = ["p5js"]
 reference = { title = "p5js.org", url = "https://p5js.org/" }
 pages = ["projects/science.md", "services/interactive-data-products.md", "stack.md", "work/algoglyph.md", "work/astronomists.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/majordomus-reel.md", "work/masscan.md", "work/nette-benchmark.md", "work/oscilla.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sonic-playground.md"]
 related = ["flowbite-pro", "apache-echarts", "github-pages", "javascript", "repository", "alpine-js", "commit", "html"]
-og_title = "p5.js: glossary"
+og_title = "p5.js: what it is, and its use in 11 projects"
+og_description = "A creative-coding library descended from Processing, for drawing and simulation in the browser. Appears beside Flowbite Pro, Apache ECharts and GitHub Pages."
 og_image = "og/glossary-p5-js.png"
 keywords = ["p5.js", "Technology", "Glossary", "Tomas Korcak"]
 

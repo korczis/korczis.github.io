@@ -10,7 +10,7 @@ tags = ["Slovník", "Koncept"]
 
 [extra]
 schema = "term"
-seo_title = "Služba (koncept)"
+seo_title = "Služba: definice, zdroje a použití · Tomáš Korčák"
 term = "service"
 kind = "concept"
 definition = "Něco, co vlastník nabízí klientovi: problém, který řeší, princip, na kterém stojí, postup a to, co se odevzdá."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Schema.org: Service", url = "https://schema.org/Service" }
 pages = ["services/_index.cs.md", "services/ai-engineering-governance.cs.md", "services/attack-surface.cs.md", "services/compliance-screening.cs.md", "services/continuous-monitoring.cs.md", "services/decision-support-ai.cs.md", "services/digital-forensics.cs.md", "services/digital-investigation.cs.md", "services/due-diligence.cs.md", "services/interactive-data-products.cs.md", "services/m-and-a.cs.md", "services/reputation-intelligence.cs.md", "skills/_index.cs.md"]
 related = ["elixir", "decision-support-system", "postgresql", "risk-assessment", "beneficial-ownership", "change-detection", "contestability", "phoenix"]
-og_title = "Služba: slovník"
+og_title = "Služba: co to je a kde se používá"
+og_description = "Něco, co vlastník nabízí klientovi: problém, který řeší, princip, na kterém stojí, postup a to, co se odevzdá. Objevuje se vedle: Elixir."
 og_image = "og/cs-glossary-service.png"
 keywords = ["Služba", "Service", "Koncept", "Slovník", "Tomáš Korčák"]
 

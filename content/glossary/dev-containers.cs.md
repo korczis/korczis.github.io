@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Dev Containers (technologie)"
+seo_title = "Dev Containers: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "dev-containers"
 kind = "technology"
 definition = "Specifikace vývojového prostředí v kontejneru, popsaného souborem devcontainer.json, které otevírají editory i CI."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Development Containers", url = "https://containers.dev/" }
 pages = ["work/prismatic-blog.cs.md"]
 related = ["commit", "data-visualisation", "dockerfile", "github-actions", "github-pages", "markdown", "open-source", "repository"]
-og_title = "Dev Containers: slovník"
+og_title = "Dev Containers: co to je a použití v 1 projektu"
+og_description = "Specifikace vývojového prostředí v kontejneru, popsaného souborem devcontainer.json, které otevírají editory i CI. Objevuje se vedle: Commit a Vizualizace dat."
 og_image = "og/cs-glossary-dev-containers.png"
 keywords = ["Dev Containers", "Technologie", "Slovník", "Tomáš Korčák"]
 

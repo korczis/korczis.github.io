@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Fly.io (technology)"
+seo_title = "Fly.io: definition, sources and 2 projects · Tomas Korcak"
 term = "fly-io"
 kind = "technology"
 definition = "A platform that runs applications as micro-VMs close to their users, deployed from a Dockerfile."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Fly.io documentation", url = "https://fly.io/docs/" }
 pages = ["work/el-magico-cache.md", "work/korczis-gitlab-io.md"]
 related = ["commit", "elixir", "html", "open-source", "repository", "cowboy", "css", "dockerfile"]
-og_title = "Fly.io: glossary"
+og_title = "Fly.io: what it is, and its use in 2 projects"
+og_description = "A platform that runs applications as micro-VMs close to their users, deployed from a Dockerfile. Appears beside Commit, Elixir and HTML."
 og_image = "og/glossary-fly-io.png"
 keywords = ["Fly.io", "Technology", "Glossary", "Tomas Korcak"]
 

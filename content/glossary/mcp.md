@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "MCP (technology)"
+seo_title = "MCP: definition, sources and 13 projects · Tomas Korcak"
 term = "mcp"
 kind = "technology"
 definition = "The Model Context Protocol: an open protocol through which AI applications reach tools and data."
@@ -20,7 +20,8 @@ aliases = ["model-context-protocol", "Model Context Protocol"]
 reference = { title = "modelcontextprotocol.io", url = "https://modelcontextprotocol.io/" }
 pages = ["_index.md", "blog/agents-that-leave-records.md", "blog/every-flag-of-masscan-typed.md", "hire.md", "interfaces.md", "projects/ai.md", "projects/data.md", "projects/security.md", "projects/systems.md", "services/ai-engineering-governance.md", "services/decision-support-ai.md", "skills/geospatial-analysis.md", "skills/knowledge-graph.md", "skills/llm-agents.md", "skills/orchestration.md", "work/algoglyph.md", "work/crisis-map.md", "work/data-atlas.md", "work/grand-finale.md", "work/homenet-public.md", "work/masscan.md", "work/nette-benchmark.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md", "work/waveglass.md", "work/weapon.md", "work/znojemska-trzni-ochrana.md"]
 related = ["javascript", "github-pages", "html", "repository", "flowbite-pro", "rust", "github-actions", "alpine-js"]
-og_title = "MCP: glossary"
+og_title = "MCP: what it is, and its use in 13 projects"
+og_description = "The Model Context Protocol: an open protocol through which AI applications reach tools and data. Appears beside JavaScript, GitHub Pages and HTML."
 og_image = "og/glossary-mcp.png"
 keywords = ["MCP", "Technology", "Glossary", "Tomas Korcak"]
 

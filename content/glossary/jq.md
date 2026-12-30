@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "jq (technology)"
+seo_title = "jq: definition, sources and 3 projects · Tomas Korcak"
 term = "jq"
 kind = "technology"
 definition = "A command-line processor that filters and transforms JSON with a small functional language."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "jq manual", url = "https://jqlang.github.io/jq/manual/" }
 pages = ["skills/narrative-analysis.md", "work/apollo-box.md", "work/docker-datasciencetoolbox.md", "work/osint-case-ratcliffe-moscow-2026.md"]
 related = ["commit", "nodejs", "open-source", "python", "repository", "alpine-js", "axe-core", "claude-code"]
-og_title = "jq: glossary"
+og_title = "jq: what it is, and its use in 3 projects"
+og_description = "A command-line processor that filters and transforms JSON with a small functional language. Appears beside Commit, Node.js and Open source."
 og_image = "og/glossary-jq.png"
 keywords = ["jq", "Technology", "Glossary", "Tomas Korcak"]
 

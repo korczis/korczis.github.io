@@ -79,11 +79,9 @@ jobs:
           curl -fsSL https://majordomus.dev/install.sh | sh -s -- --version "$MAJORDOMUS_VERSION"
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
           git config core.hooksPath .githooks
-      # scripts/build-og.mjs renders a card with rsvg-convert and quantises it with pngquant whenever
-      # its SVG changed (a new repository, a moved one); build-og --check fails when a package of its
-      # RENDERERS is missing from this line. Ubuntu ships pngquant 2.x: data/og.json records the
-      # version that wrote each card, and a version alone never re-renders one.
-      - name: Renderer and encoder for the Open Graph images
+      # scripts/build-pf.mjs draws the New Year pictures with these two; the social cards need neither
+      # (crates/social-card draws them on every build).
+      - name: Renderer and encoder for the New Year pictures
         if: steps.due.outputs.due == 'true'
         run: |
           sudo apt-get update -q
@@ -100,7 +98,7 @@ jobs:
       - name: Measure every live project's production (scripts/deployed.mjs --write)
         if: steps.due.outputs.due == 'true'
         run: node scripts/deployed.mjs --write data/production.json
-      - name: Derive (categories, work pages, llms.txt, OG images, site.json)
+      - name: Derive (categories, work pages, llms.txt, site.json)
         if: steps.due.outputs.due == 'true'
         run: npm run --silent derive
       # The quality ratchet (scripts/quality.mjs, rule project.quality-ratchet) reads the built site,

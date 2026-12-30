@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Yeoman (technology)"
+seo_title = "Yeoman: definition, sources and 2 projects · Tomas Korcak"
 term = "yeoman"
 kind = "technology"
 definition = "A scaffolding tool for web projects: generators that create a project's files, build setup and conventions from a template."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Yeoman", url = "https://yeoman.io/" }
 pages = ["work/generator-microscratch.md", "work/generator-the-scratch.md"]
 related = ["commit", "javascript", "mocha", "nodejs", "open-source", "repository", "travis-ci", "bower"]
-og_title = "Yeoman: glossary"
+og_title = "Yeoman: what it is, and its use in 2 projects"
+og_description = "A scaffolding tool for web projects: generators that create a project's files, build setup and conventions from a template. Appears beside Commit."
 og_image = "og/glossary-yeoman.png"
 keywords = ["Yeoman", "Technology", "Glossary", "Tomas Korcak"]
 

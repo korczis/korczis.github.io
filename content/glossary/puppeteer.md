@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Puppeteer (technology)"
+seo_title = "Puppeteer: definition, sources and 1 project · Tomas Korcak"
 term = "puppeteer"
 kind = "technology"
 definition = "A Node.js library that drives Chrome over the DevTools protocol: screenshots, PDFs, scraping and recorded browser sessions."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Puppeteer documentation", url = "https://pptr.dev/" }
 pages = ["work/majordomus-reel.md"]
 related = ["apache-echarts", "commit", "css", "cytoscape-js", "data-visualisation", "ffmpeg", "flowbite-pro", "github-actions"]
-og_title = "Puppeteer: glossary"
+og_title = "Puppeteer: what it is, and its use in 1 project"
+og_description = "A Node.js library that drives Chrome over the DevTools protocol: screenshots, PDFs, scraping and recorded browser sessions. Appears beside Apache ECharts."
 og_image = "og/glossary-puppeteer.png"
 keywords = ["Puppeteer", "Technology", "Glossary", "Tomas Korcak"]
 

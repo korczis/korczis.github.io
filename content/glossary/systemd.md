@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "systemd (technology)"
+seo_title = "systemd: definition, sources and 3 projects · Tomas Korcak"
 term = "systemd"
 kind = "technology"
 definition = "The init system and service manager of most Linux distributions: units, dependencies, timers, logging (journald)."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "systemd", url = "https://systemd.io/" }
 pages = ["work/microcrawler.md", "work/waveglass.md", "work/zlown.md"]
 related = ["commit", "open-source", "repository", "shell", "alpine-js", "apache-echarts", "audit-trail", "axe-core"]
-og_title = "systemd: glossary"
+og_title = "systemd: what it is, and its use in 3 projects"
+og_description = "The init system and service manager of most Linux distributions: units, dependencies, timers, logging (journald). Appears beside Commit and Open source."
 og_image = "og/glossary-systemd.png"
 keywords = ["systemd", "Technology", "Glossary", "Tomas Korcak"]
 

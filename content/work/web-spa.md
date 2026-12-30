@@ -12,8 +12,8 @@ tags = ["Web", "JavaScript", "Elixir", "Elm"]
 [extra]
 repo = "web-spa"
 seo_title = "web-spa: Web in JavaScript, 2017 · Tomas Korcak"
-og_title = "web-spa: Single Page Application written in Elm with Elixir/Phoenix Backend (2017)"
-og_description = "Single Page Application written in Elm with Elixir/Phoenix Backend. web-spa: Web in JavaScript, Elixir and Elm, 2017, archive. Source on GitHub and GitLab. 1 star."
+og_title = "web-spa: Web in JavaScript (2017)"
+og_description = "Single Page Application written in Elm with Elixir/Phoenix Backend. web-spa: Web in JavaScript, Elixir and Elm, 2017, archive. Source on GitHub and GitLab."
 og_image = "og/work-web-spa.png"
 schema = "project"
 keywords = ["web-spa", "Web", "JavaScript", "Elixir", "Elm", "2017", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

@@ -17,7 +17,7 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `build-i18n.mjs` | Writes the site's translations from i18n/strings.toml (one table per key, one value per language) into zola.toml, between generated markers |
 | `build-interfaces.mjs` | The site's machine interfaces, derived |
 | `build-llms.mjs` | Derives static/llms.txt and static/llms-full.txt (https://llmstxt.org) from zola.toml, the front matter of the top-level pages, data/projects.toml and data/index.json, so a language model reading the site gets the same catalogue a person sees, in plain Markdown |
-| `build-og.mjs` | Derives the Open Graph images (1200x630) from each page's front matter |
+| `build-og.mjs` | The picture, words and facts a shared link of every page shows (rule project.seo-derived), in every format of data/social.toml |
 | `build-order.mjs` | Puts the projects in their order (rule project.projects-ordered) |
 | `build-pf.mjs` | Derives the New Year card, /pf/ in every language |
 | `build-posts.mjs` | Derives what the site shows of its blog besides the text (rule project.blog-pictures), all of it from content/blog/ through scripts/lib/posts.mjs |
@@ -70,6 +70,7 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `check-screens.mjs` | Tests of the screens measurement (scripts/screens.mjs) on recorded answers, no network |
 | `check-seo.mjs` | SEO gate over the built site (rule project.seo-derived) |
 | `check-services.mjs` | Tests of the services model (scripts/lib/services.mjs) on small fixtures |
+| `check-social.mjs` | Tests of what a shared link says of each kind of page (scripts/lib/social.mjs, rule project.seo-derived) |
 | `check-spotlight.mjs` | Tests of the landing's spotlight measurement (scripts/spotlight.mjs) on recorded answers, no network |
 | `check-version.mjs` | Tests of scripts/version.mjs (gate version-lib) |
 | `check-viz-layer.mjs` | Gate for rules project.viz-component-layer and project.viz-ergonomics, static (no browser) |
@@ -95,6 +96,7 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `routes.mjs` | Every route of the built site, derived for the browser suite in tests/e2e |
 | `screens.mjs` | Measures the screens a project publishes and copies them here, so its work page shows the project's own interface in light and in dark (rule project.data-measured |
 | `serve.mjs` | Serves a built site on this machine as GitHub Pages serves it (scripts/routes.mjs answer |
+| `share-data.mjs` | Moves the data every page of a language carries alike (the link index and the texts of the scripts, #link-index and #i18n-data of templates/base.html) out of the built pages into one file a language, shared/&lt;hash>.js |
 | `spotlight.mjs` | The landing's spotlight, measured |
 | `vendor.mjs` | Copies the pinned browser bundles and the Inter font out of node_modules so the site self-hosts them (no CDN) |
 | `verify-all.sh` | Runs locally every gate of the one manifest (scripts/gates.mjs |

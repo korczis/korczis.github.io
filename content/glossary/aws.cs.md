@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "AWS"
+seo_title = "AWS: definice, zdroje a 5 projektů · Tomáš Korčák"
 term = "aws"
 kind = "technology"
 definition = "Cloudová platforma Amazonu: výpočetní kapacita (EC2, Lambda), úložiště (S3), DNS (Route 53) a stovky spravovaných služeb za jedním API."
@@ -20,7 +20,8 @@ aliases = ["Amazon Web Services", "AWS EC2", "AWS Route 53", "AWS Lambda", "AWS 
 reference = { title = "AWS documentation", url = "https://docs.aws.amazon.com/" }
 pages = ["work/apollon.cs.md", "work/aws-lambda-docker.cs.md", "work/cluster.cs.md", "work/grache.cs.md", "work/magicbiz.cs.md"]
 related = ["commit", "open-source", "repository", "gli", "ruby", "coreos", "dockerfile", "kubernetes"]
-og_title = "AWS: slovník"
+og_title = "AWS: co to je a použití v 5 projektech"
+og_description = "Cloudová platforma Amazonu: výpočetní kapacita (EC2, Lambda), úložiště (S3), DNS (Route 53) a stovky spravovaných služeb za jedním API."
 og_image = "og/cs-glossary-aws.png"
 keywords = ["AWS", "Technologie", "Slovník", "Tomáš Korčák"]
 

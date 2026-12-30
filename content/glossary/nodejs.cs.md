@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Node.js (technologie)"
+seo_title = "Node.js: definice, zdroje a 46 projektů · Tomáš Korčák"
 term = "nodejs"
 kind = "technology"
 definition = "Běhové prostředí JavaScriptu mimo prohlížeč, s registrem a instalátorem balíčků npm; píšou se v něm servery, crawlery i nástroje pro příkazovou řádku."
@@ -20,7 +20,8 @@ aliases = ["npm", "Node"]
 reference = { title = "Node.js documentation", url = "https://nodejs.org/en/docs" }
 pages = ["academy/picture-from-text.cs.md", "academy/property-that-bites.cs.md", "blog/a-count-that-agrees-with-its-word.cs.md", "projects/security.cs.md", "skills/chain-of-custody.cs.md", "skills/data-integration.cs.md", "skills/web-automation.cs.md", "work/annasabatova-cz.cs.md", "work/apollo-box.cs.md", "work/apollocrawler-com.cs.md", "work/bcnode-old.cs.md", "work/brepta.cs.md", "work/craftsmen.cs.md", "work/csv2psql.cs.md", "work/docker-conf2015.cs.md", "work/docker-datasciencetoolbox.cs.md", "work/generator-microscratch.cs.md", "work/generator-the-scratch.cs.md", "work/gh-exec-3000.cs.md", "work/github-extractor.cs.md", "work/gooddata-proxy.cs.md", "work/happ.cs.md", "work/korczis-github-io.cs.md", "work/lethe-it.cs.md", "work/lola.cs.md", "work/majordomus-reel.cs.md", "work/masscan.cs.md", "work/maze-rs.cs.md", "work/microcrawler-crawler-all.cs.md", "work/microcrawler-crawler-bam-brno-cz.cs.md", "work/microcrawler-crawler-base.cs.md", "work/microcrawler-crawler-craiglist-com.cs.md", "work/microcrawler-crawler-firmy-cz.cs.md", "work/microcrawler-crawler-google-com.cs.md", "work/microcrawler-crawler-heureka-cz.cs.md", "work/microcrawler-crawler-news-ycombinator-com.cs.md", "work/microcrawler-crawler-sreality-cz.cs.md", "work/microcrawler-crawler-xkcd-com.cs.md", "work/microcrawler-crawler-yelp-com.cs.md", "work/microcrawler-js.cs.md", "work/microcrawler-ng.cs.md", "work/microscratch.cs.md", "work/nette-benchmark.cs.md", "work/node-proxy-upload.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/peg-loader.cs.md", "work/prismatic-site.cs.md", "work/ratnet.cs.md", "work/sig.cs.md", "work/skull-nodejs.cs.md", "work/talkie.cs.md", "work/vomaste-cz.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
 related = ["repository", "commit", "open-source", "javascript", "shell", "gis", "css", "html"]
-og_title = "Node.js: slovník"
+og_title = "Node.js: co to je a použití v 46 projektech"
+og_description = "Běhové prostředí JavaScriptu mimo prohlížeč, s registrem a instalátorem balíčků npm; píšou se v něm servery, crawlery i nástroje pro příkazovou řádku."
 og_image = "og/cs-glossary-nodejs.png"
 keywords = ["Node.js", "Technologie", "Slovník", "Tomáš Korčák"]
 

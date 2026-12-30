@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Vision, framework Applu pro počítačové vidění"
+seo_title = "Vision, framework Applu pro počítačové vidění · Tomáš Korčák"
 term = "apple-vision"
 kind = "technology"
 definition = "Framework Applu pro počítačové vidění přímo v zařízení: rozpoznávání textu, detekce čárových kódů a obličejů, analýza obrazu bez serveru."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Vision documentation", url = "https://developer.apple.com/documentation/vision" }
 pages = ["work/minervaeye.cs.md", "work/readingphonenumbersinrealtime.cs.md"]
 related = ["avfoundation", "commit", "open-source", "repository", "swift", "uikit", "xcode", "core-data"]
-og_title = "Vision: slovník"
+og_title = "Vision: co to je a použití v 2 projektech"
+og_description = "Framework Applu pro počítačové vidění přímo v zařízení: rozpoznávání textu, detekce čárových kódů a obličejů, analýza obrazu bez serveru."
 og_image = "og/cs-glossary-apple-vision.png"
 keywords = ["Vision, framework Applu pro počítačové vidění", "Vision", "Technologie", "Slovník", "Tomáš Korčák"]
 

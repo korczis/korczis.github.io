@@ -12,7 +12,7 @@ tags = ["Data and GIS", "Elixir", "Python"]
 [extra]
 repo = "kuzu-ex"
 seo_title = "kuzu-ex: Data and GIS in Elixir, 2024 · Tomas Korcak"
-og_title = "kuzu-ex: Elixir SDK for KuzuDB with graph schema DSL and query builder"
+og_title = "kuzu-ex: Data and GIS in Elixir"
 og_description = "Elixir SDK for KuzuDB with graph schema DSL and query builder, designed for large-scale graph analytics and data exploration. Source on GitLab."
 og_image = "og/work-kuzu-ex.png"
 schema = "project"

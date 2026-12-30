@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Raspberry Pi (technologie)"
+seo_title = "Raspberry Pi: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "raspberry-pi"
 kind = "technology"
 definition = "Jednodeskový linuxový počítač velikosti platební karty s piny GPIO, používaný pro hardwarové projekty a malé servery."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Raspberry Pi documentation", url = "https://www.raspberrypi.com/documentation/" }
 pages = ["work/malina.cs.md"]
 related = ["commit", "open-source", "repository", "shell"]
-og_title = "Raspberry Pi: slovník"
+og_title = "Raspberry Pi: co to je a použití v 1 projektu"
+og_description = "Jednodeskový linuxový počítač velikosti platební karty s piny GPIO, používaný pro hardwarové projekty a malé servery. Objevuje se vedle: Commit a Open source."
 og_image = "og/cs-glossary-raspberry-pi.png"
 keywords = ["Raspberry Pi", "Technologie", "Slovník", "Tomáš Korčák"]
 

@@ -10,7 +10,7 @@ tags = ["Glossary", "Concept"]
 
 [extra]
 schema = "term"
-seo_title = "Beneficial ownership (concept)"
+seo_title = "Beneficial ownership: definition, sources and use · Tomas Korcak"
 term = "beneficial-ownership"
 kind = "concept"
 definition = "The natural person who ultimately owns or controls a company, often behind layers of other companies; registers and chains of shareholdings reveal them."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "FATF: beneficial ownership", url = "https://www.fatf-gafi.org/en/topics/beneficial-ownership.html" }
 pages = ["services/_index.md", "services/compliance-screening.md", "services/digital-investigation.md", "services/due-diligence.md", "services/m-and-a.md", "skills/_index.md", "skills/ownership-analysis.md"]
 related = ["service", "record-linkage", "risk-assessment", "contestability", "decision-support-system", "due-diligence", "elixir", "financial-statement-analysis"]
-og_title = "Beneficial ownership: glossary"
+og_title = "Beneficial ownership: what it is and where it is used"
+og_description = "The natural person who ultimately owns or controls a company, often behind layers of other companies; registers and chains of shareholdings reveal them."
 og_image = "og/glossary-beneficial-ownership.png"
 keywords = ["Beneficial ownership", "Concept", "Glossary", "Tomas Korcak"]
 

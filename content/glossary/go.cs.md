@@ -10,7 +10,7 @@ tags = ["Slovník", "Programovací jazyk"]
 
 [extra]
 schema = "term"
-seo_title = "Go (programovací jazyk)"
+seo_title = "Go: definice, zdroje a 3 projekty · Tomáš Korčák"
 term = "go"
 kind = "language"
 definition = "Kompilovaný jazyk od Googlu s gorutinami a kanály pro souběžnost, používaný pro síťové služby a nástroje příkazové řádky."
@@ -20,7 +20,8 @@ aliases = ["Golang"]
 reference = { title = "The Go Programming Language", url = "https://go.dev/doc/" }
 pages = ["work/apollo-box.cs.md", "work/docker-datasciencetoolbox.cs.md", "work/rest-hello-world-benchmark.cs.md"]
 related = ["commit", "open-source", "repository", "jq", "nodejs", "numpy", "pandas", "python"]
-og_title = "Go: slovník"
+og_title = "Go: co to je a použití v 3 projektech"
+og_description = "Kompilovaný jazyk od Googlu s gorutinami a kanály pro souběžnost, používaný pro síťové služby a nástroje příkazové řádky. Objevuje se vedle: Commit."
 og_image = "og/cs-glossary-go.png"
 keywords = ["Go", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
 

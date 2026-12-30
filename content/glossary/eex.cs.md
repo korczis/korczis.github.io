@@ -10,7 +10,7 @@ tags = ["Slovník", "Programovací jazyk"]
 
 [extra]
 schema = "term"
-seo_title = "EEx and HEEx (programovací jazyk)"
+seo_title = "EEx and HEEx: definice, zdroje a 5 projektů · Tomáš Korčák"
 term = "eex"
 kind = "language"
 definition = "Vložené šablony Elixiru: EEx vkládá Elixir do textu, HEEx do HTML, které Phoenix LiveView kontroluje a vykresluje."
@@ -20,7 +20,8 @@ aliases = ["HTML+EEX", "EEx", "HEEx"]
 reference = { title = "Phoenix.Component and HEEx", url = "https://hexdocs.pm/phoenix_live_view/Phoenix.Component.html" }
 pages = ["work/korczis-gitlab-io.cs.md", "work/nette-benchmark.cs.md", "work/rustler-mix.cs.md", "work/simple-geocoder.cs.md", "work/the-psycho.cs.md"]
 related = ["commit", "elixir", "open-source", "repository", "rust", "tailwind-css", "css", "dockerfile"]
-og_title = "EEx and HEEx: slovník"
+og_title = "EEx and HEEx: co to je a použití v 5 projektech"
+og_description = "Vložené šablony Elixiru: EEx vkládá Elixir do textu, HEEx do HTML, které Phoenix LiveView kontroluje a vykresluje. Objevuje se vedle: Commit a Elixir."
 og_image = "og/cs-glossary-eex.png"
 keywords = ["EEx and HEEx", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
 

@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Vitest (technology)"
+seo_title = "Vitest: definition, sources and 4 projects · Tomas Korcak"
 term = "vitest"
 kind = "technology"
 definition = "A fast test runner for JavaScript and TypeScript built on Vite, with a Jest-compatible API."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Vitest guide", url = "https://vitest.dev/guide/" }
 pages = ["work/algoglyph.md", "work/dispatcher.md", "work/homenet-public.md", "work/prismatic-boxer.md"]
 related = ["commit", "javascript", "open-source", "repository", "typescript", "apache-echarts", "flowbite-pro", "github-actions"]
-og_title = "Vitest: glossary"
+og_title = "Vitest: what it is, and its use in 4 projects"
+og_description = "A fast test runner for JavaScript and TypeScript built on Vite, with a Jest-compatible API. Appears beside Commit, JavaScript and Open source."
 og_image = "og/glossary-vitest.png"
 keywords = ["Vitest", "Technology", "Glossary", "Tomas Korcak"]
 

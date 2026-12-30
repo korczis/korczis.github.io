@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Tesseract (technologie)"
+seo_title = "Tesseract: definice, zdroje a použití · Tomáš Korčák"
 term = "tesseract"
 kind = "technology"
 definition = "Open-source OCR engine, který čte text ze skenovaných dokumentů a obrázků v mnoha jazycích."
@@ -20,7 +20,8 @@ aliases = ["OCR"]
 reference = { title = "Tesseract documentation", url = "https://tesseract-ocr.github.io/" }
 pages = ["_index.cs.md"]
 related = []
-og_title = "Tesseract: slovník"
+og_title = "Tesseract: co to je a kde se používá"
+og_description = "Open-source OCR engine, který čte text ze skenovaných dokumentů a obrázků v mnoha jazycích."
 og_image = "og/cs-glossary-tesseract.png"
 keywords = ["Tesseract", "Technologie", "Slovník", "Tomáš Korčák"]
 

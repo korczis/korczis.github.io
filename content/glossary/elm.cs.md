@@ -10,7 +10,7 @@ tags = ["Slovník", "Programovací jazyk"]
 
 [extra]
 schema = "term"
-seo_title = "Elm (programovací jazyk)"
+seo_title = "Elm: definice, zdroje a 5 projektů · Tomáš Korčák"
 term = "elm"
 kind = "language"
 definition = "Čistě funkcionální jazyk pro webové frontendy, který se překládá do JavaScriptu a v praxi nemá běhové výjimky."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "elm-lang.org", url = "https://elm-lang.org/" }
 pages = ["work/magic.cs.md", "work/mapoffacts.cs.md", "work/the-scratch.cs.md", "work/web-spa.cs.md", "work/zaas.cs.md"]
 related = ["commit", "elixir", "javascript", "open-source", "phoenix", "repository", "html", "rust"]
-og_title = "Elm: slovník"
+og_title = "Elm: co to je a použití v 5 projektech"
+og_description = "Čistě funkcionální jazyk pro webové frontendy, který se překládá do JavaScriptu a v praxi nemá běhové výjimky. Objevuje se vedle: Commit, Elixir a JavaScript."
 og_image = "og/cs-glossary-elm.png"
 keywords = ["Elm", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
 

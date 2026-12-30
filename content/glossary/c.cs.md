@@ -10,7 +10,7 @@ tags = ["Slovník", "Programovací jazyk"]
 
 [extra]
 schema = "term"
-seo_title = "C (programovací jazyk)"
+seo_title = "C (programovací jazyk): definice, zdroje a použití · Tomáš Korčák"
 term = "c"
 kind = "language"
 definition = "Malý, rychlý systémový jazyk pod operačními systémy i většinou ostatních jazyků."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "C (Wikipedia)", url = "https://en.wikipedia.org/wiki/C_(programming_language)" }
 pages = ["projects/knowledge.cs.md", "projects/learning.cs.md", "projects/security.cs.md", "skills/infrastructure-osint.cs.md", "work/algorithms.cs.md", "work/happ.cs.md", "work/icave.cs.md", "work/magic.cs.md", "work/masscan.cs.md", "work/nosqlight.cs.md", "work/peacemaker.cs.md", "work/prismatic-flipperzero.cs.md", "work/skull-c.cs.md"]
 related = ["repository", "commit", "open-source", "cpp", "cmake", "javascript", "rust", "travis-ci"]
-og_title = "C: slovník"
+og_title = "C: co to je a použití v 9 projektech"
+og_description = "Malý, rychlý systémový jazyk pod operačními systémy i většinou ostatních jazyků. Objevuje se vedle: Repozitář, Commit a Open source."
 og_image = "og/cs-glossary-c.png"
 keywords = ["C (programovací jazyk)", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
 

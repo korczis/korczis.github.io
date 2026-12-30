@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "PEG.js (technologie)"
+seo_title = "PEG.js: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "peg-js"
 kind = "technology"
 definition = "Generátor parserů pro JavaScript: z gramatiky ve tvaru parsing expression grammar vznikne rychlý parser s dobrými chybovými hláškami."
@@ -20,7 +20,8 @@ aliases = ["Peggy"]
 reference = { title = "Peggy (the maintained PEG.js)", url = "https://peggyjs.org/" }
 pages = ["work/peg-loader.cs.md", "work/peg-parser.cs.md"]
 related = ["commit", "javascript", "open-source", "repository", "webpack", "babel", "eslint", "html"]
-og_title = "PEG.js: slovník"
+og_title = "PEG.js: co to je a použití v 2 projektech"
+og_description = "Generátor parserů pro JavaScript: z gramatiky ve tvaru parsing expression grammar vznikne rychlý parser s dobrými chybovými hláškami. Objevuje se vedle: Commit."
 og_image = "og/cs-glossary-peg-js.png"
 keywords = ["PEG.js", "Technologie", "Slovník", "Tomáš Korčák"]
 

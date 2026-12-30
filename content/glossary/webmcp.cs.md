@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "WebMCP (technologie)"
+seo_title = "WebMCP: definice, zdroje a 4 projekty · Tomáš Korčák"
 term = "webmcp"
 kind = "technology"
 definition = "Navrhované rozhraní prohlížeče, kterým webová stránka zaregistruje vlastní nástroje, takže je AI agent v prohlížeči může volat přímo ve stránce místo čtení obrazovky."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "WebMCP draft (W3C Web Machine Learning Community Group)", url = "https://github.com/webmachinelearning/webmcp" }
 pages = ["blog/every-flag-of-masscan-typed.cs.md", "work/algoglyph.cs.md", "work/grand-finale.cs.md", "work/masscan.cs.md", "work/waveglass.cs.md"]
 related = ["mcp", "rust", "alpine-js", "apache-echarts", "commit", "flowbite-pro", "github-actions", "github-pages"]
-og_title = "WebMCP: slovník"
+og_title = "WebMCP: co to je a použití v 4 projektech"
+og_description = "Navrhované rozhraní prohlížeče, kterým webová stránka zaregistruje vlastní nástroje."
 og_image = "og/cs-glossary-webmcp.png"
 keywords = ["WebMCP", "Technologie", "Slovník", "Tomáš Korčák"]
 

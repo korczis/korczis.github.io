@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "KuzuDB (technologie)"
+seo_title = "KuzuDB: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "kuzudb"
 kind = "technology"
 definition = "Vestavěná grafová databáze s dotazy v Cypheru a sloupcovým úložištěm, stavěná pro analytické dotazy nad velkými grafy."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Kuzu on GitHub", url = "https://github.com/kuzudb/kuzu" }
 pages = ["work/kuzu-ex.cs.md", "work/prism.cs.md"]
 related = ["commit", "elixir", "open-source", "repository", "axon", "credo", "cypher", "dockerfile"]
-og_title = "KuzuDB: slovník"
+og_title = "KuzuDB: co to je a použití v 2 projektech"
+og_description = "Vestavěná grafová databáze s dotazy v Cypheru a sloupcovým úložištěm, stavěná pro analytické dotazy nad velkými grafy. Objevuje se vedle: Commit a Elixir."
 og_image = "og/cs-glossary-kuzudb.png"
 keywords = ["KuzuDB", "Technologie", "Slovník", "Tomáš Korčák"]
 

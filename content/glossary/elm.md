@@ -10,7 +10,7 @@ tags = ["Glossary", "Programming language"]
 
 [extra]
 schema = "term"
-seo_title = "Elm (programming language)"
+seo_title = "Elm: definition, sources and 5 projects · Tomas Korcak"
 term = "elm"
 kind = "language"
 definition = "A purely functional language that compiles to JavaScript for web front ends, known for having no runtime exceptions in practice."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "elm-lang.org", url = "https://elm-lang.org/" }
 pages = ["work/magic.md", "work/mapoffacts.md", "work/the-scratch.md", "work/web-spa.md", "work/zaas.md"]
 related = ["commit", "elixir", "javascript", "open-source", "phoenix", "repository", "html", "rust"]
-og_title = "Elm: glossary"
+og_title = "Elm: what it is, and its use in 5 projects"
+og_description = "A purely functional language that compiles to JavaScript for web front ends, known for having no runtime exceptions in practice. Appears beside Commit."
 og_image = "og/glossary-elm.png"
 keywords = ["Elm", "Programming language", "Glossary", "Tomas Korcak"]
 

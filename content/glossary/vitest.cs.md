@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Vitest (technologie)"
+seo_title = "Vitest: definice, zdroje a 4 projekty · Tomáš Korčák"
 term = "vitest"
 kind = "technology"
 definition = "Rychlý spouštěč testů pro JavaScript a TypeScript postavený na Vite, s API kompatibilním s Jestem."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Vitest guide", url = "https://vitest.dev/guide/" }
 pages = ["work/algoglyph.cs.md", "work/dispatcher.cs.md", "work/homenet-public.cs.md", "work/prismatic-boxer.cs.md"]
 related = ["commit", "javascript", "open-source", "repository", "typescript", "apache-echarts", "flowbite-pro", "github-actions"]
-og_title = "Vitest: slovník"
+og_title = "Vitest: co to je a použití v 4 projektech"
+og_description = "Rychlý spouštěč testů pro JavaScript a TypeScript postavený na Vite, s API kompatibilním s Jestem. Objevuje se vedle: Commit, JavaScript a Open source."
 og_image = "og/cs-glossary-vitest.png"
 keywords = ["Vitest", "Technologie", "Slovník", "Tomáš Korčák"]
 

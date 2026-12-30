@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "RocksDB (technology)"
+seo_title = "RocksDB: definition, sources and 2 projects · Tomas Korcak"
 term = "rocksdb"
 kind = "technology"
 definition = "An embedded key-value store on a log-structured merge tree, tuned for fast storage and heavy write loads."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "RocksDB wiki", url = "https://github.com/facebook/rocksdb/wiki" }
 pages = ["skills/chain-of-custody.md", "work/bcnode-old.md", "work/rocksdb-indexer.md"]
 related = ["babel", "commit", "dockerfile", "flow", "grpc", "javascript", "jest", "libp2p"]
-og_title = "RocksDB: glossary"
+og_title = "RocksDB: what it is, and its use in 2 projects"
+og_description = "An embedded key-value store on a log-structured merge tree, tuned for fast storage and heavy write loads. Appears beside Babel, Commit and Dockerfile."
 og_image = "og/glossary-rocksdb.png"
 keywords = ["RocksDB", "Technology", "Glossary", "Tomas Korcak"]
 

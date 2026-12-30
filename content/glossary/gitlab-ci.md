@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "GitLab CI (technology)"
+seo_title = "GitLab CI: definition, sources and 12 projects · Tomas Korcak"
 term = "gitlab-ci"
 kind = "technology"
 definition = "GitLab's built-in pipelines: jobs declared in .gitlab-ci.yml run on every push and merge request."
@@ -20,7 +20,8 @@ aliases = ["GitLab CI/CD"]
 reference = { title = "GitLab CI/CD", url = "https://docs.gitlab.com/ee/ci/" }
 pages = ["skills/media-forensics.md", "work/dispatcher.md", "work/distance-calculator.md", "work/dj-schnapps.md", "work/happ.md", "work/hydra.md", "work/job-processor.md", "work/korczis-gitlab-io.md", "work/kuzu-ex.md", "work/llm.md", "work/meili-rsex.md", "work/prismatic.md", "work/u-tygra.md"]
 related = ["commit", "open-source", "repository", "elixir", "css", "jason", "javascript", "phoenix"]
-og_title = "GitLab CI: glossary"
+og_title = "GitLab CI: what it is, and its use in 12 projects"
+og_description = "GitLab's built-in pipelines: jobs declared in .gitlab-ci.yml run on every push and merge request. Appears beside Commit, Open source and Repository."
 og_image = "og/glossary-gitlab-ci.png"
 keywords = ["GitLab CI", "Technology", "Glossary", "Tomas Korcak"]
 

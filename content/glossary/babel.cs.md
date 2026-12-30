@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Babel (technologie)"
+seo_title = "Babel: definice, zdroje a 7 projektů · Tomáš Korčák"
 term = "babel"
 kind = "technology"
 definition = "Kompilátor JavaScriptu, který přepisuje moderní syntaxi do kódu, kterému rozumějí starší prohlížeče a běhová prostředí."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Babel documentation", url = "https://babeljs.io/docs/" }
 pages = ["skills/chain-of-custody.cs.md", "skills/web-automation.cs.md", "work/babel-plugin-transform-graphql.cs.md", "work/bcnode-old.cs.md", "work/gooddata-proxy.cs.md", "work/microcrawler-browser.cs.md", "work/microcrawler-js.cs.md", "work/microcrawler-ng.cs.md", "work/peg-parser.cs.md"]
 related = ["javascript", "commit", "open-source", "repository", "nodejs", "gis", "html", "webpack"]
-og_title = "Babel: slovník"
+og_title = "Babel: co to je a použití v 7 projektech"
+og_description = "Kompilátor JavaScriptu, který přepisuje moderní syntaxi do kódu, kterému rozumějí starší prohlížeče a běhová prostředí. Objevuje se vedle: JavaScript a Commit."
 og_image = "og/cs-glossary-babel.png"
 keywords = ["Babel", "Technologie", "Slovník", "Tomáš Korčák"]
 

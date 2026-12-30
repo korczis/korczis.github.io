@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "curl (technologie)"
+seo_title = "curl: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "curl"
 kind = "technology"
 definition = "Nástroj příkazové řádky a knihovna (libcurl) pro přenos dat přes URL: HTTP, FTP a desítky dalších protokolů."
@@ -20,7 +20,8 @@ aliases = ["libcurl"]
 reference = { title = "curl documentation", url = "https://curl.se/docs/" }
 pages = ["work/ctu-cz.cs.md", "work/grache-test.cs.md"]
 related = ["commit", "open-source", "repository", "csv", "gis", "html", "javascript", "makefile"]
-og_title = "curl: slovník"
+og_title = "curl: co to je a použití v 2 projektech"
+og_description = "Nástroj příkazové řádky a knihovna (libcurl) pro přenos dat přes URL: HTTP, FTP a desítky dalších protokolů. Objevuje se vedle: Commit, Open source a Repozitář."
 og_image = "og/cs-glossary-curl.png"
 keywords = ["curl", "Technologie", "Slovník", "Tomáš Korčák"]
 

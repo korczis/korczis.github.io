@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Pydantic (technology)"
+seo_title = "Pydantic: definition, sources and use · Tomas Korcak"
 term = "pydantic"
 kind = "technology"
 definition = "Data validation for Python from type hints: models that parse, check and serialise input."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Pydantic documentation", url = "https://docs.pydantic.dev/latest/" }
 pages = ["_index.md"]
 related = []
-og_title = "Pydantic: glossary"
+og_title = "Pydantic: what it is and where it is used"
+og_description = "Data validation for Python from type hints: models that parse, check and serialise input."
 og_image = "og/glossary-pydantic.png"
 keywords = ["Pydantic", "Technology", "Glossary", "Tomas Korcak"]
 

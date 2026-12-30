@@ -10,7 +10,7 @@ tags = ["Glossary", "Programming language"]
 
 [extra]
 schema = "term"
-seo_title = "CMake (programming language)"
+seo_title = "CMake: definition, sources and 5 projects · Tomas Korcak"
 term = "cmake"
 kind = "language"
 definition = "A build-system generator for C and C++: one description of a project produces Makefiles, Ninja files or IDE projects on any platform."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "CMake documentation", url = "https://cmake.org/cmake/help/latest/" }
 pages = ["projects/learning.md", "skills/infrastructure-osint.md", "work/algorithms.md", "work/happ.md", "work/peacemaker.md", "work/skull-c.md", "work/skull-cpp.md"]
 related = ["c", "repository", "commit", "cpp", "open-source", "travis-ci", "elixir", "google-test"]
-og_title = "CMake: glossary"
+og_title = "CMake: what it is, and its use in 5 projects"
+og_description = "A build-system generator for C and C++: one description of a project produces Makefiles, Ninja files or IDE projects on any platform. Appears beside C."
 og_image = "og/glossary-cmake.png"
 keywords = ["CMake", "Programming language", "Glossary", "Tomas Korcak"]
 

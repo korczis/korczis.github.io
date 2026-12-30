@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Logstash (technologie)"
+seo_title = "Logstash: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "logstash"
 kind = "technology"
 definition = "Ingestní pipeline stacku Elastic: čte logy a události, parsuje je a obohacuje a posílá je do Elasticsearch nebo jinam."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Logstash reference", url = "https://www.elastic.co/guide/en/logstash/current/index.html" }
 pages = ["work/server-ansible.cs.md", "work/test-elixir.cs.md"]
 related = ["commit", "dockerfile", "elasticsearch", "kibana", "open-source", "postgresql", "repository", "ansible"]
-og_title = "Logstash: slovník"
+og_title = "Logstash: co to je a použití v 2 projektech"
+og_description = "Ingestní pipeline stacku Elastic: čte logy a události, parsuje je a obohacuje a posílá je do Elasticsearch nebo jinam. Objevuje se vedle: Commit a Dockerfile."
 og_image = "og/cs-glossary-logstash.png"
 keywords = ["Logstash", "Technologie", "Slovník", "Tomáš Korčák"]
 

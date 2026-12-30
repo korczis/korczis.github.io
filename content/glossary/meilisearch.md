@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Meilisearch (technology)"
+seo_title = "Meilisearch: definition, sources and 3 projects · Tomas Korcak"
 term = "meilisearch"
 kind = "technology"
 definition = "A fast open-source search engine with typo tolerance and filters, used for full-text search over collected evidence."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Meilisearch documentation", url = "https://www.meilisearch.com/docs" }
 pages = ["services/digital-investigation.md", "services/due-diligence.md", "work/comtesse.md", "work/meili-rsex.md", "work/prism.md"]
 related = ["elixir", "commit", "open-source", "repository", "beneficial-ownership", "playwright", "postgresql", "public-registry"]
-og_title = "Meilisearch: glossary"
+og_title = "Meilisearch: what it is, and its use in 3 projects"
+og_description = "A fast open-source search engine with typo tolerance and filters, used for full-text search over collected evidence. Appears beside Elixir and Commit."
 og_image = "og/glossary-meilisearch.png"
 keywords = ["Meilisearch", "Technology", "Glossary", "Tomas Korcak"]
 

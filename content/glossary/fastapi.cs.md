@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "FastAPI (technologie)"
+seo_title = "FastAPI: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "fastapi"
 kind = "technology"
 definition = "Webový framework v Pythonu pro HTTP API, typovaný modely Pydantic, které validují požadavky a generují popis OpenAPI."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "FastAPI documentation", url = "https://fastapi.tiangolo.com/" }
 pages = ["skills/ai-transformation.cs.md", "skills/data-room.cs.md", "skills/document-extraction.cs.md", "skills/insolvency-monitoring.cs.md", "skills/m-and-a-screening.cs.md", "skills/risk-scoring.cs.md", "work/openttd-prismatic-bridge.cs.md", "_index.cs.md"]
 related = ["alpine-js", "claude-api", "dockerfile", "flowbite-pro", "html", "javascript", "skill", "github-actions"]
-og_title = "FastAPI: slovník"
+og_title = "FastAPI: co to je a použití v 1 projektu"
+og_description = "Webový framework v Pythonu pro HTTP API, typovaný modely Pydantic, které validují požadavky a generují popis OpenAPI. Objevuje se vedle: Alpine.js a Claude API."
 og_image = "og/cs-glossary-fastapi.png"
 keywords = ["FastAPI", "Technologie", "Slovník", "Tomáš Korčák"]
 

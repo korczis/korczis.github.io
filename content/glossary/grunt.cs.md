@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Grunt (technologie)"
+seo_title = "Grunt: definice, zdroje a 3 projekty · Tomáš Korčák"
 term = "grunt"
 kind = "technology"
 definition = "Raný spouštěč úloh pro JavaScript nastavovaný souborem Gruntfile: spojování, minifikace, testy."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Grunt", url = "https://gruntjs.com/" }
 pages = ["work/apollocrawler-com.cs.md", "work/craftsmen.cs.md", "work/microcrawler-couchapp.cs.md"]
 related = ["commit", "css", "ember-js", "handlebars", "javascript", "open-source", "repository", "shell"]
-og_title = "Grunt: slovník"
+og_title = "Grunt: co to je a použití v 3 projektech"
+og_description = "Raný spouštěč úloh pro JavaScript nastavovaný souborem Gruntfile: spojování, minifikace, testy. Objevuje se vedle: Commit, CSS a Ember.js."
 og_image = "og/cs-glossary-grunt.png"
 keywords = ["Grunt", "Technologie", "Slovník", "Tomáš Korčák"]
 

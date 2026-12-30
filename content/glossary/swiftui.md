@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "SwiftUI (technology)"
+seo_title = "SwiftUI: definition, sources and 2 projects · Tomas Korcak"
 term = "swiftui"
 kind = "technology"
 definition = "Apple's declarative user-interface framework in Swift: the view is a function of state, and the framework redraws what changed."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "SwiftUI documentation", url = "https://developer.apple.com/documentation/swiftui" }
 pages = ["work/happ.md", "work/minervaeye.md"]
 related = ["commit", "open-source", "repository", "shell", "swift", "apple-vision", "avfoundation", "c"]
-og_title = "SwiftUI: glossary"
+og_title = "SwiftUI: what it is, and its use in 2 projects"
+og_description = "Apple's declarative user-interface framework in Swift: the view is a function of state, and the framework redraws what changed. Appears beside Commit."
 og_image = "og/glossary-swiftui.png"
 keywords = ["SwiftUI", "Technology", "Glossary", "Tomas Korcak"]
 

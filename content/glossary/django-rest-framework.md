@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Django REST Framework (technology)"
+seo_title = "Django REST Framework: definition, sources and use · Tomas Korcak"
 term = "django-rest-framework"
 kind = "technology"
 definition = "A toolkit on Django for building web APIs: serializers, viewsets, authentication and a browsable API."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Django REST framework", url = "https://www.django-rest-framework.org/" }
 pages = ["work/pdf-renderer.md"]
 related = ["commit", "django", "dockerfile", "dramatiq", "makefile", "open-source", "poetry", "postgresql"]
-og_title = "Django REST Framework: glossary"
+og_title = "Django REST Framework: what it is, and its use in 1 project"
+og_description = "A toolkit on Django for building web APIs: serializers, viewsets, authentication and a browsable API. Appears beside Commit, Django and Dockerfile."
 og_image = "og/glossary-django-rest-framework.png"
 keywords = ["Django REST Framework", "Technology", "Glossary", "Tomas Korcak"]
 

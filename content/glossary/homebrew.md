@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Homebrew (technology)"
+seo_title = "Homebrew: definition, sources and 2 projects · Tomas Korcak"
 term = "homebrew"
 kind = "technology"
 definition = "The package manager for macOS (and Linux): formulae and casks that install command-line tools and applications."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Homebrew documentation", url = "https://docs.brew.sh/" }
 pages = ["work/bcnode-extra-scripts.md", "work/home.md"]
 related = ["commit", "open-source", "repository", "shell", "dockerfile", "grafana", "libp2p", "prometheus"]
-og_title = "Homebrew: glossary"
+og_title = "Homebrew: what it is, and its use in 2 projects"
+og_description = "The package manager for macOS (and Linux): formulae and casks that install command-line tools and applications. Appears beside Commit and Open source."
 og_image = "og/glossary-homebrew.png"
 keywords = ["Homebrew", "Technology", "Glossary", "Tomas Korcak"]
 

@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Leaflet (technology)"
+seo_title = "Leaflet: definition, sources and 2 projects · Tomas Korcak"
 term = "leaflet"
 kind = "technology"
 definition = "A small JavaScript library for interactive maps: tile layers, markers, popups and GeoJSON in the browser."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Leaflet documentation", url = "https://leafletjs.com/reference.html" }
 pages = ["work/crisis-map.md", "work/openttd-prismatic-bridge.md"]
 related = ["commit", "flowbite-pro", "html", "javascript", "open-source", "repository", "shell", "tailwind-css"]
-og_title = "Leaflet: glossary"
+og_title = "Leaflet: what it is, and its use in 2 projects"
+og_description = "A small JavaScript library for interactive maps: tile layers, markers, popups and GeoJSON in the browser. Appears beside Commit, Flowbite Pro and HTML."
 og_image = "og/glossary-leaflet.png"
 keywords = ["Leaflet", "Technology", "Glossary", "Tomas Korcak"]
 

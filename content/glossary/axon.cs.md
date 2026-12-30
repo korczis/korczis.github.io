@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Axon (technologie)"
+seo_title = "Axon: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "axon"
 kind = "technology"
 definition = "Neuronové sítě pro Elixir nad Nx: definice modelů, trénovací smyčky a inference."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Axon on HexDocs", url = "https://hexdocs.pm/axon/Axon.html" }
 pages = ["work/prism.cs.md"]
 related = ["commit", "elixir", "kuzudb", "meilisearch", "nx", "open-source", "repository"]
-og_title = "Axon: slovník"
+og_title = "Axon: co to je a použití v 1 projektu"
+og_description = "Neuronové sítě pro Elixir nad Nx: definice modelů, trénovací smyčky a inference. Objevuje se vedle: Commit, Elixir a KuzuDB."
 og_image = "og/cs-glossary-axon.png"
 keywords = ["Axon", "Technologie", "Slovník", "Tomáš Korčák"]
 

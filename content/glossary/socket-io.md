@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Socket.IO (technology)"
+seo_title = "Socket.IO: definition, sources and 5 projects · Tomas Korcak"
 term = "socket-io"
 kind = "technology"
 definition = "A library for real-time, two-way communication between browser and server, over WebSocket with fallbacks."
@@ -20,7 +20,8 @@ aliases = ["socket.io"]
 reference = { title = "Socket.IO documentation", url = "https://socket.io/docs/v4/" }
 pages = ["work/apollocrawler-com.md", "work/bc-apple.md", "work/craftsmen.md", "work/lethe-it.md", "work/microscratch.md"]
 related = ["commit", "open-source", "repository", "css", "ember-js", "express", "javascript", "nodejs"]
-og_title = "Socket.IO: glossary"
+og_title = "Socket.IO: what it is, and its use in 5 projects"
+og_description = "A library for real-time, two-way communication between browser and server, over WebSocket with fallbacks. Appears beside Commit, Open source and Repository."
 og_image = "og/glossary-socket-io.png"
 keywords = ["Socket.IO", "Technology", "Glossary", "Tomas Korcak"]
 

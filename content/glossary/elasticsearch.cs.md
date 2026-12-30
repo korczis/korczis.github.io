@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Elasticsearch (technologie)"
+seo_title = "Elasticsearch: definice, zdroje a 8 projektů · Tomáš Korčák"
 term = "elasticsearch"
 kind = "technology"
 definition = "Distribuovaný vyhledávací a analytický engine nad dokumenty v JSON, s fulltextovým vyhledáváním a agregacemi."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Elasticsearch Guide", url = "https://www.elastic.co/guide/en/elasticsearch/reference/current/index.html" }
 pages = ["work/cluster-kubernetes.cs.md", "work/docks.cs.md", "work/happ.cs.md", "work/jetel.cs.md", "work/microcrawler-elixir.cs.md", "work/microcrawler-js.cs.md", "work/server-ansible.cs.md", "work/test-elixir.cs.md"]
 related = ["commit", "open-source", "repository", "shell", "couchbase", "dockerfile", "kibana", "postgresql"]
-og_title = "Elasticsearch: slovník"
+og_title = "Elasticsearch: co to je a použití v 8 projektech"
+og_description = "Distribuovaný vyhledávací a analytický engine nad dokumenty v JSON, s fulltextovým vyhledáváním a agregacemi. Objevuje se vedle: Commit a Open source."
 og_image = "og/cs-glossary-elasticsearch.png"
 keywords = ["Elasticsearch", "Technologie", "Slovník", "Tomáš Korčák"]
 

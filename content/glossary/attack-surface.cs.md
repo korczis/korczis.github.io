@@ -10,7 +10,7 @@ tags = ["Slovník", "Koncept"]
 
 [extra]
 schema = "term"
-seo_title = "Útočná plocha (koncept)"
+seo_title = "Útočná plocha: definice, zdroje a použití · Tomáš Korčák"
 term = "attack-surface"
 kind = "concept"
 definition = "Vše z organizace, na co útočník dosáhne z internetu: domény, servery, služby, certifikáty a uniklé přihlašovací údaje."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "OWASP: attack surface analysis", url = "https://cheatsheetseries.owasp.org/cheatsheets/Attack_Surface_Analysis_Cheat_Sheet.html" }
 pages = ["blog/the-gate-that-demanded-the-leak.cs.md", "services/_index.cs.md", "services/attack-surface.cs.md", "services/digital-forensics.cs.md", "services/digital-investigation.cs.md", "skills/_index.cs.md", "skills/infrastructure-osint.cs.md"]
 related = ["service", "change-detection", "digital-forensics", "web-scraping", "audit-trail", "beneficial-ownership", "chain-of-custody", "elixir"]
-og_title = "Útočná plocha: slovník"
+og_title = "Útočná plocha: co to je a kde se používá"
+og_description = "Vše z organizace, na co útočník dosáhne z internetu: domény, servery, služby, certifikáty a uniklé přihlašovací údaje. Objevuje se vedle: Služba a Detekce změn."
 og_image = "og/cs-glossary-attack-surface.png"
 keywords = ["Útočná plocha", "Attack surface", "Koncept", "Slovník", "Tomáš Korčák"]
 

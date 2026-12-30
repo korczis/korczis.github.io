@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "StreamData (technologie)"
+seo_title = "StreamData: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "streamdata"
 kind = "technology"
 definition = "Testování vlastností pro Elixir: generátory vytvářejí mnoho vstupů a selhávající případy se zmenšují na nejmenší příklad."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "StreamData on HexDocs", url = "https://hexdocs.pm/stream_data/StreamData.html" }
 pages = ["work/llm.cs.md"]
 related = ["ai-agent", "commit", "ecto", "elixir", "gitlab-ci", "jason", "open-source", "postgresql"]
-og_title = "StreamData: slovník"
+og_title = "StreamData: co to je a použití v 1 projektu"
+og_description = "Testování vlastností pro Elixir: generátory vytvářejí mnoho vstupů a selhávající případy se zmenšují na nejmenší příklad. Objevuje se vedle: AI agent a Commit."
 og_image = "og/cs-glossary-streamdata.png"
 keywords = ["StreamData", "Technologie", "Slovník", "Tomáš Korčák"]
 

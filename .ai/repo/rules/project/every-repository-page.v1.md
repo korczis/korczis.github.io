@@ -7,7 +7,7 @@ description: The original repositories of data/index.json (both forges, merged) 
 statement: Never choose which repositories get a page and never type a page's metadata; the original repositories of data/index.json decide the set, data/recent.json measures each, scripts/build-work.mjs writes every page in every language from measured facts, and scripts/check-work-pages.mjs must pass on the built site.
 status: active
 class: blocking
-depends_on: [project.data-measured@1, project.seo-derived@2, project.front-matter-contract@2, project.i18n-everywhere@1, project.everything-interlinked@1, project.nda-never-named@1]
+depends_on: [project.data-measured@1, project.seo-derived@3, project.front-matter-contract@2, project.i18n-everywhere@1, project.everything-interlinked@1, project.nda-never-named@1]
 tags: [content, seo, open-graph, derived, machine-readable, automation]
 
 x-majordomus:
@@ -83,12 +83,9 @@ decides which repositories are the owner's work; this rule gives each of them a 
 - **Interlinked.** The repositories table and the landing's recently-active list link each
   repository to its page through `get_page` (the build fails on a missing page); the link index
   carries every work page for the visuals.
-- **Previews stay small.** `scripts/build-og.mjs` quantises every card to 16 colours with
-  pngquant, keeps only the PNG (never the SVG it was drawn from), and holds every card within
-  the schema's `og_image` `x-max-bytes`; it draws the page's real address and a pill with a
-  measured fact of the page. pngquant is deterministic for one version, not across versions
-  (Ubuntu's 2.x in the refresh, Homebrew's 3.x): `data/og.json` records the version that wrote
-  each card, and a card is rendered again only when its card changed, never for a version alone.
+- **Previews are its own.** The card of every repository (rule `project.seo-derived`) is a city in the
+  colours of its measured languages, with its real address, its state and its stack, in every
+  format of `data/social.toml` and under the bytes set there.
 - **Dropped honestly.** A GitLab twin that joined its GitHub repository is `merged` (with
   `into`) in `data/index.json` `dropped`, matched by forge URL or slug, never `gone`.
 - **Always current.** `npm run refresh` (and `.github/workflows/refresh.yml`) runs data, index,
@@ -110,8 +107,8 @@ programmingLanguage or the inferred dossier CreativeWork differ from the dossier
 carries its summary, the palette does not find it by its stack and summary, or the sidebar's
 related work differs from the dossiers' relations both ways; `node scripts/build-llms.mjs --check`
 when a dossier is missing from `llms-full.txt` or not labelled inferred with its commit and date. `node scripts/check-seo.mjs` exits 1 on a duplicate
-description or `og:description`; `node scripts/build-og.mjs --check` on a card over its byte
-budget or a renderer `.github/workflows/refresh.yml` does not install; `node scripts/check-data.mjs`
+description or `og:description`; `node scripts/build-og.mjs --check` on a card whose text
+does not fit; `node scripts/check-data.mjs`
 on a dropped repository called gone that is the twin of a listed one.
 
 # Verification

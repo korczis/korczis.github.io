@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Cachex (technologie)"
+seo_title = "Cachex: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "cachex"
 kind = "technology"
 definition = "Knihovna pro cache v paměti pro Elixir nad ETS, s expirací, limity, hooky a transakcemi."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Cachex on HexDocs", url = "https://hexdocs.pm/cachex/" }
 pages = ["work/gooddata-graphql.cs.md", "work/simple-geocoder.cs.md"]
 related = ["commit", "dockerfile", "elixir", "open-source", "repository", "shell", "absinthe", "brunch"]
-og_title = "Cachex: slovník"
+og_title = "Cachex: co to je a použití v 2 projektech"
+og_description = "Knihovna pro cache v paměti pro Elixir nad ETS, s expirací, limity, hooky a transakcemi. Objevuje se vedle: Commit, Dockerfile a Elixir."
 og_image = "og/cs-glossary-cachex.png"
 keywords = ["Cachex", "Technologie", "Slovník", "Tomáš Korčák"]
 

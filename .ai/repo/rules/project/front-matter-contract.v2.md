@@ -7,7 +7,7 @@ description: Every page is described by front matter that matches static/schemas
 statement: Describe a page only in its front matter (schema-checked), derive everything else from data/, and let the scheduled refresh keep the data current; never add a figure, a link list or a page that someone must remember to update, and never type a count (a spelled-out cardinal, or "N years") into description, seo_title, og_title or og_description.
 status: active
 class: blocking
-depends_on: [project.data-measured@1, project.seo-derived@2]
+depends_on: [project.data-measured@1, project.seo-derived@3]
 tags: [content, derived, automation, machine-readable]
 
 x-majordomus:

@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Tokio (technologie)"
+seo_title = "Tokio: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "tokio"
 kind = "technology"
 definition = "Asynchronní runtime pro Rust: smyčka událostí, úlohy, časovače a neblokující I/O pro síťové služby."
@@ -20,7 +20,8 @@ aliases = ["tokio"]
 reference = { title = "Tokio tutorial", url = "https://tokio.rs/tokio/tutorial" }
 pages = ["work/astudo.cs.md", "work/streamflow.cs.md"]
 related = ["commit", "open-source", "repository", "rust", "clap", "crossbeam", "css", "csv"]
-og_title = "Tokio: slovník"
+og_title = "Tokio: co to je a použití v 2 projektech"
+og_description = "Asynchronní runtime pro Rust: smyčka událostí, úlohy, časovače a neblokující I/O pro síťové služby. Objevuje se vedle: Commit, Open source a Repozitář."
 og_image = "og/cs-glossary-tokio.png"
 keywords = ["Tokio", "Technologie", "Slovník", "Tomáš Korčák"]
 

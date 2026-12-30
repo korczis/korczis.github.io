@@ -10,7 +10,7 @@ tags = ["Glossary", "Concept"]
 
 [extra]
 schema = "term"
-seo_title = "Open Graph (concept)"
+seo_title = "Open Graph: definition, sources and use · Tomas Korcak"
 term = "open-graph"
 kind = "concept"
 definition = "Meta tags that tell social networks how to preview a link: title, description and image."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "ogp.me", url = "https://ogp.me/" }
 pages = ["_index.md", "academy/picture-from-text.md", "blog/daily-bilingual-blog.md", "hire-machines.md", "pf.md", "quality.md"]
 related = ["json-ld", "ai-agent", "front-matter", "majordomus", "apache-echarts", "commit", "i18n", "markdown"]
-og_title = "Open Graph: glossary"
+og_title = "Open Graph: what it is and where it is used"
+og_description = "Meta tags that tell social networks how to preview a link: title, description and image. Appears beside JSON-LD, AI agent and Front matter."
 og_image = "og/glossary-open-graph.png"
 keywords = ["Open Graph", "Concept", "Glossary", "Tomas Korcak"]
 

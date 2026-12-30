@@ -10,7 +10,7 @@ tags = ["Glossary", "Programming language"]
 
 [extra]
 schema = "term"
-seo_title = "Mermaid (programming language)"
+seo_title = "Mermaid: definition, sources and 4 projects · Tomas Korcak"
 term = "mermaid"
 kind = "language"
 definition = "A text language for diagrams (flowcharts, sequences, state machines) rendered from Markdown-like source."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Mermaid documentation", url = "https://mermaid.js.org/intro/" }
 pages = ["academy/picture-from-text.md", "blog/daily-bilingual-blog.md", "work/algoglyph.md", "work/comtesse.md", "work/homenet-public.md", "work/prismatic-majordomus.md"]
 related = ["commit", "javascript", "open-source", "repository", "apache-echarts", "flowbite-pro", "github-actions", "github-pages"]
-og_title = "Mermaid: glossary"
+og_title = "Mermaid: what it is, and its use in 4 projects"
+og_description = "A text language for diagrams (flowcharts, sequences, state machines) rendered from Markdown-like source. Appears beside Commit, JavaScript and Open source."
 og_image = "og/glossary-mermaid.png"
 keywords = ["Mermaid", "Programming language", "Glossary", "Tomas Korcak"]
 

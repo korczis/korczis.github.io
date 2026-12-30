@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Pydantic (technologie)"
+seo_title = "Pydantic: definice, zdroje a použití · Tomáš Korčák"
 term = "pydantic"
 kind = "technology"
 definition = "Validace dat v Pythonu z typových anotací: modely, které vstup parsují, kontrolují a serializují."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Pydantic documentation", url = "https://docs.pydantic.dev/latest/" }
 pages = ["_index.cs.md"]
 related = []
-og_title = "Pydantic: slovník"
+og_title = "Pydantic: co to je a kde se používá"
+og_description = "Validace dat v Pythonu z typových anotací: modely, které vstup parsují, kontrolují a serializují."
 og_image = "og/cs-glossary-pydantic.png"
 keywords = ["Pydantic", "Technologie", "Slovník", "Tomáš Korčák"]
 

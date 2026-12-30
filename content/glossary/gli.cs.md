@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "GLI (technologie)"
+seo_title = "GLI: definice, zdroje a 5 projektů · Tomáš Korčák"
 term = "gli"
 kind = "technology"
 definition = "Knihovna Ruby pro stavbu aplikací příkazové řádky ve stylu gitu, s příkazy, přepínači a nápovědou."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "GLI on GitHub", url = "https://github.com/davetron5000/gli" }
 pages = ["work/apollon.cs.md", "work/cluster.cs.md", "work/csv2psql.cs.md", "work/esri.cs.md", "work/grache.cs.md"]
 related = ["commit", "open-source", "repository", "ruby", "aws", "rspec", "coreos", "github-pages"]
-og_title = "GLI: slovník"
+og_title = "GLI: co to je a použití v 5 projektech"
+og_description = "Knihovna Ruby pro stavbu aplikací příkazové řádky ve stylu gitu, s příkazy, přepínači a nápovědou. Objevuje se vedle: Commit, Open source a Repozitář."
 og_image = "og/cs-glossary-gli.png"
 keywords = ["GLI", "Technologie", "Slovník", "Tomáš Korčák"]
 

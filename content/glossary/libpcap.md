@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "libpcap (technology)"
+seo_title = "libpcap: definition, sources and 2 projects · Tomas Korcak"
 term = "libpcap"
 kind = "technology"
 definition = "The C library for packet capture behind tcpdump and Wireshark: it reads raw network traffic and filters it with BPF expressions."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "tcpdump and libpcap", url = "https://www.tcpdump.org/" }
 pages = ["work/charon.md", "work/peacemaker.md"]
 related = ["commit", "open-source", "repository", "travis-ci", "audit-trail", "boost", "c", "clap"]
-og_title = "libpcap: glossary"
+og_title = "libpcap: what it is, and its use in 2 projects"
+og_description = "The C library for packet capture behind tcpdump and Wireshark: it reads raw network traffic and filters it with BPF expressions. Appears beside Commit."
 og_image = "og/glossary-libpcap.png"
 keywords = ["libpcap", "Technology", "Glossary", "Tomas Korcak"]
 

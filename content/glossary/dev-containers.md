@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Dev Containers (technology)"
+seo_title = "Dev Containers: definition, sources and 1 project · Tomas Korcak"
 term = "dev-containers"
 kind = "technology"
 definition = "A specification for a development environment in a container, described by devcontainer.json and opened by editors and CI."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Development Containers", url = "https://containers.dev/" }
 pages = ["work/prismatic-blog.md"]
 related = ["commit", "data-visualisation", "dockerfile", "github-actions", "github-pages", "markdown", "open-source", "repository"]
-og_title = "Dev Containers: glossary"
+og_title = "Dev Containers: what it is, and its use in 1 project"
+og_description = "A specification for a development environment in a container, described by devcontainer.json and opened by editors and CI. Appears beside Commit."
 og_image = "og/glossary-dev-containers.png"
 keywords = ["Dev Containers", "Technology", "Glossary", "Tomas Korcak"]
 

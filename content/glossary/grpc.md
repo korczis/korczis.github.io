@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "gRPC (technology)"
+seo_title = "gRPC: definition, sources and 2 projects · Tomas Korcak"
 term = "grpc"
 kind = "technology"
 definition = "A remote procedure call framework over HTTP/2 with Protocol Buffers contracts, streaming and generated clients in many languages."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "gRPC documentation", url = "https://grpc.io/docs/" }
 pages = ["skills/chain-of-custody.md", "work/astudo.md", "work/bcnode-old.md"]
 related = ["dockerfile", "javascript", "protobuf", "babel", "commit", "flow", "jest", "libp2p"]
-og_title = "gRPC: glossary"
+og_title = "gRPC: what it is, and its use in 2 projects"
+og_description = "A remote procedure call framework over HTTP/2 with Protocol Buffers contracts, streaming and generated clients in many languages. Appears beside Dockerfile."
 og_image = "og/glossary-grpc.png"
 keywords = ["gRPC", "Technology", "Glossary", "Tomas Korcak"]
 

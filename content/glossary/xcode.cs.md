@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Xcode (technologie)"
+seo_title = "Xcode: definice, zdroje a 3 projekty · Tomáš Korčák"
 term = "xcode"
 kind = "technology"
 definition = "Vývojové prostředí Applu pro stavbu, testování a vydávání aplikací pro jeho platformy."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Xcode documentation", url = "https://developer.apple.com/documentation/xcode" }
 pages = ["work/bc-apple.cs.md", "work/minervaeye.cs.md", "work/readingphonenumbersinrealtime.cs.md"]
 related = ["commit", "open-source", "repository", "swift", "uikit", "apple-vision", "avfoundation", "core-data"]
-og_title = "Xcode: slovník"
+og_title = "Xcode: co to je a použití v 3 projektech"
+og_description = "Vývojové prostředí Applu pro stavbu, testování a vydávání aplikací pro jeho platformy. Objevuje se vedle: Commit, Open source a Repozitář."
 og_image = "og/cs-glossary-xcode.png"
 keywords = ["Xcode", "Technologie", "Slovník", "Tomáš Korčák"]
 

@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Claude Code (technologie)"
+seo_title = "Claude Code: definice, zdroje a 4 projekty · Tomáš Korčák"
 term = "claude-code"
 kind = "technology"
 definition = "Agentní nástroj Anthropicu pro programování: čte repozitář, upravuje soubory a spouští příkazy z terminálu nebo IDE."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Claude Code documentation", url = "https://docs.anthropic.com/en/docs/claude-code/overview" }
 pages = ["skills/media-forensics.cs.md", "skills/narrative-analysis.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md"]
 related = ["alpine-js", "axe-core", "css", "flowbite-pro", "github-actions", "github-pages", "html", "javascript"]
-og_title = "Claude Code: slovník"
+og_title = "Claude Code: co to je a použití v 4 projektech"
+og_description = "Agentní nástroj Anthropicu pro programování: čte repozitář, upravuje soubory a spouští příkazy z terminálu nebo IDE. Objevuje se vedle: Alpine.js a axe-core."
 og_image = "og/cs-glossary-claude-code.png"
 keywords = ["Claude Code", "Technologie", "Slovník", "Tomáš Korčák"]
 

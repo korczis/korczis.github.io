@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "React (technology)"
+seo_title = "React: definition, sources and 5 projects · Tomas Korcak"
 term = "react"
 kind = "technology"
 definition = "A JavaScript library for user interfaces built from components that re-render from state."
@@ -20,7 +20,8 @@ aliases = ["React.js"]
 reference = { title = "react.dev", url = "https://react.dev/learn" }
 pages = ["projects/systems.md", "work/gooddata-graphql.md", "work/gooddata-proxy.md", "work/homenet-public.md", "work/maze.md", "work/microscratch-react.md", "_index.md"]
 related = ["repository", "commit", "javascript", "open-source", "shell", "css", "html", "apache-echarts"]
-og_title = "React: glossary"
+og_title = "React: what it is, and its use in 5 projects"
+og_description = "A JavaScript library for user interfaces built from components that re-render from state. Appears beside Repository, Commit and JavaScript."
 og_image = "og/glossary-react.png"
 keywords = ["React", "Technology", "Glossary", "Tomas Korcak"]
 

@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Claude API (technologie)"
+seo_title = "Claude API: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "claude-api"
 kind = "technology"
 definition = "API společnosti Anthropic k modelům Claude: zprávy, používání nástrojů a agenti, kteří čtou, uvažují a jednají."
@@ -20,7 +20,8 @@ aliases = ["claude-code", "Claude"]
 reference = { title = "Claude API documentation", url = "https://docs.anthropic.com/" }
 pages = ["services/ai-engineering-governance.cs.md", "services/decision-support-ai.cs.md", "services/reputation-intelligence.cs.md", "skills/ai-transformation.cs.md", "skills/data-room.cs.md", "skills/document-extraction.cs.md", "skills/due-diligence.cs.md", "skills/insolvency-monitoring.cs.md", "skills/m-and-a-screening.cs.md", "skills/media-forensics.cs.md", "skills/risk-scoring.cs.md", "_index.cs.md"]
 related = ["dockerfile", "skill", "alpine-js", "fastapi", "github-actions", "html", "javascript", "flowbite-pro"]
-og_title = "Claude API: slovník"
+og_title = "Claude API: co to je a použití v 1 projektu"
+og_description = "API společnosti Anthropic k modelům Claude: zprávy, používání nástrojů a agenti, kteří čtou, uvažují a jednají. Objevuje se vedle: Dockerfile a Dovednost."
 og_image = "og/cs-glossary-claude-api.png"
 keywords = ["Claude API", "Technologie", "Slovník", "Tomáš Korčák"]
 

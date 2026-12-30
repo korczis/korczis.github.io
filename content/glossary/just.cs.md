@@ -10,7 +10,7 @@ tags = ["Slovník", "Programovací jazyk"]
 
 [extra]
 schema = "term"
-seo_title = "Just (programovací jazyk)"
+seo_title = "Just: definice, zdroje a 5 projektů · Tomáš Korčák"
 term = "just"
 kind = "language"
 definition = "Spouštěč příkazů: pojmenované recepty v souboru justfile, jako make bez buildovací logiky; vstupní bod většiny těchto repozitářů."
@@ -20,7 +20,8 @@ aliases = ["justfile"]
 reference = { title = "just manual", url = "https://just.systems/man/en/" }
 pages = ["projects/tools.cs.md", "work/comtesse.cs.md", "work/data-atlas.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/prismatic-flipperzero.cs.md", "work/vomaste-cz.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
 related = ["open-source", "repository", "shell", "commit", "javascript", "github-pages", "html", "playwright"]
-og_title = "Just: slovník"
+og_title = "Just: co to je a použití v 5 projektech"
+og_description = "Spouštěč příkazů: pojmenované recepty v souboru justfile, jako make bez buildovací logiky; vstupní bod většiny těchto repozitářů."
 og_image = "og/cs-glossary-just.png"
 keywords = ["Just", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
 

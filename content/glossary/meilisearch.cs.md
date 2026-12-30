@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Meilisearch (technologie)"
+seo_title = "Meilisearch: definice, zdroje a 3 projekty · Tomáš Korčák"
 term = "meilisearch"
 kind = "technology"
 definition = "Rychlý open-source vyhledávač s tolerancí překlepů a filtry, použitý pro fulltext nad sebranými důkazy."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Meilisearch documentation", url = "https://www.meilisearch.com/docs" }
 pages = ["services/digital-investigation.cs.md", "services/due-diligence.cs.md", "work/comtesse.cs.md", "work/meili-rsex.cs.md", "work/prism.cs.md"]
 related = ["elixir", "commit", "open-source", "repository", "beneficial-ownership", "playwright", "postgresql", "public-registry"]
-og_title = "Meilisearch: slovník"
+og_title = "Meilisearch: co to je a použití v 3 projektech"
+og_description = "Rychlý open-source vyhledávač s tolerancí překlepů a filtry, použitý pro fulltext nad sebranými důkazy. Objevuje se vedle: Elixir, Commit a Open source."
 og_image = "og/cs-glossary-meilisearch.png"
 keywords = ["Meilisearch", "Technologie", "Slovník", "Tomáš Korčák"]
 

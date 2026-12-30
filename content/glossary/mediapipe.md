@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "MediaPipe (technology)"
+seo_title = "MediaPipe: definition, sources and 1 project · Tomas Korcak"
 term = "mediapipe"
 kind = "technology"
 definition = "Google's on-device machine-learning pipelines; its Pose Landmarker finds 33 body landmarks in a camera frame, in the browser through WebAssembly and the GPU."
@@ -20,7 +20,8 @@ aliases = ["Pose Landmarker", "BlazePose"]
 reference = { title = "MediaPipe Pose Landmarker", url = "https://ai.google.dev/edge/mediapipe/solutions/vision/pose_landmarker" }
 pages = ["blog/read-the-punch-before-the-filter.md", "blog/six-push-ups-counted-as-fifteen.md", "projects/science.md", "work/prismatic-boxer.md"]
 related = ["data-visualisation", "webassembly", "alpine-js", "apache-echarts", "blog", "flowbite-pro", "javascript", "p5-js"]
-og_title = "MediaPipe: glossary"
+og_title = "MediaPipe: what it is, and its use in 1 project"
+og_description = "Google's on-device machine-learning pipelines; its Pose Landmarker finds 33 body landmarks in a camera frame, in the browser through WebAssembly and the GPU."
 og_image = "og/glossary-mediapipe.png"
 keywords = ["MediaPipe", "Technology", "Glossary", "Tomas Korcak"]
 

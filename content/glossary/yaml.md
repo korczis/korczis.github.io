@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "YAML (technology)"
+seo_title = "YAML: definition, sources and 1 project · Tomas Korcak"
 term = "yaml"
 kind = "technology"
 definition = "A human-readable data format of indented maps and lists, used for configuration, CI pipelines and front matter."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "YAML specification", url = "https://yaml.org/spec/" }
 pages = ["blog/the-gate-that-demanded-the-leak.md", "work/prismatic-majordomus.md"]
 related = ["github-actions", "javascript", "ai-agent", "alpine-js", "apache-echarts", "attack-surface", "blog", "commit"]
-og_title = "YAML: glossary"
+og_title = "YAML: what it is, and its use in 1 project"
+og_description = "A human-readable data format of indented maps and lists, used for configuration, CI pipelines and front matter. Appears beside GitHub Actions and JavaScript."
 og_image = "og/glossary-yaml.png"
 keywords = ["YAML", "Technology", "Glossary", "Tomas Korcak"]
 

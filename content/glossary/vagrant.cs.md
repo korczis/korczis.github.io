@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Vagrant (technologie)"
+seo_title = "Vagrant: definice, zdroje a 3 projekty · Tomáš Korčák"
 term = "vagrant"
 kind = "technology"
 definition = "Nástroj, který podle souboru Vagrantfile staví reprodukovatelné vývojové virtuální stroje."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Vagrant documentation", url = "https://developer.hashicorp.com/vagrant/docs" }
 pages = ["work/apollo-box.cs.md", "work/k8s-orbis-pictus.cs.md", "work/server-archlinux.cs.md"]
 related = ["commit", "open-source", "repository", "ansible", "dockerfile", "shell", "virtualbox", "arch-linux"]
-og_title = "Vagrant: slovník"
+og_title = "Vagrant: co to je a použití v 3 projektech"
+og_description = "Nástroj, který podle souboru Vagrantfile staví reprodukovatelné vývojové virtuální stroje. Objevuje se vedle: Commit, Open source a Repozitář."
 og_image = "og/cs-glossary-vagrant.png"
 keywords = ["Vagrant", "Technologie", "Slovník", "Tomáš Korčák"]
 

@@ -3,7 +3,7 @@
  "description": "The Majordomus layer of korczis/korczis.github.io: every object of .ai/ with its MCP resource URI",
  "source": "majordomus run objects.list, capabilities.list",
  "majordomus": "1.5.1",
- "tree": "93e5815dba4b1443aa13672fda7627c978c74e5a4532368da82c42443d1b8adf",
+ "tree": "83edbb052bd02c4ddbb48e93d09a13a4b9d01f47abe10c083216fba0043710f2",
  "counts": {
   "objects": 204,
   "kinds": {
@@ -1511,12 +1511,12 @@
    "path": ".ai/repo/rules/project/rust-core.v1.md"
   },
   {
-   "uri": "majordomus://rule/project.seo-derived@2",
+   "uri": "majordomus://rule/project.seo-derived@3",
    "kind": "rule",
-   "identity": "project.seo-derived@2",
+   "identity": "project.seo-derived@3",
    "title": "Search and social metadata are derived from front matter and data, and state only what the page shows",
-   "description": "Titles, descriptions, canonical URLs, Open Graph and Twitter tags, OG images and JSON-LD come from each page's front matter and data/, through templates/partials/seo.html and scripts/build-og.mjs; structured data states only what the page visibly shows, OG cards caption the page's own permalink, and all of it is gated on the built site.",
-   "path": ".ai/repo/rules/project/seo-derived.v2.md"
+   "description": "Titles, descriptions, canonical URLs, Open Graph and Twitter tags, OG images and JSON-LD come from each page's front matter and data/, through templates/partials/seo.html and scripts/build-og.mjs; structured data states only what the page visibly shows, every page has its own illustrated card in every format a preview reads, drawn on each build with the page's own permalink, and all of it is gated on the built site.",
+   "path": ".ai/repo/rules/project/seo-derived.v3.md"
   },
   {
    "uri": "majordomus://rule/project.services-derived@1",

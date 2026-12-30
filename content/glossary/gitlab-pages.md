@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "GitLab Pages (technology)"
+seo_title = "GitLab Pages: definition, sources and 2 projects · Tomas Korcak"
 term = "gitlab-pages"
 kind = "technology"
 definition = "GitLab's hosting for static websites, built and deployed by a CI pipeline from a repository."
@@ -20,7 +20,8 @@ aliases = ["gitlab-pages"]
 reference = { title = "GitLab Pages documentation", url = "https://docs.gitlab.com/user/project/pages/" }
 pages = ["work/korczis-gitlab-io.md", "work/u-tygra.md"]
 related = ["commit", "css", "gitlab-ci", "html", "open-source", "repository", "static-site-generator", "tailwind-css"]
-og_title = "GitLab Pages: glossary"
+og_title = "GitLab Pages: what it is, and its use in 2 projects"
+og_description = "GitLab's hosting for static websites, built and deployed by a CI pipeline from a repository. Appears beside Commit, CSS and GitLab CI."
 og_image = "og/glossary-gitlab-pages.png"
 keywords = ["GitLab Pages", "Technology", "Glossary", "Tomas Korcak"]
 

@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "XML (technologie)"
+seo_title = "XML: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "xml"
 kind = "technology"
 definition = "Rozšiřitelný značkovací jazyk: strom značkovaných elementů a atributů, výměnný formát feedů, kancelářských dokumentů a starších API."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "W3C: Extensible Markup Language (XML)", url = "https://www.w3.org/XML/" }
 pages = ["work/rocnikac4.cs.md", "work/solr-core-minimal.cs.md"]
 related = ["commit", "open-source", "repository", "csharp", "css", "dotnet", "gis", "javascript"]
-og_title = "XML: slovník"
+og_title = "XML: co to je a použití v 2 projektech"
+og_description = "Rozšiřitelný značkovací jazyk: strom značkovaných elementů a atributů, výměnný formát feedů, kancelářských dokumentů a starších API. Objevuje se vedle: Commit."
 og_image = "og/cs-glossary-xml.png"
 keywords = ["XML", "Technologie", "Slovník", "Tomáš Korčák"]
 

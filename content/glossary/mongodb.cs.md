@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "MongoDB (technologie)"
+seo_title = "MongoDB: definice, zdroje a 7 projektů · Tomáš Korčák"
 term = "mongodb"
 kind = "technology"
 definition = "Dokumentová databáze, která ukládá záznamy jako dokumenty podobné JSON bez pevného schématu."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "MongoDB Manual", url = "https://www.mongodb.com/docs/manual/" }
 pages = ["skills/media-forensics.cs.md", "work/apollo-crawler.cs.md", "work/apollocrawler-com.cs.md", "work/ares.cs.md", "work/craftsmen.cs.md", "work/docks.cs.md", "work/gooddata-connectors-metadata.cs.md", "work/lethe-it.cs.md"]
 related = ["commit", "open-source", "repository", "shell", "css", "ember-js", "express", "gis"]
-og_title = "MongoDB: slovník"
+og_title = "MongoDB: co to je a použití v 7 projektech"
+og_description = "Dokumentová databáze, která ukládá záznamy jako dokumenty podobné JSON bez pevného schématu. Objevuje se vedle: Commit, Open source a Repozitář."
 og_image = "og/cs-glossary-mongodb.png"
 keywords = ["MongoDB", "Technologie", "Slovník", "Tomáš Korčák"]
 

@@ -10,7 +10,7 @@ tags = ["Glossary", "Programming language"]
 
 [extra]
 schema = "term"
-seo_title = "Latte (programming language)"
+seo_title = "Latte: definition, sources and 1 project · Tomas Korcak"
 term = "latte"
 kind = "language"
 definition = "The template language of the Nette framework. It compiles templates to PHP and escapes every printed value according to where in the HTML it stands."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Latte documentation", url = "https://latte.nette.org/en/" }
 pages = ["work/nette-benchmark.md"]
 related = ["alpine-js", "apache-echarts", "axum", "commit", "dockerfile", "eex", "elixir", "flowbite-pro"]
-og_title = "Latte: glossary"
+og_title = "Latte: what it is, and its use in 1 project"
+og_description = "The template language of the Nette framework. It compiles templates to PHP and escapes every printed value according to where in the HTML it stands."
 og_image = "og/glossary-latte.png"
 keywords = ["Latte", "Programming language", "Glossary", "Tomas Korcak"]
 

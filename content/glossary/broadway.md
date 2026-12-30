@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Broadway (technology)"
+seo_title = "Broadway: definition, sources and 1 project · Tomas Korcak"
 term = "broadway"
 kind = "technology"
 definition = "An Elixir library for concurrent, multi-stage data pipelines with back-pressure, batching and graceful failure."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Broadway on HexDocs", url = "https://hexdocs.pm/broadway/" }
 pages = ["services/continuous-monitoring.md", "services/digital-investigation.md", "services/reputation-intelligence.md", "work/prismatic.md"]
 related = ["elixir", "change-detection", "phoenix", "postgresql", "service", "osint", "public-registry", "record-linkage"]
-og_title = "Broadway: glossary"
+og_title = "Broadway: what it is, and its use in 1 project"
+og_description = "An Elixir library for concurrent, multi-stage data pipelines with back-pressure, batching and graceful failure. Appears beside Elixir and Change detection."
 og_image = "og/glossary-broadway.png"
 keywords = ["Broadway", "Technology", "Glossary", "Tomas Korcak"]
 

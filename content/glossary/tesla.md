@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Tesla (technology)"
+seo_title = "Tesla: definition, sources and 3 projects · Tomas Korcak"
 term = "tesla"
 kind = "technology"
 definition = "An HTTP client for Elixir built from middleware, with swappable adapters."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Tesla documentation", url = "https://hexdocs.pm/tesla/" }
 pages = ["work/distance-calculator.md", "work/kuzu-ex.md", "work/simple-geocoder.md"]
 related = ["commit", "elixir", "open-source", "repository", "csv", "dockerfile", "erlang", "gitlab-ci"]
-og_title = "Tesla: glossary"
+og_title = "Tesla: what it is, and its use in 3 projects"
+og_description = "An HTTP client for Elixir built from middleware, with swappable adapters. Appears beside Commit, Elixir and Open source."
 og_image = "og/glossary-tesla.png"
 keywords = ["Tesla", "Technology", "Glossary", "Tomas Korcak"]
 

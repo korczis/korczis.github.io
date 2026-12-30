@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Req (technologie)"
+seo_title = "Req: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "req"
 kind = "technology"
 definition = "HTTP klient pro Elixir nad Finch se vším potřebným: opakování, dekódování a skládatelné kroky."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Req on HexDocs", url = "https://hexdocs.pm/req/Req.html" }
 pages = ["work/prismatic.cs.md"]
 related = ["broadway", "commit", "css", "ecto", "elixir", "elixir-flow", "finch", "genstage"]
-og_title = "Req: slovník"
+og_title = "Req: co to je a použití v 1 projektu"
+og_description = "HTTP klient pro Elixir nad Finch se vším potřebným: opakování, dekódování a skládatelné kroky. Objevuje se vedle: Broadway, Commit a CSS."
 og_image = "og/cs-glossary-req.png"
 keywords = ["Req", "Technologie", "Slovník", "Tomáš Korčák"]
 

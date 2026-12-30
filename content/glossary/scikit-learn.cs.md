@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "scikit-learn (technologie)"
+seo_title = "scikit-learn: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "scikit-learn"
 kind = "technology"
 definition = "Knihovna Pythonu pro klasické strojové učení: klasifikace, regrese, shlukování a vyhodnocení modelů."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "scikit-learn user guide", url = "https://scikit-learn.org/stable/user_guide.html" }
 pages = ["work/docker-datasciencetoolbox.cs.md"]
 related = ["commit", "dockerfile", "go", "java", "jq", "nodejs", "numpy", "open-source"]
-og_title = "scikit-learn: slovník"
+og_title = "scikit-learn: co to je a použití v 1 projektu"
+og_description = "Knihovna Pythonu pro klasické strojové učení: klasifikace, regrese, shlukování a vyhodnocení modelů. Objevuje se vedle: Commit, Dockerfile a Go."
 og_image = "og/cs-glossary-scikit-learn.png"
 keywords = ["scikit-learn", "Technologie", "Slovník", "Tomáš Korčák"]
 

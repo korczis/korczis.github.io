@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Cytoscape.js (technologie)"
+seo_title = "Cytoscape.js: definice, zdroje a 9 projektů · Tomáš Korčák"
 term = "cytoscape-js"
 kind = "technology"
 definition = "Knihovna pro kreslení a analýzu grafů (sítí uzlů a hran) v prohlížeči."
@@ -20,7 +20,8 @@ aliases = ["Cytoscape"]
 reference = { title = "js.cytoscape.org", url = "https://js.cytoscape.org/" }
 pages = ["projects/knowledge.cs.md", "projects/security.cs.md", "services/digital-investigation.cs.md", "skills/orchestration.cs.md", "stack.cs.md", "work/grand-finale.cs.md", "work/homenet-public.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/majordomus-reel.cs.md", "work/masscan.cs.md", "work/prismatic-majordomus.cs.md", "work/waveglass.cs.md", "work/weapon.cs.md"]
 related = ["flowbite-pro", "alpine-js", "apache-echarts", "github-pages", "javascript", "repository", "html", "tailwind-css"]
-og_title = "Cytoscape.js: slovník"
+og_title = "Cytoscape.js: co to je a použití v 9 projektech"
+og_description = "Knihovna pro kreslení a analýzu grafů (sítí uzlů a hran) v prohlížeči. Objevuje se vedle: Flowbite Pro, Alpine.js a Apache ECharts."
 og_image = "og/cs-glossary-cytoscape-js.png"
 keywords = ["Cytoscape.js", "Technologie", "Slovník", "Tomáš Korčák"]
 

@@ -10,7 +10,7 @@ tags = ["Glossary", "Programming language"]
 
 [extra]
 schema = "term"
-seo_title = "Java (programming language)"
+seo_title = "Java: definition, sources and 5 projects · Tomas Korcak"
 term = "java"
 kind = "language"
 definition = "An object-oriented language on the Java Virtual Machine, long the default of enterprise software."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "dev.java", url = "https://dev.java/learn/" }
 pages = ["projects/learning.md", "work/ares-api.md", "work/docker-datasciencetoolbox.md", "work/docker-dstk.md", "work/magic.md", "work/skull-java.md"]
 related = ["repository", "commit", "open-source", "c", "dockerfile", "elixir", "javascript", "python"]
-og_title = "Java: glossary"
+og_title = "Java: what it is, and its use in 5 projects"
+og_description = "An object-oriented language on the Java Virtual Machine, long the default of enterprise software. Appears beside Repository, Commit and Open source."
 og_image = "og/glossary-java.png"
 keywords = ["Java", "Programming language", "Glossary", "Tomas Korcak"]
 

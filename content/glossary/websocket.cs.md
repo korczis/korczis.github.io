@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "WebSocket (technologie)"
+seo_title = "WebSocket: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "websocket"
 kind = "technology"
 definition = "Protokol pro trvalé obousměrné spojení mezi prohlížečem a serverem přes jeden TCP socket."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "MDN: The WebSocket API", url = "https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API" }
 pages = ["work/openttd-prismatic-bridge.cs.md"]
 related = ["commit", "data-visualisation", "fastapi", "flowbite-pro", "html", "httpx", "javascript", "leaflet"]
-og_title = "WebSocket: slovník"
+og_title = "WebSocket: co to je a použití v 1 projektu"
+og_description = "Protokol pro trvalé obousměrné spojení mezi prohlížečem a serverem přes jeden TCP socket. Objevuje se vedle: Commit, Vizualizace dat a FastAPI."
 og_image = "og/cs-glossary-websocket.png"
 keywords = ["WebSocket", "Technologie", "Slovník", "Tomáš Korčák"]
 

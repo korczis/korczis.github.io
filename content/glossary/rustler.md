@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Rustler (technology)"
+seo_title = "Rustler: definition, sources and 9 projects · Tomas Korcak"
 term = "rustler"
 kind = "technology"
 definition = "A library for writing Erlang native functions (NIFs) in Rust, so Elixir code can call fast, memory-safe Rust."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Rustler on GitHub", url = "https://github.com/rusterlium/rustler" }
 pages = ["work/astudo.md", "work/gauc-ex.md", "work/korczis-gitlab-io.md", "work/magic.md", "work/meili-rsex.md", "work/rustler-mix.md", "work/rustler-test.md", "work/the-scratch.md", "work/zaas.md"]
 related = ["commit", "elixir", "open-source", "repository", "rust", "phoenix", "javascript", "elm"]
-og_title = "Rustler: glossary"
+og_title = "Rustler: what it is, and its use in 9 projects"
+og_description = "A library for writing Erlang native functions (NIFs) in Rust, so Elixir code can call fast, memory-safe Rust. Appears beside Commit, Elixir and Open source."
 og_image = "og/glossary-rustler.png"
 keywords = ["Rustler", "Technology", "Glossary", "Tomas Korcak"]
 

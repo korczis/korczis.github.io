@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "axum (technology)"
+seo_title = "axum: definition, sources and 2 projects · Tomas Korcak"
 term = "axum"
 kind = "technology"
 definition = "A web framework for Rust from the authors of Tokio: routes lead to plain functions, and the types of their arguments say what is read from the request."
@@ -20,7 +20,8 @@ aliases = ["Axum"]
 reference = { title = "axum documentation", url = "https://docs.rs/axum/latest/axum/" }
 pages = ["skills/market-intelligence.md", "work/nette-benchmark.md", "work/weapon.md"]
 related = ["alpine-js", "flowbite-pro", "github-actions", "html", "javascript", "playwright", "tailwind-css", "apache-echarts"]
-og_title = "axum: glossary"
+og_title = "axum: what it is, and its use in 2 projects"
+og_description = "A web framework for Rust from the authors of Tokio: routes lead to plain functions, and the types of their arguments say what is read from the request."
 og_image = "og/glossary-axum.png"
 keywords = ["axum", "Technology", "Glossary", "Tomas Korcak"]
 

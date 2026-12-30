@@ -21,9 +21,11 @@ const fail = (where, what) => findings.push(`${where}: ${what}`);
 const catalogue = parse(readFileSync(join(ROOT, 'data/projects.toml'), 'utf8'));
 const snapshot = JSON.parse(readFileSync(join(ROOT, 'data/github.json'), 'utf8'));
 const categories = catalogue.categories ?? {};
-// A category's description is its page's meta description; a tagline heads an og_title.
+// A category's description is its page's meta description; a tagline is the sentence on
+// its cards (an og_title too long for it says less, scripts/build-work.mjs ogTitle).
 const LIMITS = limits();
 const { min: DMIN, max: DMAX } = LIMITS.description;
+const TAGLINE_MAX = 90;
 const REQUIRED = ['repo', 'name', 'tagline', 'summary', 'category', 'stack', 'featured'];
 const ICONS = ['shield', 'beaker', 'book', 'map', 'film', 'wrench', 'code', 'globe', 'graph', 'cube', 'lock', 'server', 'puzzle', 'academic'];
 for (const [key, c] of Object.entries(categories)) {
@@ -42,7 +44,7 @@ for (const [index, p] of (catalogue.projects ?? []).entries()) {
   if (seen.has(p.repo)) fail(where, 'duplicate repo');
   seen.add(p.repo);
   if (!(p.category in categories)) fail(where, `unknown category ${p.category}`);
-  if ((p.tagline ?? '').length > LIMITS.ogTitle.max) fail(where, `tagline is ${p.tagline.length} > ${LIMITS.ogTitle.max} characters (og_title's limit)`);
+  if ((p.tagline ?? '').length > TAGLINE_MAX) fail(where, `tagline is ${p.tagline.length} > ${TAGLINE_MAX} characters`);
   if (p.url && !/^https:\/\//.test(p.url)) fail(where, `url is not https: ${p.url}`);
   if (p.sitemap && !p.url?.endsWith('/')) fail(where, 'sitemap needs a url that ends in /: robots.txt names <url>sitemap.xml');
   if (!Array.isArray(p.stack) || p.stack.length === 0) fail(where, 'stack must be a non-empty list');
@@ -183,7 +185,7 @@ if (cv.hire) {
 
 // Measured text is shown as text: no terminal colour code or other control character in any
 // string of the derived data (scripts/lib/plain.mjs cleans them where they are measured).
-const DATA = ['experience', 'github', 'index', 'og', 'recent'];
+const DATA = ['experience', 'github', 'index', 'recent'];
 let strings = 0;
 const walk = (value, at, file) => {
   if (typeof value === 'string') {

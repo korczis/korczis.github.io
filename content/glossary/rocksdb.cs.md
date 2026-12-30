@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "RocksDB (technologie)"
+seo_title = "RocksDB: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "rocksdb"
 kind = "technology"
 definition = "Vestavěné úložiště klíč–hodnota nad LSM stromem, laděné pro rychlá úložiště a velkou zátěž zápisy."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "RocksDB wiki", url = "https://github.com/facebook/rocksdb/wiki" }
 pages = ["skills/chain-of-custody.cs.md", "work/bcnode-old.cs.md", "work/rocksdb-indexer.cs.md"]
 related = ["babel", "commit", "dockerfile", "flow", "grpc", "javascript", "jest", "libp2p"]
-og_title = "RocksDB: slovník"
+og_title = "RocksDB: co to je a použití v 2 projektech"
+og_description = "Vestavěné úložiště klíč–hodnota nad LSM stromem, laděné pro rychlá úložiště a velkou zátěž zápisy. Objevuje se vedle: Babel, Commit a Dockerfile."
 og_image = "og/cs-glossary-rocksdb.png"
 keywords = ["RocksDB", "Technologie", "Slovník", "Tomáš Korčák"]
 

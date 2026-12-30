@@ -10,7 +10,7 @@ tags = ["Slovník", "Koncept"]
 
 [extra]
 schema = "term"
-seo_title = "Případová studie (koncept)"
+seo_title = "Případová studie: definice, zdroje a použití · Tomáš Korčák"
 term = "case-study"
 kind = "concept"
 definition = "Popis jedné zakázky: kontext, role, co bylo dodáno, v jakém rozsahu a s jakými doklady, včetně mezí toho, co lze zveřejnit."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Wikipedia: Case study", url = "https://en.wikipedia.org/wiki/Case_study" }
 pages = ["cases/_index.cs.md", "cases/financial-group.cs.md", "cases/real-estate.cs.md"]
 related = ["audit-trail", "decision-support-system", "due-diligence", "mergers-and-acquisitions", "osint", "record-linkage", "ai-agent", "data-integration"]
-og_title = "Případová studie: slovník"
+og_title = "Případová studie: co to je a kde se používá"
+og_description = "Popis jedné zakázky: kontext, role, co bylo dodáno, v jakém rozsahu a s jakými doklady, včetně mezí toho, co lze zveřejnit. Objevuje se vedle: Auditní stopa."
 og_image = "og/cs-glossary-case-study.png"
 keywords = ["Případová studie", "Case study", "Koncept", "Slovník", "Tomáš Korčák"]
 

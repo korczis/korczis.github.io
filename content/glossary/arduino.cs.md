@@ -10,7 +10,7 @@ tags = ["Slovník", "Programovací jazyk"]
 
 [extra]
 schema = "term"
-seo_title = "Arduino (programovací jazyk)"
+seo_title = "Arduino: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "arduino"
 kind = "language"
 definition = "Dialekt C++ a knihovny mikrokontrolérové platformy Arduino, psané jako takzvané sketche."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Arduino Language Reference", url = "https://docs.arduino.cc/language-reference/" }
 pages = ["work/icave.cs.md"]
 related = ["c", "commit", "cpp", "open-source", "repository"]
-og_title = "Arduino: slovník"
+og_title = "Arduino: co to je a použití v 1 projektu"
+og_description = "Dialekt C++ a knihovny mikrokontrolérové platformy Arduino, psané jako takzvané sketche. Objevuje se vedle: C, Commit a C++."
 og_image = "og/cs-glossary-arduino.png"
 keywords = ["Arduino", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
 

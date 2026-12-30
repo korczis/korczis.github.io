@@ -10,7 +10,7 @@ tags = ["Glossary", "Programming language"]
 
 [extra]
 schema = "term"
-seo_title = "ApacheConf (programming language)"
+seo_title = "ApacheConf: definition, sources and 1 project · Tomas Korcak"
 term = "apacheconf"
 kind = "language"
 definition = "The configuration language of the Apache HTTP Server: virtual hosts, rewrite rules and access control."
@@ -20,7 +20,8 @@ aliases = ["Apache"]
 reference = { title = "Apache HTTP Server documentation", url = "https://httpd.apache.org/docs/current/" }
 pages = ["projects/web.md", "work/pavian-eu.md"]
 related = ["css", "html", "javascript", "repository", "static-site-generator", "alpine-js", "bootstrap", "bower"]
-og_title = "ApacheConf: glossary"
+og_title = "ApacheConf: what it is, and its use in 1 project"
+og_description = "The configuration language of the Apache HTTP Server: virtual hosts, rewrite rules and access control. Appears beside CSS, HTML and JavaScript."
 og_image = "og/glossary-apacheconf.png"
 keywords = ["ApacheConf", "Programming language", "Glossary", "Tomas Korcak"]
 

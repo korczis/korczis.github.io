@@ -10,7 +10,7 @@ tags = ["Glossary", "Programming language"]
 
 [extra]
 schema = "term"
-seo_title = "R (programming language)"
+seo_title = "R (programming language): definition · Tomas Korcak"
 term = "r"
 kind = "language"
 definition = "A language and environment for statistics and data analysis, with plotting and a large library of statistical methods."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "The R Project", url = "https://www.r-project.org/about.html" }
 pages = ["projects/data.md", "work/apollo-box.md", "work/datascience.md", "work/zeman-ucet.md"]
 related = ["repository", "commit", "gis", "open-source", "shell", "python", "ruby", "csv"]
-og_title = "R: glossary"
+og_title = "R: what it is, and its use in 3 projects"
+og_description = "A language and environment for statistics and data analysis, with plotting and a large library of statistical methods. Appears beside Repository and Commit."
 og_image = "og/glossary-r.png"
 keywords = ["R (programming language)", "Programming language", "Glossary", "Tomas Korcak"]
 

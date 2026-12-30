@@ -12,7 +12,7 @@ tags = ["Security and OSINT", "JavaScript", "Rust"]
 [extra]
 repo = "masscan"
 seo_title = "masscan surfaces: Security and OSINT, 2014–2026 · Tomas Korcak"
-og_title = "masscan surfaces: The masscan port scanner, every function typed over HTTP, MCP"
+og_title = "masscan surfaces: The masscan port scanner"
 og_description = "The masscan port scanner, every function typed over HTTP, MCP, WebMCP and GraphQL. Live site. Source on GitHub and GitLab. Supervised by Majordomus. 1 star."
 og_image = "og/work-masscan.png"
 schema = "project"

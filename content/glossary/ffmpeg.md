@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "FFmpeg (technology)"
+seo_title = "FFmpeg: definition, sources and 1 project · Tomas Korcak"
 term = "ffmpeg"
 kind = "technology"
 definition = "The command-line toolkit and libraries for recording, converting and streaming audio and video in almost any format."
@@ -20,7 +20,8 @@ aliases = ["ffmpeg"]
 reference = { title = "FFmpeg documentation", url = "https://ffmpeg.org/documentation.html" }
 pages = ["work/majordomus-reel.md"]
 related = ["apache-echarts", "commit", "css", "cytoscape-js", "data-visualisation", "flowbite-pro", "github-actions", "github-pages"]
-og_title = "FFmpeg: glossary"
+og_title = "FFmpeg: what it is, and its use in 1 project"
+og_description = "The command-line toolkit and libraries for recording, converting and streaming audio and video in almost any format. Appears beside Apache ECharts and Commit."
 og_image = "og/glossary-ffmpeg.png"
 keywords = ["FFmpeg", "Technology", "Glossary", "Tomas Korcak"]
 

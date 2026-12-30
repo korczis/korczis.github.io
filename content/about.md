@@ -1,6 +1,6 @@
 +++
 title = "About"
-description = "Tomas Korcak (korczis), staff engineer for AI agent infrastructure in Brno, open to remote roles: the CV, my languages over the years, and where to find the work."
+description = "Tomas Korcak (korczis), staff engineer for AI agent infrastructure in Brno, open to remote work: the CV, my languages over the years and where to find the work."
 template = "about.html"
 path = "about"
 

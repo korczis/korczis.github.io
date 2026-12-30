@@ -10,7 +10,7 @@ tags = ["Glossary", "Concept"]
 
 [extra]
 schema = "term"
-seo_title = "Financial statement analysis (concept)"
+seo_title = "Financial statement analysis: definition · Tomas Korcak"
 term = "financial-statement-analysis"
 kind = "concept"
 definition = "Reading a company's health from its balance sheet, income statement and cash flow: ratios, trends and what they do not say."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "IFRS: financial statements", url = "https://www.ifrs.org/issued-standards/list-of-standards/ias-1-presentation-of-financial-statements/" }
 pages = ["services/_index.md", "services/due-diligence.md", "services/m-and-a.md", "skills/_index.md", "skills/financial-analysis.md"]
 related = ["beneficial-ownership", "decision-support-system", "due-diligence", "risk-assessment", "service", "contestability", "market-intelligence", "mergers-and-acquisitions"]
-og_title = "Financial statement analysis: glossary"
+og_title = "Financial statement analysis: what it is and where it is used"
+og_description = "Reading a company's health from its balance sheet, income statement and cash flow: ratios, trends and what they do not say. Appears beside Beneficial ownership."
 og_image = "og/glossary-financial-statement-analysis.png"
 keywords = ["Financial statement analysis", "Concept", "Glossary", "Tomas Korcak"]
 

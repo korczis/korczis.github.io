@@ -10,7 +10,7 @@ tags = ["Slovník", "Koncept"]
 
 [extra]
 schema = "term"
-seo_title = "Tržní zpravodajství (koncept)"
+seo_title = "Tržní zpravodajství: definice, zdroje a použití · Tomáš Korčák"
 term = "market-intelligence"
 kind = "concept"
 definition = "Poznatky o trhu (ceny, srovnatelné případy, konkurence a poptávka) sebrané z veřejných a licencovaných zdrojů jako podklad pro rozhodnutí."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Market intelligence (Wikipedia)", url = "https://en.wikipedia.org/wiki/Market_intelligence" }
 pages = ["cases/_index.cs.md", "cases/real-estate.cs.md", "projects/security.cs.md", "services/_index.cs.md", "services/m-and-a.cs.md", "skills/_index.cs.md", "skills/market-intelligence.cs.md", "work/grand-finale.cs.md", "work/magic.cs.md", "work/masscan.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/peacemaker.cs.md", "work/prismatic-site.cs.md", "work/ratnet.cs.md", "work/weapon.cs.md", "work/zlown.cs.md"]
 related = ["decision-support-system", "due-diligence", "mergers-and-acquisitions", "risk-assessment", "virtual-data-room", "audit-trail", "data-integration", "information-extraction"]
-og_title = "Tržní zpravodajství: slovník"
+og_title = "Tržní zpravodajství: co to je a kde se používá"
+og_description = "Poznatky o trhu (ceny, srovnatelné případy, konkurence a poptávka) sebrané z veřejných a licencovaných zdrojů jako podklad pro rozhodnutí."
 og_image = "og/cs-glossary-market-intelligence.png"
 keywords = ["Tržní zpravodajství", "Market intelligence", "Koncept", "Slovník", "Tomáš Korčák"]
 

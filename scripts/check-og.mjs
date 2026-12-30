@@ -12,7 +12,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import test from 'node:test';
 import { cliArgs } from './lib/cli.mjs';
-import { checkBuiltCard, checkSiteMetadata } from './lib/og-site.mjs';
+import { checkBuiltCard, checkSiteMetadata, imagesOf, siteBytes } from './lib/og-site.mjs';
 
 if (!process.env.NODE_TEST_CONTEXT) cliArgs();
 
@@ -101,21 +101,51 @@ test('reports a missing sitemap, missing sitemap page, and invalid sitemap URL',
   });
 });
 
+// One page of a built site with its card in two formats, and what each defect of it is told as.
+const FORMATS = [{ id: 'card', suffix: '', width: 4, height: 2 }, { id: 'square', suffix: '-1x1', width: 3, height: 3 }];
 const CARD = { path: '/tags/x/', address: 'example.test/tags/x/', image: 'og/tag-x.png' };
-const IMAGE = '<meta property="og:image" content="https://example.test/og/tag-x.png">';
-const head = (...tags) => checkBuiltCard(tags.join(''), CARD, 'x');
+const png = (width, height) => { const b = Buffer.alloc(30); b.write('\x89PNG\r\n\x1a\n', 'latin1'); b.writeUInt32BE(width, 16); b.writeUInt32BE(height, 20); return b; };
+const picture = ({ suffix, width, height }) => `<meta property="og:image" content="https://example.test/og/tag-x${suffix}.png"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="${width}"><meta property="og:image:height" content="${height}"><meta property="og:image:alt" content="A &amp; B">`;
+const PICTURES = FORMATS.map(picture).join('');
+const CANONICAL = '<link rel="canonical" href="https://example.test/tags/x/">';
+function judge(head, files = { 'og/tag-x.png': png(4, 2), 'og/tag-x-1x1.png': png(3, 3) }) {
+  const site = mkdtempSync(join(tmpdir(), 'og-page-'));
+  try {
+    for (const [file, bytes] of Object.entries({ ...files, ...(head === null ? {} : { 'tags/x/index.html': `<head>${head}</head><meta property="og:image" content="in the body">` }) })) {
+      mkdirSync(join(site, file, '..'), { recursive: true });
+      writeFileSync(join(site, file), bytes);
+    }
+    return { findings: checkBuiltCard(site, CARD, FORMATS), bytes: siteBytes(site) };
+  } finally {
+    rmSync(site, { recursive: true, force: true });
+  }
+}
+const told = (...args) => judge(...args).findings.join('\n');
 
 test('a card draws the canonical address of its page, or og:url where the page is not indexed', () => {
-  assert.deepEqual(head(IMAGE, '<link rel="canonical" href="https://example.test/tags/x/">'), []);
+  assert.equal(told(PICTURES + CANONICAL), '');
   const hidden = '<meta name="robots" content="noindex, follow">';
-  assert.deepEqual(head(IMAGE, hidden, '<meta property="og:url" content="https://example.test/tags/x/">'), []);
-  assert.match(head(IMAGE, hidden).join(), /has no og:url/);
+  assert.equal(told(`${PICTURES}${hidden}<meta property="og:url" content="https://example.test/tags/x/">`), '');
+  assert.match(told(PICTURES + hidden), /has no og:url/);
 });
 
-test('refuses a page without a canonical URL, another address on the card and another card', () => {
-  assert.match(head(IMAGE).join(), /has no canonical URL/);
-  assert.match(head(IMAGE, '<link rel="canonical" href="https://example.test/y/">').join(), /the card draws example\.test\/tags\/x\/, .* is https:\/\/example\.test\/y\//);
-  const canonical = '<link rel="canonical" href="https://example.test/tags/x/">';
-  assert.match(head(canonical).join(), /names no og:image, not og\/tag-x\.png/);
-  assert.match(head(canonical, IMAGE.replace('tag-x', 'home')).join(), /names https:\/\/example\.test\/og\/home\.png/);
+test('refuses a page that is missing, without a canonical URL or with another address on the card', () => {
+  assert.match(told(null), /the page is not in the build/);
+  assert.match(told(PICTURES), /has no canonical URL/);
+  assert.match(told(PICTURES + CANONICAL.replace('tags/x', 'y')), /the card draws example\.test\/tags\/x\/, .* is https:\/\/example\.test\/y\//);
+});
+
+test('refuses a missing format, another card, a false size, a picture without words and a file that is none', () => {
+  assert.match(told(picture(FORMATS[0]) + CANONICAL), /names 1 pictures, not 2\n.*og:image 2 is missing, not og\/tag-x-1x1\.png \(square\)/);
+  assert.match(told(PICTURES.replace('tag-x.png', 'home.png') + CANONICAL), /og:image 1 is https:\/\/example\.test\/og\/home\.png, not og\/tag-x\.png/);
+  assert.match(told(PICTURES.replace('content="4"', 'content="5"') + CANONICAL), /is declared image\/png 5x2, not image\/png 4x2/);
+  assert.match(told(PICTURES.replace('content="A &amp; B"', 'content=""') + CANONICAL), /has no og:image:alt/);
+  assert.match(told(PICTURES + CANONICAL, { 'og/tag-x.png': png(9, 9), 'og/tag-x-1x1.png': 'not a picture at all, only text' }), /tag-x\.png is 9x9, not 4x2\n.*tag-x-1x1\.png is no PNG of the build, not 3x3/);
+  assert.match(told(PICTURES + CANONICAL, {}), /is no PNG of the build/);
+});
+
+test('the pictures of a head carry what follows them, and a site weighs all its files', () => {
+  assert.deepEqual(imagesOf(`<head>${PICTURES}</head>`).map((i) => [i.width, i.alt]), [['4', 'A & B'], ['3', 'A & B']]);
+  assert.deepEqual(imagesOf('<meta property="og:image:alt" content="of nothing">'), []);
+  assert.ok(judge('').bytes > 60);
 });

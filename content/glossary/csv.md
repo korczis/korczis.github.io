@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "CSV (technology)"
+seo_title = "CSV: definition, sources and 7 projects · Tomas Korcak"
 term = "csv"
 kind = "technology"
 definition = "Comma-separated values: a table as plain text, one record per line, the common format of data exports and open data."
@@ -20,7 +20,8 @@ aliases = ["csv"]
 reference = { title = "RFC 4180: Common Format for CSV Files", url = "https://www.rfc-editor.org/rfc/rfc4180" }
 pages = ["skills/change-monitoring.md", "work/ctu-cz.md", "work/distance-calculator.md", "work/gooddata-lcm-tool.md", "work/simple-geocoder.md", "work/sli2dli.md", "work/streamflow.md", "work/zeman-ucet.md"]
 related = ["commit", "open-source", "repository", "clap", "makefile", "rust", "crossbeam", "elixir"]
-og_title = "CSV: glossary"
+og_title = "CSV: what it is, and its use in 7 projects"
+og_description = "Comma-separated values: a table as plain text, one record per line, the common format of data exports and open data. Appears beside Commit and Open source."
 og_image = "og/glossary-csv.png"
 keywords = ["CSV", "Technology", "Glossary", "Tomas Korcak"]
 

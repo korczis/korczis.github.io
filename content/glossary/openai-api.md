@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "OpenAI API (technology)"
+seo_title = "OpenAI API: definition, sources and use · Tomas Korcak"
 term = "openai-api"
 kind = "technology"
 definition = "OpenAI's API to its language and embedding models, used for text generation, extraction and search."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "OpenAI API documentation", url = "https://platform.openai.com/docs/overview" }
 pages = ["_index.md"]
 related = []
-og_title = "OpenAI API: glossary"
+og_title = "OpenAI API: what it is and where it is used"
+og_description = "OpenAI's API to its language and embedding models, used for text generation, extraction and search."
 og_image = "og/glossary-openai-api.png"
 keywords = ["OpenAI API", "Technology", "Glossary", "Tomas Korcak"]
 

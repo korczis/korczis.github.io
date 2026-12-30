@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Handlebars (technologie)"
+seo_title = "Handlebars: definice, zdroje a 4 projekty · Tomáš Korčák"
 term = "handlebars"
 kind = "technology"
 definition = "Šablonovací jazyk bez logiky, který plní HTML šablony daty pomocí výrazů {{…}}."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Handlebars", url = "https://handlebarsjs.com/" }
 pages = ["skills/change-monitoring.cs.md", "work/apollocrawler-com.cs.md", "work/craftsmen.cs.md", "work/microcrawler-couchapp.cs.md", "work/microscratch.cs.md"]
 related = ["css", "ember-js", "javascript", "bootstrap", "commit", "open-source", "repository", "bower"]
-og_title = "Handlebars: slovník"
+og_title = "Handlebars: co to je a použití v 4 projektech"
+og_description = "Šablonovací jazyk bez logiky, který plní HTML šablony daty pomocí výrazů {{…}}. Objevuje se vedle: CSS, Ember.js a JavaScript."
 og_image = "og/cs-glossary-handlebars.png"
 keywords = ["Handlebars", "Technologie", "Slovník", "Tomáš Korčák"]
 

@@ -10,7 +10,7 @@ tags = ["Glossary", "Concept"]
 
 [extra]
 schema = "term"
-seo_title = "Virtual data room (concept)"
+seo_title = "Virtual data room: definition, sources and use · Tomas Korcak"
 term = "virtual-data-room"
 kind = "concept"
 definition = "A secure online repository where the documents of a transaction are shared with the parties allowed to see them, with every access recorded."
@@ -20,7 +20,8 @@ aliases = ["data room"]
 reference = { title = "Virtual data room (Wikipedia)", url = "https://en.wikipedia.org/wiki/Virtual_data_room" }
 pages = ["cases/_index.md", "cases/real-estate.md", "projects/security.md", "services/_index.md", "services/m-and-a.md", "skills/_index.md", "skills/data-room.md", "work/grand-finale.md", "work/magic.md", "work/masscan.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/weapon.md", "work/zlown.md"]
 related = ["decision-support-system", "due-diligence", "market-intelligence", "mergers-and-acquisitions", "risk-assessment", "audit-trail", "data-integration", "information-extraction"]
-og_title = "Virtual data room: glossary"
+og_title = "Virtual data room: what it is and where it is used"
+og_description = "A secure online repository where the documents of a transaction are shared with the parties allowed to see them, with every access recorded."
 og_image = "og/glossary-virtual-data-room.png"
 keywords = ["Virtual data room", "Concept", "Glossary", "Tomas Korcak"]
 

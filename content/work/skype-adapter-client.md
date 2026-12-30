@@ -12,7 +12,7 @@ tags = ["Libraries"]
 [extra]
 repo = "skype-adapter-client"
 seo_title = "skype-adapter-client: Libraries, 2013 · Tomas Korcak"
-og_title = "skype-adapter-client: Ruby client application for korczis/skype-adapter (2013)"
+og_title = "skype-adapter-client: Libraries (2013)"
 og_description = "Ruby client application for korczis/skype-adapter. skype-adapter-client: Libraries, 2013, archive. Source on GitHub and GitLab."
 og_image = "og/work-skype-adapter-client.png"
 schema = "project"

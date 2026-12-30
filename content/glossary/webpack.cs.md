@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "webpack (technologie)"
+seo_title = "webpack: definice, zdroje a 11 projektů · Tomáš Korčák"
 term = "webpack"
 kind = "technology"
 definition = "Bundler, který prochází importy javascriptové aplikace a balí její moduly, styly a další soubory do souborů, které načte prohlížeč."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "webpack documentation", url = "https://webpack.js.org/concepts/" }
 pages = ["work/bcnode-old.cs.md", "work/czech-stats.cs.md", "work/gooddata-proxy.cs.md", "work/kanec.cs.md", "work/mapoffacts.cs.md", "work/microcrawler-browser.cs.md", "work/peg-loader.cs.md", "work/peg-parser.cs.md", "work/the-scratch.cs.md", "work/tosh.cs.md", "work/web-spa.cs.md"]
 related = ["commit", "javascript", "open-source", "repository", "html", "elixir", "phoenix", "babel"]
-og_title = "webpack: slovník"
+og_title = "webpack: co to je a použití v 11 projektech"
+og_description = "Bundler, který prochází importy javascriptové aplikace a balí její moduly, styly a další soubory do souborů, které načte prohlížeč. Objevuje se vedle: Commit."
 og_image = "og/cs-glossary-webpack.png"
 keywords = ["webpack", "Technologie", "Slovník", "Tomáš Korčák"]
 

@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Poetry (technologie)"
+seo_title = "Poetry: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "poetry"
 kind = "technology"
 definition = "Správa závislostí a balíčkování pro Python se zámkovým souborem a izolovanými prostředími."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Poetry documentation", url = "https://python-poetry.org/docs/" }
 pages = ["work/pdf-renderer.cs.md"]
 related = ["commit", "django", "django-rest-framework", "dockerfile", "dramatiq", "makefile", "open-source", "postgresql"]
-og_title = "Poetry: slovník"
+og_title = "Poetry: co to je a použití v 1 projektu"
+og_description = "Správa závislostí a balíčkování pro Python se zámkovým souborem a izolovanými prostředími. Objevuje se vedle: Commit, Django a Django REST Framework."
 og_image = "og/cs-glossary-poetry.png"
 keywords = ["Poetry", "Technologie", "Slovník", "Tomáš Korčák"]
 

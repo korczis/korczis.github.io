@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "NumPy (technology)"
+seo_title = "NumPy: definition, sources and 2 projects · Tomas Korcak"
 term = "numpy"
 kind = "technology"
 definition = "The array library under scientific Python: n-dimensional arrays and vectorised maths that run as compiled code."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "NumPy documentation", url = "https://numpy.org/doc/stable/" }
 pages = ["work/apollo-box.md", "work/docker-datasciencetoolbox.md"]
 related = ["commit", "go", "jq", "nodejs", "open-source", "pandas", "python", "repository"]
-og_title = "NumPy: glossary"
+og_title = "NumPy: what it is, and its use in 2 projects"
+og_description = "The array library under scientific Python: n-dimensional arrays and vectorised maths that run as compiled code. Appears beside Commit, Go and jq."
 og_image = "og/glossary-numpy.png"
 keywords = ["NumPy", "Technology", "Glossary", "Tomas Korcak"]
 

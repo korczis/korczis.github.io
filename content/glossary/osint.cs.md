@@ -10,7 +10,7 @@ tags = ["Slovník", "Koncept"]
 
 [extra]
 schema = "term"
-seo_title = "OSINT (koncept)"
+seo_title = "OSINT: definice, zdroje a použití · Tomáš Korčák"
 term = "osint"
 kind = "concept"
 definition = "Zpravodajství z otevřených zdrojů: poznání vystavěné z veřejně dostupných zdrojů, kde každé tvrzení vede ke svému zdroji."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "OSINT (Wikipedia)", url = "https://en.wikipedia.org/wiki/Open-source_intelligence" }
 pages = ["_index.cs.md", "about.cs.md", "cases/_index.cs.md", "cases/financial-group.cs.md", "cases/real-estate.cs.md", "hire.cs.md", "projects/_index.cs.md", "projects/security.cs.md", "services/_index.cs.md", "services/digital-investigation.cs.md", "services/reputation-intelligence.cs.md", "skills/_index.cs.md", "skills/osint-investigation.cs.md", "work/grand-finale.cs.md", "work/magic.cs.md", "work/masscan.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/peacemaker.cs.md", "work/prismatic-site.cs.md", "work/ratnet.cs.md", "work/weapon.cs.md", "work/zlown.cs.md"]
 related = ["due-diligence", "audit-trail", "decision-support-system", "mergers-and-acquisitions", "record-linkage", "knowledge-graph", "orchestration", "data-integration"]
-og_title = "OSINT: slovník"
+og_title = "OSINT: co to je a kde se používá"
+og_description = "Zpravodajství z otevřených zdrojů: poznání vystavěné z veřejně dostupných zdrojů, kde každé tvrzení vede ke svému zdroji. Objevuje se vedle: Due diligence."
 og_image = "og/cs-glossary-osint.png"
 keywords = ["OSINT", "Koncept", "Slovník", "Tomáš Korčák"]
 

@@ -10,7 +10,7 @@ tags = ["Slovník", "Programovací jazyk"]
 
 [extra]
 schema = "term"
-seo_title = "Squirrel (programovací jazyk)"
+seo_title = "Squirrel: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "squirrel"
 kind = "language"
 definition = "Malý vložitelný skriptovací jazyk; OpenTTD v něm spouští své AI hráče a herní skripty."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Squirrel on GitHub", url = "https://github.com/albertodemichelis/squirrel" }
 pages = ["blog/the-locomotive-without-power.cs.md", "work/openttd-prismatic-bridge.cs.md"]
 related = ["open-source", "blog", "commit", "data-visualisation", "decision-support-system", "fastapi", "flowbite-pro", "html"]
-og_title = "Squirrel: slovník"
+og_title = "Squirrel: co to je a použití v 1 projektu"
+og_description = "Malý vložitelný skriptovací jazyk; OpenTTD v něm spouští své AI hráče a herní skripty. Objevuje se vedle: Open source, Blog a Commit."
 og_image = "og/cs-glossary-squirrel.png"
 keywords = ["Squirrel", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
 

@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Jest (technologie)"
+seo_title = "Jest: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "jest"
 kind = "technology"
 definition = "Testovací framework pro JavaScript, který v jednom balíku spojuje aserce, mocky a snapshotové testy."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Jest documentation", url = "https://jestjs.io/docs/getting-started" }
 pages = ["skills/chain-of-custody.cs.md", "work/bcnode-old.cs.md", "work/peg-parser.cs.md"]
 related = ["babel", "javascript", "commit", "dockerfile", "flow", "grpc", "libp2p", "nodejs"]
-og_title = "Jest: slovník"
+og_title = "Jest: co to je a použití v 2 projektech"
+og_description = "Testovací framework pro JavaScript, který v jednom balíku spojuje aserce, mocky a snapshotové testy. Objevuje se vedle: Babel, JavaScript a Commit."
 og_image = "og/cs-glossary-jest.png"
 keywords = ["Jest", "Technologie", "Slovník", "Tomáš Korčák"]
 

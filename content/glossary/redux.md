@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Redux (technology)"
+seo_title = "Redux: definition, sources and 2 projects · Tomas Korcak"
 term = "redux"
 kind = "technology"
 definition = "A predictable state container: the whole state in one store, changed only by actions through pure reducer functions."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Redux documentation", url = "https://redux.js.org/" }
 pages = ["work/gooddata-graphql.md", "work/maze.md"]
 related = ["brunch", "commit", "css", "elixir", "html", "javascript", "open-source", "phoenix"]
-og_title = "Redux: glossary"
+og_title = "Redux: what it is, and its use in 2 projects"
+og_description = "A predictable state container: the whole state in one store, changed only by actions through pure reducer functions. Appears beside Brunch, Commit and CSS."
 og_image = "og/glossary-redux.png"
 keywords = ["Redux", "Technology", "Glossary", "Tomas Korcak"]
 

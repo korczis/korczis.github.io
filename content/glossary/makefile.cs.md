@@ -10,7 +10,7 @@ tags = ["Slovník", "Programovací jazyk"]
 
 [extra]
 schema = "term"
-seo_title = "Makefile (programovací jazyk)"
+seo_title = "Makefile: definice, zdroje a 13 projektů · Tomáš Korčák"
 term = "makefile"
 kind = "language"
 definition = "Jazyk nástroje make: cíle, soubory, na kterých závisí, a příkazy, které je přestaví, když se závislost změní."
@@ -20,7 +20,8 @@ aliases = ["Make", "make"]
 reference = { title = "GNU make manual", url = "https://www.gnu.org/software/make/manual/make.html" }
 pages = ["projects/learning.cs.md", "skills/media-forensics.cs.md", "work/bcnode-old.cs.md", "work/charon.cs.md", "work/ctu-cz.cs.md", "work/dj-schnapps.cs.md", "work/el-magico-cache.cs.md", "work/gooddata-fs.cs.md", "work/microcrawler-elixir.cs.md", "work/microcrawler-js.cs.md", "work/pdf-renderer.cs.md", "work/rest-hello-world-benchmark.cs.md", "work/skull-cpp.cs.md", "work/skull-emscripten.cs.md", "work/skull-erlang.cs.md", "work/skull-nodejs.cs.md", "work/sli2dli.cs.md", "work/streamflow.cs.md", "work/u-tygra.cs.md"]
 related = ["repository", "commit", "open-source", "javascript", "rust", "shell", "dockerfile", "elixir"]
-og_title = "Makefile: slovník"
+og_title = "Makefile: co to je a použití v 13 projektech"
+og_description = "Jazyk nástroje make: cíle, soubory, na kterých závisí, a příkazy, které je přestaví, když se závislost změní. Objevuje se vedle: Repozitář a Commit."
 og_image = "og/cs-glossary-makefile.png"
 keywords = ["Makefile", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
 

@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Zola (technologie)"
+seo_title = "Zola: definice, zdroje a 15 projektů · Tomáš Korčák"
 term = "zola"
 kind = "technology"
 definition = "Generátor statických webů v jedné binárce v Rustu: dovnitř Markdown a šablony, ven celý vícejazyčný web."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "getzola.org", url = "https://www.getzola.org/documentation/getting-started/overview/" }
 pages = ["_index.cs.md", "blog/daily-bilingual-blog.cs.md", "blog/one-paragraph-on-sixty-pages.cs.md", "blog/the-build-nobody-tested.cs.md", "projects/ai.cs.md", "projects/knowledge.cs.md", "projects/security.cs.md", "projects/web.cs.md", "services/interactive-data-products.cs.md", "stack.cs.md", "work/astronomists.cs.md", "work/catharsis-as-a-service.cs.md", "work/grand-finale.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/korczis-github-io.cs.md", "work/korczis-gitlab-io.cs.md", "work/prismatic-blog.cs.md", "work/prismatic-majordomus.cs.md", "work/prismatic-site.cs.md", "work/sonic-playground.cs.md", "work/u-tygra.cs.md", "work/vomaste-cz.cs.md", "work/waveglass.cs.md", "work/weapon.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
 related = ["repository", "flowbite-pro", "commit", "html", "javascript", "alpine-js", "github-pages", "open-source"]
-og_title = "Zola: slovník"
+og_title = "Zola: co to je a použití v 15 projektech"
+og_description = "Generátor statických webů v jedné binárce v Rustu: dovnitř Markdown a šablony, ven celý vícejazyčný web. Objevuje se vedle: Repozitář, Flowbite Pro a Commit."
 og_image = "og/cs-glossary-zola.png"
 keywords = ["Zola", "Technologie", "Slovník", "Tomáš Korčák"]
 

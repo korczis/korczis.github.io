@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "ExDoc (technology)"
+seo_title = "ExDoc: definition, sources and 2 projects · Tomas Korcak"
 term = "exdoc"
 kind = "technology"
 definition = "Elixir's documentation generator: it turns module docs and guides into the HTML and EPUB documentation on HexDocs."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "ExDoc on HexDocs", url = "https://hexdocs.pm/ex_doc/readme.html" }
 pages = ["work/distance-calculator.md", "work/job-processor.md"]
 related = ["commit", "elixir", "erlang", "gitlab-ci", "jason", "open-source", "repository", "cowboy"]
-og_title = "ExDoc: glossary"
+og_title = "ExDoc: what it is, and its use in 2 projects"
+og_description = "Elixir's documentation generator: it turns module docs and guides into the HTML and EPUB documentation on HexDocs. Appears beside Commit, Elixir and Erlang."
 og_image = "og/glossary-exdoc.png"
 keywords = ["ExDoc", "Technology", "Glossary", "Tomas Korcak"]
 

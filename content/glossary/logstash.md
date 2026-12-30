@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Logstash (technology)"
+seo_title = "Logstash: definition, sources and 2 projects · Tomas Korcak"
 term = "logstash"
 kind = "technology"
 definition = "The ingestion pipeline of the Elastic stack: it reads logs and events, parses and enriches them, and ships them to Elasticsearch or elsewhere."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Logstash reference", url = "https://www.elastic.co/guide/en/logstash/current/index.html" }
 pages = ["work/server-ansible.md", "work/test-elixir.md"]
 related = ["commit", "dockerfile", "elasticsearch", "kibana", "open-source", "postgresql", "repository", "ansible"]
-og_title = "Logstash: glossary"
+og_title = "Logstash: what it is, and its use in 2 projects"
+og_description = "The ingestion pipeline of the Elastic stack: it reads logs and events, parses and enriches them, and ships them to Elasticsearch or elsewhere."
 og_image = "og/glossary-logstash.png"
 keywords = ["Logstash", "Technology", "Glossary", "Tomas Korcak"]
 

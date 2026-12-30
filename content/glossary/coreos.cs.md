@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "CoreOS (technologie)"
+seo_title = "CoreOS: definice, zdroje a 4 projekty · Tomáš Korčák"
 term = "coreos"
 kind = "technology"
 definition = "Minimalistická distribuce Linuxu stavěná pro běh kontejnerů, s automatickými aktualizacemi a etcd pro konfiguraci clusteru."
@@ -20,7 +20,8 @@ aliases = ["Container Linux"]
 reference = { title = "Fedora CoreOS documentation", url = "https://docs.fedoraproject.org/en-US/fedora-coreos/" }
 pages = ["work/apollon.cs.md", "work/cluster.cs.md", "work/microcrawler.cs.md", "work/server-coreos.cs.md"]
 related = ["commit", "open-source", "repository", "aws", "dockerfile", "etcd", "fleet", "gli"]
-og_title = "CoreOS: slovník"
+og_title = "CoreOS: co to je a použití v 4 projektech"
+og_description = "Minimalistická distribuce Linuxu stavěná pro běh kontejnerů, s automatickými aktualizacemi a etcd pro konfiguraci clusteru. Objevuje se vedle: Commit."
 og_image = "og/cs-glossary-coreos.png"
 keywords = ["CoreOS", "Technologie", "Slovník", "Tomáš Korčák"]
 

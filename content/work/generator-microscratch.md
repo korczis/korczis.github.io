@@ -12,7 +12,7 @@ tags = ["Tools", "JavaScript"]
 [extra]
 repo = "generator-microscratch"
 seo_title = "generator-microscratch: Tools in JavaScript, 2014 · Tomas Korcak"
-og_title = "generator-microscratch: Yeoman generator of microscratch based projects (2014)"
+og_title = "generator-microscratch: Tools in JavaScript (2014)"
 og_description = "Yeoman generator of microscratch based projects. generator-microscratch: Tools in JavaScript, 2014, archive. Source on GitHub and GitLab."
 og_image = "og/work-generator-microscratch.png"
 schema = "project"

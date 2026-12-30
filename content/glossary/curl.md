@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "curl (technology)"
+seo_title = "curl: definition, sources and 2 projects · Tomas Korcak"
 term = "curl"
 kind = "technology"
 definition = "The command-line tool and library (libcurl) for transferring data over URLs: HTTP, FTP and dozens of other protocols."
@@ -20,7 +20,8 @@ aliases = ["libcurl"]
 reference = { title = "curl documentation", url = "https://curl.se/docs/" }
 pages = ["work/ctu-cz.md", "work/grache-test.md"]
 related = ["commit", "open-source", "repository", "csv", "gis", "html", "javascript", "makefile"]
-og_title = "curl: glossary"
+og_title = "curl: what it is, and its use in 2 projects"
+og_description = "The command-line tool and library (libcurl) for transferring data over URLs: HTTP, FTP and dozens of other protocols. Appears beside Commit and Open source."
 og_image = "og/glossary-curl.png"
 keywords = ["curl", "Technology", "Glossary", "Tomas Korcak"]
 

@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Memcached (technology)"
+seo_title = "Memcached: definition, sources and 1 project · Tomas Korcak"
 term = "memcached"
 kind = "technology"
 definition = "A distributed in-memory key-value cache that takes load off databases."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Memcached wiki", url = "https://github.com/memcached/memcached/wiki" }
 pages = ["work/apollo-crawler.md"]
 related = ["commit", "gis", "mongodb", "open-source", "rabbitmq", "repository", "ruby", "sqlite"]
-og_title = "Memcached: glossary"
+og_title = "Memcached: what it is, and its use in 1 project"
+og_description = "A distributed in-memory key-value cache that takes load off databases. Appears beside Commit, GIS and MongoDB."
 og_image = "og/glossary-memcached.png"
 keywords = ["Memcached", "Technology", "Glossary", "Tomas Korcak"]
 

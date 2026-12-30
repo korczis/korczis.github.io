@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "pytest (technologie)"
+seo_title = "pytest: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "pytest"
 kind = "technology"
 definition = "Testovací framework pro Python, kde test je obyčejná funkce s obyčejným assertem, rozšířená o fixtury a pluginy."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "pytest documentation", url = "https://docs.pytest.org/" }
 pages = ["work/catharsis-as-a-service.cs.md", "work/openttd-prismatic-bridge.cs.md"]
 related = ["commit", "data-visualisation", "flowbite-pro", "html", "javascript", "open-source", "python", "repository"]
-og_title = "pytest: slovník"
+og_title = "pytest: co to je a použití v 2 projektech"
+og_description = "Testovací framework pro Python, kde test je obyčejná funkce s obyčejným assertem, rozšířená o fixtury a pluginy. Objevuje se vedle: Commit a Vizualizace dat."
 og_image = "og/cs-glossary-pytest.png"
 keywords = ["pytest", "Technologie", "Slovník", "Tomáš Korčák"]
 

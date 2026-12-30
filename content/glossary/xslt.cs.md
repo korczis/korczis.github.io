@@ -10,7 +10,7 @@ tags = ["Slovník", "Programovací jazyk"]
 
 [extra]
 schema = "term"
-seo_title = "XSLT (programovací jazyk)"
+seo_title = "XSLT: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "xslt"
 kind = "language"
 definition = "Jazyk, který převádí dokumenty XML na jiné XML, HTML nebo text pomocí šablon párovaných se vstupním stromem."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "W3C XSLT 3.0", url = "https://www.w3.org/TR/xslt-30/" }
 pages = ["projects/data.cs.md", "work/solr-core-minimal.cs.md"]
 related = ["gis", "javascript", "repository", "commit", "css", "elixir", "html", "mcp"]
-og_title = "XSLT: slovník"
+og_title = "XSLT: co to je a použití v 1 projektu"
+og_description = "Jazyk, který převádí dokumenty XML na jiné XML, HTML nebo text pomocí šablon párovaných se vstupním stromem. Objevuje se vedle: GIS, JavaScript a Repozitář."
 og_image = "og/cs-glossary-xslt.png"
 keywords = ["XSLT", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
 

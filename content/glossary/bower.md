@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Bower (technology)"
+seo_title = "Bower: definition, sources and 6 projects · Tomas Korcak"
 term = "bower"
 kind = "technology"
 definition = "An early package manager for front-end libraries, since superseded by npm and bundlers."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Bower", url = "https://bower.io/" }
 pages = ["skills/change-monitoring.md", "work/generator-microscratch.md", "work/korczis-com.md", "work/microcrawler-couchapp.md", "work/microscratch.md", "work/pavian-eu.md", "work/web-spa.md"]
 related = ["javascript", "bootstrap", "commit", "open-source", "repository", "css", "static-site-generator", "couchdb"]
-og_title = "Bower: glossary"
+og_title = "Bower: what it is, and its use in 6 projects"
+og_description = "An early package manager for front-end libraries, since superseded by npm and bundlers. Appears beside JavaScript, Bootstrap and Commit."
 og_image = "og/glossary-bower.png"
 keywords = ["Bower", "Technology", "Glossary", "Tomas Korcak"]
 

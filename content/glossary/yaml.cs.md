@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "YAML (technologie)"
+seo_title = "YAML: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "yaml"
 kind = "technology"
 definition = "Lidsky čitelný datový formát odsazených map a seznamů, používaný pro konfiguraci, CI pipeline a front matter."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "YAML specification", url = "https://yaml.org/spec/" }
 pages = ["blog/the-gate-that-demanded-the-leak.cs.md", "work/prismatic-majordomus.cs.md"]
 related = ["github-actions", "javascript", "ai-agent", "alpine-js", "apache-echarts", "attack-surface", "blog", "commit"]
-og_title = "YAML: slovník"
+og_title = "YAML: co to je a použití v 1 projektu"
+og_description = "Lidsky čitelný datový formát odsazených map a seznamů, používaný pro konfiguraci, CI pipeline a front matter. Objevuje se vedle: GitHub Actions a JavaScript."
 og_image = "og/cs-glossary-yaml.png"
 keywords = ["YAML", "Technologie", "Slovník", "Tomáš Korčák"]
 

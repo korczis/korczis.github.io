@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Google Test (technology)"
+seo_title = "Google Test: definition, sources and 2 projects · Tomas Korcak"
 term = "google-test"
 kind = "technology"
 definition = "Google's C++ testing framework: test cases, fixtures, assertions and mocks (with Google Mock)."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "GoogleTest user's guide", url = "https://google.github.io/googletest/" }
 pages = ["work/algorithms.md", "work/peacemaker.md"]
 related = ["c", "cmake", "commit", "cpp", "open-source", "repository", "travis-ci", "audit-trail"]
-og_title = "Google Test: glossary"
+og_title = "Google Test: what it is, and its use in 2 projects"
+og_description = "Google's C++ testing framework: test cases, fixtures, assertions and mocks (with Google Mock). Appears beside C, CMake and Commit."
 og_image = "og/glossary-google-test.png"
 keywords = ["Google Test", "Technology", "Glossary", "Tomas Korcak"]
 

@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Kibana (technologie)"
+seo_title = "Kibana: definice, zdroje a 5 projektů · Tomáš Korčák"
 term = "kibana"
 kind = "technology"
 definition = "Rozhraní pro dashboardy a průzkum dat v sadě Elastic, nad daty uloženými v Elasticsearch."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Kibana Guide", url = "https://www.elastic.co/guide/en/kibana/current/index.html" }
 pages = ["work/cluster-kubernetes.cs.md", "work/happ.cs.md", "work/microcrawler-js.cs.md", "work/server-ansible.cs.md", "work/test-elixir.cs.md"]
 related = ["commit", "elasticsearch", "open-source", "repository", "dockerfile", "postgresql", "shell", "couchbase"]
-og_title = "Kibana: slovník"
+og_title = "Kibana: co to je a použití v 5 projektech"
+og_description = "Rozhraní pro dashboardy a průzkum dat v sadě Elastic, nad daty uloženými v Elasticsearch. Objevuje se vedle: Commit, Elasticsearch a Open source."
 og_image = "og/cs-glossary-kibana.png"
 keywords = ["Kibana", "Technologie", "Slovník", "Tomáš Korčák"]
 

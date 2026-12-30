@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Socket.IO (technologie)"
+seo_title = "Socket.IO: definice, zdroje a 5 projektů · Tomáš Korčák"
 term = "socket-io"
 kind = "technology"
 definition = "Knihovna pro obousměrnou komunikaci mezi prohlížečem a serverem v reálném čase, přes WebSocket se záložními cestami."
@@ -20,7 +20,8 @@ aliases = ["socket.io"]
 reference = { title = "Socket.IO documentation", url = "https://socket.io/docs/v4/" }
 pages = ["work/apollocrawler-com.cs.md", "work/bc-apple.cs.md", "work/craftsmen.cs.md", "work/lethe-it.cs.md", "work/microscratch.cs.md"]
 related = ["commit", "open-source", "repository", "css", "ember-js", "express", "javascript", "nodejs"]
-og_title = "Socket.IO: slovník"
+og_title = "Socket.IO: co to je a použití v 5 projektech"
+og_description = "Knihovna pro obousměrnou komunikaci mezi prohlížečem a serverem v reálném čase, přes WebSocket se záložními cestami. Objevuje se vedle: Commit a Open source."
 og_image = "og/cs-glossary-socket-io.png"
 keywords = ["Socket.IO", "Technologie", "Slovník", "Tomáš Korčák"]
 

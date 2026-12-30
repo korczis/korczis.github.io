@@ -10,7 +10,7 @@ tags = ["Glossary", "Concept"]
 
 [extra]
 schema = "term"
-seo_title = "Regulatory compliance (concept)"
+seo_title = "Regulatory compliance: definition, sources and use · Tomas Korcak"
 term = "regulatory-compliance"
 kind = "concept"
 definition = "Meeting the obligations a regulation sets, and being able to show it with evidence, for example under NIS2 for cybersecurity."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "EU NIS2 Directive", url = "https://digital-strategy.ec.europa.eu/en/policies/nis2-directive" }
 pages = ["services/_index.md", "services/attack-surface.md", "services/compliance-screening.md", "skills/_index.md", "skills/compliance-mapping.md"]
 related = ["risk-assessment", "service", "alpine-js", "attack-surface", "beneficial-ownership", "change-detection", "contestability", "flowbite-pro"]
-og_title = "Regulatory compliance: glossary"
+og_title = "Regulatory compliance: what it is and where it is used"
+og_description = "Meeting the obligations a regulation sets, and being able to show it with evidence, for example under NIS2 for cybersecurity. Appears beside Risk assessment."
 og_image = "og/glossary-regulatory-compliance.png"
 keywords = ["Regulatory compliance", "Concept", "Glossary", "Tomas Korcak"]
 

@@ -6,7 +6,7 @@ page_template = "lesson.html"
 sort_by = "weight"
 
 [extra]
-og_title = "Akademie: lekce o softwaru, který se sám kontroluje, s živými ukázkami"
+og_title = "Akademie: živé lekce o softwaru, který se kontroluje"
 og_image = "og/cs-academy.png"
 schema = "collection"
 terms = ["markdown", "javascript", "rust", "rhai", "webassembly", "lean"]

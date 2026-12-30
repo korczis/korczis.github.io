@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "RabbitMQ (technologie)"
+seo_title = "RabbitMQ: definice, zdroje a 7 projektů · Tomáš Korčák"
 term = "rabbitmq"
 kind = "technology"
 definition = "Message broker, který směruje zprávy mezi producenty a konzumenty přes exchange a fronty (AMQP)."
@@ -20,7 +20,8 @@ aliases = ["AMQP"]
 reference = { title = "RabbitMQ documentation", url = "https://www.rabbitmq.com/docs" }
 pages = ["work/apollo-crawler.cs.md", "work/ares.cs.md", "work/cluster-kubernetes.cs.md", "work/docks.cs.md", "work/microcrawler-elixir.cs.md", "work/microcrawler-js.cs.md", "work/pdf-renderer.cs.md"]
 related = ["commit", "open-source", "repository", "couchbase", "elasticsearch", "shell", "dockerfile", "gis"]
-og_title = "RabbitMQ: slovník"
+og_title = "RabbitMQ: co to je a použití v 7 projektech"
+og_description = "Message broker, který směruje zprávy mezi producenty a konzumenty přes exchange a fronty (AMQP). Objevuje se vedle: Commit, Open source a Repozitář."
 og_image = "og/cs-glossary-rabbitmq.png"
 keywords = ["RabbitMQ", "Technologie", "Slovník", "Tomáš Korčák"]
 

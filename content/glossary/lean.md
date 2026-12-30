@@ -10,7 +10,7 @@ tags = ["Glossary", "Programming language"]
 
 [extra]
 schema = "term"
-seo_title = "Lean (programming language)"
+seo_title = "Lean: definition, sources and 5 projects · Tomas Korcak"
 term = "lean"
 kind = "language"
 definition = "A functional language and proof assistant: programs and the mathematical proofs that they are correct, checked by the machine."
@@ -20,7 +20,8 @@ aliases = ["Lean 4"]
 reference = { title = "Lean documentation", url = "https://lean-lang.org/documentation/" }
 pages = ["academy/_index.md", "academy/a-floor-you-can-prove.md", "blog/a-proof-with-a-hole-is-a-goal.md", "quality.md", "services/digital-forensics.md", "work/algoglyph.md", "work/grand-finale.md", "work/nette-benchmark.md", "work/waveglass.md", "work/weapon.md"]
 related = ["rust", "rhai", "github-actions", "commit", "javascript", "repository", "webassembly", "alpine-js"]
-og_title = "Lean: glossary"
+og_title = "Lean: what it is, and its use in 5 projects"
+og_description = "A functional language and proof assistant: programs and the mathematical proofs that they are correct, checked by the machine. Appears beside Rust and Rhai."
 og_image = "og/glossary-lean.png"
 keywords = ["Lean", "Programming language", "Glossary", "Tomas Korcak"]
 

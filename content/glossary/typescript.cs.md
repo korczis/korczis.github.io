@@ -10,7 +10,7 @@ tags = ["Slovník", "Programovací jazyk"]
 
 [extra]
 schema = "term"
-seo_title = "TypeScript (programovací jazyk)"
+seo_title = "TypeScript: definice, zdroje a 11 projektů · Tomáš Korčák"
 term = "typescript"
 kind = "language"
 definition = "JavaScript se statickými typy, kontrolovanými před spuštěním a kompilovanými do běžného JavaScriptu."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "TypeScript handbook", url = "https://www.typescriptlang.org/docs/" }
 pages = ["projects/science.cs.md", "projects/tools.cs.md", "work/algoglyph.cs.md", "work/astronomists.cs.md", "work/dispatcher.cs.md", "work/homenet-public.cs.md", "work/korczis-github-io.cs.md", "work/majordomus-reel.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-flipperzero.cs.md", "work/sig.cs.md", "work/sonic-playground.cs.md", "work/ts-logger.cs.md", "work/u-tygra.cs.md", "_index.cs.md"]
 related = ["repository", "javascript", "open-source", "commit", "flowbite-pro", "github-actions", "github-pages", "apache-echarts"]
-og_title = "TypeScript: slovník"
+og_title = "TypeScript: co to je a použití v 11 projektech"
+og_description = "JavaScript se statickými typy, kontrolovanými před spuštěním a kompilovanými do běžného JavaScriptu. Objevuje se vedle: Repozitář, JavaScript a Open source."
 og_image = "og/cs-glossary-typescript.png"
 keywords = ["TypeScript", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
 

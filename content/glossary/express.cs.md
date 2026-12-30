@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Express (technologie)"
+seo_title = "Express: definice, zdroje a 8 projektů · Tomáš Korčák"
 term = "express"
 kind = "technology"
 definition = "Minimalistický webový framework pro Node.js: routy a middleware pro HTTP servery a API."
@@ -20,7 +20,8 @@ aliases = ["Express.js"]
 reference = { title = "Express", url = "https://expressjs.com/" }
 pages = ["work/annasabatova-cz.cs.md", "work/apollocrawler-com.cs.md", "work/craftsmen.cs.md", "work/docker-conf2015.cs.md", "work/gooddata-proxy.cs.md", "work/lethe-it.cs.md", "work/microscratch.cs.md", "work/node-proxy-upload.cs.md"]
 related = ["commit", "javascript", "nodejs", "open-source", "repository", "css", "ember-js", "socket-io"]
-og_title = "Express: slovník"
+og_title = "Express: co to je a použití v 8 projektech"
+og_description = "Minimalistický webový framework pro Node.js: routy a middleware pro HTTP servery a API. Objevuje se vedle: Commit, JavaScript a Node.js."
 og_image = "og/cs-glossary-express.png"
 keywords = ["Express", "Technologie", "Slovník", "Tomáš Korčák"]
 

@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "OpenApiSpex (technology)"
+seo_title = "OpenApiSpex: definition, sources and 1 project · Tomas Korcak"
 term = "open-api-spex"
 kind = "technology"
 definition = "An Elixir library that describes a Phoenix API in OpenAPI 3, validates requests against it and serves the spec and Swagger UI."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "OpenApiSpex on HexDocs", url = "https://hexdocs.pm/open_api_spex/readme.html" }
 pages = ["work/el-magico-cache.md"]
 related = ["commit", "cowboy", "dockerfile", "elixir", "erlang", "fly-io", "github-actions", "html"]
-og_title = "OpenApiSpex: glossary"
+og_title = "OpenApiSpex: what it is, and its use in 1 project"
+og_description = "An Elixir library that describes a Phoenix API in OpenAPI 3, validates requests against it and serves the spec and Swagger UI. Appears beside Commit and Cowboy."
 og_image = "og/glossary-open-api-spex.png"
 keywords = ["OpenApiSpex", "Technology", "Glossary", "Tomas Korcak"]
 

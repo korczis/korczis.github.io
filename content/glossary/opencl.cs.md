@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "OpenCL (technologie)"
+seo_title = "OpenCL: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "opencl"
 kind = "technology"
 definition = "Otevřený standard pro paralelní výpočty na GPU, CPU a dalších akcelerátorech, s jádry psanými v dialektu C."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Khronos: OpenCL", url = "https://www.khronos.org/opencl/" }
 pages = ["work/magic.cs.md", "work/streamflow.cs.md"]
 related = ["commit", "open-source", "repository", "rust", "audit-trail", "c", "clap", "crossbeam"]
-og_title = "OpenCL: slovník"
+og_title = "OpenCL: co to je a použití v 2 projektech"
+og_description = "Otevřený standard pro paralelní výpočty na GPU, CPU a dalších akcelerátorech, s jádry psanými v dialektu C. Objevuje se vedle: Commit, Open source a Repozitář."
 og_image = "og/cs-glossary-opencl.png"
 keywords = ["OpenCL", "Technologie", "Slovník", "Tomáš Korčák"]
 

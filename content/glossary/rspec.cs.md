@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "RSpec (technologie)"
+seo_title = "RSpec: definice, zdroje a 4 projekty · Tomáš Korčák"
 term = "rspec"
 kind = "technology"
 definition = "Testovací framework pro Ruby ve stylu BDD, se specifikacemi, které se čtou skoro jako běžná angličtina."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "RSpec", url = "https://rspec.info/" }
 pages = ["work/apollon.cs.md", "work/csv2psql.cs.md", "work/esri.cs.md", "work/gooddata-connectors-metadata.cs.md"]
 related = ["commit", "open-source", "repository", "ruby", "gli", "gis", "github-pages", "postgresql"]
-og_title = "RSpec: slovník"
+og_title = "RSpec: co to je a použití v 4 projektech"
+og_description = "Testovací framework pro Ruby ve stylu BDD, se specifikacemi, které se čtou skoro jako běžná angličtina. Objevuje se vedle: Commit, Open source a Repozitář."
 og_image = "og/cs-glossary-rspec.png"
 keywords = ["RSpec", "Technologie", "Slovník", "Tomáš Korčák"]
 

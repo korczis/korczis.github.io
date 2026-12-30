@@ -12,7 +12,7 @@ tags = ["AI engineering", "Elixir"]
 [extra]
 repo = "llm"
 seo_title = "llm: AI engineering in Elixir, 2026 · Tomas Korcak"
-og_title = "llm: Local-first, provider-agnostic archive of AI conversations (ChatGPT, Claude, Gemini"
+og_title = "llm: AI engineering in Elixir"
 og_description = "llm: AI engineering in Elixir, 2026, active in the last 12 months. Source on GitLab."
 og_image = "og/work-llm.png"
 schema = "project"

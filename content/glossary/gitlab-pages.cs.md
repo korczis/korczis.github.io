@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "GitLab Pages (technologie)"
+seo_title = "GitLab Pages: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "gitlab-pages"
 kind = "technology"
 definition = "Hosting statických webů od GitLabu, sestavovaný a nasazovaný CI pipeline z repozitáře."
@@ -20,7 +20,8 @@ aliases = ["gitlab-pages"]
 reference = { title = "GitLab Pages documentation", url = "https://docs.gitlab.com/user/project/pages/" }
 pages = ["work/korczis-gitlab-io.cs.md", "work/u-tygra.cs.md"]
 related = ["commit", "css", "gitlab-ci", "html", "open-source", "repository", "static-site-generator", "tailwind-css"]
-og_title = "GitLab Pages: slovník"
+og_title = "GitLab Pages: co to je a použití v 2 projektech"
+og_description = "Hosting statických webů od GitLabu, sestavovaný a nasazovaný CI pipeline z repozitáře. Objevuje se vedle: Commit, CSS a GitLab CI."
 og_image = "og/cs-glossary-gitlab-pages.png"
 keywords = ["GitLab Pages", "Technologie", "Slovník", "Tomáš Korčák"]
 

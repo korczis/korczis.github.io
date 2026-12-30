@@ -10,7 +10,7 @@ tags = ["Slovník", "Koncept"]
 
 [extra]
 schema = "term"
-seo_title = "Integrace dat (koncept)"
+seo_title = "Integrace dat: definice, zdroje a použití · Tomáš Korčák"
 term = "data-integration"
 kind = "concept"
 definition = "Spojení dat z mnoha zdrojů (rejstříků, API, souborů) do jednoho jednotného pohledu, kde si každý záznam pamatuje, odkud pochází."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Data integration (Wikipedia)", url = "https://en.wikipedia.org/wiki/Data_integration" }
 pages = ["cases/_index.cs.md", "cases/real-estate.cs.md", "projects/security.cs.md", "services/_index.cs.md", "services/interactive-data-products.cs.md", "skills/_index.cs.md", "skills/data-integration.cs.md", "work/grand-finale.cs.md", "work/magic.cs.md", "work/masscan.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/peacemaker.cs.md", "work/prismatic-site.cs.md", "work/ratnet.cs.md", "work/weapon.cs.md", "work/zlown.cs.md"]
 related = ["decision-support-system", "knowledge-graph", "audit-trail", "due-diligence", "information-extraction", "insolvency", "market-intelligence", "mergers-and-acquisitions"]
-og_title = "Integrace dat: slovník"
+og_title = "Integrace dat: co to je a kde se používá"
+og_description = "Spojení dat z mnoha zdrojů (rejstříků, API, souborů) do jednoho jednotného pohledu, kde si každý záznam pamatuje, odkud pochází."
 og_image = "og/cs-glossary-data-integration.png"
 keywords = ["Integrace dat", "Data integration", "Koncept", "Slovník", "Tomáš Korčák"]
 

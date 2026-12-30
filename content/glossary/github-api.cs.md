@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "GitHub API (technologie)"
+seo_title = "GitHub API: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "github-api"
 kind = "technology"
 definition = "REST a GraphQL API GitHubu pro repozitáře, issues, pull requesty, uživatele a události; tento web z nich čte svá data."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "GitHub REST API documentation", url = "https://docs.github.com/en/rest" }
 pages = ["blog/ask-git-before-the-api.cs.md", "work/github-extractor.cs.md"]
 related = ["javascript", "blog", "commit", "gis", "git", "github-actions", "nodejs", "open-source"]
-og_title = "GitHub API: slovník"
+og_title = "GitHub API: co to je a použití v 1 projektu"
+og_description = "REST a GraphQL API GitHubu pro repozitáře, issues, pull requesty, uživatele a události; tento web z nich čte svá data. Objevuje se vedle: JavaScript a Blog."
 og_image = "og/cs-glossary-github-api.png"
 keywords = ["GitHub API", "Technologie", "Slovník", "Tomáš Korčák"]
 

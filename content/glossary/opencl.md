@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "OpenCL (technology)"
+seo_title = "OpenCL: definition, sources and 2 projects · Tomas Korcak"
 term = "opencl"
 kind = "technology"
 definition = "An open standard for parallel computing on GPUs, CPUs and other accelerators, with kernels written in a C dialect."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Khronos: OpenCL", url = "https://www.khronos.org/opencl/" }
 pages = ["work/magic.md", "work/streamflow.md"]
 related = ["commit", "open-source", "repository", "rust", "audit-trail", "c", "clap", "crossbeam"]
-og_title = "OpenCL: glossary"
+og_title = "OpenCL: what it is, and its use in 2 projects"
+og_description = "An open standard for parallel computing on GPUs, CPUs and other accelerators, with kernels written in a C dialect. Appears beside Commit and Open source."
 og_image = "og/glossary-opencl.png"
 keywords = ["OpenCL", "Technology", "Glossary", "Tomas Korcak"]
 

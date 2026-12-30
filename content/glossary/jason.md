@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Jason (technology)"
+seo_title = "Jason: definition, sources and 4 projects · Tomas Korcak"
 term = "jason"
 kind = "technology"
 definition = "The JSON parser and generator most Elixir projects use, Phoenix included."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Jason documentation", url = "https://hexdocs.pm/jason/" }
 pages = ["skills/media-forensics.md", "work/distance-calculator.md", "work/job-processor.md", "work/kuzu-ex.md", "work/llm.md"]
 related = ["elixir", "gitlab-ci", "commit", "open-source", "repository", "credo", "dockerfile", "ecto"]
-og_title = "Jason: glossary"
+og_title = "Jason: what it is, and its use in 4 projects"
+og_description = "The JSON parser and generator most Elixir projects use, Phoenix included. Appears beside Elixir, GitLab CI and Commit."
 og_image = "og/glossary-jason.png"
 keywords = ["Jason", "Technology", "Glossary", "Tomas Korcak"]
 

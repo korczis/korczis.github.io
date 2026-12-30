@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Fluentd (technologie)"
+seo_title = "Fluentd: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "fluentd"
 kind = "technology"
 definition = "Sběrač logů, který sjednocuje logování: sbírá události z mnoha zdrojů, bufferuje je a směruje do úložišť."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Fluentd documentation", url = "https://docs.fluentd.org/" }
 pages = ["work/cluster-kubernetes.cs.md"]
 related = ["commit", "couchbase", "elasticsearch", "etcd", "grafana", "helm", "kibana", "kubernetes"]
-og_title = "Fluentd: slovník"
+og_title = "Fluentd: co to je a použití v 1 projektu"
+og_description = "Sběrač logů, který sjednocuje logování: sbírá události z mnoha zdrojů, bufferuje je a směruje do úložišť. Objevuje se vedle: Commit, Couchbase a Elasticsearch."
 og_image = "og/cs-glossary-fluentd.png"
 keywords = ["Fluentd", "Technologie", "Slovník", "Tomáš Korčák"]
 

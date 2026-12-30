@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Guardian (technology)"
+seo_title = "Guardian: definition, sources and 3 projects · Tomas Korcak"
 term = "guardian"
 kind = "technology"
 definition = "A token-based authentication library for Elixir, most often issuing JSON Web Tokens."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Guardian documentation", url = "https://hexdocs.pm/guardian/" }
 pages = ["work/mapoffacts.md", "work/maze.md", "work/the-scratch.md"]
 related = ["commit", "elixir", "html", "javascript", "open-source", "phoenix", "repository", "absinthe"]
-og_title = "Guardian: glossary"
+og_title = "Guardian: what it is, and its use in 3 projects"
+og_description = "A token-based authentication library for Elixir, most often issuing JSON Web Tokens. Appears beside Commit, Elixir and HTML."
 og_image = "og/glossary-guardian.png"
 keywords = ["Guardian", "Technology", "Glossary", "Tomas Korcak"]
 

@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Cachex (technology)"
+seo_title = "Cachex: definition, sources and 2 projects · Tomas Korcak"
 term = "cachex"
 kind = "technology"
 definition = "An in-memory caching library for Elixir on ETS, with expiration, limits, hooks and transactions."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Cachex on HexDocs", url = "https://hexdocs.pm/cachex/" }
 pages = ["work/gooddata-graphql.md", "work/simple-geocoder.md"]
 related = ["commit", "dockerfile", "elixir", "open-source", "repository", "shell", "absinthe", "brunch"]
-og_title = "Cachex: glossary"
+og_title = "Cachex: what it is, and its use in 2 projects"
+og_description = "An in-memory caching library for Elixir on ETS, with expiration, limits, hooks and transactions. Appears beside Commit, Dockerfile and Elixir."
 og_image = "og/glossary-cachex.png"
 keywords = ["Cachex", "Technology", "Glossary", "Tomas Korcak"]
 

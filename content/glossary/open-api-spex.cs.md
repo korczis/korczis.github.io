@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "OpenApiSpex (technologie)"
+seo_title = "OpenApiSpex: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "open-api-spex"
 kind = "technology"
 definition = "Knihovna pro Elixir, která popisuje API ve Phoenixu v OpenAPI 3, validuje proti tomu popisu požadavky a servíruje specifikaci a Swagger UI."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "OpenApiSpex on HexDocs", url = "https://hexdocs.pm/open_api_spex/readme.html" }
 pages = ["work/el-magico-cache.cs.md"]
 related = ["commit", "cowboy", "dockerfile", "elixir", "erlang", "fly-io", "github-actions", "html"]
-og_title = "OpenApiSpex: slovník"
+og_title = "OpenApiSpex: co to je a použití v 1 projektu"
+og_description = "Knihovna pro Elixir, která popisuje API ve Phoenixu v OpenAPI 3, validuje proti tomu popisu požadavky a servíruje specifikaci a Swagger UI."
 og_image = "og/cs-glossary-open-api-spex.png"
 keywords = ["OpenApiSpex", "Technologie", "Slovník", "Tomáš Korčák"]
 

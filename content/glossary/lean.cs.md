@@ -10,7 +10,7 @@ tags = ["Slovník", "Programovací jazyk"]
 
 [extra]
 schema = "term"
-seo_title = "Lean (programovací jazyk)"
+seo_title = "Lean: definice, zdroje a 5 projektů · Tomáš Korčák"
 term = "lean"
 kind = "language"
 definition = "Funkcionální jazyk a asistent důkazů: programy i matematické důkazy jejich správnosti, ověřené strojem."
@@ -20,7 +20,8 @@ aliases = ["Lean 4"]
 reference = { title = "Lean documentation", url = "https://lean-lang.org/documentation/" }
 pages = ["academy/_index.cs.md", "academy/a-floor-you-can-prove.cs.md", "blog/a-proof-with-a-hole-is-a-goal.cs.md", "quality.cs.md", "services/digital-forensics.cs.md", "work/algoglyph.cs.md", "work/grand-finale.cs.md", "work/nette-benchmark.cs.md", "work/waveglass.cs.md", "work/weapon.cs.md"]
 related = ["rust", "rhai", "github-actions", "commit", "javascript", "repository", "webassembly", "alpine-js"]
-og_title = "Lean: slovník"
+og_title = "Lean: co to je a použití v 5 projektech"
+og_description = "Funkcionální jazyk a asistent důkazů: programy i matematické důkazy jejich správnosti, ověřené strojem. Objevuje se vedle: Rust, Rhai a GitHub Actions."
 og_image = "og/cs-glossary-lean.png"
 keywords = ["Lean", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
 

@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Boost (technology)"
+seo_title = "Boost: definition, sources and 1 project · Tomas Korcak"
 term = "boost"
 kind = "technology"
 definition = "Peer-reviewed C++ libraries for containers, algorithms, concurrency and more; several became part of the standard."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Boost documentation", url = "https://www.boost.org/doc/" }
 pages = ["work/peacemaker.md"]
 related = ["audit-trail", "c", "cmake", "commit", "cpp", "data-integration", "decision-support-system", "due-diligence"]
-og_title = "Boost: glossary"
+og_title = "Boost: what it is, and its use in 1 project"
+og_description = "Peer-reviewed C++ libraries for containers, algorithms, concurrency and more; several became part of the standard. Appears beside Audit trail, C and CMake."
 og_image = "og/glossary-boost.png"
 keywords = ["Boost", "Technology", "Glossary", "Tomas Korcak"]
 

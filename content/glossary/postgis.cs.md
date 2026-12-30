@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "PostGIS (technologie)"
+seo_title = "PostGIS: definice, zdroje a 4 projekty · Tomáš Korčák"
 term = "postgis"
 kind = "technology"
 definition = "Prostorové rozšíření PostgreSQL: body, tvary a geografické dotazy v SQL."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "postgis.net", url = "https://postgis.net/" }
 pages = ["projects/data.cs.md", "services/interactive-data-products.cs.md", "skills/geospatial-analysis.cs.md", "work/crisis-map.cs.md", "work/docks.cs.md", "work/esri.cs.md"]
 related = ["gis", "repository", "shell", "commit", "elixir", "html", "javascript", "mcp"]
-og_title = "PostGIS: slovník"
+og_title = "PostGIS: co to je a použití v 4 projektech"
+og_description = "Prostorové rozšíření PostgreSQL: body, tvary a geografické dotazy v SQL. Objevuje se vedle: GIS, Repozitář a Shell."
 og_image = "og/cs-glossary-postgis.png"
 keywords = ["PostGIS", "Technologie", "Slovník", "Tomáš Korčák"]
 

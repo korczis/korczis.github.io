@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "KuzuDB (technology)"
+seo_title = "KuzuDB: definition, sources and 2 projects · Tomas Korcak"
 term = "kuzudb"
 kind = "technology"
 definition = "An embedded graph database with Cypher queries and columnar storage, built for analytical queries over large graphs."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Kuzu on GitHub", url = "https://github.com/kuzudb/kuzu" }
 pages = ["work/kuzu-ex.md", "work/prism.md"]
 related = ["commit", "elixir", "open-source", "repository", "axon", "credo", "cypher", "dockerfile"]
-og_title = "KuzuDB: glossary"
+og_title = "KuzuDB: what it is, and its use in 2 projects"
+og_description = "An embedded graph database with Cypher queries and columnar storage, built for analytical queries over large graphs. Appears beside Commit and Elixir."
 og_image = "og/glossary-kuzudb.png"
 keywords = ["KuzuDB", "Technology", "Glossary", "Tomas Korcak"]
 

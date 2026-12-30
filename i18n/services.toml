@@ -185,8 +185,8 @@ en = "This skill at the centre, the services that draw on it and the technologie
 cs = "Tato dovednost uprostřed, služby, které z ní čerpají, a technologie, se kterými se praktikuje."
 
 [derive_service_pad]
-en = " Offered by {author}."
-cs = " Nabízí {author}."
+en = "Offered by {author}."
+cs = "Nabízí {author}."
 
 [service_built_with]
 en = "Built with"

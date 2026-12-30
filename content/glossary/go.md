@@ -10,7 +10,7 @@ tags = ["Glossary", "Programming language"]
 
 [extra]
 schema = "term"
-seo_title = "Go (programming language)"
+seo_title = "Go: definition, sources and 3 projects · Tomas Korcak"
 term = "go"
 kind = "language"
 definition = "A compiled language from Google with goroutines and channels for concurrency, used for network services and command-line tools."
@@ -20,7 +20,8 @@ aliases = ["Golang"]
 reference = { title = "The Go Programming Language", url = "https://go.dev/doc/" }
 pages = ["work/apollo-box.md", "work/docker-datasciencetoolbox.md", "work/rest-hello-world-benchmark.md"]
 related = ["commit", "open-source", "repository", "jq", "nodejs", "numpy", "pandas", "python"]
-og_title = "Go: glossary"
+og_title = "Go: what it is, and its use in 3 projects"
+og_description = "A compiled language from Google with goroutines and channels for concurrency, used for network services and command-line tools. Appears beside Commit."
 og_image = "og/glossary-go.png"
 keywords = ["Go", "Programming language", "Glossary", "Tomas Korcak"]
 

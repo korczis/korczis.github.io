@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "UIKit (technology)"
+seo_title = "UIKit: definition, sources and 3 projects · Tomas Korcak"
 term = "uikit"
 kind = "technology"
 definition = "Apple's framework for the user interface of iOS apps: views, controllers, events."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "UIKit documentation", url = "https://developer.apple.com/documentation/uikit" }
 pages = ["work/bc-apple.md", "work/minervaeye.md", "work/readingphonenumbersinrealtime.md"]
 related = ["commit", "open-source", "repository", "swift", "xcode", "apple-vision", "avfoundation", "core-data"]
-og_title = "UIKit: glossary"
+og_title = "UIKit: what it is, and its use in 3 projects"
+og_description = "Apple's framework for the user interface of iOS apps: views, controllers, events. Appears beside Commit, Open source and Repository."
 og_image = "og/glossary-uikit.png"
 keywords = ["UIKit", "Technology", "Glossary", "Tomas Korcak"]
 

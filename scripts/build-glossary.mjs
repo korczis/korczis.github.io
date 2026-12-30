@@ -108,6 +108,21 @@ for (const [path, ids] of renderedTerms(g, loadSources())) {
 }
 
 const describe = (text, lang) => clip(finished(text, LIMITS.description.max, LIMITS.description.min) ?? text, LIMITS.description.max, { min: LIMITS.description.min, pad: tr('glossary_term_pad', lang) });
+// The search title and the sharing headline of a term: the longest that fits says what the page holds and
+// how many public projects use the term. The sharing text adds the terms it goes with.
+const longest = (forms, max) => forms.find((x) => x && x.length <= max) ?? forms.at(-1);
+const seoTitle = (term, n, lang) => {
+  const vars = { term, author: me.nameIn(lang) };
+  return longest([n && t('derive_term_seo_projects', lang, { ...vars, n }), ...['derive_term_seo', 'derive_term_seo_short', 'derive_term_seo_bare'].map((key) => t(key, lang, vars))], LIMITS.title.max);
+};
+const ogTitle = (term, n, lang) => longest([n && t('derive_term_og_projects', lang, { term, n }), t('derive_term_og', lang, { term }), t('derive_term_og_short', lang, { term })], LIMITS.ogTitle.max);
+const ogDescription = (text, related, lang) => {
+  const { min, max } = LIMITS.description;
+  const names = related.map((id) => local(g.byId.get(id), 'term', lang) ?? g.byId.get(id).term);
+  return [3, 2, 1].filter((n) => n <= names.length)
+    .map((n) => `${text} ${t('derive_term_og_related', lang, { list: listing(names.slice(0, n), lang) })}`)
+    .find((x) => x.length >= min && x.length <= max) ?? describe(text, lang);
+};
 const KINDS = ['language', 'technology', 'concept'];
 const sorted = [...g.terms].sort((a, b) => KINDS.indexOf(a.kind) - KINDS.indexOf(b.kind) || a.term.localeCompare(b.term));
 
@@ -141,6 +156,7 @@ ${tl(g, 'derive_glossary_article', lang)}
     const definition = local(t, 'definition', lang);
     const related = [...together.get(t.id)].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 8).map(([id]) => id);
     const title = local(t, 'title', lang) ?? name;
+    const projects = evidence[t.id]?.counts.repos ?? 0;
     wanted.set(`${t.id}${sfx}.md`, `+++
 ${MARK}
 title = ${q(title)}
@@ -153,7 +169,7 @@ tags = [${[tr('glossary', lang), tr(`kind_term_${t.kind}`, lang)].map(q).join(',
 
 [extra]
 schema = "term"
-seo_title = ${q(t.title || t.title_cs ? title : `${title} (${tr(`kind_term_${t.kind}`, lang).toLowerCase()})`)}
+seo_title = ${q(seoTitle(title, projects, lang))}
 term = ${q(t.id)}
 kind = ${q(t.kind)}
 definition = ${q(definition)}
@@ -161,7 +177,8 @@ ${t.how ? `how = ${q(local(t, 'how', lang))}\nlimits = ${q(local(t, 'limits', la
 reference = { title = ${q(t.reference.title)}, url = ${q(t.reference.url)} }
 pages = [${usage.get(t.id)[lang].map(q).join(', ')}]
 related = [${related.map(q).join(', ')}]
-og_title = ${q(`${name}: ${tr('glossary', lang).toLowerCase()}`)}
+og_title = ${q(ogTitle(name, projects, lang))}
+og_description = ${q(ogDescription(definition, related, lang))}
 og_image = ${q(`og/${ogPrefix(lang)}glossary-${t.id}.png`)}
 keywords = [${[title, name, t.term, tr(`kind_term_${t.kind}`, lang), tr('glossary', lang), me.nameIn(lang)].filter((k, i, a) => k.length > 1 && a.indexOf(k) === i).map(q).join(', ')}]
 ${evidence[t.id]?.counts.repos ? vizBlock({ kind: 'graph', source: 'term.evidence', title: 'viz_skill_graph_title', lead: 'viz_skill_graph_lead', height: 'lg' }) : ''}${vizBlock({ kind: 'atlas', source: 'glossary.terms', title: 'viz_atlas_term_title', lead: 'viz_atlas_term_lead' })}+++

@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Ruby on Rails (technologie)"
+seo_title = "Ruby on Rails: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "ruby-on-rails"
 kind = "technology"
 definition = "Webový framework pro Ruby postavený na konvencích místo konfigurace: Active Record, routování, migrace a generátory."
@@ -20,7 +20,8 @@ aliases = ["Rails"]
 reference = { title = "Ruby on Rails guides", url = "https://guides.rubyonrails.org/" }
 pages = ["work/gooddata-rails-app.cs.md"]
 related = ["coffeescript", "commit", "css", "gis", "javascript", "jquery", "open-source", "repository"]
-og_title = "Ruby on Rails: slovník"
+og_title = "Ruby on Rails: co to je a použití v 1 projektu"
+og_description = "Webový framework pro Ruby postavený na konvencích místo konfigurace: Active Record, routování, migrace a generátory. Objevuje se vedle: CoffeeScript a Commit."
 og_image = "og/cs-glossary-ruby-on-rails.png"
 keywords = ["Ruby on Rails", "Technologie", "Slovník", "Tomáš Korčák"]
 

@@ -10,7 +10,7 @@ tags = ["Glossary", "Concept"]
 
 [extra]
 schema = "term"
-seo_title = "Attack surface (concept)"
+seo_title = "Attack surface: definition, sources and use · Tomas Korcak"
 term = "attack-surface"
 kind = "concept"
 definition = "Everything of an organisation an attacker can reach from the internet: domains, servers, services, certificates and leaked credentials."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "OWASP: attack surface analysis", url = "https://cheatsheetseries.owasp.org/cheatsheets/Attack_Surface_Analysis_Cheat_Sheet.html" }
 pages = ["blog/the-gate-that-demanded-the-leak.md", "services/_index.md", "services/attack-surface.md", "services/digital-forensics.md", "services/digital-investigation.md", "skills/_index.md", "skills/infrastructure-osint.md"]
 related = ["service", "change-detection", "digital-forensics", "web-scraping", "audit-trail", "beneficial-ownership", "chain-of-custody", "elixir"]
-og_title = "Attack surface: glossary"
+og_title = "Attack surface: what it is and where it is used"
+og_description = "Everything of an organisation an attacker can reach from the internet: domains, servers, services, certificates and leaked credentials. Appears beside Service."
 og_image = "og/glossary-attack-surface.png"
 keywords = ["Attack surface", "Concept", "Glossary", "Tomas Korcak"]
 

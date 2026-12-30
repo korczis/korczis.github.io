@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Playwright (technologie)"
+seo_title = "Playwright: definice, zdroje a 25 projektů · Tomáš Korčák"
 term = "playwright"
 kind = "technology"
 definition = "Knihovna pro automatizaci prohlížeče, která ovládá Chromium, Firefox a WebKit pro end-to-end testy a audity."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Playwright documentation", url = "https://playwright.dev/docs/intro" }
 pages = ["blog/the-font-nobody-had-ever-seen.cs.md", "blog/the-sound-that-survives-a-page.cs.md", "blog/wait-for-the-thing-not-the-time.cs.md", "blog/withheld-until-it-is-safe.cs.md", "production.cs.md", "projects/web.cs.md", "services/_index.cs.md", "services/digital-investigation.cs.md", "services/due-diligence.cs.md", "skills/_index.cs.md", "skills/audit-trail.cs.md", "skills/compliance-mapping.cs.md", "skills/data-integration.cs.md", "skills/decision-support.cs.md", "skills/document-extraction.cs.md", "skills/due-diligence.cs.md", "skills/entity-resolution.cs.md", "skills/interactive-visualisation.cs.md", "skills/knowledge-graph.cs.md", "skills/llm-agents.cs.md", "skills/market-intelligence.cs.md", "skills/osint-investigation.cs.md", "skills/policy-as-code.cs.md", "work/algoglyph.cs.md", "work/astronomists.cs.md", "work/catharsis-as-a-service.cs.md", "work/crisis-map.cs.md", "work/csv2psql.cs.md", "work/data-atlas.cs.md", "work/grand-finale.cs.md", "work/homenet-public.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/korczis-github-io.cs.md", "work/masscan.cs.md", "work/maze-rs.cs.md", "work/nette-benchmark.cs.md", "work/oscilla.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-flipperzero.cs.md", "work/prismatic-site.cs.md", "work/sig.cs.md", "work/sonic-playground.cs.md", "work/u-tygra.cs.md", "work/vomaste-cz.cs.md", "work/waveglass.cs.md", "work/weapon.cs.md", "work/znojemska-trzni-ochrana.cs.md", "_index.cs.md"]
 related = ["javascript", "html", "alpine-js", "flowbite-pro", "github-actions", "github-pages", "tailwind-css", "shell"]
-og_title = "Playwright: slovník"
+og_title = "Playwright: co to je a použití v 25 projektech"
+og_description = "Knihovna pro automatizaci prohlížeče, která ovládá Chromium, Firefox a WebKit pro end-to-end testy a audity. Objevuje se vedle: JavaScript, HTML a Alpine.js."
 og_image = "og/cs-glossary-playwright.png"
 keywords = ["Playwright", "Technologie", "Slovník", "Tomáš Korčák"]
 

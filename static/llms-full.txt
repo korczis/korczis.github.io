@@ -104,12 +104,12 @@ What I offer: each page says when the service fits, its method step by step, its
 - [Corporate and counterparty due diligence](https://korczis.github.io/services/due-diligence/): Know who you are dealing with before you sign: one resolved entity, every source cross-checked, every red flag explained.
 - [M&A pre-deal screening and analysis](https://korczis.github.io/services/m-and-a/): A fast, evidenced answer before the term sheet: go, or first ask for these documents.
 - [Digital investigation and OSINT dossiers](https://korczis.github.io/services/digital-investigation/): A complete, sourced picture of a person, a company or a network, from open sources only.
-- [Digital forensics and evidence preservation](https://korczis.github.io/services/digital-forensics/): Findings that hold up when someone challenges them.
+- [Digital forensics and evidence preservation](https://korczis.github.io/services/digital-forensics/): Findings that hold up when someone challenges them. Offered by Tomas Korcak.
 - [Reputation intelligence and adverse-media monitoring](https://korczis.github.io/services/reputation-intelligence/): Know what is being said, how credible it is, and when the narrative shifts.
 - [Sanctions, PEP and beneficial-ownership screening](https://korczis.github.io/services/compliance-screening/): Screening that neither drowns you in false positives nor quietly misses a true match.
 - [Insolvency, litigation and register change monitoring](https://korczis.github.io/services/continuous-monitoring/): Learn about trouble at a counterparty the day it becomes public, not at the next annual review.
 - [External attack surface and cyber-exposure assessment](https://korczis.github.io/services/attack-surface/): See your organisation, or an acquisition target, the way an attacker sees it.
-- [Decision support and AI agents for analysts](https://korczis.github.io/services/decision-support-ai/): AI that makes analysts faster without taking their signature away.
+- [Decision support and AI agents for analysts](https://korczis.github.io/services/decision-support-ai/): AI that makes analysts faster without taking their signature away. Offered by Tomas Korcak.
 - [Governed AI-assisted software delivery](https://korczis.github.io/services/ai-engineering-governance/): AI agents that write code under rules they cannot skip, with the evidence of every change kept.
 - [Interactive data products and simulators](https://korczis.github.io/services/interactive-data-products/): Data and models people drive themselves, where every mark leads to its source.
 
@@ -171,7 +171,7 @@ Short dated posts, each in English and Czech; Atom feeds https://korczis.github.
 ## Pages
 
 - [Tomas Korcak](https://korczis.github.io/): Tomas Korcak, staff engineer for AI agent infrastructure (Elixir, Rust): technical due diligence before a deal, and AI agents whose work you can check.
-- [About](https://korczis.github.io/about/): Tomas Korcak (korczis), staff engineer for AI agent infrastructure in Brno, open to remote roles: the CV, my languages over the years, and where to find the work.
+- [About](https://korczis.github.io/about/): Tomas Korcak (korczis), staff engineer for AI agent infrastructure in Brno, open to remote work: the CV, my languages over the years and where to find the work.
 - [Academy](https://korczis.github.io/academy/): Short lessons on how this site checks itself, each with a live demonstration, the code as the repository has it, and tasks with answers.
 - [Blog](https://korczis.github.io/blog/): Short dated posts on evidence, AI agents and the tools behind this site, each in English and Czech, tagged and in one Atom feed per language.
 - [Case studies](https://korczis.github.io/cases/): Anonymised client work under confidentiality agreements: sector, my role, measured scale and what was delivered; every figure labelled measured or inferred.

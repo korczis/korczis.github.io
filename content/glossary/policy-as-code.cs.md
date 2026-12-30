@@ -10,7 +10,7 @@ tags = ["Slovník", "Koncept"]
 
 [extra]
 schema = "term"
-seo_title = "Pravidla jako kód (koncept)"
+seo_title = "Pravidla jako kód: definice, zdroje a použití · Tomáš Korčák"
 term = "policy-as-code"
 kind = "concept"
 definition = "Pravidla vedená jako kód vedle toho, co řídí, kontrolovaná automaticky při každé změně místo čtení a pamatování."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Open Policy Agent: policy as code", url = "https://www.openpolicyagent.org/docs/latest/" }
 pages = ["academy/a-list-that-only-shrinks.cs.md", "blog/one-machine-more.cs.md", "blog/the-gate-that-demanded-the-leak.cs.md", "quality.cs.md", "services/_index.cs.md", "services/ai-engineering-governance.cs.md", "skills/_index.cs.md", "skills/policy-as-code.cs.md"]
 related = ["github-actions", "javascript", "ai-agent", "alpine-js", "attack-surface", "audit-trail", "contestability", "data-visualisation"]
-og_title = "Pravidla jako kód: slovník"
+og_title = "Pravidla jako kód: co to je a kde se používá"
+og_description = "Pravidla vedená jako kód vedle toho, co řídí, kontrolovaná automaticky při každé změně místo čtení a pamatování. Objevuje se vedle: GitHub Actions a JavaScript."
 og_image = "og/cs-glossary-policy-as-code.png"
 keywords = ["Pravidla jako kód", "Policy as code", "Koncept", "Slovník", "Tomáš Korčák"]
 

@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "CouchDB (technologie)"
+seo_title = "CouchDB: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "couchdb"
 kind = "technology"
 definition = "Dokumentová databáze Apache: JSON dokumenty přes HTTP, pohledy MapReduce a replikace multi-master."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Apache CouchDB documentation", url = "https://docs.couchdb.org/" }
 pages = ["skills/change-monitoring.cs.md", "work/microcrawler-couchapp.cs.md", "work/microscratch.cs.md"]
 related = ["bootstrap", "bower", "css", "ember-js", "handlebars", "javascript", "commit", "open-source"]
-og_title = "CouchDB: slovník"
+og_title = "CouchDB: co to je a použití v 2 projektech"
+og_description = "Dokumentová databáze Apache: JSON dokumenty přes HTTP, pohledy MapReduce a replikace multi-master. Objevuje se vedle: Bootstrap, Bower a CSS."
 og_image = "og/cs-glossary-couchdb.png"
 keywords = ["CouchDB", "Technologie", "Slovník", "Tomáš Korčák"]
 

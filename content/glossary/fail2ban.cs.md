@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "fail2ban (technologie)"
+seo_title = "fail2ban: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "fail2ban"
 kind = "technology"
 definition = "Démon pro prevenci průniků: čte logy serveru a blokuje adresy, které opakovaně selhávají při přihlášení."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "fail2ban on GitHub", url = "https://github.com/fail2ban/fail2ban" }
 pages = ["work/server-ansible.cs.md", "work/server-atomic.cs.md"]
 related = ["ansible", "commit", "dockerfile", "open-source", "repository", "shell", "cockpit", "elasticsearch"]
-og_title = "fail2ban: slovník"
+og_title = "fail2ban: co to je a použití v 2 projektech"
+og_description = "Démon pro prevenci průniků: čte logy serveru a blokuje adresy, které opakovaně selhávají při přihlášení. Objevuje se vedle: Ansible, Commit a Dockerfile."
 og_image = "og/cs-glossary-fail2ban.png"
 keywords = ["fail2ban", "Technologie", "Slovník", "Tomáš Korčák"]
 

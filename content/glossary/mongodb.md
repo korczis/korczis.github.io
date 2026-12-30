@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "MongoDB (technology)"
+seo_title = "MongoDB: definition, sources and 7 projects · Tomas Korcak"
 term = "mongodb"
 kind = "technology"
 definition = "A document database that stores records as JSON-like documents without a fixed schema."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "MongoDB Manual", url = "https://www.mongodb.com/docs/manual/" }
 pages = ["skills/media-forensics.md", "work/apollo-crawler.md", "work/apollocrawler-com.md", "work/ares.md", "work/craftsmen.md", "work/docks.md", "work/gooddata-connectors-metadata.md", "work/lethe-it.md"]
 related = ["commit", "open-source", "repository", "shell", "css", "ember-js", "express", "gis"]
-og_title = "MongoDB: glossary"
+og_title = "MongoDB: what it is, and its use in 7 projects"
+og_description = "A document database that stores records as JSON-like documents without a fixed schema. Appears beside Commit, Open source and Repository."
 og_image = "og/glossary-mongodb.png"
 keywords = ["MongoDB", "Technology", "Glossary", "Tomas Korcak"]
 

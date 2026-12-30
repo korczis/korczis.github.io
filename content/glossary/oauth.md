@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "OAuth (technology)"
+seo_title = "OAuth: definition, sources and 1 project · Tomas Korcak"
 term = "oauth"
 kind = "technology"
 definition = "The authorisation framework that lets an application act on a user's behalf with a scoped token instead of a password."
@@ -20,7 +20,8 @@ aliases = ["OAuth 2.0"]
 reference = { title = "OAuth 2.0", url = "https://oauth.net/2/" }
 pages = ["work/sandbox.md"]
 related = ["commit", "open-source", "postgresql", "repository", "ruby"]
-og_title = "OAuth: glossary"
+og_title = "OAuth: what it is, and its use in 1 project"
+og_description = "The authorisation framework that lets an application act on a user's behalf with a scoped token instead of a password. Appears beside Commit and Open source."
 og_image = "og/glossary-oauth.png"
 keywords = ["OAuth", "Technology", "Glossary", "Tomas Korcak"]
 

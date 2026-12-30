@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Mongoose (technology)"
+seo_title = "Mongoose: definition, sources and 3 projects · Tomas Korcak"
 term = "mongoose"
 kind = "technology"
 definition = "An object-document mapper for MongoDB in Node.js, with schemas, validation and queries."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Mongoose", url = "https://mongoosejs.com/docs/" }
 pages = ["work/apollocrawler-com.md", "work/craftsmen.md", "work/lethe-it.md"]
 related = ["commit", "css", "ember-js", "express", "javascript", "mongodb", "nodejs", "open-source"]
-og_title = "Mongoose: glossary"
+og_title = "Mongoose: what it is, and its use in 3 projects"
+og_description = "An object-document mapper for MongoDB in Node.js, with schemas, validation and queries. Appears beside Commit, CSS and Ember.js."
 og_image = "og/glossary-mongoose.png"
 keywords = ["Mongoose", "Technology", "Glossary", "Tomas Korcak"]
 

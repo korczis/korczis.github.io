@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "PostGIS (technology)"
+seo_title = "PostGIS: definition, sources and 4 projects · Tomas Korcak"
 term = "postgis"
 kind = "technology"
 definition = "The spatial extension of PostgreSQL: points, shapes and geographic queries in SQL."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "postgis.net", url = "https://postgis.net/" }
 pages = ["projects/data.md", "services/interactive-data-products.md", "skills/geospatial-analysis.md", "work/crisis-map.md", "work/docks.md", "work/esri.md"]
 related = ["gis", "repository", "shell", "commit", "elixir", "html", "javascript", "mcp"]
-og_title = "PostGIS: glossary"
+og_title = "PostGIS: what it is, and its use in 4 projects"
+og_description = "The spatial extension of PostgreSQL: points, shapes and geographic queries in SQL. Appears beside GIS, Repository and Shell."
 og_image = "og/glossary-postgis.png"
 keywords = ["PostGIS", "Technology", "Glossary", "Tomas Korcak"]
 

@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "systemd (technologie)"
+seo_title = "systemd: definice, zdroje a 3 projekty · Tomáš Korčák"
 term = "systemd"
 kind = "technology"
 definition = "Init systém a správce služeb většiny linuxových distribucí: jednotky, závislosti, časovače, logování (journald)."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "systemd", url = "https://systemd.io/" }
 pages = ["work/microcrawler.cs.md", "work/waveglass.cs.md", "work/zlown.cs.md"]
 related = ["commit", "open-source", "repository", "shell", "alpine-js", "apache-echarts", "audit-trail", "axe-core"]
-og_title = "systemd: slovník"
+og_title = "systemd: co to je a použití v 3 projektech"
+og_description = "Init systém a správce služeb většiny linuxových distribucí: jednotky, závislosti, časovače, logování (journald). Objevuje se vedle: Commit a Open source."
 og_image = "og/cs-glossary-systemd.png"
 keywords = ["systemd", "Technologie", "Slovník", "Tomáš Korčák"]
 

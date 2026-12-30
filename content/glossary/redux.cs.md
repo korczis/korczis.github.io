@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Redux (technologie)"
+seo_title = "Redux: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "redux"
 kind = "technology"
 definition = "Předvídatelný kontejner stavu: celý stav v jednom storu, měněný jen akcemi přes čisté funkce reducerů."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Redux documentation", url = "https://redux.js.org/" }
 pages = ["work/gooddata-graphql.cs.md", "work/maze.cs.md"]
 related = ["brunch", "commit", "css", "elixir", "html", "javascript", "open-source", "phoenix"]
-og_title = "Redux: slovník"
+og_title = "Redux: co to je a použití v 2 projektech"
+og_description = "Předvídatelný kontejner stavu: celý stav v jednom storu, měněný jen akcemi přes čisté funkce reducerů. Objevuje se vedle: Brunch, Commit a CSS."
 og_image = "og/cs-glossary-redux.png"
 keywords = ["Redux", "Technologie", "Slovník", "Tomáš Korčák"]
 

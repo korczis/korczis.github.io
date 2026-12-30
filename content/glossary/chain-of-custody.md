@@ -10,7 +10,7 @@ tags = ["Glossary", "Concept"]
 
 [extra]
 schema = "term"
-seo_title = "Chain of custody (concept)"
+seo_title = "Chain of custody: definition, sources and use · Tomas Korcak"
 term = "chain-of-custody"
 kind = "concept"
 definition = "The record of who acquired a piece of evidence, when and how, and every hand it passed through, so its integrity can be proven."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "NIST CSRC: chain of custody", url = "https://csrc.nist.gov/glossary/term/chain_of_custody" }
 pages = ["services/_index.md", "services/digital-forensics.md", "skills/_index.md", "skills/chain-of-custody.md"]
 related = ["attack-surface", "audit-trail", "digital-forensics", "javascript", "reputation-risk", "service", "skill", "source-criticism"]
-og_title = "Chain of custody: glossary"
+og_title = "Chain of custody: what it is and where it is used"
+og_description = "The record of who acquired a piece of evidence, when and how, and every hand it passed through, so its integrity can be proven. Appears beside Attack surface."
 og_image = "og/glossary-chain-of-custody.png"
 keywords = ["Chain of custody", "Concept", "Glossary", "Tomas Korcak"]
 

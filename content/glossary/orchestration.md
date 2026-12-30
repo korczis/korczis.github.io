@@ -10,7 +10,7 @@ tags = ["Glossary", "Concept"]
 
 [extra]
 schema = "term"
-seo_title = "Orchestration (concept)"
+seo_title = "Orchestration: definition, sources and use · Tomas Korcak"
 term = "orchestration"
 kind = "concept"
 definition = "Coordinating many automated steps, services or agents (queues, workflows, schedules) so they run in the right order and recover when one fails."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Orchestration in computing (Wikipedia)", url = "https://en.wikipedia.org/wiki/Orchestration_(computing)" }
 pages = ["_index.md", "blog/agents-that-leave-records.md", "blog/when-silence-means-consent.md", "cases/_index.md", "cases/real-estate.md", "projects/security.md", "services/_index.md", "services/ai-engineering-governance.md", "services/continuous-monitoring.md", "services/decision-support-ai.md", "skills/_index.md", "skills/orchestration.md", "work/grand-finale.md", "work/magic.md", "work/masscan.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/weapon.md", "work/zlown.md"]
 related = ["audit-trail", "decision-support-system", "due-diligence", "information-extraction", "insolvency", "osint", "record-linkage", "risk-assessment"]
-og_title = "Orchestration: glossary"
+og_title = "Orchestration: what it is and where it is used"
+og_description = "Coordinating many automated steps, services or agents (queues, workflows, schedules) so they run in the right order and recover when one fails."
 og_image = "og/glossary-orchestration.png"
 keywords = ["Orchestration", "Concept", "Glossary", "Tomas Korcak"]
 

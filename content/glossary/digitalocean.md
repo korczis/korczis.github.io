@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "DigitalOcean (technology)"
+seo_title = "DigitalOcean: definition, sources and 1 project · Tomas Korcak"
 term = "digitalocean"
 kind = "technology"
 definition = "A cloud provider of virtual machines (droplets), managed databases and Kubernetes with simple pricing."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "DigitalOcean documentation", url = "https://docs.digitalocean.com/" }
 pages = ["work/apollon.md"]
 related = ["aws", "commit", "coreos", "dockerfile", "etcd", "fleet", "github-pages", "gli"]
-og_title = "DigitalOcean: glossary"
+og_title = "DigitalOcean: what it is, and its use in 1 project"
+og_description = "A cloud provider of virtual machines (droplets), managed databases and Kubernetes with simple pricing. Appears beside AWS, Commit and CoreOS."
 og_image = "og/glossary-digitalocean.png"
 keywords = ["DigitalOcean", "Technology", "Glossary", "Tomas Korcak"]
 

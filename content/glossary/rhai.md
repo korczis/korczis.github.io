@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Rhai (technology)"
+seo_title = "Rhai: definition, sources and 7 projects · Tomas Korcak"
 term = "rhai"
 kind = "technology"
 definition = "A small scripting language embedded in Rust programs, sandboxed by default, used to let data or users supply logic without recompiling."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "The Rhai Book", url = "https://rhai.rs/book/" }
 pages = ["academy/_index.md", "academy/a-floor-you-can-prove.md", "blog/a-proof-with-a-hole-is-a-goal.md", "blog/a-receptionist-that-cites-and-waits.md", "blog/unknown-is-not-silence.md", "projects/ai.md", "projects/security.md", "quality.md", "work/algoglyph.md", "work/grand-finale.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md", "work/waveglass.md", "work/weapon.md"]
 related = ["rust", "webassembly", "javascript", "repository", "github-actions", "mcp", "alpine-js", "apache-echarts"]
-og_title = "Rhai: glossary"
+og_title = "Rhai: what it is, and its use in 7 projects"
+og_description = "A small scripting language embedded in Rust programs, sandboxed by default, used to let data or users supply logic without recompiling. Appears beside Rust."
 og_image = "og/glossary-rhai.png"
 keywords = ["Rhai", "Technology", "Glossary", "Tomas Korcak"]
 

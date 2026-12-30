@@ -12,8 +12,8 @@ tags = ["Inženýrství AI", "Rust", "Shell", "JavaScript"]
 [extra]
 repo = "prismatic-majordomus"
 seo_title = "Majordomus: Inženýrství AI, Rust, 2026 · Tomáš Korčák"
-og_title = "Majordomus: AI agenti tvrdí, že je hotovo; Majordomus je nutí to doložit"
-og_description = "AI agenti tvrdí, že je hotovo; Majordomus je nutí to doložit. Živý web. Majordomus: Inženýrství AI, Rust, Shell a JavaScript, 2026, aktivní za posledních 12 měsíců."
+og_title = "Majordomus: AI agenti tvrdí, že je hotovo"
+og_description = "AI agenti tvrdí, že je hotovo; Majordomus je nutí to doložit. Živý web. Zdrojový kód: GitHub. Pod dohledem Majordomu. 1 hvězda."
 og_image = "og/cs-work-prismatic-majordomus.png"
 schema = "project"
 keywords = ["Majordomus", "prismatic-majordomus", "Inženýrství AI", "Rust", "Shell", "JavaScript", "agentic-ai", "ai", "ai-agents", "ai-governance", "claude-code", "cli", "2026", "GitHub", "Tomáš Korčák", "korczis"]

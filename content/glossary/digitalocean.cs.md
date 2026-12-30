@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "DigitalOcean (technologie)"
+seo_title = "DigitalOcean: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "digitalocean"
 kind = "technology"
 definition = "Poskytovatel cloudu s virtuálními stroji (droplety), spravovanými databázemi a Kubernetes za jednoduché ceny."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "DigitalOcean documentation", url = "https://docs.digitalocean.com/" }
 pages = ["work/apollon.cs.md"]
 related = ["aws", "commit", "coreos", "dockerfile", "etcd", "fleet", "github-pages", "gli"]
-og_title = "DigitalOcean: slovník"
+og_title = "DigitalOcean: co to je a použití v 1 projektu"
+og_description = "Poskytovatel cloudu s virtuálními stroji (droplety), spravovanými databázemi a Kubernetes za jednoduché ceny. Objevuje se vedle: AWS, Commit a CoreOS."
 og_image = "og/cs-glossary-digitalocean.png"
 keywords = ["DigitalOcean", "Technologie", "Slovník", "Tomáš Korčák"]
 

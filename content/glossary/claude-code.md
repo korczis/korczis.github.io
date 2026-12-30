@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Claude Code (technology)"
+seo_title = "Claude Code: definition, sources and 4 projects · Tomas Korcak"
 term = "claude-code"
 kind = "technology"
 definition = "Anthropic's agentic coding tool: it reads a repository, edits files and runs commands from the terminal or the IDE."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Claude Code documentation", url = "https://docs.anthropic.com/en/docs/claude-code/overview" }
 pages = ["skills/media-forensics.md", "skills/narrative-analysis.md", "work/osint-case-ratcliffe-moscow-2026.md"]
 related = ["alpine-js", "axe-core", "css", "flowbite-pro", "github-actions", "github-pages", "html", "javascript"]
-og_title = "Claude Code: glossary"
+og_title = "Claude Code: what it is, and its use in 4 projects"
+og_description = "Anthropic's agentic coding tool: it reads a repository, edits files and runs commands from the terminal or the IDE. Appears beside Alpine.js, axe-core and CSS."
 og_image = "og/glossary-claude-code.png"
 keywords = ["Claude Code", "Technology", "Glossary", "Tomas Korcak"]
 

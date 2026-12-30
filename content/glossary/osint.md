@@ -10,7 +10,7 @@ tags = ["Glossary", "Concept"]
 
 [extra]
 schema = "term"
-seo_title = "OSINT (concept)"
+seo_title = "OSINT: definition, sources and use · Tomas Korcak"
 term = "osint"
 kind = "concept"
 definition = "Open-source intelligence: knowledge built from publicly available sources, with every claim traceable to its source."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "OSINT (Wikipedia)", url = "https://en.wikipedia.org/wiki/Open-source_intelligence" }
 pages = ["_index.md", "about.md", "cases/_index.md", "cases/financial-group.md", "cases/real-estate.md", "hire.md", "projects/_index.md", "projects/security.md", "services/_index.md", "services/digital-investigation.md", "services/reputation-intelligence.md", "skills/_index.md", "skills/osint-investigation.md", "work/grand-finale.md", "work/magic.md", "work/masscan.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/weapon.md", "work/zlown.md"]
 related = ["due-diligence", "audit-trail", "decision-support-system", "mergers-and-acquisitions", "record-linkage", "knowledge-graph", "orchestration", "data-integration"]
-og_title = "OSINT: glossary"
+og_title = "OSINT: what it is and where it is used"
+og_description = "Open-source intelligence: knowledge built from publicly available sources, with every claim traceable to its source. Appears beside Due diligence."
 og_image = "og/glossary-osint.png"
 keywords = ["OSINT", "Concept", "Glossary", "Tomas Korcak"]
 

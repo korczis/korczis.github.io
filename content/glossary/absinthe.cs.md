@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Absinthe (technologie)"
+seo_title = "Absinthe: definice, zdroje a 4 projekty · Tomáš Korčák"
 term = "absinthe"
 kind = "technology"
 definition = "Sada nástrojů GraphQL pro Elixir: schéma v kódu Elixiru, které vyhodnocuje dotazy, mutace a odběry."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Absinthe documentation", url = "https://hexdocs.pm/absinthe/" }
 pages = ["work/gooddata-graphql.cs.md", "work/mapoffacts.cs.md", "work/the-scratch.cs.md", "work/zaas.cs.md"]
 related = ["commit", "elixir", "graphql", "html", "javascript", "open-source", "phoenix", "repository"]
-og_title = "Absinthe: slovník"
+og_title = "Absinthe: co to je a použití v 4 projektech"
+og_description = "Sada nástrojů GraphQL pro Elixir: schéma v kódu Elixiru, které vyhodnocuje dotazy, mutace a odběry. Objevuje se vedle: Commit, Elixir a GraphQL."
 og_image = "og/cs-glossary-absinthe.png"
 keywords = ["Absinthe", "Technologie", "Slovník", "Tomáš Korčák"]
 

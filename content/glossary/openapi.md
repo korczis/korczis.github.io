@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "OpenAPI (technology)"
+seo_title = "OpenAPI: definition, sources and 9 projects · Tomas Korcak"
 term = "openapi"
 kind = "technology"
 definition = "A standard, language-neutral description of an HTTP interface: its paths, operations and data, readable by people and tools such as Swagger UI."
@@ -20,7 +20,8 @@ aliases = ["Swagger"]
 reference = { title = "OpenAPI Specification", url = "https://spec.openapis.org/oas/latest.html" }
 pages = ["blog/every-flag-of-masscan-typed.md", "interfaces.md", "projects/security.md", "services/compliance-screening.md", "skills/geospatial-analysis.md", "skills/llm-agents.md", "work/crisis-map.md", "work/data-atlas.md", "work/masscan.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md", "work/waveglass.md", "work/weapon.md", "work/znojemska-trzni-ochrana.md"]
 related = ["mcp", "github-pages", "html", "javascript", "alpine-js", "flowbite-pro", "repository", "commit"]
-og_title = "OpenAPI: glossary"
+og_title = "OpenAPI: what it is, and its use in 9 projects"
+og_description = "A standard, language-neutral description of an HTTP interface: its paths, operations and data, readable by people and tools such as Swagger UI."
 og_image = "og/glossary-openapi.png"
 keywords = ["OpenAPI", "Technology", "Glossary", "Tomas Korcak"]
 

@@ -12,7 +12,7 @@ tags = ["Věda a vizualizace", "JavaScript", "Rust", "Lean"]
 [extra]
 repo = "waveglass"
 seo_title = "waveglass: Věda a vizualizace, JavaScript, 2026 · Tomáš Korčák"
-og_title = "waveglass: Softwarově definované rádio v prohlížeči: WFM, NFM a AM, které uslyšíte"
+og_title = "waveglass: Softwarově definované rádio v prohlížeči: WFM, NFM a AM"
 og_description = "Softwarově definované rádio v prohlížeči: WFM, NFM a AM, které uslyšíte. Živý web. Zdrojový kód: GitHub. Pod dohledem Majordomu."
 og_image = "og/cs-work-waveglass.png"
 schema = "project"

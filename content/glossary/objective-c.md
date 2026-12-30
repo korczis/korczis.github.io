@@ -10,7 +10,7 @@ tags = ["Glossary", "Programming language"]
 
 [extra]
 schema = "term"
-seo_title = "Objective-C (programming language)"
+seo_title = "Objective-C: definition, sources and 1 project · Tomas Korcak"
 term = "objective-c"
 kind = "language"
 definition = "C with Smalltalk-style messages and objects; the language of Apple's platforms before Swift."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Programming with Objective-C (Apple)", url = "https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/Introduction/Introduction.html" }
 pages = ["work/happ.md"]
 related = ["c", "cmake", "commit", "cpp", "dockerfile", "elasticsearch", "elixir", "gitlab-ci"]
-og_title = "Objective-C: glossary"
+og_title = "Objective-C: what it is, and its use in 1 project"
+og_description = "C with Smalltalk-style messages and objects; the language of Apple's platforms before Swift. Appears beside C, CMake and Commit."
 og_image = "og/glossary-objective-c.png"
 keywords = ["Objective-C", "Programming language", "Glossary", "Tomas Korcak"]
 

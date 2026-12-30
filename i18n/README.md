@@ -27,6 +27,7 @@ Every interface text in every language, one file per feature. npm run i18n write
 | `related-nav.toml` | The sidebar's "Related work" on a work page (templates/partials/sidebar.html) |
 | `services.toml` | The services and skills section (scripts/build-services.mjs, templates/services.html, service.html, skills.html, skill.html) |
 | `skills.toml` | The evidence of a language or technology on its glossary page (templates/term.html, the article scripts/build-glossary.mjs derives from scripts/lib/skills.mjs) |
+| `social.toml` | What a shared link says beside its title |
 | `strings.toml` | Every visible text of the site, in every language |
 | `ui.toml` | Interface texts of the shell and the shared components (lane ui-components) |
 | `viz-canvas.toml` | The canvas and force simulators (static/js/viz/constellation.js, pulse.js, atlas.js) |

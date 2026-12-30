@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Ollama (technologie)"
+seo_title = "Ollama: definice, zdroje a použití · Tomáš Korčák"
 term = "ollama"
 kind = "technology"
 definition = "Běhové prostředí, které servíruje otevřené jazykové modely na vlastním hardwaru, takže citlivý materiál neopustí stroj."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Ollama", url = "https://ollama.com/" }
 pages = ["services/decision-support-ai.cs.md", "services/reputation-intelligence.cs.md"]
 related = ["claude-api", "decision-support-system", "elixir", "phoenix", "service", "ai-agent", "audit-trail", "broadway"]
-og_title = "Ollama: slovník"
+og_title = "Ollama: co to je a kde se používá"
+og_description = "Běhové prostředí, které servíruje otevřené jazykové modely na vlastním hardwaru, takže citlivý materiál neopustí stroj. Objevuje se vedle: Claude API."
 og_image = "og/cs-glossary-ollama.png"
 keywords = ["Ollama", "Technologie", "Slovník", "Tomáš Korčák"]
 

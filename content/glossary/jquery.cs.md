@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "jQuery (technologie)"
+seo_title = "jQuery: definice, zdroje a 7 projektů · Tomáš Korčák"
 term = "jquery"
 kind = "technology"
 definition = "Knihovna JavaScriptu, která sjednotila práci s DOM, událostmi a AJAXem napříč prohlížeči."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "jQuery API Documentation", url = "https://api.jquery.com/" }
 pages = ["work/annasabatova-cz.cs.md", "work/apollo-crawler-extension.cs.md", "work/gooddata-rails-app.cs.md", "work/korczis-com.cs.md", "work/microcrawler-browser.cs.md", "work/nestravenkam.cs.md", "work/pavian-eu.cs.md"]
 related = ["commit", "javascript", "open-source", "repository", "css", "html", "static-site-generator", "gis"]
-og_title = "jQuery: slovník"
+og_title = "jQuery: co to je a použití v 7 projektech"
+og_description = "Knihovna JavaScriptu, která sjednotila práci s DOM, událostmi a AJAXem napříč prohlížeči. Objevuje se vedle: Commit, JavaScript a Open source."
 og_image = "og/cs-glossary-jquery.png"
 keywords = ["jQuery", "Technologie", "Slovník", "Tomáš Korčák"]
 

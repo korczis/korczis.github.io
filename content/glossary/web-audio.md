@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Web Audio (technology)"
+seo_title = "Web Audio: definition, sources and 4 projects · Tomas Korcak"
 term = "web-audio"
 kind = "technology"
 definition = "The browser API for generating, processing and analysing sound in real time."
@@ -20,7 +20,8 @@ aliases = ["Web Audio API"]
 reference = { title = "MDN Web Docs: Web Audio API", url = "https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API" }
 pages = ["blog/a-grammar-from-music-to-picture.md", "blog/the-sound-that-survives-a-page.md", "blog/wait-for-the-thing-not-the-time.md", "projects/science.md", "services/interactive-data-products.md", "work/oscilla.md", "work/prismatic-boxer.md", "work/sonic-playground.md", "work/waveglass.md"]
 related = ["javascript", "data-visualisation", "playwright", "alpine-js", "apache-echarts", "flowbite-pro", "p5-js", "repository"]
-og_title = "Web Audio: glossary"
+og_title = "Web Audio: what it is, and its use in 4 projects"
+og_description = "The browser API for generating, processing and analysing sound in real time. Appears beside JavaScript, Data visualisation and Playwright."
 og_image = "og/glossary-web-audio.png"
 keywords = ["Web Audio", "Technology", "Glossary", "Tomas Korcak"]
 

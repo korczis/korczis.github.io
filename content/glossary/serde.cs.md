@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "serde (technologie)"
+seo_title = "serde: definice, zdroje a 4 projekty · Tomáš Korčák"
 term = "serde"
 kind = "technology"
 definition = "Framework Rustu pro serializaci a deserializaci datových struktur do JSON, TOML, YAML a dalších formátů."
@@ -20,7 +20,8 @@ aliases = ["serde_json"]
 reference = { title = "serde", url = "https://serde.rs/" }
 pages = ["work/maze-rs.cs.md", "work/rocksdb-indexer.cs.md", "work/sli2dli.cs.md", "work/wims.cs.md"]
 related = ["commit", "open-source", "repository", "rust", "clap", "env-logger", "alpine-js", "axe-core"]
-og_title = "serde: slovník"
+og_title = "serde: co to je a použití v 4 projektech"
+og_description = "Framework Rustu pro serializaci a deserializaci datových struktur do JSON, TOML, YAML a dalších formátů. Objevuje se vedle: Commit, Open source a Repozitář."
 og_image = "og/cs-glossary-serde.png"
 keywords = ["serde", "Technologie", "Slovník", "Tomáš Korčák"]
 

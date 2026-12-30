@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "WebGL (technology)"
+seo_title = "WebGL: definition, sources and 3 projects · Tomas Korcak"
 term = "webgl"
 kind = "technology"
 definition = "The browser API for GPU-accelerated 2D and 3D graphics, based on OpenGL ES and drawn into a canvas."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "MDN: WebGL", url = "https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API" }
 pages = ["blog/a-grammar-from-music-to-picture.md", "blog/withheld-until-it-is-safe.md", "work/maze.md", "work/sonic-playground.md"]
 related = ["javascript", "data-visualisation", "blog", "commit", "css", "elixir", "html", "open-source"]
-og_title = "WebGL: glossary"
+og_title = "WebGL: what it is, and its use in 3 projects"
+og_description = "The browser API for GPU-accelerated 2D and 3D graphics, based on OpenGL ES and drawn into a canvas. Appears beside JavaScript, Data visualisation and Blog."
 og_image = "og/glossary-webgl.png"
 keywords = ["WebGL", "Technology", "Glossary", "Tomas Korcak"]
 

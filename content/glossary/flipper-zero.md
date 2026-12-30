@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Flipper Zero (technology)"
+seo_title = "Flipper Zero: definition, sources and 1 project · Tomas Korcak"
 term = "flipper-zero"
 kind = "technology"
 definition = "A pocket multi-tool for radio protocols and hardware with a 128x64 screen; its firmware runs third-party apps written in C."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Flipper Zero developer documentation", url = "https://developer.flipper.net/flipperzero/doxygen/" }
 pages = ["blog/waiting-for-the-right-newline.md", "blog/when-the-docstring-is-wrong.md", "projects/knowledge.md", "work/prismatic-flipperzero.md"]
 related = ["apache-echarts", "blog", "c", "flowbite-pro", "python", "repository", "alpine-js", "commit"]
-og_title = "Flipper Zero: glossary"
+og_title = "Flipper Zero: what it is, and its use in 1 project"
+og_description = "A pocket multi-tool for radio protocols and hardware with a 128x64 screen; its firmware runs third-party apps written in C. Appears beside Apache ECharts."
 og_image = "og/glossary-flipper-zero.png"
 keywords = ["Flipper Zero", "Technology", "Glossary", "Tomas Korcak"]
 

@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Graphviz (technology)"
+seo_title = "Graphviz: definition, sources and 1 project · Tomas Korcak"
 term = "graphviz"
 kind = "technology"
 definition = "Graph visualisation software: the DOT language describes nodes and edges, and layout engines draw them."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Graphviz documentation", url = "https://graphviz.org/documentation/" }
 pages = ["work/dj-schnapps.md"]
 related = ["commit", "css", "data-visualisation", "elixir", "gitlab-ci", "html", "javascript", "m4"]
-og_title = "Graphviz: glossary"
+og_title = "Graphviz: what it is, and its use in 1 project"
+og_description = "Graph visualisation software: the DOT language describes nodes and edges, and layout engines draw them. Appears beside Commit, CSS and Data visualisation."
 og_image = "og/glossary-graphviz.png"
 keywords = ["Graphviz", "Technology", "Glossary", "Tomas Korcak"]
 

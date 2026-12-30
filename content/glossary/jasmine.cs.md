@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Jasmine (technologie)"
+seo_title = "Jasmine: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "jasmine"
 kind = "technology"
 definition = "Testovací framework pro JavaScript ve stylu BDD se specifikacemi describe/it, matchery a spy, bez dalších závislostí."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Jasmine documentation", url = "https://jasmine.github.io/" }
 pages = ["work/lola.cs.md"]
 related = ["commit", "javascript", "nodejs", "open-source", "repository", "travis-ci"]
-og_title = "Jasmine: slovník"
+og_title = "Jasmine: co to je a použití v 1 projektu"
+og_description = "Testovací framework pro JavaScript ve stylu BDD se specifikacemi describe/it, matchery a spy, bez dalších závislostí. Objevuje se vedle: Commit a JavaScript."
 og_image = "og/cs-glossary-jasmine.png"
 keywords = ["Jasmine", "Technologie", "Slovník", "Tomáš Korčák"]
 

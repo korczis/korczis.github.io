@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Nx (technology)"
+seo_title = "Nx: definition, sources and 1 project · Tomas Korcak"
 term = "nx"
 kind = "technology"
 definition = "Numerical Elixir: multi-dimensional tensors with compilers to CPU and GPU, the base of machine learning on the BEAM."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Nx on HexDocs", url = "https://hexdocs.pm/nx/Nx.html" }
 pages = ["work/prism.md"]
 related = ["axon", "commit", "elixir", "kuzudb", "meilisearch", "open-source", "repository"]
-og_title = "Nx: glossary"
+og_title = "Nx: what it is, and its use in 1 project"
+og_description = "Numerical Elixir: multi-dimensional tensors with compilers to CPU and GPU, the base of machine learning on the BEAM. Appears beside Axon, Commit and Elixir."
 og_image = "og/glossary-nx.png"
 keywords = ["Nx", "Technology", "Glossary", "Tomas Korcak"]
 

@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "axum (technologie)"
+seo_title = "axum: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "axum"
 kind = "technology"
 definition = "Webový framework pro Rust od autorů Tokia: cesty vedou na obyčejné funkce a typy jejich argumentů říkají, co se má z požadavku přečíst."
@@ -20,7 +20,8 @@ aliases = ["Axum"]
 reference = { title = "axum documentation", url = "https://docs.rs/axum/latest/axum/" }
 pages = ["skills/market-intelligence.cs.md", "work/nette-benchmark.cs.md", "work/weapon.cs.md"]
 related = ["alpine-js", "flowbite-pro", "github-actions", "html", "javascript", "playwright", "tailwind-css", "apache-echarts"]
-og_title = "axum: slovník"
+og_title = "axum: co to je a použití v 2 projektech"
+og_description = "Webový framework pro Rust od autorů Tokia: cesty vedou na obyčejné funkce a typy jejich argumentů říkají, co se má z požadavku přečíst."
 og_image = "og/cs-glossary-axum.png"
 keywords = ["axum", "Technologie", "Slovník", "Tomáš Korčák"]
 

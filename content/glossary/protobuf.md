@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Protocol Buffers (technology)"
+seo_title = "Protocol Buffers: definition, sources and use · Tomas Korcak"
 term = "protobuf"
 kind = "technology"
 definition = "Google's language-neutral binary serialisation format, with schemas in .proto files compiled to code."
@@ -20,7 +20,8 @@ aliases = ["protobuf"]
 reference = { title = "Protocol Buffers documentation", url = "https://protobuf.dev/" }
 pages = ["blog/waiting-for-the-right-newline.md", "skills/chain-of-custody.md", "work/astudo.md", "work/bcnode-old.md", "work/the-scratch.md"]
 related = ["javascript", "commit", "dockerfile", "grpc", "open-source", "repository", "rust", "babel"]
-og_title = "Protocol Buffers: glossary"
+og_title = "Protocol Buffers: what it is, and its use in 3 projects"
+og_description = "Google's language-neutral binary serialisation format, with schemas in .proto files compiled to code. Appears beside JavaScript, Commit and Dockerfile."
 og_image = "og/glossary-protobuf.png"
 keywords = ["Protocol Buffers", "Technology", "Glossary", "Tomas Korcak"]
 

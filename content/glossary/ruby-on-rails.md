@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Ruby on Rails (technology)"
+seo_title = "Ruby on Rails: definition, sources and 1 project · Tomas Korcak"
 term = "ruby-on-rails"
 kind = "technology"
 definition = "The Ruby web framework of convention over configuration: Active Record, routing, migrations and generators."
@@ -20,7 +20,8 @@ aliases = ["Rails"]
 reference = { title = "Ruby on Rails guides", url = "https://guides.rubyonrails.org/" }
 pages = ["work/gooddata-rails-app.md"]
 related = ["coffeescript", "commit", "css", "gis", "javascript", "jquery", "open-source", "repository"]
-og_title = "Ruby on Rails: glossary"
+og_title = "Ruby on Rails: what it is, and its use in 1 project"
+og_description = "The Ruby web framework of convention over configuration: Active Record, routing, migrations and generators. Appears beside CoffeeScript, Commit and CSS."
 og_image = "og/glossary-ruby-on-rails.png"
 keywords = ["Ruby on Rails", "Technology", "Glossary", "Tomas Korcak"]
 

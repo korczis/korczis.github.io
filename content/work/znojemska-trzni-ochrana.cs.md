@@ -12,7 +12,7 @@ tags = ["Inženýrství AI", "JavaScript", "HTML", "CSS"]
 [extra]
 repo = "znojemska-trzni-ochrana"
 seo_title = "znojemska-trzni-ochrana: Inženýrství AI, 2026 · Tomáš Korčák"
-og_title = "znojemska-trzni-ochrana: Znojemská tržní ochrana: fiktivní adventní ceník"
+og_title = "znojemska-trzni-ochrana: Znojemská tržní ochrana"
 og_description = "Znojemská tržní ochrana: fiktivní adventní ceník, 7× bordel a 7× klid. Živý web. Zdrojový kód: GitHub. Pod dohledem Majordomu."
 og_image = "og/cs-work-znojemska-trzni-ochrana.png"
 schema = "project"

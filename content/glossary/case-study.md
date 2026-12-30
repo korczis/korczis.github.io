@@ -10,7 +10,7 @@ tags = ["Glossary", "Concept"]
 
 [extra]
 schema = "term"
-seo_title = "Case study (concept)"
+seo_title = "Case study: definition, sources and use · Tomas Korcak"
 term = "case-study"
 kind = "concept"
 definition = "An account of one piece of work: the context, the role, what was delivered, its scale and the evidence, with the limits of what can be published."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Wikipedia: Case study", url = "https://en.wikipedia.org/wiki/Case_study" }
 pages = ["cases/_index.md", "cases/financial-group.md", "cases/real-estate.md"]
 related = ["audit-trail", "decision-support-system", "due-diligence", "mergers-and-acquisitions", "osint", "record-linkage", "ai-agent", "data-integration"]
-og_title = "Case study: glossary"
+og_title = "Case study: what it is and where it is used"
+og_description = "An account of one piece of work: the context, the role, what was delivered, its scale and the evidence, with the limits of what can be published."
 og_image = "og/glossary-case-study.png"
 keywords = ["Case study", "Concept", "Glossary", "Tomas Korcak"]
 

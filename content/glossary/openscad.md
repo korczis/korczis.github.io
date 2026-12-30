@@ -10,7 +10,7 @@ tags = ["Glossary", "Programming language"]
 
 [extra]
 schema = "term"
-seo_title = "OpenSCAD (programming language)"
+seo_title = "OpenSCAD: definition, sources and 1 project · Tomas Korcak"
 term = "openscad"
 kind = "language"
 definition = "A language for solid 3D models described as code: shapes combined by union, difference and transformation, ready for 3D printing."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "OpenSCAD documentation", url = "https://openscad.org/documentation.html" }
 pages = ["projects/tools.md", "work/3d-print.md"]
 related = ["open-source", "repository", "commit", "cpp", "csharp", "elixir", "javascript", "just"]
-og_title = "OpenSCAD: glossary"
+og_title = "OpenSCAD: what it is, and its use in 1 project"
+og_description = "A language for solid 3D models described as code: shapes combined by union, difference and transformation, ready for 3D printing. Appears beside Open source."
 og_image = "og/glossary-openscad.png"
 keywords = ["OpenSCAD", "Programming language", "Glossary", "Tomas Korcak"]
 

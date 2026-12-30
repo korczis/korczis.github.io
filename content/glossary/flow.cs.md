@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Flow (technologie)"
+seo_title = "Flow: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "flow"
 kind = "technology"
 definition = "Statický typový checker pro JavaScript od Mety: typové anotace kontrolované před spuštěním a odstraněné při buildu."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Flow documentation", url = "https://flow.org/en/docs/" }
 pages = ["skills/chain-of-custody.cs.md", "work/bcnode-old.cs.md"]
 related = ["babel", "dockerfile", "grpc", "javascript", "jest", "libp2p", "nodejs", "protobuf"]
-og_title = "Flow: slovník"
+og_title = "Flow: co to je a použití v 1 projektu"
+og_description = "Statický typový checker pro JavaScript od Mety: typové anotace kontrolované před spuštěním a odstraněné při buildu. Objevuje se vedle: Babel, Dockerfile a gRPC."
 og_image = "og/cs-glossary-flow.png"
 keywords = ["Flow", "Technologie", "Slovník", "Tomáš Korčák"]
 

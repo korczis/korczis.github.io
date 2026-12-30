@@ -10,7 +10,7 @@ tags = ["Slovník", "Koncept"]
 
 [extra]
 schema = "term"
-seo_title = "Detekce změn (koncept)"
+seo_title = "Detekce změn: definice, zdroje a použití · Tomáš Korčák"
 term = "change-detection"
 kind = "concept"
 definition = "Zachycení, že se zdroj změnil, a posouzení, zda na změně záleží, aby upozornění něco znamenalo."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Wikipedia: change detection", url = "https://en.wikipedia.org/wiki/Change_detection" }
 pages = ["services/_index.cs.md", "services/attack-surface.cs.md", "services/continuous-monitoring.cs.md", "services/digital-investigation.cs.md", "services/reputation-intelligence.cs.md", "skills/_index.cs.md", "skills/change-monitoring.cs.md"]
 related = ["service", "attack-surface", "elixir", "osint", "public-registry", "record-linkage", "risk-assessment", "web-scraping"]
-og_title = "Detekce změn: slovník"
+og_title = "Detekce změn: co to je a kde se používá"
+og_description = "Zachycení, že se zdroj změnil, a posouzení, zda na změně záleží, aby upozornění něco znamenalo. Objevuje se vedle: Služba, Útočná plocha a Elixir."
 og_image = "og/cs-glossary-change-detection.png"
 keywords = ["Detekce změn", "Change detection", "Koncept", "Slovník", "Tomáš Korčák"]
 

@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "HTTPX (technology)"
+seo_title = "HTTPX: definition, sources and 1 project · Tomas Korcak"
 term = "httpx"
 kind = "technology"
 definition = "A Python HTTP client with synchronous and asynchronous APIs and HTTP/2 support."
@@ -20,7 +20,8 @@ aliases = ["httpx"]
 reference = { title = "HTTPX", url = "https://www.python-httpx.org/" }
 pages = ["work/openttd-prismatic-bridge.md"]
 related = ["commit", "data-visualisation", "fastapi", "flowbite-pro", "html", "javascript", "leaflet", "open-source"]
-og_title = "HTTPX: glossary"
+og_title = "HTTPX: what it is, and its use in 1 project"
+og_description = "A Python HTTP client with synchronous and asynchronous APIs and HTTP/2 support. Appears beside Commit, Data visualisation and FastAPI."
 og_image = "og/glossary-httpx.png"
 keywords = ["HTTPX", "Technology", "Glossary", "Tomas Korcak"]
 

@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Django (technology)"
+seo_title = "Django: definition, sources and 1 project · Tomas Korcak"
 term = "django"
 kind = "technology"
 definition = "The Python web framework with an ORM, migrations, an admin and templates included."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Django documentation", url = "https://docs.djangoproject.com/" }
 pages = ["work/pdf-renderer.md"]
 related = ["commit", "django-rest-framework", "dockerfile", "dramatiq", "makefile", "open-source", "poetry", "postgresql"]
-og_title = "Django: glossary"
+og_title = "Django: what it is, and its use in 1 project"
+og_description = "The Python web framework with an ORM, migrations, an admin and templates included. Appears beside Commit, Django REST Framework and Dockerfile."
 og_image = "og/glossary-django.png"
 keywords = ["Django", "Technology", "Glossary", "Tomas Korcak"]
 

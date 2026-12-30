@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Rhai (technologie)"
+seo_title = "Rhai: definice, zdroje a 7 projektů · Tomáš Korčák"
 term = "rhai"
 kind = "technology"
 definition = "Malý skriptovací jazyk vkládaný do programů v Rustu, ve výchozím stavu v sandboxu; dovoluje dodat logiku daty nebo uživatelem bez nové kompilace."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "The Rhai Book", url = "https://rhai.rs/book/" }
 pages = ["academy/_index.cs.md", "academy/a-floor-you-can-prove.cs.md", "blog/a-proof-with-a-hole-is-a-goal.cs.md", "blog/a-receptionist-that-cites-and-waits.cs.md", "blog/unknown-is-not-silence.cs.md", "projects/ai.cs.md", "projects/security.cs.md", "quality.cs.md", "work/algoglyph.cs.md", "work/grand-finale.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/sig.cs.md", "work/waveglass.cs.md", "work/weapon.cs.md"]
 related = ["rust", "webassembly", "javascript", "repository", "github-actions", "mcp", "alpine-js", "apache-echarts"]
-og_title = "Rhai: slovník"
+og_title = "Rhai: co to je a použití v 7 projektech"
+og_description = "Malý skriptovací jazyk vkládaný do programů v Rustu, ve výchozím stavu v sandboxu; dovoluje dodat logiku daty nebo uživatelem bez nové kompilace."
 og_image = "og/cs-glossary-rhai.png"
 keywords = ["Rhai", "Technologie", "Slovník", "Tomáš Korčák"]
 

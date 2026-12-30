@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Puppeteer (technologie)"
+seo_title = "Puppeteer: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "puppeteer"
 kind = "technology"
 definition = "Knihovna pro Node.js, která ovládá Chrome přes protokol DevTools: snímky obrazovky, PDF, scraping a nahrávané relace prohlížeče."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Puppeteer documentation", url = "https://pptr.dev/" }
 pages = ["work/majordomus-reel.cs.md"]
 related = ["apache-echarts", "commit", "css", "cytoscape-js", "data-visualisation", "ffmpeg", "flowbite-pro", "github-actions"]
-og_title = "Puppeteer: slovník"
+og_title = "Puppeteer: co to je a použití v 1 projektu"
+og_description = "Knihovna pro Node.js, která ovládá Chrome přes protokol DevTools: snímky obrazovky, PDF, scraping a nahrávané relace prohlížeče."
 og_image = "og/cs-glossary-puppeteer.png"
 keywords = ["Puppeteer", "Technologie", "Slovník", "Tomáš Korčák"]
 

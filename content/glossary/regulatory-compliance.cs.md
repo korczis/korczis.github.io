@@ -10,7 +10,7 @@ tags = ["Slovník", "Koncept"]
 
 [extra]
 schema = "term"
-seo_title = "Regulatorní shoda (koncept)"
+seo_title = "Regulatorní shoda: definice, zdroje a použití · Tomáš Korčák"
 term = "regulatory-compliance"
 kind = "concept"
 definition = "Plnění povinností, které ukládá regulace, a schopnost to doložit důkazy, například podle NIS2 pro kybernetickou bezpečnost."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "EU NIS2 Directive", url = "https://digital-strategy.ec.europa.eu/en/policies/nis2-directive" }
 pages = ["services/_index.cs.md", "services/attack-surface.cs.md", "services/compliance-screening.cs.md", "skills/_index.cs.md", "skills/compliance-mapping.cs.md"]
 related = ["risk-assessment", "service", "alpine-js", "attack-surface", "beneficial-ownership", "change-detection", "contestability", "flowbite-pro"]
-og_title = "Regulatorní shoda: slovník"
+og_title = "Regulatorní shoda: co to je a kde se používá"
+og_description = "Plnění povinností, které ukládá regulace, a schopnost to doložit důkazy, například podle NIS2 pro kybernetickou bezpečnost. Objevuje se vedle: Hodnocení rizik."
 og_image = "og/cs-glossary-regulatory-compliance.png"
 keywords = ["Regulatorní shoda", "Regulatory compliance", "Koncept", "Slovník", "Tomáš Korčák"]
 

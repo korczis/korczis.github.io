@@ -10,7 +10,7 @@ tags = ["Glossary", "Programming language"]
 
 [extra]
 schema = "term"
-seo_title = "Haskell (programming language)"
+seo_title = "Haskell: definition, sources and 3 projects · Tomas Korcak"
 term = "haskell"
 kind = "language"
 definition = "A purely functional language with lazy evaluation and a strong type system; a place to learn to think in types."
@@ -20,7 +20,8 @@ aliases = ["Cabal"]
 reference = { title = "haskell.org", url = "https://www.haskell.org/" }
 pages = ["projects/learning.md", "projects/science.md", "work/happ.md", "work/haskell-world.md", "work/skull-haskell.md"]
 related = ["repository", "commit", "cpp", "elixir", "open-source", "rust", "shell", "c"]
-og_title = "Haskell: glossary"
+og_title = "Haskell: what it is, and its use in 3 projects"
+og_description = "A purely functional language with lazy evaluation and a strong type system; a place to learn to think in types. Appears beside Repository, Commit and C++."
 og_image = "og/glossary-haskell.png"
 keywords = ["Haskell", "Programming language", "Glossary", "Tomas Korcak"]
 

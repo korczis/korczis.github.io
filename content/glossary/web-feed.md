@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Web feed (Atom) (technology)"
+seo_title = "Web feed (Atom): definition, sources and use · Tomas Korcak"
 term = "web-feed"
 kind = "technology"
 definition = "A machine-readable list of a site's newest entries that a feed reader polls, so readers follow the site without visiting it; this blog publishes one Atom feed per language."
@@ -20,7 +20,8 @@ aliases = ["Atom", "RSS", "Atom feed"]
 reference = { title = "RFC 4287: The Atom Syndication Format", url = "https://www.rfc-editor.org/rfc/rfc4287" }
 pages = ["blog/_index.md", "blog/daily-bilingual-blog.md"]
 related = ["blog", "i18n", "markdown", "front-matter", "json-ld", "majordomus", "mermaid", "open-graph"]
-og_title = "Web feed (Atom): glossary"
+og_title = "Web feed (Atom): what it is and where it is used"
+og_description = "A machine-readable list of a site's newest entries that a feed reader polls, so readers follow the site without visiting it."
 og_image = "og/glossary-web-feed.png"
 keywords = ["Web feed (Atom)", "Technology", "Glossary", "Tomas Korcak"]
 

@@ -25,7 +25,7 @@ const SITE = resolve(ROOT, process.env.SITE_DIR || 'public');
 const { base, routes } = routesOf(SITE);
 const heads = headsOf(SITE, routes);
 const home = routes.find((r) => r.path === '/');
-const context = { base, heads, owners: cardOwners(routes, heads), home: { image: heads['/']?.image, lang: home?.lang } };
+const context = { base, heads, owners: cardOwners(routes, heads), home: { lang: home?.lang }, lost: `${base}og/404.png` };
 // Production when BASE_URL is set: the same routes, asked of the network.
 const LIVE = process.env.BASE_URL ? process.env.BASE_URL.replace(/\/?$/, '/') : null;
 const served = (route) => (LIVE ? LIVE + route.path.slice(1) : route.url);

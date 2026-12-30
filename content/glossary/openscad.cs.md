@@ -10,7 +10,7 @@ tags = ["Slovník", "Programovací jazyk"]
 
 [extra]
 schema = "term"
-seo_title = "OpenSCAD (programovací jazyk)"
+seo_title = "OpenSCAD: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "openscad"
 kind = "language"
 definition = "Jazyk pro pevné 3D modely popsané kódem: tvary skládané sjednocením, rozdílem a transformacemi, připravené pro 3D tisk."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "OpenSCAD documentation", url = "https://openscad.org/documentation.html" }
 pages = ["projects/tools.cs.md", "work/3d-print.cs.md"]
 related = ["open-source", "repository", "commit", "cpp", "csharp", "elixir", "javascript", "just"]
-og_title = "OpenSCAD: slovník"
+og_title = "OpenSCAD: co to je a použití v 1 projektu"
+og_description = "Jazyk pro pevné 3D modely popsané kódem: tvary skládané sjednocením, rozdílem a transformacemi, připravené pro 3D tisk. Objevuje se vedle: Open source."
 og_image = "og/cs-glossary-openscad.png"
 keywords = ["OpenSCAD", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
 

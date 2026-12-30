@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Core Data (technologie)"
+seo_title = "Core Data: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "core-data"
 kind = "technology"
 definition = "Framework Applu pro objektový graf aplikace a jeho perzistenci, obvykle v SQLite."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Core Data documentation", url = "https://developer.apple.com/documentation/coredata" }
 pages = ["work/minervaeye.cs.md"]
 related = ["apple-vision", "avfoundation", "commit", "open-source", "repository", "shell", "swift", "swiftui"]
-og_title = "Core Data: slovník"
+og_title = "Core Data: co to je a použití v 1 projektu"
+og_description = "Framework Applu pro objektový graf aplikace a jeho perzistenci, obvykle v SQLite. Objevuje se vedle: Vision, AVFoundation a Commit."
 og_image = "og/cs-glossary-core-data.png"
 keywords = ["Core Data", "Technologie", "Slovník", "Tomáš Korčák"]
 

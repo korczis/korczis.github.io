@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "HTML5 Boilerplate (technologie)"
+seo_title = "HTML5 Boilerplate: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "html5-boilerplate"
 kind = "technology"
 definition = "Startovací šablona pro front-end: ověřený základ HTML, výchozích stylů a konfigurace serveru pro nový web."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "HTML5 Boilerplate", url = "https://html5boilerplate.com/" }
 pages = ["work/annasabatova-cz.cs.md", "work/nestravenkam.cs.md"]
 related = ["commit", "css", "javascript", "jquery", "open-source", "repository", "static-site-generator", "express"]
-og_title = "HTML5 Boilerplate: slovník"
+og_title = "HTML5 Boilerplate: co to je a použití v 2 projektech"
+og_description = "Startovací šablona pro front-end: ověřený základ HTML, výchozích stylů a konfigurace serveru pro nový web. Objevuje se vedle: Commit, CSS a JavaScript."
 og_image = "og/cs-glossary-html5-boilerplate.png"
 keywords = ["HTML5 Boilerplate", "Technologie", "Slovník", "Tomáš Korčák"]
 

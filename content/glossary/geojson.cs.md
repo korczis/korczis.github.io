@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "GeoJSON (technologie)"
+seo_title = "GeoJSON: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "geojson"
 kind = "technology"
 definition = "Formát JSON pro geografické prvky: body, linie a polygony s jejich vlastnostmi (RFC 7946)."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "RFC 7946: GeoJSON", url = "https://datatracker.ietf.org/doc/html/rfc7946" }
 pages = ["work/corvidae.cs.md"]
 related = ["commit", "elixir", "markdown", "open-source", "phoenix", "repository", "shell", "tex"]
-og_title = "GeoJSON: slovník"
+og_title = "GeoJSON: co to je a použití v 1 projektu"
+og_description = "Formát JSON pro geografické prvky: body, linie a polygony s jejich vlastnostmi (RFC 7946). Objevuje se vedle: Commit, Elixir a Markdown."
 og_image = "og/cs-glossary-geojson.png"
 keywords = ["GeoJSON", "Technologie", "Slovník", "Tomáš Korčák"]
 

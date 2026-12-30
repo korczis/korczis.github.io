@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Tor (technology)"
+seo_title = "Tor: definition, sources and 1 project · Tomas Korcak"
 term = "tor"
 kind = "technology"
 definition = "The onion-routing network that relays traffic through volunteer nodes to hide who talks to whom."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Tor Project support", url = "https://support.torproject.org/" }
 pages = ["work/magicbiz.md"]
 related = ["aws", "commit", "open-source", "repository"]
-og_title = "Tor: glossary"
+og_title = "Tor: what it is, and its use in 1 project"
+og_description = "The onion-routing network that relays traffic through volunteer nodes to hide who talks to whom. Appears beside AWS, Commit and Open source."
 og_image = "og/glossary-tor.png"
 keywords = ["Tor", "Technology", "Glossary", "Tomas Korcak"]
 

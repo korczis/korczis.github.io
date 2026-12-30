@@ -10,7 +10,7 @@ tags = ["Slovník", "Koncept"]
 
 [extra]
 schema = "term"
-seo_title = "Orchestrace (koncept)"
+seo_title = "Orchestrace: definice, zdroje a použití · Tomáš Korčák"
 term = "orchestration"
 kind = "concept"
 definition = "Koordinace mnoha automatických kroků, služeb nebo agentů (fronty, workflow, plány), aby běžely ve správném pořadí a zotavily se, když jeden selže."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Orchestration in computing (Wikipedia)", url = "https://en.wikipedia.org/wiki/Orchestration_(computing)" }
 pages = ["_index.cs.md", "blog/agents-that-leave-records.cs.md", "blog/when-silence-means-consent.cs.md", "cases/_index.cs.md", "cases/real-estate.cs.md", "projects/security.cs.md", "services/_index.cs.md", "services/ai-engineering-governance.cs.md", "services/continuous-monitoring.cs.md", "services/decision-support-ai.cs.md", "skills/_index.cs.md", "skills/orchestration.cs.md", "work/grand-finale.cs.md", "work/magic.cs.md", "work/masscan.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/peacemaker.cs.md", "work/prismatic-site.cs.md", "work/ratnet.cs.md", "work/weapon.cs.md", "work/zlown.cs.md"]
 related = ["audit-trail", "decision-support-system", "due-diligence", "information-extraction", "insolvency", "osint", "record-linkage", "risk-assessment"]
-og_title = "Orchestrace: slovník"
+og_title = "Orchestrace: co to je a kde se používá"
+og_description = "Koordinace mnoha automatických kroků, služeb nebo agentů (fronty, workflow, plány), aby běžely ve správném pořadí a zotavily se, když jeden selže."
 og_image = "og/cs-glossary-orchestration.png"
 keywords = ["Orchestrace", "Orchestration", "Koncept", "Slovník", "Tomáš Korčák"]
 

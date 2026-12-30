@@ -76,16 +76,16 @@ export function identity() {
 }
 
 // The limits pages are held to, read from the front-matter schema (gates-dx owns it), so no script
-// types 50, 165 or 70. The OG image size is not in the schema yet; it is kept here, once.
+// types 70, 160 or 65; the size of the card og:image names first is data/social.toml's.
 export function limits() {
   const schema = readJson('static/schemas/front-matter.schema.json');
   const extra = schema.properties.extra.properties;
-  const og = extra.og_image;
+  const [card] = readToml('data/social.toml').formats;
   return {
     description: { min: schema.properties.description.minLength, max: schema.properties.description.maxLength },
-    title: { max: extra.seo_title.maxLength },
+    title: { min: extra.seo_title.minLength, max: extra.seo_title.maxLength },
     ogTitle: { min: extra.og_title.minLength, max: extra.og_title.maxLength },
-    og: { width: og['x-width'] ?? 1200, height: og['x-height'] ?? 630, maxBytes: og['x-max-bytes'] },
+    og: { width: card.width, height: card.height },
   };
 }
 

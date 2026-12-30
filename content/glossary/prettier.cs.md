@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Prettier (technologie)"
+seo_title = "Prettier: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "prettier"
 kind = "technology"
 definition = "Formátovač kódu s pevným názorem pro JavaScript, CSS, Markdown a další: jeden styl, žádné debaty."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Prettier documentation", url = "https://prettier.io/docs/" }
 pages = ["work/dispatcher.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
 related = ["commit", "javascript", "open-source", "repository", "ai-agent", "alpine-js", "apache-echarts", "axe-core"]
-og_title = "Prettier: slovník"
+og_title = "Prettier: co to je a použití v 2 projektech"
+og_description = "Formátovač kódu s pevným názorem pro JavaScript, CSS, Markdown a další: jeden styl, žádné debaty. Objevuje se vedle: Commit, JavaScript a Open source."
 og_image = "og/cs-glossary-prettier.png"
 keywords = ["Prettier", "Technologie", "Slovník", "Tomáš Korčák"]
 

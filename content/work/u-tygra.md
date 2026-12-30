@@ -12,7 +12,7 @@ tags = ["Web", "JavaScript", "HTML", "TypeScript"]
 [extra]
 repo = "u-tygra"
 seo_title = "U Tygra: Web in JavaScript, 2024–2026 · Tomas Korcak"
-og_title = "U Tygra: A pub website with live beer lists, TV signage and a staff admin panel (Czech)"
+og_title = "U Tygra: A pub website with live beer lists"
 og_description = "A pub website with live beer lists, TV signage and a staff admin panel (Czech). Live site. Source on GitHub and GitLab. Supervised by Majordomus."
 og_image = "og/work-u-tygra.png"
 schema = "project"

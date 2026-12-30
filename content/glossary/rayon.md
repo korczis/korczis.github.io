@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Rayon (technology)"
+seo_title = "Rayon: definition, sources and 1 project · Tomas Korcak"
 term = "rayon"
 kind = "technology"
 definition = "A data-parallelism library for Rust: turn an iterator into a parallel one and the work-stealing pool spreads it across cores."
@@ -20,7 +20,8 @@ aliases = ["rayon"]
 reference = { title = "Rayon on docs.rs", url = "https://docs.rs/rayon/" }
 pages = ["work/streamflow.md"]
 related = ["clap", "commit", "crossbeam", "csv", "makefile", "open-source", "opencl", "repository"]
-og_title = "Rayon: glossary"
+og_title = "Rayon: what it is, and its use in 1 project"
+og_description = "A data-parallelism library for Rust: turn an iterator into a parallel one and the work-stealing pool spreads it across cores. Appears beside clap and Commit."
 og_image = "og/glossary-rayon.png"
 keywords = ["Rayon", "Technology", "Glossary", "Tomas Korcak"]
 

@@ -12,7 +12,7 @@ tags = ["Tools", "Elixir", "HTML+EEX", "JavaScript"]
 [extra]
 repo = "the-psycho"
 seo_title = "the-psycho: Tools in Elixir, 2025–2026 · Tomas Korcak"
-og_title = "the-psycho: Advanced research framework analyzing psychological manipulation patterns"
+og_title = "the-psycho: Tools in Elixir"
 og_description = "Advanced research framework analyzing psychological manipulation patterns, dark psychology, and defense strategies. Source on GitLab."
 og_image = "og/work-the-psycho.png"
 schema = "project"

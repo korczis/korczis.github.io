@@ -8,7 +8,7 @@ sort_by = "weight"
 
 [extra]
 seo_title = "Případové studie: due diligence, AI a data · Tomáš Korčák"
-og_title = "Případové studie: anonymizovaná práce pro klienty v due diligence, AI a datech"
+og_title = "Případové studie: anonymizovaná práce v due diligence, AI a datech"
 og_image = "og/cs-cases.png"
 schema = "collection"
 terms = ["case-study", "ai-agent", "decision-support-system", "audit-trail", "data-integration", "orchestration", "osint", "insolvency", "mergers-and-acquisitions", "due-diligence", "market-intelligence", "risk-assessment", "record-linkage", "information-extraction", "knowledge-graph", "virtual-data-room"]

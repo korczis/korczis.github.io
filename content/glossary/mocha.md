@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Mocha (technology)"
+seo_title = "Mocha: definition, sources and 5 projects · Tomas Korcak"
 term = "mocha"
 kind = "technology"
 definition = "A JavaScript test framework for Node.js and the browser, with describe/it suites and asynchronous tests."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Mocha", url = "https://mochajs.org/" }
 pages = ["work/apollocrawler-com.md", "work/craftsmen.md", "work/generator-microscratch.md", "work/generator-the-scratch.md", "work/microcrawler-browser.md"]
 related = ["commit", "javascript", "open-source", "repository", "nodejs", "travis-ci", "css", "ember-js"]
-og_title = "Mocha: glossary"
+og_title = "Mocha: what it is, and its use in 5 projects"
+og_description = "A JavaScript test framework for Node.js and the browser, with describe/it suites and asynchronous tests. Appears beside Commit, JavaScript and Open source."
 og_image = "og/glossary-mocha.png"
 keywords = ["Mocha", "Technology", "Glossary", "Tomas Korcak"]
 

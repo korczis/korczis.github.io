@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "FastAPI (technology)"
+seo_title = "FastAPI: definition, sources and 1 project · Tomas Korcak"
 term = "fastapi"
 kind = "technology"
 definition = "A Python web framework for HTTP APIs, typed with Pydantic models that validate requests and generate the OpenAPI description."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "FastAPI documentation", url = "https://fastapi.tiangolo.com/" }
 pages = ["skills/ai-transformation.md", "skills/data-room.md", "skills/document-extraction.md", "skills/insolvency-monitoring.md", "skills/m-and-a-screening.md", "skills/risk-scoring.md", "work/openttd-prismatic-bridge.md", "_index.md"]
 related = ["alpine-js", "claude-api", "dockerfile", "flowbite-pro", "html", "javascript", "skill", "github-actions"]
-og_title = "FastAPI: glossary"
+og_title = "FastAPI: what it is, and its use in 1 project"
+og_description = "A Python web framework for HTTP APIs, typed with Pydantic models that validate requests and generate the OpenAPI description. Appears beside Alpine.js."
 og_image = "og/glossary-fastapi.png"
 keywords = ["FastAPI", "Technology", "Glossary", "Tomas Korcak"]
 

@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Vite (technology)"
+seo_title = "Vite: definition, sources and 2 projects · Tomas Korcak"
 term = "vite"
 kind = "technology"
 definition = "A front-end build tool with a dev server on native ES modules and production bundles from Rollup."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Vite guide", url = "https://vite.dev/guide/" }
 pages = ["work/algoglyph.md", "work/prismatic-boxer.md"]
 related = ["alpine-js", "apache-echarts", "axe-core", "commit", "data-visualisation", "flowbite-pro", "github-actions", "github-pages"]
-og_title = "Vite: glossary"
+og_title = "Vite: what it is, and its use in 2 projects"
+og_description = "A front-end build tool with a dev server on native ES modules and production bundles from Rollup. Appears beside Alpine.js, Apache ECharts and axe-core."
 og_image = "og/glossary-vite.png"
 keywords = ["Vite", "Technology", "Glossary", "Tomas Korcak"]
 

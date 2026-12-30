@@ -10,7 +10,7 @@ tags = ["Slovník", "Koncept"]
 
 [extra]
 schema = "term"
-seo_title = "Reputační riziko (koncept)"
+seo_title = "Reputační riziko: definice, zdroje a použití · Tomáš Korčák"
 term = "reputation-risk"
 kind = "concept"
 definition = "Riziko, že to, co se o organizaci nebo osobě říká, pravdivé či ne, ji stojí důvěru, zákazníky nebo hodnotu; sleduje se přes negativní zprávy."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Wikipedia: reputational risk", url = "https://en.wikipedia.org/wiki/Reputational_risk" }
 pages = ["services/_index.cs.md", "services/digital-forensics.cs.md", "services/reputation-intelligence.cs.md", "skills/_index.cs.md", "skills/narrative-analysis.cs.md"]
 related = ["service", "source-criticism", "alpine-js", "attack-surface", "audit-trail", "chain-of-custody", "change-detection", "decision-support-system"]
-og_title = "Reputační riziko: slovník"
+og_title = "Reputační riziko: co to je a kde se používá"
+og_description = "Riziko, že to, co se o organizaci nebo osobě říká, pravdivé či ne, ji stojí důvěru, zákazníky nebo hodnotu; sleduje se přes negativní zprávy."
 og_image = "og/cs-glossary-reputation-risk.png"
 keywords = ["Reputační riziko", "Reputation risk", "Koncept", "Slovník", "Tomáš Korčák"]
 

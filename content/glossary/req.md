@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Req (technology)"
+seo_title = "Req: definition, sources and 1 project · Tomas Korcak"
 term = "req"
 kind = "technology"
 definition = "A batteries-included HTTP client for Elixir on Finch, with retries, decoding and composable steps."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Req on HexDocs", url = "https://hexdocs.pm/req/Req.html" }
 pages = ["work/prismatic.md"]
 related = ["broadway", "commit", "css", "ecto", "elixir", "elixir-flow", "finch", "genstage"]
-og_title = "Req: glossary"
+og_title = "Req: what it is, and its use in 1 project"
+og_description = "A batteries-included HTTP client for Elixir on Finch, with retries, decoding and composable steps. Appears beside Broadway, Commit and CSS."
 og_image = "og/glossary-req.png"
 keywords = ["Req", "Technology", "Glossary", "Tomas Korcak"]
 

@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Protocol Buffers (technologie)"
+seo_title = "Protocol Buffers: definice, zdroje a 3 projekty · Tomáš Korčák"
 term = "protobuf"
 kind = "technology"
 definition = "Binární serializační formát Googlu nezávislý na jazyce, se schématy v souborech .proto kompilovanými do kódu."
@@ -20,7 +20,8 @@ aliases = ["protobuf"]
 reference = { title = "Protocol Buffers documentation", url = "https://protobuf.dev/" }
 pages = ["blog/waiting-for-the-right-newline.cs.md", "skills/chain-of-custody.cs.md", "work/astudo.cs.md", "work/bcnode-old.cs.md", "work/the-scratch.cs.md"]
 related = ["javascript", "commit", "dockerfile", "grpc", "open-source", "repository", "rust", "babel"]
-og_title = "Protocol Buffers: slovník"
+og_title = "Protocol Buffers: co to je a použití v 3 projektech"
+og_description = "Binární serializační formát Googlu nezávislý na jazyce, se schématy v souborech .proto kompilovanými do kódu. Objevuje se vedle: JavaScript a Commit."
 og_image = "og/cs-glossary-protobuf.png"
 keywords = ["Protocol Buffers", "Technologie", "Slovník", "Tomáš Korčák"]
 

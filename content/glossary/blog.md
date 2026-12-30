@@ -10,7 +10,7 @@ tags = ["Glossary", "Concept"]
 
 [extra]
 schema = "term"
-seo_title = "Blog (concept)"
+seo_title = "Blog: definition, sources and use · Tomas Korcak"
 term = "blog"
 kind = "concept"
 definition = "A series of dated posts, newest first, each one a short article on a single subject; here every post exists in English and Czech and is tagged."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Wikipedia: Blog", url = "https://en.wikipedia.org/wiki/Blog" }
 pages = ["blog/_index.md", "blog/a-count-that-agrees-with-its-word.md", "blog/a-grammar-from-music-to-picture.md", "blog/a-proof-with-a-hole-is-a-goal.md", "blog/a-receptionist-that-cites-and-waits.md", "blog/agents-that-leave-records.md", "blog/an-installer-that-runs-what-it-installs.md", "blog/ask-git-before-the-api.md", "blog/daily-bilingual-blog.md", "blog/every-flag-of-masscan-typed.md", "blog/guess-first-then-run-both.md", "blog/one-machine-more.md", "blog/one-paragraph-on-sixty-pages.md", "blog/one-wrong-bit-makes-two.md", "blog/perfect-recall-on-five-punches.md", "blog/read-the-punch-before-the-filter.md", "blog/six-push-ups-counted-as-fifteen.md", "blog/the-build-nobody-tested.md", "blog/the-checker-that-read-another-source.md", "blog/the-font-nobody-had-ever-seen.md", "blog/the-gate-that-demanded-the-leak.md", "blog/the-lock-that-forgot-who-was-alive.md", "blog/the-locomotive-without-power.md", "blog/the-maze-that-filtered-itself-slow.md", "blog/the-pages-nobody-could-reach.md", "blog/the-property-nobody-waited-for.md", "blog/the-sound-that-survives-a-page.md", "blog/three-programs-called-awk.md", "blog/unknown-is-not-silence.md", "blog/wait-for-the-thing-not-the-time.md", "blog/waiting-for-the-right-newline.md", "blog/when-silence-means-consent.md", "blog/when-the-docstring-is-wrong.md", "blog/why-would-your-time-be-worth-more.md", "blog/withheld-until-it-is-safe.md"]
 related = ["rust", "javascript", "majordomus", "github-actions", "static-site-generator", "data-visualisation", "i18n", "markdown"]
-og_title = "Blog: glossary"
+og_title = "Blog: what it is and where it is used"
+og_description = "A series of dated posts, newest first, each one a short article on a single subject; here every post exists in English and Czech and is tagged."
 og_image = "og/glossary-blog.png"
 keywords = ["Blog", "Concept", "Glossary", "Tomas Korcak"]
 

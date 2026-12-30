@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Graphviz (technologie)"
+seo_title = "Graphviz: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "graphviz"
 kind = "technology"
 definition = "Software pro vizualizaci grafů: jazyk DOT popisuje uzly a hrany a layoutové enginy je vykreslí."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Graphviz documentation", url = "https://graphviz.org/documentation/" }
 pages = ["work/dj-schnapps.cs.md"]
 related = ["commit", "css", "data-visualisation", "elixir", "gitlab-ci", "html", "javascript", "m4"]
-og_title = "Graphviz: slovník"
+og_title = "Graphviz: co to je a použití v 1 projektu"
+og_description = "Software pro vizualizaci grafů: jazyk DOT popisuje uzly a hrany a layoutové enginy je vykreslí. Objevuje se vedle: Commit, CSS a Vizualizace dat."
 og_image = "og/cs-glossary-graphviz.png"
 keywords = ["Graphviz", "Technologie", "Slovník", "Tomáš Korčák"]
 

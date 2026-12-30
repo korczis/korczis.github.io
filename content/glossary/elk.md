@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "ELK (diagram layout)"
+seo_title = "ELK (diagram layout): definition, sources and use · Tomas Korcak"
 term = "elk"
 kind = "technology"
 definition = "The Eclipse Layout Kernel, a library that computes where the nodes and edges of a diagram stand. It draws nothing itself."
@@ -20,7 +20,8 @@ aliases = ["elkjs", "Eclipse Layout Kernel"]
 reference = { title = "Eclipse Layout Kernel", url = "https://eclipse.dev/elk/" }
 pages = ["work/grand-finale.md", "work/homenet-public.md", "work/tosh.md", "work/waveglass.md", "work/weapon.md"]
 related = ["commit", "css", "javascript", "open-source", "repository", "cytoscape-js", "flowbite-pro", "github-actions"]
-og_title = "ELK: glossary"
+og_title = "ELK: what it is, and its use in 5 projects"
+og_description = "The Eclipse Layout Kernel, a library that computes where the nodes and edges of a diagram stand. It draws nothing itself. Appears beside Commit and CSS."
 og_image = "og/glossary-elk.png"
 keywords = ["ELK (diagram layout)", "ELK", "Technology", "Glossary", "Tomas Korcak"]
 

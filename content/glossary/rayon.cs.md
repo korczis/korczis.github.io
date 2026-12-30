@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Rayon (technologie)"
+seo_title = "Rayon: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "rayon"
 kind = "technology"
 definition = "Knihovna datového paralelismu pro Rust: z iterátoru udělá paralelní a pool s kradením práce ho rozloží na jádra."
@@ -20,7 +20,8 @@ aliases = ["rayon"]
 reference = { title = "Rayon on docs.rs", url = "https://docs.rs/rayon/" }
 pages = ["work/streamflow.cs.md"]
 related = ["clap", "commit", "crossbeam", "csv", "makefile", "open-source", "opencl", "repository"]
-og_title = "Rayon: slovník"
+og_title = "Rayon: co to je a použití v 1 projektu"
+og_description = "Knihovna datového paralelismu pro Rust: z iterátoru udělá paralelní a pool s kradením práce ho rozloží na jádra. Objevuje se vedle: clap, Commit a Crossbeam."
 og_image = "og/cs-glossary-rayon.png"
 keywords = ["Rayon", "Technologie", "Slovník", "Tomáš Korčák"]
 

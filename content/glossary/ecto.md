@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Ecto (technology)"
+seo_title = "Ecto: definition, sources and 8 projects · Tomas Korcak"
 term = "ecto"
 kind = "technology"
 definition = "Elixir's database toolkit: schemas, changesets that validate data, composable queries and migrations, most often over PostgreSQL."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Ecto documentation", url = "https://hexdocs.pm/ecto/" }
 pages = ["skills/media-forensics.md", "skills/registry-intelligence.md", "work/crisis-map.md", "work/kanec.md", "work/llm.md", "work/prismatic.md", "work/test-elixir.md", "work/the-psycho.md", "work/tosh.md"]
 related = ["elixir", "commit", "css", "javascript", "open-source", "postgresql", "repository", "html"]
-og_title = "Ecto: glossary"
+og_title = "Ecto: what it is, and its use in 8 projects"
+og_description = "Elixir's database toolkit: schemas, changesets that validate data, composable queries and migrations, most often over PostgreSQL. Appears beside Elixir."
 og_image = "og/glossary-ecto.png"
 keywords = ["Ecto", "Technology", "Glossary", "Tomas Korcak"]
 

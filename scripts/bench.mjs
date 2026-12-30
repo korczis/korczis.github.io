@@ -9,10 +9,11 @@
 //                                         data/bench.json does not list exactly these benchmarks
 //        node scripts/bench.mjs --write   measure and write data/bench.json
 // Run `npm run build` first: the depth of the site is measured on public/.
-import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { cliArgs } from './lib/cli.mjs';
-import { contentPages, identity, languages } from './lib/derive.mjs';
+import { contentPages, identity, languages, readToml } from './lib/derive.mjs';
 import { cover, draw } from './lib/post-art.mjs';
 import { feed, isPost, postOf, posts } from './lib/posts.mjs';
 import { profiles } from './lib/tags.mjs';
@@ -44,6 +45,16 @@ export function judge(ledger, benches, now) {
   return findings;
 }
 
+// One card drawn whole, from its text to its PNG, timed by the binary. It has only the
+// clock, so it gives the fastest of seven turns, the one its neighbours disturbed least.
+function socialCard() {
+  const file = join(mkdtempSync(join(tmpdir(), 'bench-')), 'card.json');
+  const { formats, scenes: { repository: { scene, tone } } } = readToml('data/social.toml');
+  const card = { name: 'x', lang: 'en', author: identity().author, address: identity().host, title: 'A project of this site', description: 'What it does, said in one whole sentence.', pills: [], scene: { kind: scene, seed: '/', tone, shares: [0.6, 0.4] } };
+  writeFileSync(file, JSON.stringify({ formats: formats.slice(0, 1).map(({ id, suffix, width, height, max_bytes }) => ({ id, suffix, width, height, max_bytes })), max_total: 1, cards: [card] }));
+  return Number(shell([join(ROOT, 'target/release/social-card'), file, '--time', '7']).stdout);
+}
+
 // { id, budget (ms), of (what one turn covers), code, measure() -> ms }
 function registry() {
   const pages = contentPages();
@@ -69,6 +80,7 @@ function registry() {
     { id: 'depth_page', budget: 20, code: 'crates/page-depth/src/lib.rs', measure: () => median(() => sample.forEach((request) => { const { error } = ask(core, request); if (error) throw new Error(`depth_page: ${error}`); }), 5) / sample.length },
     // Timed by the binary itself: a child's processor time is not this process's.
     { id: 'project_order', budget: 20, code: 'crates/project-order/src/lib.rs', measure: () => orderCore(ROOT, ['15']) },
+    { id: 'social_card', budget: 400, code: 'crates/social-card/src/lib.rs', measure: () => socialCard() },
     { id: 'release_version', budget: 20, code: 'crates/release-version/src/lib.rs', measure: () => releaseCore(shell, { tags: ['v1.0.0'], commits: Array.from({ length: 200 }, (_, i) => `fix(part): change ${i}`) }, ['15']) },
   ];
 }

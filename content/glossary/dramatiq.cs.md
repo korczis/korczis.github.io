@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Dramatiq (technologie)"
+seo_title = "Dramatiq: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "dramatiq"
 kind = "technology"
 definition = "Knihovna pro úlohy na pozadí v Pythonu nad RabbitMQ nebo Redisem, s opakováním a omezením rychlosti."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Dramatiq documentation", url = "https://dramatiq.io/" }
 pages = ["work/pdf-renderer.cs.md"]
 related = ["commit", "django", "django-rest-framework", "dockerfile", "makefile", "open-source", "poetry", "postgresql"]
-og_title = "Dramatiq: slovník"
+og_title = "Dramatiq: co to je a použití v 1 projektu"
+og_description = "Knihovna pro úlohy na pozadí v Pythonu nad RabbitMQ nebo Redisem, s opakováním a omezením rychlosti. Objevuje se vedle: Commit, Django a Django REST Framework."
 og_image = "og/cs-glossary-dramatiq.png"
 keywords = ["Dramatiq", "Technologie", "Slovník", "Tomáš Korčák"]
 

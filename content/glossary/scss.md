@@ -10,7 +10,7 @@ tags = ["Glossary", "Programming language"]
 
 [extra]
 schema = "term"
-seo_title = "SCSS (programming language)"
+seo_title = "SCSS: definition, sources and 3 projects · Tomas Korcak"
 term = "scss"
 kind = "language"
 definition = "CSS with variables, nesting and mixins, compiled by Sass into plain CSS."
@@ -20,7 +20,8 @@ aliases = ["Sass"]
 reference = { title = "Sass documentation", url = "https://sass-lang.com/documentation/" }
 pages = ["work/gooddata-rails-app.md", "work/korczis-gitlab-io.md", "work/microscratch.md"]
 related = ["commit", "css", "open-source", "repository", "javascript", "sqlite", "static-site-generator", "bootstrap"]
-og_title = "SCSS: glossary"
+og_title = "SCSS: what it is, and its use in 3 projects"
+og_description = "CSS with variables, nesting and mixins, compiled by Sass into plain CSS. Appears beside Commit, CSS and Open source."
 og_image = "og/glossary-scss.png"
 keywords = ["SCSS", "Programming language", "Glossary", "Tomas Korcak"]
 

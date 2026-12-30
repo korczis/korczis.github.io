@@ -10,7 +10,7 @@ tags = ["Slovník", "Koncept"]
 
 [extra]
 schema = "term"
-seo_title = "Sankční prověrka (koncept)"
+seo_title = "Sankční prověrka: definice, zdroje a použití · Tomáš Korčák"
 term = "sanctions-screening"
 kind = "concept"
 definition = "Kontrola osob a firem proti sankčním seznamům a politicky exponovaným osobám před obchodním vztahem, jak vyžadují pravidla proti praní peněz."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "OpenSanctions documentation", url = "https://www.opensanctions.org/docs/" }
 pages = ["services/_index.cs.md", "services/compliance-screening.cs.md", "skills/_index.cs.md", "skills/sanctions-screening.cs.md"]
 related = ["beneficial-ownership", "contestability", "record-linkage", "regulatory-compliance", "risk-assessment", "service", "skill", "ai-agent"]
-og_title = "Sankční prověrka: slovník"
+og_title = "Sankční prověrka: co to je a kde se používá"
+og_description = "Kontrola osob a firem proti sankčním seznamům a politicky exponovaným osobám před obchodním vztahem, jak vyžadují pravidla proti praní peněz."
 og_image = "og/cs-glossary-sanctions-screening.png"
 keywords = ["Sankční prověrka", "Sanctions screening", "Koncept", "Slovník", "Tomáš Korčák"]
 

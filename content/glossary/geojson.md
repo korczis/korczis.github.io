@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "GeoJSON (technology)"
+seo_title = "GeoJSON: definition, sources and 1 project · Tomas Korcak"
 term = "geojson"
 kind = "technology"
 definition = "A JSON format for geographic features: points, lines and polygons with their properties (RFC 7946)."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "RFC 7946: GeoJSON", url = "https://datatracker.ietf.org/doc/html/rfc7946" }
 pages = ["work/corvidae.md"]
 related = ["commit", "elixir", "markdown", "open-source", "phoenix", "repository", "shell", "tex"]
-og_title = "GeoJSON: glossary"
+og_title = "GeoJSON: what it is, and its use in 1 project"
+og_description = "A JSON format for geographic features: points, lines and polygons with their properties (RFC 7946). Appears beside Commit, Elixir and Markdown."
 og_image = "og/glossary-geojson.png"
 keywords = ["GeoJSON", "Technology", "Glossary", "Tomas Korcak"]
 

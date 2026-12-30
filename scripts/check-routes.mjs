@@ -145,6 +145,7 @@ test('a card of its own: a PNG of 1200x630 this build serves that no other page 
 const URL_A = `${BASE}a/`;
 const URL_CS = `${BASE}cs/a/`;
 const HOME = `${BASE}og-home.png`;
+const LOST = `${BASE}og/404.png`;
 const healthy = (over = {}) => ({
   status: 200, h1: 1, main: 1, overflow: 0, lang: 'en', pictures: [], errors: [],
   head: {
@@ -169,7 +170,7 @@ const CONTEXT = {
     '/tags/one/': { image: `${BASE}og-tags-one.png`, alternates: {} },
   },
   owners: new Map([[`${BASE}og-a.png`, 1], [`${BASE}og-cs-a.png`, 1], [`${BASE}og-b.png`, 1], [`${BASE}og-tags-one.png`, 1], [HOME, 2]]),
-  home: { image: HOME, lang: 'en' },
+  home: { lang: 'en' }, lost: LOST,
 };
 const A = { path: '/a/', url: URL_A, kind: 'indexable', lang: 'en' };
 
@@ -179,7 +180,7 @@ test('a healthy page of every kind passes', () => {
   assert.deepEqual(judgePage(seen, A, CONTEXT), []);
   const tag = healthy({ head: { ...seen.head, canonical: [], alternates: {}, jsonld: [], metas: metas(`${BASE}og-tags-one.png`, { robots: ['noindex, follow'], 'og:url': [`${BASE}tags/one/`] }) } });
   assert.deepEqual(judgePage(tag, { path: '/tags/one/', url: `${BASE}tags/one/`, kind: 'noindex', lang: 'en' }, CONTEXT), []);
-  const missing = healthy({ status: 404, lang: 'cs', head: { ...tag.head, metas: metas(HOME, { robots: ['noindex, follow'] }) } });
+  const missing = healthy({ status: 404, lang: 'cs', head: { ...tag.head, metas: metas(LOST, { robots: ['noindex, follow'] }) } });
   assert.deepEqual(judgePage(missing, { path: `/cs/${MISSING}`, url: `${BASE}cs/${MISSING}`, kind: 'not-found', lang: 'cs' }, CONTEXT), []);
 });
 
@@ -218,6 +219,10 @@ test('every defect of an indexable page is named', () => {
   ];
   for (const w of want) assert.ok(findings.includes(w), `missing: ${w}\n${findings.join('\n')}`);
   assert.ok(findings.some((f) => f.startsWith('JSON-LD does not parse: ')), findings.join('\n'));
+  // A second picture that states no size of its own.
+  const two = healthy();
+  two.head.metas = metas(`${BASE}og-a.png`, { 'og:image': [`${BASE}og-a.png`, `${BASE}og-a-1x1.png`], 'og:image:alt': ['a', 'b'] });
+  assert.deepEqual(judgePage(two, A, CONTEXT), ['type', 'width', 'height'].map((k) => `2 og:image but 1 og:image:${k}`));
   const bare = healthy({ head: { title: 'x', metas: {}, canonical: [], alternates: {}, jsonld: [] } });
   const none = judgePage(bare, A, CONTEXT);
   for (const w of ['no og:image', 'no JSON-LD', 'canonical none, not https://example.test/a/', 'hreflang en names nothing, not this page']) assert.ok(none.includes(w), `missing: ${w}\n${none.join('\n')}`);
@@ -235,7 +240,7 @@ test('a page outside the sitemap and the not-found page are judged for what they
   const missing = { path: `/${MISSING}`, url: `${BASE}${MISSING}`, kind: 'not-found', lang: 'en' };
   const wrong = healthy({ status: 200, head: { title: 't', metas: metas(`${BASE}og-a.png`, { 'og:locale': ['cs_CZ'] }), canonical: [], alternates: {}, jsonld: [] } });
   assert.deepEqual(judgePage(wrong, missing, CONTEXT), [
-    'HTTP 200, not 404', 'og:locale cs_CZ is not of en', `og:image ${BASE}og-a.png is not the landing's card ${HOME}`,
+    'HTTP 200, not 404', 'og:locale cs_CZ is not of en', `og:image ${BASE}og-a.png is not the not-found page's card ${LOST}`,
     'robots "index, follow" lets a page outside the sitemap into the index',
   ]);
 });

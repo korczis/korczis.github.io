@@ -7,7 +7,7 @@ description: robots.txt admits the documented search, user and training agents b
 statement: Admit every agent of data/crawlers.toml in robots.txt; give a sitemap lastmod only from a real date; submit changed pages to IndexNow only after the production verify, never failing the deploy; keep the /hire/ title, description, JSON-LD, the first characters a reader-mode extractor keeps, the top of llms.txt, the markdown twin and resume.json in agreement with the visible page and with each other; re-verify the crawler list against the vendors' pages within max_age_days; and keep check-discoverability.mjs, build-twins.mjs --check, check-seo.mjs, check-profile.mjs, build-llms.mjs --check and the browser audit's hire-reader check passing.
 status: active
 class: blocking
-depends_on: [project.hire-surfaces@1, project.seo-derived@2, project.data-measured@1, project.i18n-everywhere@1, project.ui-quality-gate@1]
+depends_on: [project.hire-surfaces@1, project.seo-derived@3, project.data-measured@1, project.i18n-everywhere@1, project.ui-quality-gate@1]
 tags: [hire, seo, machine-readable, crawlers, llm, honesty]
 
 x-majordomus:

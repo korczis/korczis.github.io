@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Koa (technology)"
+seo_title = "Koa: definition, sources and 1 project · Tomas Korcak"
 term = "koa"
 kind = "technology"
 definition = "A minimal Node.js web framework from the Express team, built on async middleware."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Koa", url = "https://koajs.com/" }
 pages = ["work/brepta.md"]
 related = ["commit", "data-visualisation", "javascript", "nodejs", "open-source", "repository"]
-og_title = "Koa: glossary"
+og_title = "Koa: what it is, and its use in 1 project"
+og_description = "A minimal Node.js web framework from the Express team, built on async middleware. Appears beside Commit, Data visualisation and JavaScript."
 og_image = "og/glossary-koa.png"
 keywords = ["Koa", "Technology", "Glossary", "Tomas Korcak"]
 

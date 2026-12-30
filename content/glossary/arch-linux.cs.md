@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Arch Linux (technologie)"
+seo_title = "Arch Linux: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "arch-linux"
 kind = "technology"
 definition = "Minimalistická linuxová distribuce s průběžnými vydáními, konfigurovaná ručně, se správcem balíčků pacman."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "ArchWiki", url = "https://wiki.archlinux.org/" }
 pages = ["skills/ai-transformation.cs.md", "work/server-archlinux.cs.md"]
 related = ["ansible", "cockpit", "dockerfile", "shell", "ai-agent", "alpine-js", "claude-api", "commit"]
-og_title = "Arch Linux: slovník"
+og_title = "Arch Linux: co to je a použití v 1 projektu"
+og_description = "Minimalistická linuxová distribuce s průběžnými vydáními, konfigurovaná ručně, se správcem balíčků pacman. Objevuje se vedle: Ansible, Cockpit a Dockerfile."
 og_image = "og/cs-glossary-arch-linux.png"
 keywords = ["Arch Linux", "Technologie", "Slovník", "Tomáš Korčák"]
 

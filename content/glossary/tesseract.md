@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Tesseract (technology)"
+seo_title = "Tesseract: definition, sources and use · Tomas Korcak"
 term = "tesseract"
 kind = "technology"
 definition = "An open-source OCR engine that reads text from scanned documents and images in many languages."
@@ -20,7 +20,8 @@ aliases = ["OCR"]
 reference = { title = "Tesseract documentation", url = "https://tesseract-ocr.github.io/" }
 pages = ["_index.md"]
 related = []
-og_title = "Tesseract: glossary"
+og_title = "Tesseract: what it is and where it is used"
+og_description = "An open-source OCR engine that reads text from scanned documents and images in many languages."
 og_image = "og/glossary-tesseract.png"
 keywords = ["Tesseract", "Technology", "Glossary", "Tomas Korcak"]
 

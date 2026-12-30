@@ -10,7 +10,7 @@ tags = ["Slovník", "Programovací jazyk"]
 
 [extra]
 schema = "term"
-seo_title = "SCSS (programovací jazyk)"
+seo_title = "SCSS: definice, zdroje a 3 projekty · Tomáš Korčák"
 term = "scss"
 kind = "language"
 definition = "CSS s proměnnými, vnořováním a mixiny, kompilované nástrojem Sass do běžného CSS."
@@ -20,7 +20,8 @@ aliases = ["Sass"]
 reference = { title = "Sass documentation", url = "https://sass-lang.com/documentation/" }
 pages = ["work/gooddata-rails-app.cs.md", "work/korczis-gitlab-io.cs.md", "work/microscratch.cs.md"]
 related = ["commit", "css", "open-source", "repository", "javascript", "sqlite", "static-site-generator", "bootstrap"]
-og_title = "SCSS: slovník"
+og_title = "SCSS: co to je a použití v 3 projektech"
+og_description = "CSS s proměnnými, vnořováním a mixiny, kompilované nástrojem Sass do běžného CSS. Objevuje se vedle: Commit, CSS a Open source."
 og_image = "og/cs-glossary-scss.png"
 keywords = ["SCSS", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
 

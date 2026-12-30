@@ -10,7 +10,7 @@ tags = ["Glossary", "Programming language"]
 
 [extra]
 schema = "term"
-seo_title = "Smarty (programming language)"
+seo_title = "Smarty: definition, sources and 1 project · Tomas Korcak"
 term = "smarty"
 kind = "language"
 definition = "A template engine for PHP that keeps presentation apart from application logic."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "smarty.net", url = "https://www.smarty.net/" }
 pages = ["work/cluster-kubernetes.md"]
 related = ["commit", "couchbase", "elasticsearch", "etcd", "fluentd", "grafana", "helm", "kibana"]
-og_title = "Smarty: glossary"
+og_title = "Smarty: what it is, and its use in 1 project"
+og_description = "A template engine for PHP that keeps presentation apart from application logic. Appears beside Commit, Couchbase and Elasticsearch."
 og_image = "og/glossary-smarty.png"
 keywords = ["Smarty", "Programming language", "Glossary", "Tomas Korcak"]
 

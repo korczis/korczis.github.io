@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Express (technology)"
+seo_title = "Express: definition, sources and 8 projects · Tomas Korcak"
 term = "express"
 kind = "technology"
 definition = "A minimal web framework for Node.js: routes and middleware for HTTP servers and APIs."
@@ -20,7 +20,8 @@ aliases = ["Express.js"]
 reference = { title = "Express", url = "https://expressjs.com/" }
 pages = ["work/annasabatova-cz.md", "work/apollocrawler-com.md", "work/craftsmen.md", "work/docker-conf2015.md", "work/gooddata-proxy.md", "work/lethe-it.md", "work/microscratch.md", "work/node-proxy-upload.md"]
 related = ["commit", "javascript", "nodejs", "open-source", "repository", "css", "ember-js", "socket-io"]
-og_title = "Express: glossary"
+og_title = "Express: what it is, and its use in 8 projects"
+og_description = "A minimal web framework for Node.js: routes and middleware for HTTP servers and APIs. Appears beside Commit, JavaScript and Node.js."
 og_image = "og/glossary-express.png"
 keywords = ["Express", "Technology", "Glossary", "Tomas Korcak"]
 

@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "React (technologie)"
+seo_title = "React: definice, zdroje a 5 projektů · Tomáš Korčák"
 term = "react"
 kind = "technology"
 definition = "JavaScriptová knihovna pro uživatelská rozhraní skládaná z komponent, které se překreslují podle stavu."
@@ -20,7 +20,8 @@ aliases = ["React.js"]
 reference = { title = "react.dev", url = "https://react.dev/learn" }
 pages = ["projects/systems.cs.md", "work/gooddata-graphql.cs.md", "work/gooddata-proxy.cs.md", "work/homenet-public.cs.md", "work/maze.cs.md", "work/microscratch-react.cs.md", "_index.cs.md"]
 related = ["repository", "commit", "javascript", "open-source", "shell", "css", "html", "apache-echarts"]
-og_title = "React: slovník"
+og_title = "React: co to je a použití v 5 projektech"
+og_description = "JavaScriptová knihovna pro uživatelská rozhraní skládaná z komponent, které se překreslují podle stavu. Objevuje se vedle: Repozitář, Commit a JavaScript."
 og_image = "og/cs-glossary-react.png"
 keywords = ["React", "Technologie", "Slovník", "Tomáš Korčák"]
 

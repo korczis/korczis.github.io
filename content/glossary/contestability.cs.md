@@ -10,7 +10,7 @@ tags = ["Slovník", "Koncept"]
 
 [extra]
 schema = "term"
-seo_title = "Napadnutelnost (koncept)"
+seo_title = "Napadnutelnost: definice, zdroje a použití · Tomáš Korčák"
 term = "contestability"
 kind = "concept"
 definition = "Vlastnost rozhodnutí, které lze zpochybnit: jeho důkazy, předpoklady, nejistota i odpovědná osoba jsou zaznamenané."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "OECD AI principles: accountability", url = "https://oecd.ai/en/dashboards/ai-principles/P9" }
 pages = ["blog/when-silence-means-consent.cs.md", "services/_index.cs.md", "services/ai-engineering-governance.cs.md", "services/compliance-screening.cs.md", "services/decision-support-ai.cs.md", "services/m-and-a.cs.md", "skills/_index.cs.md", "skills/contestable-decisions.cs.md"]
 related = ["service", "ai-agent", "orchestration", "audit-trail", "beneficial-ownership", "decision-support-system", "risk-assessment", "due-diligence"]
-og_title = "Napadnutelnost: slovník"
+og_title = "Napadnutelnost: co to je a kde se používá"
+og_description = "Vlastnost rozhodnutí, které lze zpochybnit: jeho důkazy, předpoklady, nejistota i odpovědná osoba jsou zaznamenané. Objevuje se vedle: Služba a AI agent."
 og_image = "og/cs-glossary-contestability.png"
 keywords = ["Napadnutelnost", "Contestability", "Koncept", "Slovník", "Tomáš Korčák"]
 

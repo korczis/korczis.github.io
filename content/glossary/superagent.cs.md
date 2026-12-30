@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "superagent (technologie)"
+seo_title = "superagent: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "superagent"
 kind = "technology"
 definition = "Malý HTTP klient pro Node.js a prohlížeče se zřetězitelným API pro požadavky, hlavičky a odpovědi."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "superagent documentation", url = "https://ladjs.github.io/superagent/" }
 pages = ["work/microcrawler-js.cs.md", "work/microcrawler-ng.cs.md"]
 related = ["babel", "cheerio", "commit", "gis", "javascript", "nodejs", "open-source", "repository"]
-og_title = "superagent: slovník"
+og_title = "superagent: co to je a použití v 2 projektech"
+og_description = "Malý HTTP klient pro Node.js a prohlížeče se zřetězitelným API pro požadavky, hlavičky a odpovědi. Objevuje se vedle: Babel, Cheerio a Commit."
 og_image = "og/cs-glossary-superagent.png"
 keywords = ["superagent", "Technologie", "Slovník", "Tomáš Korčák"]
 

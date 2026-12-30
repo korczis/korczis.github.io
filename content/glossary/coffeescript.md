@@ -10,7 +10,7 @@ tags = ["Glossary", "Programming language"]
 
 [extra]
 schema = "term"
-seo_title = "CoffeeScript (programming language)"
+seo_title = "CoffeeScript: definition, sources and 1 project · Tomas Korcak"
 term = "coffeescript"
 kind = "language"
 definition = "A small language with a terser syntax that compiles one to one into JavaScript."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "coffeescript.org", url = "https://coffeescript.org/" }
 pages = ["work/gooddata-rails-app.md"]
 related = ["commit", "css", "gis", "javascript", "jquery", "open-source", "repository", "ruby"]
-og_title = "CoffeeScript: glossary"
+og_title = "CoffeeScript: what it is, and its use in 1 project"
+og_description = "A small language with a terser syntax that compiles one to one into JavaScript. Appears beside Commit, CSS and GIS."
 og_image = "og/glossary-coffeescript.png"
 keywords = ["CoffeeScript", "Programming language", "Glossary", "Tomas Korcak"]
 

@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Poetry (technology)"
+seo_title = "Poetry: definition, sources and 1 project · Tomas Korcak"
 term = "poetry"
 kind = "technology"
 definition = "Dependency management and packaging for Python with a lock file and isolated environments."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Poetry documentation", url = "https://python-poetry.org/docs/" }
 pages = ["work/pdf-renderer.md"]
 related = ["commit", "django", "django-rest-framework", "dockerfile", "dramatiq", "makefile", "open-source", "postgresql"]
-og_title = "Poetry: glossary"
+og_title = "Poetry: what it is, and its use in 1 project"
+og_description = "Dependency management and packaging for Python with a lock file and isolated environments. Appears beside Commit, Django and Django REST Framework."
 og_image = "og/glossary-poetry.png"
 keywords = ["Poetry", "Technology", "Glossary", "Tomas Korcak"]
 

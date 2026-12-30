@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Mocha (technologie)"
+seo_title = "Mocha: definice, zdroje a 5 projektů · Tomáš Korčák"
 term = "mocha"
 kind = "technology"
 definition = "Testovací framework JavaScriptu pro Node.js i prohlížeč, se sadami describe/it a asynchronními testy."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Mocha", url = "https://mochajs.org/" }
 pages = ["work/apollocrawler-com.cs.md", "work/craftsmen.cs.md", "work/generator-microscratch.cs.md", "work/generator-the-scratch.cs.md", "work/microcrawler-browser.cs.md"]
 related = ["commit", "javascript", "open-source", "repository", "nodejs", "travis-ci", "css", "ember-js"]
-og_title = "Mocha: slovník"
+og_title = "Mocha: co to je a použití v 5 projektech"
+og_description = "Testovací framework JavaScriptu pro Node.js i prohlížeč, se sadami describe/it a asynchronními testy. Objevuje se vedle: Commit, JavaScript a Open source."
 og_image = "og/cs-glossary-mocha.png"
 keywords = ["Mocha", "Technologie", "Slovník", "Tomáš Korčák"]
 

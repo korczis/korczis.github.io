@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "WebAssembly (technology)"
+seo_title = "WebAssembly: definition, sources and 8 projects · Tomas Korcak"
 term = "webassembly"
 kind = "technology"
 definition = "A portable binary instruction format that runs compiled code from C, C++, Rust and others in the browser at near-native speed."
@@ -20,7 +20,8 @@ aliases = ["Wasm"]
 reference = { title = "MDN: WebAssembly", url = "https://developer.mozilla.org/en-US/docs/WebAssembly" }
 pages = ["academy/_index.md", "academy/a-floor-you-can-prove.md", "blog/guess-first-then-run-both.md", "blog/one-wrong-bit-makes-two.md", "blog/read-the-punch-before-the-filter.md", "blog/unknown-is-not-silence.md", "projects/ai.md", "projects/science.md", "projects/security.md", "work/algoglyph.md", "work/grand-finale.md", "work/kompendium-epistemicke-anihilace.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md", "work/waveglass.md", "work/weapon.md"]
 related = ["rust", "javascript", "rhai", "repository", "alpine-js", "flowbite-pro", "apache-echarts", "html"]
-og_title = "WebAssembly: glossary"
+og_title = "WebAssembly: what it is, and its use in 8 projects"
+og_description = "A portable binary instruction format that runs compiled code from C, C++, Rust and others in the browser at near-native speed. Appears beside Rust."
 og_image = "og/glossary-webassembly.png"
 keywords = ["WebAssembly", "Technology", "Glossary", "Tomas Korcak"]
 

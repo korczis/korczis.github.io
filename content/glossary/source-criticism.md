@@ -10,7 +10,7 @@ tags = ["Glossary", "Concept"]
 
 [extra]
 schema = "term"
-seo_title = "Source criticism (concept)"
+seo_title = "Source criticism: definition, sources and use · Tomas Korcak"
 term = "source-criticism"
 kind = "concept"
 definition = "Judging a source before believing it: who made it, when, how and why, and whether independent sources agree."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Wikipedia: source criticism", url = "https://en.wikipedia.org/wiki/Source_criticism" }
 pages = ["blog/a-receptionist-that-cites-and-waits.md", "blog/perfect-recall-on-five-punches.md", "blog/when-the-docstring-is-wrong.md", "blog/why-would-your-time-be-worth-more.md", "services/_index.md", "services/digital-forensics.md", "services/due-diligence.md", "services/reputation-intelligence.md", "skills/_index.md", "skills/source-reliability.md"]
 related = ["decision-support-system", "service", "blog", "reputation-risk", "risk-assessment", "ai-agent", "attack-surface", "audit-trail"]
-og_title = "Source criticism: glossary"
+og_title = "Source criticism: what it is and where it is used"
+og_description = "Judging a source before believing it: who made it, when, how and why, and whether independent sources agree. Appears beside Decision support system and Service."
 og_image = "og/glossary-source-criticism.png"
 keywords = ["Source criticism", "Concept", "Glossary", "Tomas Korcak"]
 

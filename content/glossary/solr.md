@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Solr (technology)"
+seo_title = "Solr: definition, sources and 3 projects · Tomas Korcak"
 term = "solr"
 kind = "technology"
 definition = "Apache's search server on top of Lucene: full-text search, faceting and indexing behind an HTTP API."
@@ -20,7 +20,8 @@ aliases = ["Apache Solr"]
 reference = { title = "Apache Solr reference guide", url = "https://solr.apache.org/guide/" }
 pages = ["work/apollocrawler-com.md", "work/craftsmen.md", "work/solr-core-minimal.md"]
 related = ["commit", "css", "javascript", "open-source", "repository", "ember-js", "express", "gis"]
-og_title = "Solr: glossary"
+og_title = "Solr: what it is, and its use in 3 projects"
+og_description = "Apache's search server on top of Lucene: full-text search, faceting and indexing behind an HTTP API. Appears beside Commit, CSS and JavaScript."
 og_image = "og/glossary-solr.png"
 keywords = ["Solr", "Technology", "Glossary", "Tomas Korcak"]
 

@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "gRPC (technologie)"
+seo_title = "gRPC: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "grpc"
 kind = "technology"
 definition = "Framework pro vzdálené volání procedur přes HTTP/2 s kontrakty v Protocol Buffers, streamováním a generovanými klienty v mnoha jazycích."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "gRPC documentation", url = "https://grpc.io/docs/" }
 pages = ["skills/chain-of-custody.cs.md", "work/astudo.cs.md", "work/bcnode-old.cs.md"]
 related = ["dockerfile", "javascript", "protobuf", "babel", "commit", "flow", "jest", "libp2p"]
-og_title = "gRPC: slovník"
+og_title = "gRPC: co to je a použití v 2 projektech"
+og_description = "Framework pro vzdálené volání procedur přes HTTP/2 s kontrakty v Protocol Buffers, streamováním a generovanými klienty v mnoha jazycích."
 og_image = "og/cs-glossary-grpc.png"
 keywords = ["gRPC", "Technologie", "Slovník", "Tomáš Korčák"]
 

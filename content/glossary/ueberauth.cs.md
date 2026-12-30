@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Ueberauth (technologie)"
+seo_title = "Ueberauth: definice, zdroje a 3 projekty · Tomáš Korčák"
 term = "ueberauth"
 kind = "technology"
 definition = "Autentizační framework pro Elixir se strategiemi pro poskytovatele OAuth."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Ueberauth documentation", url = "https://hexdocs.pm/ueberauth/" }
 pages = ["work/mapoffacts.cs.md", "work/the-scratch.cs.md", "work/web-spa.cs.md"]
 related = ["commit", "elixir", "elm", "html", "javascript", "open-source", "phoenix", "repository"]
-og_title = "Ueberauth: slovník"
+og_title = "Ueberauth: co to je a použití v 3 projektech"
+og_description = "Autentizační framework pro Elixir se strategiemi pro poskytovatele OAuth. Objevuje se vedle: Commit, Elixir a Elm."
 og_image = "og/cs-glossary-ueberauth.png"
 keywords = ["Ueberauth", "Technologie", "Slovník", "Tomáš Korčák"]
 

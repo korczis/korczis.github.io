@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "CodeMirror (technologie)"
+seo_title = "CodeMirror: definice, zdroje a 2 projekty · Tomáš Korčák"
 term = "codemirror"
 kind = "technology"
 definition = "Editor kódu pro webové stránky, který se skládá z rozšíření: zvýrazňování, čísla řádků, hledání a klávesové zkratky se přidávají podle potřeby."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "codemirror.net", url = "https://codemirror.net/" }
 pages = ["work/algoglyph.cs.md", "work/weapon.cs.md"]
 related = ["alpine-js", "commit", "flowbite-pro", "github-actions", "github-pages", "html", "javascript", "lean"]
-og_title = "CodeMirror: slovník"
+og_title = "CodeMirror: co to je a použití v 2 projektech"
+og_description = "Editor kódu pro webové stránky, který se skládá z rozšíření: zvýrazňování, čísla řádků, hledání a klávesové zkratky se přidávají podle potřeby."
 og_image = "og/cs-glossary-codemirror.png"
 keywords = ["CodeMirror", "Technologie", "Slovník", "Tomáš Korčák"]
 

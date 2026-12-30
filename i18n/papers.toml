@@ -195,6 +195,10 @@ cs = "Odvodit profil každého štítku"
 en = "Put the projects in order"
 cs = "Seřadit projekty"
 
+[bench_social_card]
+en = "Draw one social card"
+cs = "Nakreslit jednu sociální kartu"
+
 [bench_release_version]
 en = "Tell the version of a landing"
 cs = "Určit verzi nasazení"

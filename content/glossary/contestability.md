@@ -10,7 +10,7 @@ tags = ["Glossary", "Concept"]
 
 [extra]
 schema = "term"
-seo_title = "Contestability (concept)"
+seo_title = "Contestability: definition, sources and use · Tomas Korcak"
 term = "contestability"
 kind = "concept"
 definition = "The property of a decision that can be questioned: its evidence, assumptions, uncertainty and the person accountable are on record."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "OECD AI principles: accountability", url = "https://oecd.ai/en/dashboards/ai-principles/P9" }
 pages = ["blog/when-silence-means-consent.md", "services/_index.md", "services/ai-engineering-governance.md", "services/compliance-screening.md", "services/decision-support-ai.md", "services/m-and-a.md", "skills/_index.md", "skills/contestable-decisions.md"]
 related = ["service", "ai-agent", "orchestration", "audit-trail", "beneficial-ownership", "decision-support-system", "risk-assessment", "due-diligence"]
-og_title = "Contestability: glossary"
+og_title = "Contestability: what it is and where it is used"
+og_description = "The property of a decision that can be questioned: its evidence, assumptions, uncertainty and the person accountable are on record. Appears beside Service."
 og_image = "og/glossary-contestability.png"
 keywords = ["Contestability", "Concept", "Glossary", "Tomas Korcak"]
 

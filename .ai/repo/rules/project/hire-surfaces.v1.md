@@ -7,7 +7,7 @@ description: While data/cv.toml [hire] says the owner is available, the name and
 statement: Take the owner's role only from cv.hire.headline (headline_cs in Czech) and availability only from cv.hire.available; put every hire fact in visible text, JSON-LD in parity, llms.txt and resume.json, never only in a comment and never in text hidden from people; link /hire/ from every page's navigation while available; and keep check-profile.mjs, build-llms.mjs --check, build-resume.mjs --check, check-front-matter.mjs and check-seo.mjs passing.
 status: active
 class: blocking
-depends_on: [project.seo-derived@2, project.data-measured@1, project.i18n-everywhere@1]
+depends_on: [project.seo-derived@3, project.data-measured@1, project.i18n-everywhere@1]
 tags: [hire, profile, seo, machine-readable, honesty]
 
 x-majordomus:

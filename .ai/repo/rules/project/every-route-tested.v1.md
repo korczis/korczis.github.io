@@ -7,7 +7,7 @@ description: The Playwright suite in tests/e2e derives one test per route from t
 statement: Give every route of the built site exactly one test in tests/e2e/routes.spec.mjs, derived from the build by scripts/routes.mjs and never listed by hand; keep each test's assertions (status, one rendered h1 and main landmark, the route's language, no console or page error and no failed request to this site, every picture loaded, no horizontal overflow at 390 px, title, description, robots, canonical and og:url naming the route, og:locale, og:image a PNG of this site of 1200x630 that answers and no other page names, every twitter tag, theme-color, JSON-LD that parses, hreflang answered both ways); run the suite in ci.yml validate on the build that deploys and in pages.yml verify against production; keep data/routes.json counting the build; and keep scripts/routes.mjs --check and scripts/check-routes.mjs passing.
 status: active
 class: blocking
-depends_on: [project.seo-derived@2, project.pictures-are-png@1, project.ui-quality-gate@1, project.new-code-tested@1, project.data-measured@1]
+depends_on: [project.seo-derived@3, project.pictures-are-png@1, project.ui-quality-gate@1, project.new-code-tested@1, project.data-measured@1]
 tags: [testing, e2e, playwright, routes, seo, open-graph, enforcement]
 
 x-majordomus:

@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Nominatim (technologie)"
+seo_title = "Nominatim: definice, zdroje a 4 projekty · Tomáš Korčák"
 term = "nominatim"
 kind = "technology"
 definition = "Geokodér OpenStreetMap: převádí adresy na souřadnice a souřadnice zpět na adresy."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Nominatim documentation", url = "https://nominatim.org/release-docs/latest/" }
 pages = ["skills/geospatial-analysis.cs.md", "work/cluster-kubernetes.cs.md", "work/crisis-map.cs.md", "work/docks.cs.md", "work/simple-geocoder.cs.md"]
 related = ["shell", "commit", "open-source", "repository", "dockerfile", "elixir", "postgis", "couchbase"]
-og_title = "Nominatim: slovník"
+og_title = "Nominatim: co to je a použití v 4 projektech"
+og_description = "Geokodér OpenStreetMap: převádí adresy na souřadnice a souřadnice zpět na adresy. Objevuje se vedle: Shell, Commit a Open source."
 og_image = "og/cs-glossary-nominatim.png"
 keywords = ["Nominatim", "Technologie", "Slovník", "Tomáš Korčák"]
 

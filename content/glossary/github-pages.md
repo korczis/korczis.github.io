@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "GitHub Pages (technology)"
+seo_title = "GitHub Pages: definition, sources and 30 projects · Tomas Korcak"
 term = "github-pages"
 kind = "technology"
 definition = "GitHub's hosting for static websites, deployed from a repository; this site and most project sites live there."
@@ -20,7 +20,8 @@ aliases = ["github-pages"]
 reference = { title = "GitHub Pages documentation", url = "https://docs.github.com/en/pages" }
 pages = ["interfaces.md", "production.md", "services/_index.md", "skills/_index.md", "skills/audit-trail.md", "skills/compliance-mapping.md", "skills/geospatial-analysis.md", "skills/interactive-visualisation.md", "skills/knowledge-graph.md", "skills/llm-agents.md", "skills/narrative-analysis.md", "skills/orchestration.md", "skills/osint-investigation.md", "skills/policy-as-code.md", "skills/registry-intelligence.md", "stack.md", "work/algoglyph.md", "work/apollon.md", "work/astronomists.md", "work/bubbler.md", "work/catharsis-as-a-service.md", "work/crisis-map.md", "work/csv2psql.md", "work/data-atlas.md", "work/grand-finale.md", "work/homenet-public.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-com.md", "work/korczis-github-io.md", "work/majordomus-reel.md", "work/masscan.md", "work/maze-rs.md", "work/nette-benchmark.md", "work/oscilla.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/prismatic-blog.md", "work/prismatic-boxer.md", "work/prismatic-flipperzero.md", "work/prismatic-majordomus.md", "work/prismatic-site.md", "work/sig.md", "work/sonic-playground.md", "work/u-tygra.md", "work/vomaste-cz.md", "work/waveglass.md", "work/weapon.md", "work/znojemska-trzni-ochrana.md"]
 related = ["javascript", "html", "flowbite-pro", "github-actions", "playwright", "alpine-js", "tailwind-css", "commit"]
-og_title = "GitHub Pages: glossary"
+og_title = "GitHub Pages: what it is, and its use in 30 projects"
+og_description = "GitHub's hosting for static websites, deployed from a repository; this site and most project sites live there. Appears beside JavaScript, HTML and Flowbite Pro."
 og_image = "og/glossary-github-pages.png"
 keywords = ["GitHub Pages", "Technology", "Glossary", "Tomas Korcak"]
 

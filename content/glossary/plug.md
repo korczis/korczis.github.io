@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Plug (technology)"
+seo_title = "Plug: definition, sources and 3 projects · Tomas Korcak"
 term = "plug"
 kind = "technology"
 definition = "Elixir's specification of composable modules for web applications; Phoenix's request pipeline is built from plugs."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Plug documentation", url = "https://hexdocs.pm/plug/" }
 pages = ["work/el-magico-cache.md", "work/job-processor.md", "work/rest-hello-world-benchmark.md"]
 related = ["commit", "cowboy", "elixir", "open-source", "repository", "erlang", "html", "makefile"]
-og_title = "Plug: glossary"
+og_title = "Plug: what it is, and its use in 3 projects"
+og_description = "Elixir's specification of composable modules for web applications; Phoenix's request pipeline is built from plugs. Appears beside Commit, Cowboy and Elixir."
 og_image = "og/glossary-plug.png"
 keywords = ["Plug", "Technology", "Glossary", "Tomas Korcak"]
 

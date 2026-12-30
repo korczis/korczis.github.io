@@ -10,7 +10,7 @@ tags = ["Glossary", "Programming language"]
 
 [extra]
 schema = "term"
-seo_title = "TeX (programming language)"
+seo_title = "TeX: definition, sources and 1 project · Tomas Korcak"
 term = "tex"
 kind = "language"
 definition = "A typesetting language for documents and mathematics; LaTeX is the macro package most documents are written in."
@@ -20,7 +20,8 @@ aliases = ["LaTeX"]
 reference = { title = "LaTeX project", url = "https://www.latex-project.org/about/" }
 pages = ["projects/tools.md", "work/corvidae.md"]
 related = ["elixir", "open-source", "repository", "shell", "commit", "cpp", "csharp", "geojson"]
-og_title = "TeX: glossary"
+og_title = "TeX: what it is, and its use in 1 project"
+og_description = "A typesetting language for documents and mathematics; LaTeX is the macro package most documents are written in. Appears beside Elixir and Open source."
 og_image = "og/glossary-tex.png"
 keywords = ["TeX", "Programming language", "Glossary", "Tomas Korcak"]
 

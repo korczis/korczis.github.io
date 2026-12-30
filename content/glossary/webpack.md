@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "webpack (technology)"
+seo_title = "webpack: definition, sources and 11 projects · Tomas Korcak"
 term = "webpack"
 kind = "technology"
 definition = "A bundler that follows a JavaScript application's imports and packs its modules, styles and assets into files a browser loads."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "webpack documentation", url = "https://webpack.js.org/concepts/" }
 pages = ["work/bcnode-old.md", "work/czech-stats.md", "work/gooddata-proxy.md", "work/kanec.md", "work/mapoffacts.md", "work/microcrawler-browser.md", "work/peg-loader.md", "work/peg-parser.md", "work/the-scratch.md", "work/tosh.md", "work/web-spa.md"]
 related = ["commit", "javascript", "open-source", "repository", "html", "elixir", "phoenix", "babel"]
-og_title = "webpack: glossary"
+og_title = "webpack: what it is, and its use in 11 projects"
+og_description = "A bundler that follows a JavaScript application's imports and packs its modules, styles and assets into files a browser loads. Appears beside Commit."
 og_image = "og/glossary-webpack.png"
 keywords = ["webpack", "Technology", "Glossary", "Tomas Korcak"]
 

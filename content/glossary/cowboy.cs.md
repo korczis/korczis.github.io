@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Cowboy (technologie)"
+seo_title = "Cowboy: definice, zdroje a 4 projekty · Tomáš Korčák"
 term = "cowboy"
 kind = "technology"
 definition = "HTTP a WebSocket server pro Erlang a Elixir; Phoenix přes něj obsluhuje své požadavky."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Cowboy User Guide", url = "https://ninenines.eu/docs/en/cowboy/2.12/guide/" }
 pages = ["work/el-magico-cache.cs.md", "work/job-processor.cs.md", "work/kanec.cs.md", "work/rest-hello-world-benchmark.cs.md"]
 related = ["commit", "elixir", "open-source", "repository", "html", "plug", "css", "erlang"]
-og_title = "Cowboy: slovník"
+og_title = "Cowboy: co to je a použití v 4 projektech"
+og_description = "HTTP a WebSocket server pro Erlang a Elixir; Phoenix přes něj obsluhuje své požadavky. Objevuje se vedle: Commit, Elixir a Open source."
 og_image = "og/cs-glossary-cowboy.png"
 keywords = ["Cowboy", "Technologie", "Slovník", "Tomáš Korčák"]
 

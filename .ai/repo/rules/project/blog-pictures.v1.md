@@ -7,7 +7,7 @@ description: A post's cover, social card, alt text, preview labels and feed entr
 statement: Never add or name a picture for a post by hand; change the post's text or the drawing in scripts/lib/post-art.mjs and run npm run derive; keep each post's picture its own in every language, with an alt text that says what it shows, no label cut and every bar as long as its number; keep the posts that link a project on that project's page and the projects, posts and commits a post links beside the post; await every property a test states; and keep the posts-lib, posts, og and og-site gates passing.
 status: active
 class: blocking
-depends_on: [project.blog-bilingual@1, project.seo-derived@2, project.pictures-are-png@1, project.everything-interlinked@1, project.data-measured@1, project.new-code-tested@1]
+depends_on: [project.blog-bilingual@1, project.seo-derived@3, project.pictures-are-png@1, project.everything-interlinked@1, project.data-measured@1, project.new-code-tested@1]
 tags: [blog, pictures, open-graph, seo, derived, property-tests, benchmarks]
 
 x-majordomus:
@@ -32,7 +32,7 @@ files saw thirty-two pictures. A reader saw one.
   glance, a table with a column of numbers, a table of words, a code block, the outline with each
   section as long as its share of the words. There is no front-matter key for a picture.
 - **One figure, every surface.** The cover (`static/covers/<post>.svg`), the social card
-  (`static/og/*blog-<post>.png`), `og:image:alt`, `twitter:image:alt`, the JSON-LD caption and the
+  (`og/*blog-<post>.png`, in every format), `og:image:alt`, `twitter:image:alt`, the JSON-LD caption and the
   JSON Feed (`/feed.json`, `/cs/feed.json`) come from the same `postOf()`.
 - **It is honest.** A bar is as long as its number; series of another order keep their own scale; a
   value is printed beside its bar. A flowchart shows every label whole or is drawn as its shape.

@@ -10,7 +10,7 @@ tags = ["Slovník", "Programovací jazyk"]
 
 [extra]
 schema = "term"
-seo_title = "C++ (programovací jazyk)"
+seo_title = "C++: definice, zdroje a 8 projektů · Tomáš Korčák"
 term = "cpp"
 kind = "language"
 definition = "C s třídami, šablonami a abstrakcemi, které za běhu nic nestojí; tam, kde záleží na rychlosti."
@@ -20,7 +20,8 @@ aliases = ["C++11"]
 reference = { title = "cppreference.com", url = "https://en.cppreference.com/" }
 pages = ["projects/learning.cs.md", "projects/science.cs.md", "projects/security.cs.md", "projects/tools.cs.md", "work/algorithms-ruby.cs.md", "work/algorithms.cs.md", "work/happ.cs.md", "work/icave.cs.md", "work/nosqlight.cs.md", "work/peacemaker.cs.md", "work/skull-cpp.cs.md", "work/skull-emscripten.cs.md"]
 related = ["repository", "open-source", "commit", "c", "cmake", "javascript", "rust", "elixir"]
-og_title = "C++: slovník"
+og_title = "C++: co to je a použití v 8 projektech"
+og_description = "C s třídami, šablonami a abstrakcemi, které za běhu nic nestojí; tam, kde záleží na rychlosti. Objevuje se vedle: Repozitář, Open source a Commit."
 og_image = "og/cs-glossary-cpp.png"
 keywords = ["C++", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
 

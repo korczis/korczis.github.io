@@ -10,7 +10,7 @@ tags = ["Slovník", "Koncept"]
 
 [extra]
 schema = "term"
-seo_title = "Ztotožnění subjektů (koncept)"
+seo_title = "Ztotožnění subjektů: definice, zdroje a použití · Tomáš Korčák"
 term = "record-linkage"
 kind = "concept"
 definition = "Hledání záznamů napříč zdroji, které se týkají téže firmy nebo osoby, nejdřív podle společných identifikátorů, pak podle podobných jmen a adres."
@@ -20,7 +20,8 @@ aliases = ["record linkage"]
 reference = { title = "Record linkage (Wikipedia)", url = "https://en.wikipedia.org/wiki/Record_linkage" }
 pages = ["cases/_index.cs.md", "cases/financial-group.cs.md", "cases/real-estate.cs.md", "projects/security.cs.md", "services/_index.cs.md", "services/compliance-screening.cs.md", "services/continuous-monitoring.cs.md", "services/digital-investigation.cs.md", "services/due-diligence.cs.md", "skills/_index.cs.md", "skills/entity-resolution.cs.md", "work/grand-finale.cs.md", "work/magic.cs.md", "work/masscan.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/peacemaker.cs.md", "work/prismatic-site.cs.md", "work/ratnet.cs.md", "work/weapon.cs.md", "work/zlown.cs.md"]
 related = ["risk-assessment", "decision-support-system", "due-diligence", "osint", "audit-trail", "insolvency", "knowledge-graph", "mergers-and-acquisitions"]
-og_title = "Ztotožnění subjektů: slovník"
+og_title = "Ztotožnění subjektů: co to je a kde se používá"
+og_description = "Hledání záznamů napříč zdroji, které se týkají téže firmy nebo osoby, nejdřív podle společných identifikátorů, pak podle podobných jmen a adres."
 og_image = "og/cs-glossary-record-linkage.png"
 keywords = ["Ztotožnění subjektů", "Entity resolution", "Koncept", "Slovník", "Tomáš Korčák"]
 

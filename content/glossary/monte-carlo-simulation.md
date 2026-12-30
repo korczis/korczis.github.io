@@ -10,7 +10,7 @@ tags = ["Glossary", "Concept"]
 
 [extra]
 schema = "term"
-seo_title = "Monte Carlo simulation (concept)"
+seo_title = "Monte Carlo simulation: definition · Tomas Korcak"
 term = "monte-carlo-simulation"
 kind = "concept"
 definition = "Estimating an uncertain outcome by sampling its inputs many times and reading the distribution of the results."
@@ -20,7 +20,8 @@ aliases = ["Monte Carlo"]
 reference = { title = "Wikipedia: Monte Carlo method", url = "https://en.wikipedia.org/wiki/Monte_Carlo_method" }
 pages = ["blog/perfect-recall-on-five-punches.md", "blog/the-maze-that-filtered-itself-slow.md", "services/m-and-a.md"]
 related = ["blog", "beneficial-ownership", "contestability", "decision-support-system", "due-diligence", "elixir", "financial-statement-analysis", "market-intelligence"]
-og_title = "Monte Carlo simulation: glossary"
+og_title = "Monte Carlo simulation: what it is and where it is used"
+og_description = "Estimating an uncertain outcome by sampling its inputs many times and reading the distribution of the results. Appears beside Blog and Beneficial ownership."
 og_image = "og/glossary-monte-carlo-simulation.png"
 keywords = ["Monte Carlo simulation", "Concept", "Glossary", "Tomas Korcak"]
 

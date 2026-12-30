@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Ecto (technologie)"
+seo_title = "Ecto: definice, zdroje a 8 projektů · Tomáš Korčák"
 term = "ecto"
 kind = "technology"
 definition = "Databázová sada nástrojů Elixiru: schémata, changesety ověřující data, skládatelné dotazy a migrace, nejčastěji nad PostgreSQL."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Ecto documentation", url = "https://hexdocs.pm/ecto/" }
 pages = ["skills/media-forensics.cs.md", "skills/registry-intelligence.cs.md", "work/crisis-map.cs.md", "work/kanec.cs.md", "work/llm.cs.md", "work/prismatic.cs.md", "work/test-elixir.cs.md", "work/the-psycho.cs.md", "work/tosh.cs.md"]
 related = ["elixir", "commit", "css", "javascript", "open-source", "postgresql", "repository", "html"]
-og_title = "Ecto: slovník"
+og_title = "Ecto: co to je a použití v 8 projektech"
+og_description = "Databázová sada nástrojů Elixiru: schémata, changesety ověřující data, skládatelné dotazy a migrace, nejčastěji nad PostgreSQL. Objevuje se vedle: Elixir."
 og_image = "og/cs-glossary-ecto.png"
 keywords = ["Ecto", "Technologie", "Slovník", "Tomáš Korčák"]
 

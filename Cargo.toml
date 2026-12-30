@@ -2,7 +2,7 @@
 # page that shows it (rule project.rust-core). One lockfile, crates.io only.
 [workspace]
 resolver = "2"
-members = ["crates/page-depth", "crates/project-order", "crates/release-version"]
+members = ["crates/page-depth", "crates/project-order", "crates/release-version", "crates/social-card"]
 
 [profile.release]
 opt-level = "s"
@@ -12,3 +12,26 @@ panic = "abort"
 
 [profile.dev]
 opt-level = 1
+
+# Drawing is the one heavy job here: thousands of pictures a build, so its crates are built for speed.
+[profile.release.package]
+social-card = { opt-level = 3 }
+resvg = { opt-level = 3 }
+usvg = { opt-level = 3 }
+tiny-skia = { opt-level = 3 }
+tiny-skia-path = { opt-level = 3 }
+png = { opt-level = 3 }
+miniz_oxide = { opt-level = 3 }
+rustybuzz = { opt-level = 3 }
+ttf-parser = { opt-level = 3 }
+
+# The tests draw real pictures too: the libraries that do it are optimised there as well.
+[profile.dev.package]
+resvg = { opt-level = 2 }
+usvg = { opt-level = 2 }
+tiny-skia = { opt-level = 2 }
+tiny-skia-path = { opt-level = 2 }
+png = { opt-level = 2 }
+miniz_oxide = { opt-level = 2 }
+rustybuzz = { opt-level = 2 }
+ttf-parser = { opt-level = 2 }

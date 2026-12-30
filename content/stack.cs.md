@@ -7,6 +7,7 @@ path = "cs/stack"
 [extra]
 article_title = "Proč jeden stack"
 terms = ["flowbite-pro", "tailwind-css", "alpine-js", "apache-echarts", "chart-js", "cytoscape-js", "d3", "p5-js", "zola", "majordomus", "github-pages", "i18n"]
+seo_title = "Stack: nástroje a postupy za každým projektem · Tomáš Korčák"
 og_title = "Jeden stack, všude stejně."
 og_image = "og/cs-stack.png"
 schema = "about"

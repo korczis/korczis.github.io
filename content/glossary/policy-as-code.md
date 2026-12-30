@@ -10,7 +10,7 @@ tags = ["Glossary", "Concept"]
 
 [extra]
 schema = "term"
-seo_title = "Policy as code (concept)"
+seo_title = "Policy as code: definition, sources and use · Tomas Korcak"
 term = "policy-as-code"
 kind = "concept"
 definition = "Rules kept as code beside what they govern, checked automatically on every change instead of read and remembered."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Open Policy Agent: policy as code", url = "https://www.openpolicyagent.org/docs/latest/" }
 pages = ["academy/a-list-that-only-shrinks.md", "blog/one-machine-more.md", "blog/the-gate-that-demanded-the-leak.md", "quality.md", "services/_index.md", "services/ai-engineering-governance.md", "skills/_index.md", "skills/policy-as-code.md"]
 related = ["github-actions", "javascript", "ai-agent", "alpine-js", "attack-surface", "audit-trail", "contestability", "data-visualisation"]
-og_title = "Policy as code: glossary"
+og_title = "Policy as code: what it is and where it is used"
+og_description = "Rules kept as code beside what they govern, checked automatically on every change instead of read and remembered. Appears beside GitHub Actions and JavaScript."
 og_image = "og/glossary-policy-as-code.png"
 keywords = ["Policy as code", "Concept", "Glossary", "Tomas Korcak"]
 

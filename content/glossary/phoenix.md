@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Phoenix (technology)"
+seo_title = "Phoenix: definition, sources and 23 projects · Tomas Korcak"
 term = "phoenix"
 kind = "technology"
 definition = "Elixir's web framework; LiveView renders interactive pages on the server and pushes only the changes over a socket."
@@ -20,7 +20,8 @@ aliases = ["Phoenix LiveView", "LiveView", "phoenix_live_view", "Phoenix LiveDas
 reference = { title = "Phoenix Framework", url = "https://www.phoenixframework.org/" }
 pages = ["services/attack-surface.md", "services/continuous-monitoring.md", "services/decision-support-ai.md", "services/due-diligence.md", "services/m-and-a.md", "services/reputation-intelligence.md", "work/astudo.md", "work/corvidae.md", "work/crisis-map.md", "work/czech-stats.md", "work/dj-schnapps.md", "work/edna.md", "work/gooddata-graphql.md", "work/happ.md", "work/hydra.md", "work/kanec.md", "work/korczis-gitlab-io.md", "work/magic.md", "work/mapoffacts.md", "work/maze.md", "work/mindscape.md", "work/prismatic.md", "work/rest-hello-world-benchmark.md", "work/test-elixir.md", "work/the-psycho.md", "work/the-scratch.md", "work/tosh.md", "work/web-spa.md", "work/zaas.md"]
 related = ["elixir", "commit", "open-source", "repository", "javascript", "html", "css", "postgresql"]
-og_title = "Phoenix: glossary"
+og_title = "Phoenix: what it is, and its use in 23 projects"
+og_description = "Elixir's web framework; LiveView renders interactive pages on the server and pushes only the changes over a socket. Appears beside Elixir and Commit."
 og_image = "og/glossary-phoenix.png"
 keywords = ["Phoenix", "Technology", "Glossary", "Tomas Korcak"]
 

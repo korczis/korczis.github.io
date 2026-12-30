@@ -10,7 +10,7 @@ tags = ["Glossary", "Programming language"]
 
 [extra]
 schema = "term"
-seo_title = "Squirrel (programming language)"
+seo_title = "Squirrel: definition, sources and 1 project · Tomas Korcak"
 term = "squirrel"
 kind = "language"
 definition = "A small embeddable scripting language; OpenTTD runs its AI players and game scripts in it."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Squirrel on GitHub", url = "https://github.com/albertodemichelis/squirrel" }
 pages = ["blog/the-locomotive-without-power.md", "work/openttd-prismatic-bridge.md"]
 related = ["open-source", "blog", "commit", "data-visualisation", "decision-support-system", "fastapi", "flowbite-pro", "html"]
-og_title = "Squirrel: glossary"
+og_title = "Squirrel: what it is, and its use in 1 project"
+og_description = "A small embeddable scripting language; OpenTTD runs its AI players and game scripts in it. Appears beside Open source, Blog and Commit."
 og_image = "og/glossary-squirrel.png"
 keywords = ["Squirrel", "Programming language", "Glossary", "Tomas Korcak"]
 

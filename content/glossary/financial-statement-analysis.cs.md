@@ -10,7 +10,7 @@ tags = ["Slovník", "Koncept"]
 
 [extra]
 schema = "term"
-seo_title = "Analýza účetních výkazů (koncept)"
+seo_title = "Analýza účetních výkazů: definice · Tomáš Korčák"
 term = "financial-statement-analysis"
 kind = "concept"
 definition = "Čtení zdraví firmy z rozvahy, výsledovky a cash flow: ukazatele, trendy a to, co neříkají."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "IFRS: financial statements", url = "https://www.ifrs.org/issued-standards/list-of-standards/ias-1-presentation-of-financial-statements/" }
 pages = ["services/_index.cs.md", "services/due-diligence.cs.md", "services/m-and-a.cs.md", "skills/_index.cs.md", "skills/financial-analysis.cs.md"]
 related = ["beneficial-ownership", "decision-support-system", "due-diligence", "risk-assessment", "service", "contestability", "market-intelligence", "mergers-and-acquisitions"]
-og_title = "Analýza účetních výkazů: slovník"
+og_title = "Analýza účetních výkazů: co to je a kde se používá"
+og_description = "Čtení zdraví firmy z rozvahy, výsledovky a cash flow: ukazatele, trendy a to, co neříkají. Objevuje se vedle: Skutečné vlastnictví."
 og_image = "og/cs-glossary-financial-statement-analysis.png"
 keywords = ["Analýza účetních výkazů", "Financial statement analysis", "Koncept", "Slovník", "Tomáš Korčák"]
 

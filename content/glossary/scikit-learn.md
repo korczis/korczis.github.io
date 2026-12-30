@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "scikit-learn (technology)"
+seo_title = "scikit-learn: definition, sources and 1 project · Tomas Korcak"
 term = "scikit-learn"
 kind = "technology"
 definition = "The Python library for classical machine learning: classification, regression, clustering and model evaluation."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "scikit-learn user guide", url = "https://scikit-learn.org/stable/user_guide.html" }
 pages = ["work/docker-datasciencetoolbox.md"]
 related = ["commit", "dockerfile", "go", "java", "jq", "nodejs", "numpy", "open-source"]
-og_title = "scikit-learn: glossary"
+og_title = "scikit-learn: what it is, and its use in 1 project"
+og_description = "The Python library for classical machine learning: classification, regression, clustering and model evaluation. Appears beside Commit, Dockerfile and Go."
 og_image = "og/glossary-scikit-learn.png"
 keywords = ["scikit-learn", "Technology", "Glossary", "Tomas Korcak"]
 

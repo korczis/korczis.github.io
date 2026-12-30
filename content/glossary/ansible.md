@@ -10,7 +10,7 @@ tags = ["Glossary", "Technology"]
 
 [extra]
 schema = "term"
-seo_title = "Ansible (technology)"
+seo_title = "Ansible: definition, sources and 5 projects · Tomas Korcak"
 term = "ansible"
 kind = "technology"
 definition = "An agentless automation tool that configures servers over SSH from declarative YAML playbooks."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Ansible documentation", url = "https://docs.ansible.com/" }
 pages = ["skills/ai-transformation.md", "work/k8s-orbis-pictus.md", "work/server-ansible.md", "work/server-archlinux.md", "work/server-atomic.md", "work/server-nixos.md"]
 related = ["commit", "dockerfile", "open-source", "repository", "shell", "cockpit", "arch-linux", "fail2ban"]
-og_title = "Ansible: glossary"
+og_title = "Ansible: what it is, and its use in 5 projects"
+og_description = "An agentless automation tool that configures servers over SSH from declarative YAML playbooks. Appears beside Commit, Dockerfile and Open source."
 og_image = "og/glossary-ansible.png"
 keywords = ["Ansible", "Technology", "Glossary", "Tomas Korcak"]
 

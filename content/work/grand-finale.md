@@ -12,7 +12,7 @@ tags = ["Security and OSINT", "Rust", "JavaScript", "HTML"]
 [extra]
 repo = "grand-finale"
 seo_title = "Grand Finale: Security and OSINT in Rust, 2026 · Tomas Korcak"
-og_title = "Grand Finale: Actions you authorize in advance, run after loss of contact"
+og_title = "Grand Finale: Actions you authorize in advance"
 og_description = "Actions you authorize in advance, run after loss of contact, simulated end to end. Live site. Source on GitHub. Supervised by Majordomus."
 og_image = "og/work-grand-finale.png"
 schema = "project"

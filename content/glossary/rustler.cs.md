@@ -10,7 +10,7 @@ tags = ["Slovník", "Technologie"]
 
 [extra]
 schema = "term"
-seo_title = "Rustler (technologie)"
+seo_title = "Rustler: definice, zdroje a 9 projektů · Tomáš Korčák"
 term = "rustler"
 kind = "technology"
 definition = "Knihovna pro psaní nativních funkcí Erlangu (NIF) v Rustu, díky které může kód v Elixiru volat rychlý a paměťově bezpečný Rust."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "Rustler on GitHub", url = "https://github.com/rusterlium/rustler" }
 pages = ["work/astudo.cs.md", "work/gauc-ex.cs.md", "work/korczis-gitlab-io.cs.md", "work/magic.cs.md", "work/meili-rsex.cs.md", "work/rustler-mix.cs.md", "work/rustler-test.cs.md", "work/the-scratch.cs.md", "work/zaas.cs.md"]
 related = ["commit", "elixir", "open-source", "repository", "rust", "phoenix", "javascript", "elm"]
-og_title = "Rustler: slovník"
+og_title = "Rustler: co to je a použití v 9 projektech"
+og_description = "Knihovna pro psaní nativních funkcí Erlangu (NIF) v Rustu, díky které může kód v Elixiru volat rychlý a paměťově bezpečný Rust. Objevuje se vedle: Commit."
 og_image = "og/cs-glossary-rustler.png"
 keywords = ["Rustler", "Technologie", "Slovník", "Tomáš Korčák"]
 

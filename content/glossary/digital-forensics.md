@@ -10,7 +10,7 @@ tags = ["Glossary", "Concept"]
 
 [extra]
 schema = "term"
-seo_title = "Digital forensics (concept)"
+seo_title = "Digital forensics: definition, sources and use · Tomas Korcak"
 term = "digital-forensics"
 kind = "concept"
 definition = "Recovering and examining digital evidence so that what it shows, and how it was obtained, holds up when challenged."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "NIST: digital forensics", url = "https://www.nist.gov/digital-evidence" }
 pages = ["services/_index.md", "services/digital-forensics.md", "services/digital-investigation.md", "skills/_index.md", "skills/media-forensics.md"]
 related = ["attack-surface", "service", "audit-trail", "beneficial-ownership", "chain-of-custody", "change-detection", "elixir", "knowledge-graph"]
-og_title = "Digital forensics: glossary"
+og_title = "Digital forensics: what it is and where it is used"
+og_description = "Recovering and examining digital evidence so that what it shows, and how it was obtained, holds up when challenged. Appears beside Attack surface and Service."
 og_image = "og/glossary-digital-forensics.png"
 keywords = ["Digital forensics", "Concept", "Glossary", "Tomas Korcak"]
 

@@ -10,7 +10,7 @@ tags = ["Slovník", "Programovací jazyk"]
 
 [extra]
 schema = "term"
-seo_title = "CoffeeScript (programovací jazyk)"
+seo_title = "CoffeeScript: definice, zdroje a 1 projekt · Tomáš Korčák"
 term = "coffeescript"
 kind = "language"
 definition = "Malý jazyk se stručnější syntaxí, který se překládá přímo do JavaScriptu."
@@ -20,7 +20,8 @@ aliases = []
 reference = { title = "coffeescript.org", url = "https://coffeescript.org/" }
 pages = ["work/gooddata-rails-app.cs.md"]
 related = ["commit", "css", "gis", "javascript", "jquery", "open-source", "repository", "ruby"]
-og_title = "CoffeeScript: slovník"
+og_title = "CoffeeScript: co to je a použití v 1 projektu"
+og_description = "Malý jazyk se stručnější syntaxí, který se překládá přímo do JavaScriptu. Objevuje se vedle: Commit, CSS a GIS."
 og_image = "og/cs-glossary-coffeescript.png"
 keywords = ["CoffeeScript", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
 
