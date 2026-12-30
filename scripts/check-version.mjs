@@ -12,6 +12,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { after, test } from 'node:test';
 import { cliArgs } from './lib/cli.mjs';
+import { scratchEnv } from './lib/scratch.mjs';
 import { main, next, served, shell, stamp, tag } from './version.mjs';
 
 if (!process.env.NODE_TEST_CONTEXT) cliArgs();
@@ -19,8 +20,8 @@ const ROOT = join(import.meta.dirname, '..');
 const scratch = mkdtempSync(join(tmpdir(), 'version-'));
 after(() => rmSync(scratch, { recursive: true }));
 
-// A git of its own: no hook, signature or variable of the caller's repository reaches it.
-const env = { ...Object.fromEntries(Object.entries(process.env).filter(([k]) => !k.startsWith('GIT_'))), GIT_CONFIG_GLOBAL: '/dev/null', GIT_CONFIG_NOSYSTEM: '1' };
+// A git of its own: no variable or setting of the caller's repository reaches it.
+const env = scratchEnv({ GIT_CONFIG_GLOBAL: '/dev/null', GIT_CONFIG_NOSYSTEM: '1' });
 const inside = (dir) => ([cmd, ...args], input) => {
   const r = spawnSync(cmd, args, { cwd: dir, env, input, encoding: 'utf8' });
   return { status: r.status, stdout: r.stdout, stderr: r.stderr };
