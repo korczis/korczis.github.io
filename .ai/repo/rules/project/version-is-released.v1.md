@@ -38,6 +38,11 @@ ADR 0007. Nothing made a tag, nothing refused its absence and no page showed a v
   the verdict of Verify production, which `scripts/done.mjs` asks for as well.
 - **Never moved, never back.** A tag on another commit fails the run. A commit that does not contain
   the newest release is refused before it builds, so an old run started again cannot take the site back.
+  GitHub holds it as well: the ruleset "v*: a published version is neither moved nor deleted" refuses
+  both to everyone and leaves creation free (a quorum of three for the owner, 2026-12-30).
+- **A wrong tag has one way out.** A `v*` tag made by hand stops every release when it is off
+  master's line, and is the base of the next version when it is on it. Only the owner removes one:
+  disable the ruleset in the repository's settings, delete the tag, enable the ruleset again.
 
 A site has no typed contract to measure, so the commits decide the level (Majordomus measures its
 public surface instead). Mark a removed page or a changed JSON shape with `!`.

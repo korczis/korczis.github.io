@@ -454,6 +454,8 @@ These are set through the GitHub API (`gh api`), not in files:
 - Pages: `build_type: workflow`, HTTPS enforced;
 - secret scanning with push protection, Dependabot alerts and security fixes (and
   `.github/dependabot.yml` for weekly grouped updates);
+- ruleset "v*: a published version is neither moved nor deleted", which blocks deleting a version tag and
+  moving it (rule `project.version-is-released`);
 - ruleset "master: history is append-only", which blocks deleting `master` and force-pushing to it;
 - secrets `MAJORDOMUS_KIT_EVIDENCE_FLOWBITE_PRO` and `NDA_DENYLIST` (for Actions, and for
   Dependabot so its pull requests pass the same gates); optional variable `PAGES_RUNNER` (ADR 0002).
