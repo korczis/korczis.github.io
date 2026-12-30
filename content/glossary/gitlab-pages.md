@@ -3,7 +3,7 @@
 title = "GitLab Pages"
 description = "GitLab's hosting for static websites, built and deployed by a CI pipeline from a repository."
 template = "term.html"
-weight = 115
+weight = 119
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

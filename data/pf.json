@@ -5,18 +5,18 @@
  "until": "2027-01-31",
  "fireworks": [
   {
+   "repo": "algoglyph",
+   "name": "algoglyph",
+   "category": "science",
+   "url": "https://korczis.github.io/algoglyph/",
+   "colour": "#34d399"
+  },
+  {
    "repo": "prismatic-majordomus",
    "name": "Majordomus",
    "category": "ai",
    "url": "https://majordomus.dev",
    "colour": "#60a5fa"
-  },
-  {
-   "repo": "oscilla",
-   "name": "Oscilla",
-   "category": "science",
-   "url": "https://korczis.github.io/oscilla/",
-   "colour": "#34d399"
   },
   {
    "repo": "prismatic-boxer",
@@ -26,10 +26,17 @@
    "colour": "#34d399"
   },
   {
-   "repo": "algoglyph",
-   "name": "algoglyph",
+   "repo": "grand-finale",
+   "name": "Grand Finale",
+   "category": "security",
+   "url": "https://ifever.dev/en/",
+   "colour": "#fb7185"
+  },
+  {
+   "repo": "oscilla",
+   "name": "Oscilla",
    "category": "science",
-   "url": "https://korczis.github.io/algoglyph/",
+   "url": "https://korczis.github.io/oscilla/",
    "colour": "#34d399"
   },
   {
@@ -38,13 +45,6 @@
    "category": "science",
    "url": "https://korczis.github.io/waveglass/",
    "colour": "#34d399"
-  },
-  {
-   "repo": "kompendium-epistemicke-anihilace",
-   "name": "Kompendium",
-   "category": "knowledge",
-   "url": "https://korczis.github.io/kompendium-epistemicke-anihilace/",
-   "colour": "#f472b6"
   },
   {
    "repo": "data-atlas",
@@ -61,53 +61,11 @@
    "colour": "#a78bfa"
   },
   {
-   "repo": "homenet-public",
-   "name": "homenet",
-   "category": "systems",
-   "url": "https://korczis.github.io/homenet-public/",
-   "colour": "#22d3ee"
-  },
-  {
-   "repo": "weapon",
-   "name": "weapon",
-   "category": "security",
-   "url": "https://korczis.github.io/weapon/",
-   "colour": "#fb7185"
-  },
-  {
-   "repo": "masscan",
-   "name": "masscan surfaces",
-   "category": "security",
-   "url": "https://korczis.github.io/masscan/",
-   "colour": "#fb7185"
-  },
-  {
-   "repo": "crisis-map",
-   "name": "Crisis map",
-   "category": "data",
-   "url": "https://korczis.github.io/crisis-map/",
-   "colour": "#fbbf24"
-  },
-  {
-   "repo": "catharsis-as-a-service",
-   "name": "Catharsis as a Service",
-   "category": "media",
-   "url": "https://korczis.github.io/catharsis-as-a-service/",
-   "colour": "#a78bfa"
-  },
-  {
    "repo": "sonic-playground",
    "name": "Sonic Playground",
    "category": "media",
    "url": "https://korczis.github.io/sonic-playground/",
    "colour": "#a78bfa"
-  },
-  {
-   "repo": "prismatic-site",
-   "name": "Prismatic site",
-   "category": "security",
-   "url": "https://korczis.github.io/prismatic-site/",
-   "colour": "#fb7185"
   },
   {
    "repo": "sig",
@@ -117,18 +75,11 @@
    "colour": "#60a5fa"
   },
   {
-   "repo": "grand-finale",
-   "name": "Grand Finale",
+   "repo": "prismatic-site",
+   "name": "Prismatic site",
    "category": "security",
-   "url": "https://ifever.dev/en/",
+   "url": "https://korczis.github.io/prismatic-site/",
    "colour": "#fb7185"
-  },
-  {
-   "repo": "prismatic-flipperzero",
-   "name": "Prismatic Pocket",
-   "category": "knowledge",
-   "url": "https://korczis.github.io/prismatic-flipperzero/",
-   "colour": "#f472b6"
   },
   {
    "repo": "u-tygra",
@@ -138,11 +89,11 @@
    "colour": "#f97316"
   },
   {
-   "repo": "nette-benchmark",
-   "name": "Nette benchmark",
-   "category": "web",
-   "url": "https://korczis.github.io/nette-benchmark/",
-   "colour": "#f97316"
+   "repo": "crisis-map",
+   "name": "Crisis map",
+   "category": "data",
+   "url": "https://korczis.github.io/crisis-map/",
+   "colour": "#fbbf24"
   },
   {
    "repo": "maze-rs",
@@ -152,11 +103,60 @@
    "colour": "#34d399"
   },
   {
+   "repo": "homenet-public",
+   "name": "homenet",
+   "category": "systems",
+   "url": "https://korczis.github.io/homenet-public/",
+   "colour": "#22d3ee"
+  },
+  {
+   "repo": "catharsis-as-a-service",
+   "name": "Catharsis as a Service",
+   "category": "media",
+   "url": "https://korczis.github.io/catharsis-as-a-service/",
+   "colour": "#a78bfa"
+  },
+  {
+   "repo": "nette-benchmark",
+   "name": "Nette benchmark",
+   "category": "web",
+   "url": "https://korczis.github.io/nette-benchmark/",
+   "colour": "#f97316"
+  },
+  {
    "repo": "csv2psql",
    "name": "csv2psql",
    "category": "tools",
    "url": "https://korczis.github.io/csv2psql/",
    "colour": "#f472b6"
+  },
+  {
+   "repo": "masscan",
+   "name": "masscan surfaces",
+   "category": "security",
+   "url": "https://korczis.github.io/masscan/",
+   "colour": "#fb7185"
+  },
+  {
+   "repo": "kompendium-epistemicke-anihilace",
+   "name": "Kompendium",
+   "category": "knowledge",
+   "url": "https://korczis.github.io/kompendium-epistemicke-anihilace/",
+   "colour": "#f472b6"
+  },
+  {
+   "repo": "prismatic-flipperzero",
+   "name": "Prismatic Pocket",
+   "category": "knowledge",
+   "url": "https://korczis.github.io/prismatic-flipperzero/",
+   "colour": "#f472b6"
+  },
+  {
+   "repo": "weapon",
+   "name": "weapon",
+   "category": "security",
+   "url": "https://korczis.github.io/weapon/",
+   "colour": "#fb7185"
   }
  ],
  "pictures": {
@@ -165,49 +165,49 @@
     "path": "pf/wide-en.png",
     "width": 2400,
     "height": 1260,
-    "bytes": 102483,
+    "bytes": 100126,
     "drawn": {
      "width": 1200,
      "height": 630
     },
-    "svg": "5018c230d13521f0",
-    "png": "6b0dc196b0a92b6c"
+    "svg": "b9e9f601ba6ea138",
+    "png": "0b80d555f7347b1d"
    },
    "square": {
     "path": "pf/square-en.png",
     "width": 2160,
     "height": 2160,
-    "bytes": 120038,
+    "bytes": 119295,
     "drawn": {
      "width": 1080,
      "height": 1080
     },
-    "svg": "c6a3f3afd23c614f",
-    "png": "601baf5206ff9631"
+    "svg": "19d7b16e01e5a052",
+    "png": "d3e42a633ba7018b"
    },
    "story": {
     "path": "pf/story-en.png",
     "width": 2160,
     "height": 3840,
-    "bytes": 162325,
+    "bytes": 159150,
     "drawn": {
      "width": 1080,
      "height": 1920
     },
-    "svg": "d7ab553f29c8a57c",
-    "png": "7493597b3f53c15e"
+    "svg": "c8b3a7b03eab0ded",
+    "png": "d4d1043838d5fb73"
    },
    "wallpaper": {
     "path": "pf/wallpaper-en.png",
     "width": 3840,
     "height": 2160,
-    "bytes": 178843,
+    "bytes": 173183,
     "drawn": {
      "width": 1920,
      "height": 1080
     },
-    "svg": "6b57d3ea86b582b7",
-    "png": "9ad0ebd740046d6a"
+    "svg": "c2736987b636f009",
+    "png": "5323dc9f5449556e"
    }
   },
   "cs": {
@@ -215,49 +215,49 @@
     "path": "pf/wide-cs.png",
     "width": 2400,
     "height": 1260,
-    "bytes": 105252,
+    "bytes": 102328,
     "drawn": {
      "width": 1200,
      "height": 630
     },
-    "svg": "f96aadf137919973",
-    "png": "e84044e48aa3b36e"
+    "svg": "d4652c4b8306ff22",
+    "png": "a35af5eb981c38e9"
    },
    "square": {
     "path": "pf/square-cs.png",
     "width": 2160,
     "height": 2160,
-    "bytes": 122374,
+    "bytes": 120968,
     "drawn": {
      "width": 1080,
      "height": 1080
     },
-    "svg": "f5822ea0376dce82",
-    "png": "757eeb433c699119"
+    "svg": "e847a101ed1d38f7",
+    "png": "6408a0ed5ed8d8b6"
    },
    "story": {
     "path": "pf/story-cs.png",
     "width": 2160,
     "height": 3840,
-    "bytes": 165427,
+    "bytes": 160959,
     "drawn": {
      "width": 1080,
      "height": 1920
     },
-    "svg": "a1c63a69f630124a",
-    "png": "10d7d2fe8f387a94"
+    "svg": "92aa49f4cc5a0bf8",
+    "png": "6d79609d49bef74d"
    },
    "wallpaper": {
     "path": "pf/wallpaper-cs.png",
     "width": 3840,
     "height": 2160,
-    "bytes": 181818,
+    "bytes": 177824,
     "drawn": {
      "width": 1920,
      "height": 1080
     },
-    "svg": "18062147e66c30a2",
-    "png": "dee673049d88c3c5"
+    "svg": "267d0cf1ce314d90",
+    "png": "06f6b0bf6e90525d"
    }
   }
  }

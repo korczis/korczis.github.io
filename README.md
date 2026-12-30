@@ -39,7 +39,7 @@ Prerequisites (generated from the files that pin them):
 | rsvg-convert | librsvg | `npm run og` / `npm run derive`: renders the Open Graph PNGs |
 | pngquant | 2.x (Ubuntu, the refresh) or 3.x | `npm run og` / `npm run derive`: quantises the Open Graph PNGs (32 colours; the version is recorded per card in `data/og.json`) |
 | gh, glab | authenticated | `npm run data`, `index`, `recent`, `refresh`: measuring GitHub and GitLab |
-| Chromium headless shell | playwright-core 1.63.0 | the browser audit and `npm run test:e2e`: `npx playwright-core install chromium-headless-shell` |
+| Chromium headless shell | playwright-core 1.66.1 | the browser audit and `npm run test:e2e`: `npx playwright-core install chromium-headless-shell` |
 <!-- prerequisites:end -->
 
 ## Layout
@@ -322,6 +322,8 @@ from it:
 | The profile of every tag is current with the pages that carry it | `node scripts/build-tags.mjs --check` | check, verify, CI | `project.pages-are-papers` |
 | The Rust core reads, measures and refuses as stated: examples, properties against the proven definition, every refusal; every line of it run | `node scripts/check-core.mjs` | check, verify, CI | `project.rust-core` |
 | What the core states is proven in Lean, and a false statement is refused | `node scripts/check-proofs.mjs` | check, verify, CI | `project.rust-core` |
+| Projects out of order are refused in every file and put back; every line of scripts/lib/order.mjs run | `node --test --experimental-test-coverage --test-coverage-include=scripts/lib/order.mjs --test-coverage-lines=100 scripts/check-order.mjs` | check, verify, CI | `project.projects-ordered` |
+| Projects stand from the most finished and interesting to the least, the ones that divide readers last | `node scripts/build-order.mjs --check` | check, verify, CI | `project.projects-ordered` |
 | A post's picture is drawn from its own text: properties over generated posts, each defect refused, drawn within its budget; every line of the drawing and the blog data run | `node --test --experimental-test-coverage --test-coverage-include=scripts/lib/post-art.mjs --test-coverage-include=scripts/lib/posts.mjs --test-coverage-include=scripts/lib/card-text.mjs --test-coverage-lines=100 scripts/check-posts.mjs` | check, verify, CI | `project.blog-pictures` |
 | Every post has its own picture, alt text and feed entry in every language, current with its text | `node scripts/build-posts.mjs --check` | check, verify, CI | `project.blog-pictures` |
 | Glossary pages are current | `node scripts/build-glossary.mjs --check` | check, verify, CI | `project.pages-are-articles` |

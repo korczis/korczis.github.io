@@ -3,7 +3,7 @@
 title = "FFmpeg"
 description = "The command-line toolkit and libraries for recording, converting and streaming audio and video in almost any format."
 template = "term.html"
-weight = 99
+weight = 103
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

@@ -3,7 +3,7 @@
 title = "UIKit"
 description = "Framework Applu pro uživatelské rozhraní aplikací pro iOS: pohledy, kontrolery, události."
 template = "term.html"
-weight = 222
+weight = 226
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

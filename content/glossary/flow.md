@@ -3,7 +3,7 @@
 title = "Flow"
 description = "A static type checker for JavaScript from Meta: type annotations checked before the code runs and stripped at build time."
 template = "term.html"
-weight = 104
+weight = 108
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

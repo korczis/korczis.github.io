@@ -3,7 +3,7 @@
 title = "p5.js"
 description = "A creative-coding library descended from Processing, for drawing and simulation in the browser."
 template = "term.html"
-weight = 172
+weight = 176
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

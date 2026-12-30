@@ -3,7 +3,7 @@
 title = "Ember.js"
 description = "Framework JavaScriptu pro rozsáhlé jednostránkové aplikace s konvencemi pro routování, data a šablony."
 template = "term.html"
-weight = 88
+weight = 92
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

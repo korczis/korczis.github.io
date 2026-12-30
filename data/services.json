@@ -3647,18 +3647,6 @@
           "skill": "llm-agents"
         },
         {
-          "name": "weapon",
-          "title": "weapon",
-          "score": 2.6,
-          "slug": "weapon",
-          "url": "https://github.com/korczis/weapon",
-          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
-          "category": "security",
-          "site": "https://korczis.github.io/weapon/",
-          "pushed": "2026-12-29",
-          "skill": "policy-as-code"
-        },
-        {
           "name": "algoglyph",
           "title": "algoglyph",
           "score": 2.6,
@@ -3667,6 +3655,18 @@
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
+          "pushed": "2026-12-29",
+          "skill": "policy-as-code"
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "score": 2.6,
+          "slug": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "category": "security",
+          "site": "https://korczis.github.io/weapon/",
           "pushed": "2026-12-29",
           "skill": "policy-as-code"
         },
@@ -5169,13 +5169,13 @@
           "n": 1
         },
         {
-          "id": "claude-api",
-          "name": "Claude API",
+          "id": "axum",
+          "name": "axum",
           "n": 1
         },
         {
-          "id": "csharp",
-          "name": "C#",
+          "id": "claude-api",
+          "name": "Claude API",
           "n": 1
         }
       ]
@@ -5895,13 +5895,13 @@
           "n": 1
         },
         {
-          "id": "c",
-          "name": "C",
+          "id": "axum",
+          "name": "axum",
           "n": 1
         },
         {
-          "id": "claude-api",
-          "name": "Claude API",
+          "id": "c",
+          "name": "C",
           "n": 1
         }
       ]
@@ -6922,6 +6922,11 @@
           "n": 1
         },
         {
+          "id": "ed25519",
+          "name": "Ed25519",
+          "n": 1
+        },
+        {
           "id": "fastapi",
           "name": "FastAPI",
           "n": 1
@@ -6934,11 +6939,6 @@
         {
           "id": "github-pages",
           "name": "GitHub Pages",
-          "n": 1
-        },
-        {
-          "id": "json-schema",
-          "name": "JSON Schema",
           "n": 1
         }
       ]
@@ -8035,17 +8035,6 @@
           "pushed": "2026-12-15"
         },
         {
-          "name": "weapon",
-          "title": "weapon",
-          "score": 2.6,
-          "slug": "weapon",
-          "url": "https://github.com/korczis/weapon",
-          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
-          "category": "security",
-          "site": "https://korczis.github.io/weapon/",
-          "pushed": "2026-12-29"
-        },
-        {
           "name": "algoglyph",
           "title": "algoglyph",
           "score": 2.6,
@@ -8054,6 +8043,17 @@
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
+          "pushed": "2026-12-29"
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "score": 2.6,
+          "slug": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "category": "security",
+          "site": "https://korczis.github.io/weapon/",
           "pushed": "2026-12-29"
         },
         {

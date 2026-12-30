@@ -191,6 +191,10 @@ cs = "Porovnat tisíc nálezů s jejich seznamem"
 en = "Derive the profile of every tag"
 cs = "Odvodit profil každého štítku"
 
+[bench_project_order]
+en = "Put the projects in order"
+cs = "Seřadit projekty"
+
 [bench_depth_page]
 en = "Measure the depth of a page"
 cs = "Změřit hloubku stránky"

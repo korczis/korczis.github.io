@@ -3,7 +3,7 @@
 title = "Mocha"
 description = "A JavaScript test framework for Node.js and the browser, with describe/it suites and asynchronous tests."
 template = "term.html"
-weight = 154
+weight = 158
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

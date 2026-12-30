@@ -3,7 +3,7 @@
 title = "Nette benchmark"
 description = "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům."
 template = "work.html"
-weight = 7
+weight = 6
 updated = "2026-12-25T17:45:28Z"
 
 [taxonomies]
@@ -17,7 +17,7 @@ og_description = "Kolik stojí vykreslit stránku při každém požadavku: změ
 og_image = "og/cs-work-nette-benchmark.png"
 schema = "project"
 keywords = ["Nette benchmark", "nette-benchmark", "Web", "JavaScript", "Latte", "HTML", "benchmark", "elixir", "lean4", "nette", "php", "reproducible-research", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["javascript", "latte", "html", "php", "rust", "elixir", "nette", "dockerfile", "eex", "nodejs", "lean", "tailwind-css", "flowbite-pro", "alpine-js", "apache-echarts", "p5-js", "playwright", "mcp", "github-actions", "github-pages", "static-site-generator", "repository", "commit", "open-source"]
+terms = ["javascript", "latte", "html", "php", "rust", "elixir", "nette", "dockerfile", "axum", "eex", "nodejs", "lean", "tailwind-css", "flowbite-pro", "alpine-js", "apache-echarts", "p5-js", "playwright", "mcp", "github-actions", "github-pages", "static-site-generator", "repository", "commit", "open-source"]
 related_work = ["korczis.github.io", "rest-hello-world-benchmark"]
 
 [[extra.viz]]

@@ -3,7 +3,7 @@
 title = "Cockpit"
 description = "A web console for Linux servers: services, logs, storage, networking and containers administered from the browser."
 template = "term.html"
-weight = 67
+weight = 68
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

@@ -3,7 +3,7 @@
 title = "Emscripten"
 description = "The compiler toolchain that turns C and C++ into WebAssembly and JavaScript for the browser."
 template = "term.html"
-weight = 89
+weight = 93
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

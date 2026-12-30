@@ -3,7 +3,7 @@
 title = "Firebase"
 description = "Aplikační platforma Googlu: dokumentová databáze (Firestore), autentizace a hosting s bezpečnostními pravidly, která určují, kdo smí který dokument číst a zapisovat."
 template = "term.html"
-weight = 101
+weight = 105
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

@@ -3,7 +3,7 @@
 title = "Mongoose"
 description = "Objektově-dokumentový mapper pro MongoDB v Node.js se schématy, validací a dotazy."
 template = "term.html"
-weight = 156
+weight = 160
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

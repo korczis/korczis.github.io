@@ -3,7 +3,7 @@
 title = "Cowboy"
 description = "An HTTP and WebSocket server for Erlang and Elixir; Phoenix serves its requests through it."
 template = "term.html"
-weight = 72
+weight = 74
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

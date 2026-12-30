@@ -1,11 +1,11 @@
 #!/usr/bin/env node
-// Builds the Rust core (crates/, rule project.rust-core): the native gate target/release/page-depth
-// and the same code as WebAssembly for the page that shows it, static/wasm/page-depth.wasm, with the
+// Builds the Rust core (crates/, rule project.rust-core): the native gates in target/release
+// and page-depth as WebAssembly for the page that shows it, static/wasm/page-depth.wasm, with the
 // policy it reads, static/wasm/page-depth.rhai. All are build output, never committed. cargo decides
 // what is out of date, so a second run takes a moment.
 //
-// usage: node scripts/build-core.mjs             the native gate and the browser's module
-//        node scripts/build-core.mjs --native    the native gate alone
+// usage: node scripts/build-core.mjs             the native gates and the browser's module
+//        node scripts/build-core.mjs --native    the native gates alone
 import { spawnSync } from 'node:child_process';
 import { copyFileSync, mkdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
@@ -21,9 +21,9 @@ function cargo(...args) {
   if (run.status !== 0) process.exit(run.status || 2);
 }
 
-cargo('build', '--release', '--quiet', '--locked', '--bin', 'page-depth');
+cargo('build', '--release', '--quiet', '--locked', '--bins');
 if (!opts.native) {
-  cargo('build', '--release', '--quiet', '--locked', '--lib', '--target', 'wasm32-unknown-unknown');
+  cargo('build', '--release', '--quiet', '--locked', '-p', 'page-depth', '--lib', '--target', 'wasm32-unknown-unknown');
   const out = join(ROOT, 'static/wasm');
   mkdirSync(out, { recursive: true });
   copyFileSync(join(TARGET, 'wasm32-unknown-unknown/release/page_depth.wasm'), join(out, 'page-depth.wasm'));

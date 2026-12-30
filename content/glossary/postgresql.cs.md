@@ -3,7 +3,7 @@
 title = "PostgreSQL"
 description = "Open-source relační databáze známá svou korektností a rozšířeními."
 template = "term.html"
-weight = 181
+weight = 185
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

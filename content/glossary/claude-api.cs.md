@@ -3,7 +3,7 @@
 title = "Claude API"
 description = "API společnosti Anthropic k modelům Claude: zprávy, používání nástrojů a agenti, kteří čtou, uvažují a jednají."
 template = "term.html"
-weight = 64
+weight = 65
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

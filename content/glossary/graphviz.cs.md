@@ -3,7 +3,7 @@
 title = "Graphviz"
 description = "Software pro vizualizaci grafů: jazyk DOT popisuje uzly a hrany a layoutové enginy je vykreslí."
 template = "term.html"
-weight = 120
+weight = 124
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

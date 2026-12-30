@@ -3,7 +3,7 @@
 title = "korczis.github.io"
 description = "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 29. prosince 2026."
 template = "work.html"
-weight = 4
+weight = 3
 updated = "2026-12-29T13:53:59Z"
 
 [taxonomies]

@@ -3,7 +3,7 @@
 title = "Crossbeam"
 description = "Nástroje pro souběžné programování v Rustu: kanály, vlákna s rozsahem, fronty bez zámků a uvolňování paměti podle epoch."
 template = "term.html"
-weight = 74
+weight = 76
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

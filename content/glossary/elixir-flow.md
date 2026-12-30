@@ -3,7 +3,7 @@
 title = "Elixir Flow"
 description = "Parallel, partitioned computations over collections and streams in Elixir, on top of GenStage."
 template = "term.html"
-weight = 87
+weight = 90
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

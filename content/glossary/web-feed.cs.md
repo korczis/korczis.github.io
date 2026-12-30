@@ -3,7 +3,7 @@
 title = "Webový feed (Atom)"
 description = "Strojově čitelný seznam nejnovějších záznamů webu, který čtečka pravidelně stahuje, takže čtenář web sleduje, aniž by ho navštěvoval."
 template = "term.html"
-weight = 230
+weight = 234
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

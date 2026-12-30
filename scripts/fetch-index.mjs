@@ -23,6 +23,7 @@ import { forges } from './lib/forge.mjs';
 import { GitLabBudgetError, gitlabClient } from './lib/gitlab.mjs';
 import { addedBy, droppedSince, inferCategory, measureShare, ownerMatcher, paginate, primaryLanguage } from './lib/repos.mjs';
 import { cliArgs } from './lib/cli.mjs';
+import { lastAfter } from './lib/order.mjs';
 
 cliArgs({ '--probe': true, '--derive': true, '--check': true, '--supervision': true, '--stdout': true });
 
@@ -243,7 +244,9 @@ function derive(allRepos, fetchedCounts, generatedAt, dropped, supervision) {
     r.curated = curated.has(r.name.toLowerCase());
     r.site = curatedSite.get(r.name.toLowerCase()) ?? r.site;
   }
+  // Newest push first, the projects that stand last after the rest (rule project.projects-ordered).
   repos.sort((a, b) => b.pushed_at.localeCompare(a.pushed_at));
+  repos.splice(0, repos.length, ...lastAfter(repos, JSON.parse(readFileSync(join(ROOT, 'data/order.json'), 'utf8')).last));
   const years = {};
   const totals = {};
   const byCategory = {};

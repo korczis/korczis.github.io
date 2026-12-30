@@ -3,7 +3,7 @@
 title = "env_logger"
 description = "A Rust logger configured by the RUST_LOG environment variable."
 template = "term.html"
-weight = 90
+weight = 94
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

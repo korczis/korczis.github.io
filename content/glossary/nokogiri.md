@@ -3,7 +3,7 @@
 title = "Nokogiri"
 description = "Ruby's HTML and XML parser on libxml2: CSS and XPath queries over a document tree, the base of most Ruby scrapers."
 template = "term.html"
-weight = 160
+weight = 164
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

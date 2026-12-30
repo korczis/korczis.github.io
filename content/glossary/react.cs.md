@@ -3,7 +3,7 @@
 title = "React"
 description = "JavaScriptová knihovna pro uživatelská rozhraní skládaná z komponent, které se překreslují podle stavu."
 template = "term.html"
-weight = 193
+weight = 197
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

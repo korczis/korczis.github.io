@@ -3,7 +3,7 @@
 title = "Redux"
 description = "A predictable state container: the whole state in one store, changed only by actions through pure reducer functions."
 template = "term.html"
-weight = 194
+weight = 198
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

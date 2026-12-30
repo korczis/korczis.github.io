@@ -36,7 +36,7 @@ and what was tried and dropped, is in `.ai/repo/knowledge/curated/landing-conver
   keeps `cta-title`), then the article. The cases come before the terms and the catalogue (ADR 0010). A
   new chapter or a new order changes this rule and its gate together.
 - **Selected work.** `#instruments` shows the projects of `data/site.toml [[landing.selected]]` in
-  the owner's order. Only the choice, the problem and the name of the action are written there. The
+  the order of rule `project.projects-ordered`. Only the choice, the problem and the name of the action are written there. The
   capability is the project's tagline, and the state (the served commit, the production browser
   check's run, the day both were measured) comes from `data/production.json` through the component
   `production_state`, here and in `#latest`: each state in its word and not by its colour alone, a
@@ -46,7 +46,8 @@ and what was tried and dropped, is in `.ai/repo/knowledge/curated/landing-conver
   newest repositories are in `#latest` only, the projects' timeline and the evidence of each
   capability open on demand.
 - **Latest activity, derived.** `#latest` lists the first `data/site.toml [landing] latest`
-  repositories of `data/recent.json` that have a period (the file is newest commit first), across
+  repositories of `data/recent.json` that have a period (the file is newest commit first, the projects that
+  stand last after the rest, rule `project.projects-ordered`), across
   GitHub and GitLab. Each links its work page in the page's language, shows its last commit message
   verbatim (linking the commit), links every forge it is on and its period, and, when it has a
   dossier, shows the dossier's first sentence labelled inferred, with the commit and date it was read

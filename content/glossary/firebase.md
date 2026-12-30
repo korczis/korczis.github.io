@@ -3,7 +3,7 @@
 title = "Firebase"
 description = "Google's application platform: a document database (Firestore), authentication and hosting, with security rules that decide who may read and write each document."
 template = "term.html"
-weight = 101
+weight = 105
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

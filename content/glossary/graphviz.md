@@ -3,7 +3,7 @@
 title = "Graphviz"
 description = "Graph visualisation software: the DOT language describes nodes and edges, and layout engines draw them."
 template = "term.html"
-weight = 120
+weight = 124
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

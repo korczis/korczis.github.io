@@ -3,7 +3,7 @@
 title = "WebMCP"
 description = "Navrhované rozhraní prohlížeče, kterým webová stránka zaregistruje vlastní nástroje."
 template = "term.html"
-weight = 234
+weight = 238
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

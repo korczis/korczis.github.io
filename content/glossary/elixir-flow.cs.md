@@ -3,7 +3,7 @@
 title = "Elixir Flow"
 description = "Paralelní rozdělené výpočty nad kolekcemi a proudy v Elixiru, postavené na GenStage."
 template = "term.html"
-weight = 87
+weight = 90
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

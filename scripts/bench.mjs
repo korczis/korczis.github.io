@@ -17,6 +17,7 @@ import { cover, draw } from './lib/post-art.mjs';
 import { feed, isPost, postOf, posts } from './lib/posts.mjs';
 import { profiles } from './lib/tags.mjs';
 import { ask } from './lib/core.mjs';
+import { core as orderCore } from './build-order.mjs';
 import { CUTS, property, ratchet } from './lib/demos.mjs';
 
 const ROOT = join(import.meta.dirname, '..');
@@ -65,6 +66,8 @@ function registry() {
     { id: 'ratchet', budget: 50, code: 'scripts/lib/demos.mjs', measure: () => median(() => ratchet(found, tolerated), 7) },
     { id: 'tags', budget: 100, code: 'scripts/lib/tags.mjs', measure: () => median(() => profiles(pages, languages()), 7) },
     { id: 'depth_page', budget: 20, code: 'crates/page-depth/src/lib.rs', measure: () => median(() => sample.forEach((request) => { const { error } = ask(core, request); if (error) throw new Error(`depth_page: ${error}`); }), 5) / sample.length },
+    // Timed by the binary itself: a child's processor time is not this process's.
+    { id: 'project_order', budget: 20, code: 'crates/project-order/src/lib.rs', measure: () => orderCore(ROOT, ['15']) },
   ];
 }
 

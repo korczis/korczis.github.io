@@ -3,7 +3,7 @@
 title = "Brunch"
 description = "A fast front-end build tool driven by conventions; Phoenix used it for assets before esbuild."
 template = "term.html"
-weight = 59
+weight = 60
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

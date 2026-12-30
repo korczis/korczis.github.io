@@ -3,7 +3,7 @@
 title = "Clippy"
 description = "Linter pro Rust: stovky kontrol, které chytají chyby a navrhují idiomatičtější kód."
 template = "term.html"
-weight = 66
+weight = 67
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

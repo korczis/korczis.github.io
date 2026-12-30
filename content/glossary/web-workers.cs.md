@@ -3,7 +3,7 @@
 title = "Web Workers"
 description = "Vlákna prohlížeče, která spouštějí JavaScript nebo WebAssembly mimo hlavní vlákno stránky, takže náročný výpočet nezamrazí rozhraní."
 template = "term.html"
-weight = 231
+weight = 235
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

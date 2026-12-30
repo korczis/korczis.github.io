@@ -3,7 +3,7 @@
 title = "MediaPipe"
 description = "Strojové učení od Googlu, které běží přímo v zařízení; jeho Pose Landmarker najde v obrazu z kamery 33 bodů těla, v prohlížeči přes WebAssembly a GPU."
 template = "term.html"
-weight = 150
+weight = 154
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

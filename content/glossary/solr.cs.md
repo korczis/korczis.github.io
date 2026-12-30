@@ -3,7 +3,7 @@
 title = "Solr"
 description = "Vyhledávací server Apache nad knihovnou Lucene: fulltextové vyhledávání, fasety a indexování za HTTP API."
 template = "term.html"
-weight = 206
+weight = 210
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

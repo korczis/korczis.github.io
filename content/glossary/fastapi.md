@@ -3,7 +3,7 @@
 title = "FastAPI"
 description = "A Python web framework for HTTP APIs, typed with Pydantic models that validate requests and generate the OpenAPI description."
 template = "term.html"
-weight = 98
+weight = 102
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

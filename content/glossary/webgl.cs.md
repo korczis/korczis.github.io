@@ -3,7 +3,7 @@
 title = "WebGL"
 description = "API prohlížeče pro 2D a 3D grafiku akcelerovanou GPU, založené na OpenGL ES a kreslené do canvasu."
 template = "term.html"
-weight = 233
+weight = 237
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

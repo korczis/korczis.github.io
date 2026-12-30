@@ -3,7 +3,7 @@
 title = "Ember.js"
 description = "A JavaScript framework for ambitious single-page applications, with conventions for routing, data and templates."
 template = "term.html"
-weight = 88
+weight = 92
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

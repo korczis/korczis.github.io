@@ -3,7 +3,7 @@
 title = "VirtualBox"
 description = "Open-source hypervizor Oraclu pro desktopové stroje: virtuální stroje pro vývoj a testování, často řízené Vagrantem."
 template = "term.html"
-weight = 225
+weight = 229
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

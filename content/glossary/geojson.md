@@ -3,7 +3,7 @@
 title = "GeoJSON"
 description = "A JSON format for geographic features: points, lines and polygons with their properties (RFC 7946)."
 template = "term.html"
-weight = 109
+weight = 113
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

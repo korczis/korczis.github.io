@@ -2476,3 +2476,45 @@ claimed = false
 definition = "The template language of the Nette framework. It compiles templates to PHP and escapes every printed value according to where in the HTML it stands."
 definition_cs = "Šablonovací jazyk frameworku Nette. Šablony kompiluje do PHP a každou vypsanou hodnotu ošetřuje podle toho, kde v HTML stojí."
 reference = { title = "Latte documentation", url = "https://latte.nette.org/en/" }
+
+[[terms]]
+id = "elk"
+term = "ELK"
+title = "ELK (Eclipse Layout Kernel)"
+title_cs = "ELK (Eclipse Layout Kernel)"
+kind = "technology"
+claimed = false
+aliases = ["ELK", "elkjs", "Eclipse Layout Kernel"]
+definition = "The Eclipse Layout Kernel, a library that computes where the nodes and edges of a diagram stand. It draws nothing itself."
+definition_cs = "Eclipse Layout Kernel, knihovna, která počítá, kde mají v diagramu stát uzly a hrany. Sama nic nekreslí."
+reference = { title = "Eclipse Layout Kernel", url = "https://eclipse.dev/elk/" }
+
+[[terms]]
+id = "codemirror"
+term = "CodeMirror"
+kind = "technology"
+claimed = false
+aliases = ["CodeMirror"]
+definition = "A code editor for web pages, put together from extensions: highlighting, line numbers, search and key bindings are added as needed."
+definition_cs = "Editor kódu pro webové stránky, který se skládá z rozšíření: zvýrazňování, čísla řádků, hledání a klávesové zkratky se přidávají podle potřeby."
+reference = { title = "codemirror.net", url = "https://codemirror.net/" }
+
+[[terms]]
+id = "ed25519"
+term = "Ed25519"
+kind = "technology"
+claimed = false
+aliases = ["Ed25519"]
+definition = "A digital signature scheme with short keys and fast checking: whoever holds the public key can verify who signed a message and that nobody changed it."
+definition_cs = "Schéma digitálního podpisu s krátkými klíči a rychlým ověřením: kdo má veřejný klíč, ověří, kdo zprávu podepsal a že ji nikdo nezměnil."
+reference = { title = "RFC 8032", url = "https://www.rfc-editor.org/rfc/rfc8032" }
+
+[[terms]]
+id = "axum"
+term = "axum"
+kind = "technology"
+claimed = false
+aliases = ["axum", "Axum"]
+definition = "A web framework for Rust from the authors of Tokio: routes lead to plain functions, and the types of their arguments say what is read from the request."
+definition_cs = "Webový framework pro Rust od autorů Tokia: cesty vedou na obyčejné funkce a typy jejich argumentů říkají, co se má z požadavku přečíst."
+reference = { title = "axum documentation", url = "https://docs.rs/axum/latest/axum/" }

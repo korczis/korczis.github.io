@@ -3,7 +3,7 @@
 title = "Monte Carlo simulation"
 description = "Odhad nejistého výsledku opakovaným vzorkováním vstupů a čtením rozdělení výsledků."
 template = "term.html"
-weight = 270
+weight = 274
 
 [taxonomies]
 tags = ["Slovník", "Koncept"]

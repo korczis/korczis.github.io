@@ -4574,25 +4574,19 @@
   }
  ],
  "by_category": {
-  "security": 9,
   "science": 14,
   "web": 16,
   "tools": 61,
+  "security": 9,
   "systems": 18,
   "ai": 6,
   "media": 8,
   "data": 49,
-  "knowledge": 6,
   "libraries": 6,
+  "knowledge": 6,
   "learning": 21
  },
  "categories": {
-  "security": {
-   "repos": 9,
-   "sites": 5,
-   "top_language": "Rust",
-   "since": "2014"
-  },
   "science": {
    "repos": 14,
    "sites": 5,
@@ -4610,6 +4604,12 @@
    "sites": 4,
    "top_language": "JavaScript",
    "since": "2012"
+  },
+  "security": {
+   "repos": 9,
+   "sites": 5,
+   "top_language": "Rust",
+   "since": "2014"
   },
   "systems": {
    "repos": 18,
@@ -4635,16 +4635,16 @@
    "top_language": "JavaScript",
    "since": "2014"
   },
-  "knowledge": {
-   "repos": 6,
-   "sites": 2,
-   "top_language": "Swift",
-   "since": "2013"
-  },
   "libraries": {
    "repos": 6,
    "sites": 0,
    "top_language": "Elixir",
+   "since": "2013"
+  },
+  "knowledge": {
+   "repos": 6,
+   "sites": 2,
+   "top_language": "Swift",
    "since": "2013"
   },
   "learning": {
@@ -4767,13 +4767,13 @@
    "Shell": 1
   },
   "2014": {
-   "C": 2,
    "JavaScript": 8,
    "HTML": 1,
    "Ruby": 7,
    "CMake": 1,
    "C++": 4,
    "CSS": 1,
+   "C": 2,
    "Shell": 2,
    "Java": 1,
    "Makefile": 1,
@@ -4851,10 +4851,10 @@
    "Dockerfile": 1
   },
   "2026": {
-   "Rust": 4,
    "JavaScript": 9,
    "TypeScript": 2,
    "Python": 3,
+   "Rust": 4,
    "HTML": 2,
    "Elixir": 3,
    "C": 1
@@ -4893,8 +4893,8 @@
       "url": "https://github.com/korczis/crisis-map"
      },
      {
-      "name": "kompendium-epistemicke-anihilace",
-      "url": "https://github.com/korczis/kompendium-epistemicke-anihilace"
+      "name": "simple_geocoder",
+      "url": "https://gitlab.com/korczis/simple_geocoder"
      }
     ]
    },
@@ -4921,16 +4921,16 @@
     "repos": 14,
     "evidence": [
      {
-      "name": "weapon",
-      "url": "https://github.com/korczis/weapon"
-     },
-     {
       "name": "grand-finale",
       "url": "https://github.com/korczis/grand-finale"
      },
      {
       "name": "prismatic-majordomus",
       "url": "https://github.com/korczis/prismatic-majordomus"
+     },
+     {
+      "name": "sig",
+      "url": "https://github.com/korczis/sig"
      }
     ]
    },
@@ -4979,12 +4979,12 @@
       "url": "https://github.com/korczis/catharsis-as-a-service"
      },
      {
-      "name": "osint-case-ratcliffe-moscow-2026",
-      "url": "https://github.com/korczis/osint-case-ratcliffe-moscow-2026"
-     },
-     {
       "name": "ApolloCrawler-github-io",
       "url": "https://gitlab.com/korczis/ApolloCrawler-github-io"
+     },
+     {
+      "name": "korczis-com",
+      "url": "https://gitlab.com/korczis/korczis-com"
      }
     ]
    },
@@ -5065,16 +5065,16 @@
     "repos": 3,
     "evidence": [
      {
+      "name": "skull-c",
+      "url": "https://github.com/korczis/skull-c"
+     },
+     {
       "name": "masscan",
       "url": "https://github.com/korczis/masscan"
      },
      {
       "name": "prismatic-flipperzero",
       "url": "https://github.com/korczis/prismatic-flipperzero"
-     },
-     {
-      "name": "skull-c",
-      "url": "https://github.com/korczis/skull-c"
      }
     ]
    },
@@ -5235,24 +5235,16 @@
     "projects": 7,
     "evidence": [
      {
-      "name": "Prismatic BoxER",
-      "repo": "prismatic-boxer"
-     },
-     {
       "name": "algoglyph",
       "repo": "algoglyph"
      },
      {
+      "name": "Prismatic BoxER",
+      "repo": "prismatic-boxer"
+     },
+     {
       "name": "waveglass",
       "repo": "waveglass"
-     },
-     {
-      "name": "Kompendium",
-      "repo": "kompendium-epistemicke-anihilace"
-     },
-     {
-      "name": "weapon",
-      "repo": "weapon"
      },
      {
       "name": "Prismatic site",
@@ -5261,6 +5253,14 @@
      {
       "name": "U Tygra",
       "repo": "u-tygra"
+     },
+     {
+      "name": "Kompendium",
+      "repo": "kompendium-epistemicke-anihilace"
+     },
+     {
+      "name": "weapon",
+      "repo": "weapon"
      }
     ]
    },
@@ -5269,20 +5269,12 @@
     "projects": 6,
     "evidence": [
      {
-      "name": "Prismatic BoxER",
-      "repo": "prismatic-boxer"
-     },
-     {
       "name": "algoglyph",
       "repo": "algoglyph"
      },
      {
-      "name": "Kompendium",
-      "repo": "kompendium-epistemicke-anihilace"
-     },
-     {
-      "name": "weapon",
-      "repo": "weapon"
+      "name": "Prismatic BoxER",
+      "repo": "prismatic-boxer"
      },
      {
       "name": "Prismatic site",
@@ -5291,6 +5283,14 @@
      {
       "name": "U Tygra",
       "repo": "u-tygra"
+     },
+     {
+      "name": "Kompendium",
+      "repo": "kompendium-epistemicke-anihilace"
+     },
+     {
+      "name": "weapon",
+      "repo": "weapon"
      }
     ]
    },
@@ -5299,24 +5299,24 @@
     "projects": 6,
     "evidence": [
      {
-      "name": "Prismatic BoxER",
-      "repo": "prismatic-boxer"
-     },
-     {
       "name": "algoglyph",
       "repo": "algoglyph"
+     },
+     {
+      "name": "Prismatic BoxER",
+      "repo": "prismatic-boxer"
      },
      {
       "name": "waveglass",
       "repo": "waveglass"
      },
      {
-      "name": "Kompendium",
-      "repo": "kompendium-epistemicke-anihilace"
-     },
-     {
       "name": "Prismatic site",
       "repo": "prismatic-site"
+     },
+     {
+      "name": "Kompendium",
+      "repo": "kompendium-epistemicke-anihilace"
      },
      {
       "name": "Prismatic Pocket",
@@ -5333,20 +5333,20 @@
       "repo": "prismatic-majordomus"
      },
      {
-      "name": "homenet",
-      "repo": "homenet-public"
-     },
-     {
-      "name": "masscan surfaces",
-      "repo": "masscan"
+      "name": "SIG",
+      "repo": "sig"
      },
      {
       "name": "Crisis map",
       "repo": "crisis-map"
      },
      {
-      "name": "SIG",
-      "repo": "sig"
+      "name": "homenet",
+      "repo": "homenet-public"
+     },
+     {
+      "name": "masscan surfaces",
+      "repo": "masscan"
      }
     ]
    },
@@ -5359,20 +5359,20 @@
       "repo": "prismatic-majordomus"
      },
      {
-      "name": "Kompendium",
-      "repo": "kompendium-epistemicke-anihilace"
+      "name": "Grand Finale",
+      "repo": "grand-finale"
      },
      {
       "name": "Prismatic site",
       "repo": "prismatic-site"
      },
      {
-      "name": "Grand Finale",
-      "repo": "grand-finale"
-     },
-     {
       "name": "U Tygra",
       "repo": "u-tygra"
+     },
+     {
+      "name": "Kompendium",
+      "repo": "kompendium-epistemicke-anihilace"
      }
     ]
    },
@@ -5385,16 +5385,16 @@
       "repo": "prismatic-boxer"
      },
      {
+      "name": "Grand Finale",
+      "repo": "grand-finale"
+     },
+     {
       "name": "waveglass",
       "repo": "waveglass"
      },
      {
       "name": "SIG",
       "repo": "sig"
-     },
-     {
-      "name": "Grand Finale",
-      "repo": "grand-finale"
      }
     ]
    },
@@ -5403,16 +5403,16 @@
     "projects": 3,
     "evidence": [
      {
-      "name": "weapon",
-      "repo": "weapon"
+      "name": "Grand Finale",
+      "repo": "grand-finale"
      },
      {
       "name": "SIG",
       "repo": "sig"
      },
      {
-      "name": "Grand Finale",
-      "repo": "grand-finale"
+      "name": "weapon",
+      "repo": "weapon"
      }
     ]
    },
@@ -5435,12 +5435,12 @@
     "projects": 2,
     "evidence": [
      {
-      "name": "Prismatic BoxER",
-      "repo": "prismatic-boxer"
-     },
-     {
       "name": "algoglyph",
       "repo": "algoglyph"
+     },
+     {
+      "name": "Prismatic BoxER",
+      "repo": "prismatic-boxer"
      }
     ]
    },
@@ -5608,15 +5608,9 @@
  },
  "recent": {
   "size": 100,
-  "from": "2019-02-06T06:42:19Z",
-  "to": "2026-12-29T21:22:56Z",
+  "from": "2018-04-12T23:39:44Z",
+  "to": "2026-12-29T21:20:57Z",
   "mix": {
-   "security": {
-    "Rust": 2,
-    "C": 1,
-    "JavaScript": 1,
-    "HTML": 1
-   },
    "science": {
     "JavaScript": 3,
     "TypeScript": 2,
@@ -5625,23 +5619,29 @@
    "web": {
     "JavaScript": 3,
     "CSS": 3,
-    "HTML": 2
+    "HTML": 2,
+    "Elixir": 1
    },
    "tools": {
     "Python": 2,
-    "Elixir": 8,
+    "Elixir": 7,
     "JavaScript": 3,
     "TypeScript": 2,
-    "Unspecified": 10,
+    "Unspecified": 11,
     "TeX": 1,
     "Just": 1,
     "OpenSCAD": 1,
-    "Shell": 1
+    "Shell": 2,
+    "Swift": 1
+   },
+   "security": {
+    "Rust": 1,
+    "JavaScript": 1
    },
    "systems": {
     "JavaScript": 1,
     "Dockerfile": 3,
-    "Shell": 3,
+    "Shell": 5,
     "Unspecified": 2
    },
    "ai": {
@@ -5664,14 +5664,12 @@
     "Shell": 1,
     "Unspecified": 4
    },
-   "knowledge": {
-    "Elixir": 1,
-    "C": 1,
-    "Swift": 2,
-    "Unspecified": 1
-   },
    "libraries": {
     "Elixir": 1
+   },
+   "knowledge": {
+    "Swift": 2,
+    "Unspecified": 1
    },
    "learning": {
     "C++": 1
@@ -5679,33 +5677,6 @@
   }
  },
  "repos": [
-  {
-   "name": "weapon",
-   "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
-   "language": "Rust",
-   "topics": [
-    "ceh",
-    "ethical-hacking",
-    "mcp",
-    "openapi",
-    "purple-team",
-    "rhai",
-    "rust",
-    "security-tools"
-   ],
-   "stars": 0,
-   "created_at": "2026-12-25T14:14:42Z",
-   "pushed_at": "2026-12-29T21:22:56Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/weapon"
-   },
-   "site": "https://korczis.github.io/weapon/",
-   "supervised": true,
-   "category": "security",
-   "curated": true
-  },
   {
    "name": "waveglass",
    "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
@@ -6012,38 +5983,6 @@
    "curated": true
   },
   {
-   "name": "masscan",
-   "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
-   "language": "C",
-   "topics": [
-    "ai-agents",
-    "claude-code",
-    "graphql",
-    "masscan",
-    "mcp",
-    "mcp-server",
-    "network-security",
-    "openapi",
-    "port-scanner",
-    "rust",
-    "webmcp"
-   ],
-   "stars": 1,
-   "created_at": "2014-09-26T00:05:33Z",
-   "pushed_at": "2026-12-19T22:46:22Z",
-   "archived": false,
-   "share": 1,
-   "fork_of": "robertdavidgraham/masscan",
-   "hosts": {
-    "github": "https://github.com/korczis/masscan",
-    "gitlab": "https://gitlab.com/korczis/masscan"
-   },
-   "site": "https://korczis.github.io/masscan/",
-   "supervised": true,
-   "category": "security",
-   "curated": true
-  },
-  {
    "name": "csv2psql",
    "description": "Tool for transforming CSV into SQL statements for insert or update into DB",
    "language": "JavaScript",
@@ -6213,75 +6152,6 @@
    "curated": false
   },
   {
-   "name": "osint-case-ratcliffe-moscow-2026",
-   "description": "Open-source intelligence assessment of the CIA Director's unannounced Moscow visit (2026-08-25) — maintained with Claude Code skills; reusable OSINT case toolkit",
-   "language": "HTML",
-   "topics": [
-    "claude-code",
-    "intelligence-analysis",
-    "open-source-intelligence",
-    "osint"
-   ],
-   "stars": 1,
-   "created_at": "2026-08-26T21:24:36Z",
-   "pushed_at": "2026-12-15T20:53:50Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/osint-case-ratcliffe-moscow-2026"
-   },
-   "site": "https://korczis.github.io/osint-case-ratcliffe-moscow-2026/",
-   "supervised": false,
-   "category": "security",
-   "curated": false
-  },
-  {
-   "name": "kompendium-epistemicke-anihilace",
-   "description": "Kompendium epistemické a kognitivní anihilace: defenzivní taxonomie epistemické a kognitivní manipulace (CZ). Kniha, web na GitHub Pages, wiki.",
-   "language": "Elixir",
-   "topics": [
-    "czech",
-    "epistemology",
-    "flowbite",
-    "kompendium",
-    "majordomus",
-    "manipulation",
-    "psychology",
-    "taxonomy",
-    "zola"
-   ],
-   "stars": 0,
-   "created_at": "2026-11-09T22:04:50Z",
-   "pushed_at": "2026-12-15T19:27:09Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/kompendium-epistemicke-anihilace"
-   },
-   "site": "https://korczis.github.io/kompendium-epistemicke-anihilace/",
-   "supervised": true,
-   "category": "knowledge",
-   "curated": true
-  },
-  {
-   "name": "prismatic-flipperzero",
-   "description": "Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a deterministic pack compiler and a portable C core",
-   "language": "C",
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-11-25T03:06:03Z",
-   "pushed_at": "2026-12-15T19:23:23Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/prismatic-flipperzero"
-   },
-   "site": "https://korczis.github.io/prismatic-flipperzero/",
-   "supervised": true,
-   "category": "knowledge",
-   "curated": true
-  },
-  {
    "name": "data-atlas",
    "description": "Katalog GIS a geodatových zdrojů — datasety, katastr, doprava, remote sensing, prostorová analytika. Jednosouborová prohledávatelná stránka.",
    "language": "Python",
@@ -6307,24 +6177,6 @@
    "supervised": true,
    "category": "data",
    "curated": true
-  },
-  {
-   "name": "vomaste.cz",
-   "description": null,
-   "language": "JavaScript",
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-07-21T08:54:25Z",
-   "pushed_at": "2026-12-14T21:08:41Z",
-   "archived": false,
-   "share": 0.95,
-   "hosts": {
-    "github": "https://github.com/korczis/vomaste.cz"
-   },
-   "site": "https://korczis.github.io/vomaste.cz/",
-   "supervised": false,
-   "category": "tools",
-   "curated": false
   },
   {
    "name": "u-tygra",
@@ -6361,24 +6213,6 @@
    "site": null,
    "supervised": false,
    "category": "web",
-   "curated": false
-  },
-  {
-   "name": "the-psycho",
-   "description": null,
-   "language": "Elixir",
-   "topics": [],
-   "stars": 0,
-   "created_at": "2025-01-25T02:41:53.111Z",
-   "pushed_at": "2026-12-13T01:12:43.399Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "gitlab": "https://gitlab.com/korczis/the-psycho"
-   },
-   "site": null,
-   "supervised": false,
-   "category": "tools",
    "curated": false
   },
   {
@@ -9850,6 +9684,170 @@
    "site": null,
    "supervised": false,
    "category": "learning",
+   "curated": false
+  },
+  {
+   "name": "weapon",
+   "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+   "language": "Rust",
+   "topics": [
+    "ceh",
+    "ethical-hacking",
+    "mcp",
+    "openapi",
+    "purple-team",
+    "rhai",
+    "rust",
+    "security-tools"
+   ],
+   "stars": 0,
+   "created_at": "2026-12-25T14:14:42Z",
+   "pushed_at": "2026-12-29T21:22:56Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/weapon"
+   },
+   "site": "https://korczis.github.io/weapon/",
+   "supervised": true,
+   "category": "security",
+   "curated": true
+  },
+  {
+   "name": "masscan",
+   "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
+   "language": "C",
+   "topics": [
+    "ai-agents",
+    "claude-code",
+    "graphql",
+    "masscan",
+    "mcp",
+    "mcp-server",
+    "network-security",
+    "openapi",
+    "port-scanner",
+    "rust",
+    "webmcp"
+   ],
+   "stars": 1,
+   "created_at": "2014-09-26T00:05:33Z",
+   "pushed_at": "2026-12-19T22:46:22Z",
+   "archived": false,
+   "share": 1,
+   "fork_of": "robertdavidgraham/masscan",
+   "hosts": {
+    "github": "https://github.com/korczis/masscan",
+    "gitlab": "https://gitlab.com/korczis/masscan"
+   },
+   "site": "https://korczis.github.io/masscan/",
+   "supervised": true,
+   "category": "security",
+   "curated": true
+  },
+  {
+   "name": "osint-case-ratcliffe-moscow-2026",
+   "description": "Open-source intelligence assessment of the CIA Director's unannounced Moscow visit (2026-08-25) — maintained with Claude Code skills; reusable OSINT case toolkit",
+   "language": "HTML",
+   "topics": [
+    "claude-code",
+    "intelligence-analysis",
+    "open-source-intelligence",
+    "osint"
+   ],
+   "stars": 1,
+   "created_at": "2026-08-26T21:24:36Z",
+   "pushed_at": "2026-12-15T20:53:50Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/osint-case-ratcliffe-moscow-2026"
+   },
+   "site": "https://korczis.github.io/osint-case-ratcliffe-moscow-2026/",
+   "supervised": false,
+   "category": "security",
+   "curated": false
+  },
+  {
+   "name": "kompendium-epistemicke-anihilace",
+   "description": "Kompendium epistemické a kognitivní anihilace: defenzivní taxonomie epistemické a kognitivní manipulace (CZ). Kniha, web na GitHub Pages, wiki.",
+   "language": "Elixir",
+   "topics": [
+    "czech",
+    "epistemology",
+    "flowbite",
+    "kompendium",
+    "majordomus",
+    "manipulation",
+    "psychology",
+    "taxonomy",
+    "zola"
+   ],
+   "stars": 0,
+   "created_at": "2026-11-09T22:04:50Z",
+   "pushed_at": "2026-12-15T19:27:09Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/kompendium-epistemicke-anihilace"
+   },
+   "site": "https://korczis.github.io/kompendium-epistemicke-anihilace/",
+   "supervised": true,
+   "category": "knowledge",
+   "curated": true
+  },
+  {
+   "name": "prismatic-flipperzero",
+   "description": "Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a deterministic pack compiler and a portable C core",
+   "language": "C",
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-11-25T03:06:03Z",
+   "pushed_at": "2026-12-15T19:23:23Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/prismatic-flipperzero"
+   },
+   "site": "https://korczis.github.io/prismatic-flipperzero/",
+   "supervised": true,
+   "category": "knowledge",
+   "curated": true
+  },
+  {
+   "name": "vomaste.cz",
+   "description": null,
+   "language": "JavaScript",
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-07-21T08:54:25Z",
+   "pushed_at": "2026-12-14T21:08:41Z",
+   "archived": false,
+   "share": 0.95,
+   "hosts": {
+    "github": "https://github.com/korczis/vomaste.cz"
+   },
+   "site": "https://korczis.github.io/vomaste.cz/",
+   "supervised": false,
+   "category": "tools",
+   "curated": false
+  },
+  {
+   "name": "the-psycho",
+   "description": null,
+   "language": "Elixir",
+   "topics": [],
+   "stars": 0,
+   "created_at": "2025-01-25T02:41:53.111Z",
+   "pushed_at": "2026-12-13T01:12:43.399Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "gitlab": "https://gitlab.com/korczis/the-psycho"
+   },
+   "site": null,
+   "supervised": false,
+   "category": "tools",
    "curated": false
   }
  ]

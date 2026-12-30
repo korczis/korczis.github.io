@@ -3,7 +3,7 @@
 title = "Jest"
 description = "A JavaScript test framework with assertions, mocks and snapshot tests in one package."
 template = "term.html"
-weight = 133
+weight = 137
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

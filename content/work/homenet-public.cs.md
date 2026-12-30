@@ -3,7 +3,7 @@
 title = "homenet"
 description = "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert."
 template = "work.html"
-weight = 6
+weight = 5
 updated = "2026-12-27T11:50:35Z"
 
 [taxonomies]
@@ -17,7 +17,7 @@ og_description = "Domácí a laboratorní síť generovaná z jednoho inventář
 og_image = "og/cs-work-homenet-public.png"
 schema = "project"
 keywords = ["homenet", "homenet-public", "Systémy a infrastruktura", "JavaScript", "TypeScript", "CSS", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["javascript", "typescript", "css", "shell", "nextjs", "react", "apache-echarts", "mcp", "tailwind-css", "flowbite-pro", "cytoscape-js", "mermaid", "vitest", "playwright", "github-actions", "github-pages", "repository", "commit", "open-source"]
+terms = ["javascript", "typescript", "css", "shell", "nextjs", "react", "apache-echarts", "mcp", "tailwind-css", "flowbite-pro", "cytoscape-js", "elk", "mermaid", "vitest", "playwright", "github-actions", "github-pages", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "grand-finale", "korczis.github.io", "masscan", "prismatic-majordomus"]
 
 [[extra.viz]]

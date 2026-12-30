@@ -17,7 +17,7 @@ og_description = "A software-defined radio in the browser: WFM, NFM and AM you c
 og_image = "og/work-waveglass.png"
 schema = "project"
 keywords = ["waveglass", "Science and visualisation", "JavaScript", "Rust", "Lean", "echarts", "fm-radio", "hackrf", "mcp", "sdr", "soapysdr", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["javascript", "rust", "lean", "rhai", "html", "css", "python", "webassembly", "apache-echarts", "flowbite-pro", "software-defined-radio", "web-audio", "web-workers", "mcp", "webmcp", "openapi", "cytoscape-js", "tailwind-css", "alpine-js", "zola", "playwright", "axe-core", "systemd", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
+terms = ["javascript", "rust", "lean", "rhai", "html", "css", "python", "webassembly", "apache-echarts", "flowbite-pro", "software-defined-radio", "web-audio", "web-workers", "mcp", "webmcp", "openapi", "cytoscape-js", "elk", "tailwind-css", "alpine-js", "zola", "playwright", "axe-core", "systemd", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "oscilla", "prismatic-majordomus", "weapon"]
 
 [[extra.viz]]

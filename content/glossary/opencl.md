@@ -3,7 +3,7 @@
 title = "OpenCL"
 description = "An open standard for parallel computing on GPUs, CPUs and other accelerators, with kernels written in a C dialect."
 template = "term.html"
-weight = 169
+weight = 173
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

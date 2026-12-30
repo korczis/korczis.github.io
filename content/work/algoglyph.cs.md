@@ -3,7 +3,7 @@
 title = "algoglyph"
 description = "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem."
 template = "work.html"
-weight = 3
+weight = 2
 updated = "2026-12-29T17:21:03Z"
 
 [taxonomies]
@@ -17,7 +17,7 @@ og_description = "Algoritmy a fyzika kreslené jako glyfy. Živý web. algoglyph
 og_image = "og/cs-work-algoglyph.png"
 schema = "project"
 keywords = ["algoglyph", "Věda a vizualizace", "TypeScript", "Rust", "JavaScript", "algorithms", "alpinejs", "creative-coding", "data-visualization", "flowbite", "generative-art", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["typescript", "rust", "javascript", "lean", "rhai", "html", "p5-js", "apache-echarts", "alpine-js", "flowbite-pro", "three-js", "mermaid", "vite", "tailwind-css", "vitest", "playwright", "axe-core", "webassembly", "mcp", "webmcp", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
+terms = ["typescript", "rust", "javascript", "lean", "rhai", "html", "p5-js", "apache-echarts", "alpine-js", "flowbite-pro", "three-js", "mermaid", "codemirror", "vite", "tailwind-css", "vitest", "playwright", "axe-core", "webassembly", "mcp", "webmcp", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
 related_work = ["grand-finale", "homenet-public", "korczis.github.io", "majordomus-reel", "maze-rs", "oscilla", "prismatic-boxer", "prismatic-majordomus", "sig", "sonic-playground", "waveglass", "weapon", "znojemska-trzni-ochrana"]
 
 [[extra.viz]]

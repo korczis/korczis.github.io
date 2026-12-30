@@ -3,7 +3,7 @@
 title = "Ruby on Rails"
 description = "Webový framework pro Ruby postavený na konvencích místo konfigurace: Active Record, routování, migrace a generátory."
 template = "term.html"
-weight = 200
+weight = 204
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

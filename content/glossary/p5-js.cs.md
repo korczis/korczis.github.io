@@ -3,7 +3,7 @@
 title = "p5.js"
 description = "Knihovna pro kreativní programování odvozená z Processingu, pro kreslení a simulace v prohlížeči."
 template = "term.html"
-weight = 172
+weight = 176
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

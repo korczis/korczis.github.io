@@ -3,7 +3,7 @@
 title = "CoreOS"
 description = "Minimalistická distribuce Linuxu stavěná pro běh kontejnerů, s automatickými aktualizacemi a etcd pro konfiguraci clusteru."
 template = "term.html"
-weight = 69
+weight = 71
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

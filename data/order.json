@@ -1,0 +1,110 @@
+{
+  "schema": "korczis-hub-order/v1",
+  "last": {
+    "kompendium-epistemicke-anihilace": "a book on manipulation",
+    "masscan": "a port scanner",
+    "osint-case-ratcliffe-moscow-2026": "politics and a named official",
+    "prismatic-flipperzero": "the same book on a device known for radio attacks",
+    "the-psycho": "manipulation patterns",
+    "vomaste.cz": "public-interest cases on named subjects",
+    "weapon": "a penetration testing tool"
+  },
+  "projects": [
+    {
+      "name": "algoglyph",
+      "points": 21.5
+    },
+    {
+      "name": "prismatic-majordomus",
+      "points": 20
+    },
+    {
+      "name": "prismatic-boxer",
+      "points": 18
+    },
+    {
+      "name": "grand-finale",
+      "points": 18
+    },
+    {
+      "name": "oscilla",
+      "points": 17
+    },
+    {
+      "name": "waveglass",
+      "points": 17
+    },
+    {
+      "name": "data-atlas",
+      "points": 14.5
+    },
+    {
+      "name": "majordomus-reel",
+      "points": 14.5
+    },
+    {
+      "name": "sonic-playground",
+      "points": 13.5
+    },
+    {
+      "name": "sig",
+      "points": 13
+    },
+    {
+      "name": "prismatic-site",
+      "points": 12
+    },
+    {
+      "name": "u-tygra",
+      "points": 11
+    },
+    {
+      "name": "crisis-map",
+      "points": 10.5
+    },
+    {
+      "name": "maze-rs",
+      "points": 10
+    },
+    {
+      "name": "homenet-public",
+      "points": 9.5
+    },
+    {
+      "name": "catharsis-as-a-service",
+      "points": 9.5
+    },
+    {
+      "name": "nette-benchmark",
+      "points": 9
+    },
+    {
+      "name": "csv2psql",
+      "points": 8.5
+    },
+    {
+      "name": "json2csv",
+      "points": 2.5
+    },
+    {
+      "name": "big-png",
+      "points": 1.5
+    },
+    {
+      "name": "masscan",
+      "points": 15.5
+    },
+    {
+      "name": "kompendium-epistemicke-anihilace",
+      "points": 14.5
+    },
+    {
+      "name": "prismatic-flipperzero",
+      "points": 12
+    },
+    {
+      "name": "weapon",
+      "points": 10.5
+    }
+  ]
+}

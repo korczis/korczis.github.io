@@ -3,7 +3,7 @@
 title = "homenet"
 description = "A home and lab network generated from one inventory, published pseudonymised."
 template = "work.html"
-weight = 6
+weight = 5
 updated = "2026-12-27T11:50:35Z"
 
 [taxonomies]
@@ -17,7 +17,7 @@ og_description = "A home and lab network generated from one inventory, published
 og_image = "og/work-homenet-public.png"
 schema = "project"
 keywords = ["homenet", "homenet-public", "Systems and infrastructure", "JavaScript", "TypeScript", "CSS", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["javascript", "typescript", "css", "shell", "nextjs", "react", "apache-echarts", "mcp", "tailwind-css", "flowbite-pro", "cytoscape-js", "mermaid", "vitest", "playwright", "github-actions", "github-pages", "repository", "commit", "open-source"]
+terms = ["javascript", "typescript", "css", "shell", "nextjs", "react", "apache-echarts", "mcp", "tailwind-css", "flowbite-pro", "cytoscape-js", "elk", "mermaid", "vitest", "playwright", "github-actions", "github-pages", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "grand-finale", "korczis.github.io", "masscan", "prismatic-majordomus"]
 
 [[extra.viz]]

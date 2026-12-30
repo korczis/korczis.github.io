@@ -3,7 +3,7 @@
 title = "Vite"
 description = "Front-endový build nástroj s vývojovým serverem nad nativními ES moduly a produkčními balíky z Rollupu."
 template = "term.html"
-weight = 227
+weight = 231
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

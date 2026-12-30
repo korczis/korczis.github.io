@@ -3,7 +3,7 @@
 title = "VirtualBox"
 description = "Oracle's open-source hypervisor for desktop machines: virtual machines for development and testing, often driven by Vagrant."
 template = "term.html"
-weight = 225
+weight = 229
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

@@ -3,7 +3,7 @@
 title = "Dramatiq"
 description = "A background-task library for Python over RabbitMQ or Redis, with retries and rate limits."
 template = "term.html"
-weight = 84
+weight = 86
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

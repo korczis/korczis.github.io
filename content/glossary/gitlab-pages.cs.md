@@ -3,7 +3,7 @@
 title = "GitLab Pages"
 description = "Hosting statických webů od GitLabu, sestavovaný a nasazovaný CI pipeline z repozitáře."
 template = "term.html"
-weight = 115
+weight = 119
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

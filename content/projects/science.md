@@ -7,15 +7,15 @@ weight = 2
 updated = "2026-12-29T21:20:57Z"
 
 [taxonomies]
-tags = ["Science and visualisation", "Oscilla", "Prismatic BoxER", "algoglyph", "waveglass"]
+tags = ["Science and visualisation", "algoglyph", "Prismatic BoxER", "Oscilla", "waveglass"]
 
 [extra]
 category = "science"
 og_title = "Science and visualisation: 14 repositories."
 og_image = "og/category-science.png"
 schema = "collection"
-terms = ["data-visualisation", "javascript", "cpp", "rust", "typescript", "elixir", "haskell", "python", "web-audio", "mediapipe", "webassembly", "p5-js", "apache-echarts", "alpine-js", "flowbite-pro", "repository"]
-keywords = ["Science and visualisation", "Oscilla", "Prismatic BoxER", "algoglyph", "waveglass", "maze-rs", "big-png", "distance-calculator", "rustas", "graph-flow", "maze", "maze-js", "haskell-world", "Tomas Korcak"]
+terms = ["data-visualisation", "javascript", "cpp", "rust", "typescript", "elixir", "haskell", "python", "p5-js", "apache-echarts", "alpine-js", "flowbite-pro", "mediapipe", "webassembly", "web-audio", "repository"]
+keywords = ["Science and visualisation", "algoglyph", "Prismatic BoxER", "Oscilla", "waveglass", "maze-rs", "big-png", "distance-calculator", "rustas", "graph-flow", "maze", "maze-js", "haskell-world", "Tomas Korcak"]
 
 [[extra.viz]]
 kind = "constellation"
@@ -28,7 +28,7 @@ tone = "night"
 +++
 Honest instruments and drawn algorithms in the browser: acoustics, physics, sorting, mazes, each readout measured.
 
-The category holds 14 original repositories, written most often in [JavaScript](@/glossary/javascript.md), [C++](@/glossary/cpp.md), [Rust](@/glossary/rust.md), [TypeScript](@/glossary/typescript.md) and [Elixir](@/glossary/elixir.md). Featured: **Oscilla**, **Prismatic BoxER**, **algoglyph**, **waveglass**, **maze-rs** and **big-png**.
+The category holds 14 original repositories, written most often in [JavaScript](@/glossary/javascript.md), [C++](@/glossary/cpp.md), [Rust](@/glossary/rust.md), [TypeScript](@/glossary/typescript.md) and [Elixir](@/glossary/elixir.md). Featured: **algoglyph**, **Prismatic BoxER**, **Oscilla**, **waveglass**, **maze-rs** and **big-png**.
 
 Key concept: [Data visualisation](@/glossary/data-visualisation.md).
 

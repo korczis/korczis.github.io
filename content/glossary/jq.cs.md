@@ -3,7 +3,7 @@
 title = "jq"
 description = "Procesor pro příkazovou řádku, který filtruje a transformuje JSON malým funkcionálním jazykem."
 template = "term.html"
-weight = 134
+weight = 138
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

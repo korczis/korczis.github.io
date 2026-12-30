@@ -768,6 +768,40 @@
       ]
     },
     {
+      "id": "order-lib",
+      "name": "Projects out of order are refused in every file and put back; every line of scripts/lib/order.mjs run",
+      "rule": "project.projects-ordered",
+      "rule_file": ".ai/repo/rules/project/projects-ordered.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "name": "Projects stand from the most finished and interesting to the least, the ones that divide readers last",
+      "rule": "project.projects-ordered",
+      "rule_file": ".ai/repo/rules/project/projects-ordered.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
       "id": "posts-lib",
       "name": "A post's picture is drawn from its own text: properties over generated posts, each defect refused, drawn within its budget; every line of the drawing and the blog data run",
       "rule": "project.blog-pictures",

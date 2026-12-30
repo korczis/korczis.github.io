@@ -3,7 +3,7 @@
 title = "Cockpit"
 description = "Webová konzole pro linuxové servery: služby, logy, úložiště, síť a kontejnery spravované z prohlížeče."
 template = "term.html"
-weight = 67
+weight = 68
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

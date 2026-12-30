@@ -3,7 +3,7 @@
 title = "JSON Schema"
 description = "A vocabulary for describing and validating the structure of JSON documents."
 template = "term.html"
-weight = 137
+weight = 141
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

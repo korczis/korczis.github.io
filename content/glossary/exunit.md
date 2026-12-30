@@ -3,7 +3,7 @@
 title = "ExUnit"
 description = "Elixir's built-in test framework: test cases, assertions, async tests and doctests."
 template = "term.html"
-weight = 96
+weight = 100
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

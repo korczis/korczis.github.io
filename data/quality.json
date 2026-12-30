@@ -1,8 +1,8 @@
 {
   "schema": "korczis-hub-quality/v1",
   "about": "The quality ratchet of the site (scripts/quality.mjs, rule project.quality-ratchet): each metric's bar is the best value written; the gate fails when a hard metric falls below it. Written by node scripts/quality.mjs --write, never by hand.",
-  "measured_at": "2026-12-29T21:51:18.712Z",
-  "commit": "667a57361bd8384d6472d608ff94d9d7bf409d31",
+  "measured_at": "2026-12-30T03:47:24.705Z",
+  "commit": "37e2c9029a2e68b87473f2b9a6e13a4b5eaa6f6a",
   "metrics": [
     {
       "id": "dossiers.count",
@@ -132,20 +132,20 @@
     }
   ],
   "bar": {
-    "dossiers.count": 211,
+    "dossiers.count": 214,
     "dossiers.coverage": 1,
     "dossiers.fresh": 1,
-    "dossiers.high": 0.2701,
-    "links.mean": 26.31,
-    "links.min": 12,
+    "dossiers.high": 0.2804,
+    "links.mean": 28.65,
+    "links.min": 13,
     "links.orphans": 0,
-    "glossary.evidenced": 0.8264,
+    "glossary.evidenced": 0.8288,
     "live.answering": 1,
     "seo.jsonld": 1,
     "og.present": 1,
     "og.own": 1,
     "i18n.parity": 1,
-    "pages.total": 1318
+    "pages.total": 1336
   },
   "history": [
     {
@@ -909,6 +909,46 @@
         "og.own": 1,
         "i18n.parity": 1,
         "pages.total": 1316
+      }
+    },
+    {
+      "at": "2026-12-30T03:33:02.141Z",
+      "commit": "37e2c9029a2e68b87473f2b9a6e13a4b5eaa6f6a",
+      "values": {
+        "dossiers.count": 214,
+        "dossiers.coverage": 1,
+        "dossiers.fresh": 1,
+        "dossiers.high": 0.2804,
+        "links.mean": 28.6,
+        "links.min": 13,
+        "links.orphans": 0,
+        "glossary.evidenced": 0.8264,
+        "live.answering": 1,
+        "seo.jsonld": 1,
+        "og.present": 1,
+        "og.own": 1,
+        "i18n.parity": 1,
+        "pages.total": 1328
+      }
+    },
+    {
+      "at": "2026-12-30T03:47:24.705Z",
+      "commit": "37e2c9029a2e68b87473f2b9a6e13a4b5eaa6f6a",
+      "values": {
+        "dossiers.count": 214,
+        "dossiers.coverage": 1,
+        "dossiers.fresh": 1,
+        "dossiers.high": 0.2804,
+        "links.mean": 28.65,
+        "links.min": 13,
+        "links.orphans": 0,
+        "glossary.evidenced": 0.8288,
+        "live.answering": 1,
+        "seo.jsonld": 1,
+        "og.present": 1,
+        "og.own": 1,
+        "i18n.parity": 1,
+        "pages.total": 1336
       }
     }
   ]

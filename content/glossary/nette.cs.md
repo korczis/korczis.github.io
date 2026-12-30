@@ -3,7 +3,7 @@
 title = "Nette"
 description = "PHP framework z Česka pro webové aplikace vykreslované na serveru: presentery odpovídají na požadavky, kontejner propojuje služby a stránky vykresluje Latte."
 template = "term.html"
-weight = 157
+weight = 161
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

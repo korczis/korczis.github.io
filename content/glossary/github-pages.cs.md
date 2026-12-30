@@ -3,7 +3,7 @@
 title = "GitHub Pages"
 description = "Hosting statických webů od GitHubu nasazovaný z repozitáře; žije tam tento web i většina webů projektů."
 template = "term.html"
-weight = 113
+weight = 117
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

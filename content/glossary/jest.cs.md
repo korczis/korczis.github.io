@@ -3,7 +3,7 @@
 title = "Jest"
 description = "Testovací framework pro JavaScript, který v jednom balíku spojuje aserce, mocky a snapshotové testy."
 template = "term.html"
-weight = 133
+weight = 137
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

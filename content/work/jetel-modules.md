@@ -3,7 +3,7 @@
 title = "jetel-modules"
 description = "Optional Jetel Modules. Archive, 2015; data and gis."
 template = "work.html"
-weight = 149
+weight = 142
 updated = "2015-11-07T01:37:33Z"
 
 [taxonomies]

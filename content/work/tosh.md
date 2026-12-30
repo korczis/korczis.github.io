@@ -3,7 +3,7 @@
 title = "tosh"
 description = "Yet Another Web Application Template/Framework. Archive, 2019; web."
 template = "work.html"
-weight = 82
+weight = 75
 updated = "2019-01-20T22:31:07Z"
 
 [taxonomies]
@@ -17,7 +17,7 @@ og_description = "Yet Another Web Application Template/Framework. tosh: Web in E
 og_image = "og/work-tosh.png"
 schema = "project"
 keywords = ["tosh", "Web", "Elixir", "JavaScript", "CSS", "2019", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
-terms = ["elixir", "javascript", "css", "html", "dockerfile", "phoenix", "ecto", "postgresql", "webpack", "rust", "static-site-generator", "repository", "commit", "open-source"]
+terms = ["elixir", "javascript", "css", "html", "dockerfile", "phoenix", "ecto", "postgresql", "webpack", "rust", "elk", "static-site-generator", "repository", "commit", "open-source"]
 related_work = ["the-scratch"]
 
 [[extra.viz]]

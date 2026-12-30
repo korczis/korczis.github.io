@@ -3,7 +3,7 @@
 title = "Grand Finale"
 description = "Actions you authorize in advance, run after loss of contact, simulated end to end."
 template = "work.html"
-weight = 5
+weight = 4
 updated = "2026-12-27T13:37:50Z"
 
 [taxonomies]
@@ -17,7 +17,7 @@ og_description = "Actions you authorize in advance, run after loss of contact, s
 og_image = "og/work-grand-finale.png"
 schema = "project"
 keywords = ["Grand Finale", "grand-finale", "Security and OSINT", "Rust", "JavaScript", "HTML", "dead-mans-switch", "majordomus", "zola", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["rust", "javascript", "html", "lean", "css", "shell", "rhai", "webassembly", "zola", "tailwind-css", "flowbite-pro", "alpine-js", "cytoscape-js", "apache-echarts", "playwright", "mcp", "webmcp", "github-actions", "github-pages", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
+terms = ["rust", "javascript", "html", "lean", "css", "shell", "rhai", "webassembly", "zola", "ed25519", "tailwind-css", "flowbite-pro", "alpine-js", "cytoscape-js", "elk", "apache-echarts", "playwright", "mcp", "webmcp", "github-actions", "github-pages", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "homenet-public", "korczis.github.io", "prismatic-majordomus"]
 
 [[extra.viz]]

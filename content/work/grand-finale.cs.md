@@ -3,7 +3,7 @@
 title = "Grand Finale"
 description = "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci."
 template = "work.html"
-weight = 5
+weight = 4
 updated = "2026-12-27T13:37:50Z"
 
 [taxonomies]
@@ -17,7 +17,7 @@ og_description = "Akce schválené předem, spuštěné po ztrátě kontaktu, ce
 og_image = "og/cs-work-grand-finale.png"
 schema = "project"
 keywords = ["Grand Finale", "grand-finale", "Bezpečnost a OSINT", "Rust", "JavaScript", "HTML", "dead-mans-switch", "majordomus", "zola", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["rust", "javascript", "html", "lean", "css", "shell", "rhai", "webassembly", "zola", "tailwind-css", "flowbite-pro", "alpine-js", "cytoscape-js", "apache-echarts", "playwright", "mcp", "webmcp", "github-actions", "github-pages", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
+terms = ["rust", "javascript", "html", "lean", "css", "shell", "rhai", "webassembly", "zola", "ed25519", "tailwind-css", "flowbite-pro", "alpine-js", "cytoscape-js", "elk", "apache-echarts", "playwright", "mcp", "webmcp", "github-actions", "github-pages", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "homenet-public", "korczis.github.io", "prismatic-majordomus"]
 
 [[extra.viz]]

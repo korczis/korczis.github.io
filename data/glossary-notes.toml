@@ -1733,3 +1733,27 @@ how = "The compiler understands HTML, so it knows whether a value stands in text
 how_cs = "Překladač rozumí HTML, takže ví, zda hodnota stojí v textu, atributu, skriptu nebo adrese, a podle toho ji ošetří. Podmínky a smyčky lze psát jako atributy prvku, kterého se týkají. Výsledkem je uložená třída v PHP."
 limits = "The filter that prints a value unchanged switches the protection off and deserves a second look in review. Outside PHP it cannot be used. Templates from users need its sandbox mode, which is not on by itself."
 limits_cs = "Filtr, který hodnotu vypíše beze změny, ochranu vypne a při kontrole si zaslouží druhý pohled. Mimo PHP se použít nedá. Šablony od uživatelů potřebují režim sandbox, který sám zapnutý není."
+
+[elk]
+how = "It gets sizes, connections and options, and returns coordinates. The layered algorithm puts nodes into columns along the direction of flow, orders them so that few edges cross, and routes the edges at right angles through ports. In a browser it runs as JavaScript in a worker."
+how_cs = "Dostane velikosti, spojení a nastavení a vrátí souřadnice. Vrstvený algoritmus rozdělí uzly do sloupců po směru toku, seřadí je tak, aby se křížilo málo hran, a hrany vede v pravých úhlech přes porty. V prohlížeči běží jako JavaScript ve workeru."
+limits = "It needs the size of every label before it starts, so text must be measured first. The JavaScript build is large and is best loaded only when a diagram comes into view. A small change of the input can move many nodes, which confuses a reader who knew the old picture."
+limits_cs = "Velikost každého popisku potřebuje znát předem, takže se text musí nejdřív změřit. Sestavení pro JavaScript je velké a vyplatí se ho načíst, až když se diagram blíží na obrazovku. Malá změna vstupu může posunout mnoho uzlů a zmást čtenáře, který znal starý obrázek."
+
+[codemirror]
+how = "The document and the selection form a state that never changes in place: every edit is a transaction that makes a new one. Only the visible lines are in the page, so long files stay fast. A language package builds a syntax tree step by step, and highlighting and folding read it."
+how_cs = "Dokument a výběr tvoří stav, který se na místě nemění: každá úprava je transakce, ze které vznikne nový. Na stránce jsou jen viditelné řádky, takže i dlouhé soubory zůstanou rychlé. Jazykový balíček staví postupně syntaktický strom a z něj čte zvýrazňování i skládání."
+limits = "It is a set of parts, so a useful editor has to be assembled first, and an upgrade from an older major version means a rewrite. It knows syntax, not meaning: completion across a project needs a language server. Each language adds to the download."
+limits_cs = "Je to sada dílů, takže použitelný editor je potřeba nejdřív složit, a přechod ze starší hlavní verze znamená přepsání. Zná syntaxi, ne význam: napovídání napříč projektem potřebuje jazykový server. Každý jazyk zvětší stahovaný soubor."
+
+[ed25519]
+how = "The private key is a random secret, and the public key is a point on an elliptic curve computed from it. A signature is derived from the message and the key without a random number at signing time, so a weak generator cannot leak the key. Checking needs only the message, the signature and the public key."
+how_cs = "Soukromý klíč je náhodné tajemství a veřejný klíč bod na eliptické křivce, který se z něj spočítá. Podpis se odvodí ze zprávy a klíče bez náhodného čísla při podepisování, takže slabý generátor klíč neprozradí. K ověření stačí zpráva, podpis a veřejný klíč."
+limits = "A signature proves which key signed, not who held it, so keys need their own way of being trusted and withdrawn. It encrypts nothing. A large quantum computer would break it, like every scheme on elliptic curves."
+limits_cs = "Podpis dokládá, který klíč podepsal, ne kdo ho držel, takže důvěra v klíče a jejich odvolání se musí řešit zvlášť. Nic nešifruje. Velký kvantový počítač by ho prolomil, stejně jako každé schéma na eliptických křivkách."
+
+[axum]
+how = "A router maps paths and methods to asynchronous functions. Each argument is an extractor that reads one part of the request, such as the path, the query or a JSON body, and refuses the request when it does not fit. Timeouts, logging and compression come as Tower layers around the routes."
+how_cs = "Router přiřazuje cestám a metodám asynchronní funkce. Každý argument je extraktor, který přečte jednu část požadavku, třeba cestu, parametry nebo tělo v JSON, a když nesedí, požadavek odmítne. Časové limity, logování a komprese se přidávají jako vrstvy Tower kolem cest."
+limits = "When a function does not fit as a handler, the compiler's message is long and rarely names the cause. It brings no database layer, templates or sessions, so those are chosen separately. It runs only on Tokio."
+limits_cs = "Když funkce nevyhovuje jako handler, hláška překladače je dlouhá a příčinu málokdy pojmenuje. Databázovou vrstvu, šablony ani sezení nepřináší, takže se vybírají zvlášť. Běží jen na Tokiu."

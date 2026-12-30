@@ -88,8 +88,8 @@
    "by": "pngquant 3.0.3"
   },
   "blog-one-machine-more": {
-   "svg": "4db2dadb69383e39",
-   "png": "8e60f1db116b295c",
+   "svg": "8d64adb7716d7f17",
+   "png": "804798199fdfcf3e",
    "by": "pngquant 3.0.3"
   },
   "blog-one-paragraph-on-sixty-pages": {
@@ -363,8 +363,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-blog-one-machine-more": {
-   "svg": "ff138cd4151d73d1",
-   "png": "ef0a117a16f19a50",
+   "svg": "313caffa119bca74",
+   "png": "76c0567b43139668",
    "by": "pngquant 3.0.3"
   },
   "cs-blog-one-paragraph-on-sixty-pages": {
@@ -553,8 +553,8 @@
    "by": "pngquant 4.0.3"
   },
   "cs-glossary": {
-   "svg": "cb6001c3f6a0c3e4",
-   "png": "03d8f8b7ba8a5dcf",
+   "svg": "3a6e9c8426d30f1b",
+   "png": "c4b2d66ee95724cb",
    "by": "pngquant 3.0.3"
   },
   "cs-glossary-absinthe": {
@@ -630,6 +630,11 @@
   "cs-glossary-axon": {
    "svg": "f4e971879904e4b6",
    "png": "a9b4493914fe3066",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-glossary-axum": {
+   "svg": "88e50d3282a57b0a",
+   "png": "6ff64c3a73c3cbd6",
    "by": "pngquant 3.0.3"
   },
   "cs-glossary-babel": {
@@ -735,6 +740,11 @@
   "cs-glossary-cockpit": {
    "svg": "f40e1816ef942e70",
    "png": "1cde50ef633e5e8e",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-glossary-codemirror": {
+   "svg": "4dd45f37ad57cb23",
+   "png": "e92534ac04d036b6",
    "by": "pngquant 3.0.3"
   },
   "cs-glossary-coffeescript": {
@@ -897,6 +907,11 @@
    "png": "6931e837de65e561",
    "by": "pngquant 3.0.3"
   },
+  "cs-glossary-ed25519": {
+   "svg": "6a72fa4844f3eb2b",
+   "png": "7778b9e3e2293d07",
+   "by": "pngquant 3.0.3"
+  },
   "cs-glossary-eex": {
    "svg": "f6488d75e84a1c50",
    "png": "4c78f11e90bb9825",
@@ -915,6 +930,11 @@
   "cs-glossary-elixir-flow": {
    "svg": "3309a1a7dbf4ccbb",
    "png": "34ade605a9ae255a",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-glossary-elk": {
+   "svg": "d52ce4a0cd4b68f5",
+   "png": "5c43494952fbe01b",
    "by": "pngquant 3.0.3"
   },
   "cs-glossary-elm": {
@@ -2018,8 +2038,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-pf": {
-   "svg": "d5babc79ffb33453",
-   "png": "3aa1e3e258346797",
+   "svg": "f79405b238544cb0",
+   "png": "eb87554023d93a73",
    "by": "pngquant 3.0.3"
   },
   "cs-production": {
@@ -2793,8 +2813,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-tag-slovnik": {
-   "svg": "0830b03f5f141c7b",
-   "png": "8fb3c3d348925b7a",
+   "svg": "d7a12346b41ad3ad",
+   "png": "fc724543c0b900f2",
    "by": "pngquant 3.0.3"
   },
   "cs-tag-sluzby": {
@@ -2833,8 +2853,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-tag-technologie": {
-   "svg": "0652faf508d147c6",
-   "png": "07f3a0aa4bc30fa3",
+   "svg": "5603bf59f08389e3",
+   "png": "64938ea545daf42c",
    "by": "pngquant 3.0.3"
   },
   "cs-tag-test-elixir": {
@@ -4003,8 +4023,8 @@
    "by": "pngquant 3.0.3"
   },
   "glossary": {
-   "svg": "30ea302a467ca362",
-   "png": "083c9cf032978c3a",
+   "svg": "f4cb396dede324bd",
+   "png": "3c80ad898617ce21",
    "by": "pngquant 3.0.3"
   },
   "glossary-absinthe": {
@@ -4080,6 +4100,11 @@
   "glossary-axon": {
    "svg": "d9e208359d6d1755",
    "png": "133425d5799c334b",
+   "by": "pngquant 3.0.3"
+  },
+  "glossary-axum": {
+   "svg": "420fda25d05b8698",
+   "png": "0058ad59a13498f5",
    "by": "pngquant 3.0.3"
   },
   "glossary-babel": {
@@ -4185,6 +4210,11 @@
   "glossary-cockpit": {
    "svg": "5b56658371e157cb",
    "png": "88010226e48d734a",
+   "by": "pngquant 3.0.3"
+  },
+  "glossary-codemirror": {
+   "svg": "566be78c90f0e3b7",
+   "png": "ff6afc008e53b9da",
    "by": "pngquant 3.0.3"
   },
   "glossary-coffeescript": {
@@ -4347,6 +4377,11 @@
    "png": "4e06f9bdfa146305",
    "by": "pngquant 3.0.3"
   },
+  "glossary-ed25519": {
+   "svg": "9291b1a221c4875a",
+   "png": "efc25751fbffdc64",
+   "by": "pngquant 3.0.3"
+  },
   "glossary-eex": {
    "svg": "58ce6622e995f21b",
    "png": "e363ae60a3707b5d",
@@ -4365,6 +4400,11 @@
   "glossary-elixir-flow": {
    "svg": "c8a3cbf41fb749d9",
    "png": "aff9c43c7b734848",
+   "by": "pngquant 3.0.3"
+  },
+  "glossary-elk": {
+   "svg": "996e3a0bee32e146",
+   "png": "d7f974c19e2ed7eb",
    "by": "pngquant 3.0.3"
   },
   "glossary-elm": {
@@ -5468,8 +5508,8 @@
    "by": "pngquant 3.0.3"
   },
   "pf": {
-   "svg": "593c39d48308ae61",
-   "png": "08bfe343e91bd864",
+   "svg": "c666d5bcb53f6b74",
+   "png": "c511419c6f996686",
    "by": "pngquant 3.0.3"
   },
   "production": {
@@ -5913,8 +5953,8 @@
    "by": "pngquant 3.0.3"
   },
   "tag-glossary": {
-   "svg": "47029da2626965b5",
-   "png": "1bdcf21abecd13c3",
+   "svg": "f55e364b8b93e037",
+   "png": "3e726d8e68e7cdf8",
    "by": "pngquant 3.0.3"
   },
   "tag-grand-finale": {
@@ -6298,8 +6338,8 @@
    "by": "pngquant 3.0.3"
   },
   "tag-technology": {
-   "svg": "e154bdf721f6600f",
-   "png": "d61d89924fd3e887",
+   "svg": "ec8c092efd9fc052",
+   "png": "9ca60c3e8bb7ce7c",
    "by": "pngquant 3.0.3"
   },
   "tag-test-elixir": {

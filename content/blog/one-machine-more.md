@@ -1,6 +1,6 @@
 +++
 title = "One machine more"
-description = "A site stopped deploying although nobody had touched its code. Two things in it were typed by hand, and the data outgrew both of them."
+description = "A site stopped deploying although nobody had touched its code. Some things in it were typed by hand, and the data outgrew them."
 date = "2026-12-26"
 template = "post.html"
 

@@ -1,62 +1,69 @@
 {
   "schema": "korczis-hub-bench/v1",
-  "measured_at": "2026-12-25T17:26:44.555Z",
+  "measured_at": "2026-12-30T03:32:08.781Z",
   "benches": [
     {
       "id": "post_figure",
       "budget": 2,
       "code": "scripts/lib/post-art.mjs",
-      "ms": 0.259,
-      "share": 13
+      "ms": 0.217,
+      "share": 11
     },
     {
       "id": "post_cover",
       "budget": 2,
       "code": "scripts/lib/post-art.mjs",
-      "ms": 0.308,
+      "ms": 0.309,
       "share": 15
     },
     {
       "id": "post_card",
       "budget": 2,
       "code": "scripts/lib/post-art.mjs",
-      "ms": 0.411,
-      "share": 21
+      "ms": 0.33,
+      "share": 17
     },
     {
       "id": "feed",
       "budget": 5,
       "code": "scripts/lib/posts.mjs",
-      "ms": 0.174,
-      "share": 3
+      "ms": 0.245,
+      "share": 5
     },
     {
       "id": "property",
       "budget": 50,
       "code": "scripts/lib/demos.mjs",
-      "ms": 8.26,
+      "ms": 8.72,
       "share": 17
     },
     {
       "id": "ratchet",
       "budget": 50,
       "code": "scripts/lib/demos.mjs",
-      "ms": 21.6,
-      "share": 43
+      "ms": 20.8,
+      "share": 42
     },
     {
       "id": "tags",
       "budget": 100,
       "code": "scripts/lib/tags.mjs",
-      "ms": 31.3,
-      "share": 31
+      "ms": 25,
+      "share": 25
     },
     {
       "id": "depth_page",
       "budget": 20,
       "code": "crates/page-depth/src/lib.rs",
-      "ms": 5.67,
-      "share": 28
+      "ms": 5.87,
+      "share": 29
+    },
+    {
+      "id": "project_order",
+      "budget": 20,
+      "code": "crates/project-order/src/lib.rs",
+      "ms": 0.458,
+      "share": 2
     }
   ]
 }

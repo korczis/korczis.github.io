@@ -23,6 +23,27 @@
   },
   "projects": [
     {
+      "name": "algoglyph",
+      "url": "https://korczis.github.io/algoglyph/",
+      "repo": "algoglyph",
+      "source": "https://github.com/korczis/algoglyph",
+      "trunk": "main",
+      "head": "6989140fd0547f5a8f96642592db2f15d9ee405f",
+      "served": "6989140fd0547f5a8f96642592db2f15d9ee405f",
+      "deploy": {
+        "state": "current",
+        "detail": "production 6989140f (revision.txt), trunk main 6989140f",
+        "failing": false
+      },
+      "verify": {
+        "state": "verified",
+        "detail": "Verify production (1 job, run 52573669397) on the served 6989140f",
+        "job": "Verify production",
+        "run": "https://github.com/korczis/algoglyph/actions/runs/52573669397",
+        "failing": false
+      }
+    },
+    {
       "name": "Majordomus",
       "url": "https://majordomus.dev",
       "repo": "prismatic-majordomus",
@@ -40,27 +61,6 @@
         "detail": "no production browser check: its production is checked over HTTP (scripts/ci/pages-check), not in a browser",
         "job": null,
         "run": null,
-        "failing": false
-      }
-    },
-    {
-      "name": "Oscilla",
-      "url": "https://korczis.github.io/oscilla/",
-      "repo": "oscilla",
-      "source": "https://github.com/korczis/oscilla",
-      "trunk": "main",
-      "head": "16a60af0556d00bcac5dca4ed0ac4bc8372cb822",
-      "served": "16a60af0556d00bcac5dca4ed0ac4bc8372cb822",
-      "deploy": {
-        "state": "current",
-        "detail": "production 16a60af0, trunk main 16a60af0",
-        "failing": false
-      },
-      "verify": {
-        "state": "verified",
-        "detail": "Public smoke (3 jobs, run 51814036139) on the served 16a60af0",
-        "job": "Public smoke",
-        "run": "https://github.com/korczis/oscilla/actions/runs/51814036139",
         "failing": false
       }
     },
@@ -86,23 +86,44 @@
       }
     },
     {
-      "name": "algoglyph",
-      "url": "https://korczis.github.io/algoglyph/",
-      "repo": "algoglyph",
-      "source": "https://github.com/korczis/algoglyph",
+      "name": "Grand Finale",
+      "url": "https://ifever.dev/en/",
+      "repo": "grand-finale",
+      "source": "https://github.com/korczis/grand-finale",
       "trunk": "main",
-      "head": "6989140fd0547f5a8f96642592db2f15d9ee405f",
-      "served": "6989140fd0547f5a8f96642592db2f15d9ee405f",
+      "head": "744d4ed488acc422bc4b2ca8edf98a27ff1d6606",
+      "served": "744d4ed488acc422bc4b2ca8edf98a27ff1d6606",
       "deploy": {
         "state": "current",
-        "detail": "production 6989140f (revision.txt), trunk main 6989140f",
+        "detail": "production 744d4ed4, trunk main 744d4ed4",
         "failing": false
       },
       "verify": {
         "state": "verified",
-        "detail": "Verify production (1 job, run 52573669397) on the served 6989140f",
-        "job": "Verify production",
-        "run": "https://github.com/korczis/algoglyph/actions/runs/52573669397",
+        "detail": "verify (1 job, run 52116769777) on the served 744d4ed4",
+        "job": "verify",
+        "run": "https://github.com/korczis/grand-finale/actions/runs/52116769777",
+        "failing": false
+      }
+    },
+    {
+      "name": "Oscilla",
+      "url": "https://korczis.github.io/oscilla/",
+      "repo": "oscilla",
+      "source": "https://github.com/korczis/oscilla",
+      "trunk": "main",
+      "head": "16a60af0556d00bcac5dca4ed0ac4bc8372cb822",
+      "served": "16a60af0556d00bcac5dca4ed0ac4bc8372cb822",
+      "deploy": {
+        "state": "current",
+        "detail": "production 16a60af0, trunk main 16a60af0",
+        "failing": false
+      },
+      "verify": {
+        "state": "verified",
+        "detail": "Public smoke (3 jobs, run 51814036139) on the served 16a60af0",
+        "job": "Public smoke",
+        "run": "https://github.com/korczis/oscilla/actions/runs/51814036139",
         "failing": false
       }
     },
@@ -124,27 +145,6 @@
         "detail": "Verify production (1 job, run 52595197156) on the served c0ce637b: still running",
         "job": "Verify production",
         "run": "https://github.com/korczis/waveglass/actions/runs/52595197156",
-        "failing": false
-      }
-    },
-    {
-      "name": "Kompendium",
-      "url": "https://korczis.github.io/kompendium-epistemicke-anihilace/",
-      "repo": "kompendium-epistemicke-anihilace",
-      "source": "https://github.com/korczis/kompendium-epistemicke-anihilace",
-      "trunk": "main",
-      "head": "b83be7a225320e5e34e77ee791105dda0416f902",
-      "served": "b83be7a225320e5e34e77ee791105dda0416f902",
-      "deploy": {
-        "state": "current",
-        "detail": "production b83be7a2 (revision.txt), trunk main b83be7a2",
-        "failing": false
-      },
-      "verify": {
-        "state": "verified",
-        "detail": "Verify production (1 job, run 49577979075) on the served b83be7a2",
-        "job": "Verify production",
-        "run": "https://github.com/korczis/kompendium-epistemicke-anihilace/actions/runs/49577979075",
         "failing": false
       }
     },
@@ -191,90 +191,6 @@
       }
     },
     {
-      "name": "homenet",
-      "url": "https://korczis.github.io/homenet-public/",
-      "repo": "homenet-public",
-      "source": "https://github.com/korczis/homenet-public",
-      "trunk": "main",
-      "head": "988cbf103df6b65080e9cf586ddd8411ca3b84af",
-      "served": "988cbf103df6b65080e9cf586ddd8411ca3b84af",
-      "deploy": {
-        "state": "current",
-        "detail": "production 988cbf10 (revision.txt), trunk main 988cbf10",
-        "failing": false
-      },
-      "verify": {
-        "state": "verified",
-        "detail": "Verify production (1 job, run 52104183535) on the served 988cbf10",
-        "job": "Verify production",
-        "run": "https://github.com/korczis/homenet-public/actions/runs/52104183535",
-        "failing": false
-      }
-    },
-    {
-      "name": "masscan surfaces",
-      "url": "https://korczis.github.io/masscan/",
-      "repo": "masscan",
-      "source": "https://github.com/korczis/masscan",
-      "trunk": "master",
-      "head": "17361bab8d25df05ebd909bc2924ec78fa5c8068",
-      "served": "17361bab8d25df05ebd909bc2924ec78fa5c8068",
-      "deploy": {
-        "state": "current",
-        "detail": "production 17361bab (revision.txt), trunk master 17361bab",
-        "failing": false
-      },
-      "verify": {
-        "state": "verified",
-        "detail": "What a reader gets (1 job, run 50477117566) on the served 17361bab",
-        "job": "What a reader gets",
-        "run": "https://github.com/korczis/masscan/actions/runs/50477117566",
-        "failing": false
-      }
-    },
-    {
-      "name": "Crisis map",
-      "url": "https://korczis.github.io/crisis-map/",
-      "repo": "crisis-map",
-      "source": "https://github.com/korczis/crisis-map",
-      "trunk": "main",
-      "head": "ae47eb39dff9ff2895113f386f69fe81a278ff6e",
-      "served": "ae47eb39dff9ff2895113f386f69fe81a278ff6e",
-      "deploy": {
-        "state": "current",
-        "detail": "production ae47eb39 (revision.txt), trunk main ae47eb39",
-        "failing": false
-      },
-      "verify": {
-        "state": "verified",
-        "detail": "Verify production (1 job, run 49793586449) on the served ae47eb39",
-        "job": "Verify production",
-        "run": "https://github.com/korczis/crisis-map/actions/runs/49793586449",
-        "failing": false
-      }
-    },
-    {
-      "name": "Catharsis as a Service",
-      "url": "https://korczis.github.io/catharsis-as-a-service/",
-      "repo": "catharsis-as-a-service",
-      "source": "https://github.com/korczis/catharsis-as-a-service",
-      "trunk": "main",
-      "head": "f4a0a91034524ceef3d07bade070cba32ab2399f",
-      "served": "f4a0a91034524ceef3d07bade070cba32ab2399f",
-      "deploy": {
-        "state": "current",
-        "detail": "production f4a0a910, trunk main f4a0a910",
-        "failing": false
-      },
-      "verify": {
-        "state": "verified",
-        "detail": "Verify production (1 job, run 49598556454) on the served f4a0a910",
-        "job": "Verify production",
-        "run": "https://github.com/korczis/catharsis-as-a-service/actions/runs/49598556454",
-        "failing": false
-      }
-    },
-    {
       "name": "Sonic Playground",
       "url": "https://korczis.github.io/sonic-playground/",
       "repo": "sonic-playground",
@@ -292,27 +208,6 @@
         "detail": "Verify production (6 jobs, run 49909297326) on the served 2e2d5718",
         "job": "Verify production",
         "run": "https://github.com/korczis/sonic-playground/actions/runs/49909297326",
-        "failing": false
-      }
-    },
-    {
-      "name": "Prismatic site",
-      "url": "https://korczis.github.io/prismatic-site/",
-      "repo": "prismatic-site",
-      "source": "https://github.com/korczis/prismatic-site",
-      "trunk": "master",
-      "head": "e1af50f9a2653cf9afd0056f8a2804b75ccc3ca0",
-      "served": "e1af50f9a2653cf9afd0056f8a2804b75ccc3ca0",
-      "deploy": {
-        "state": "current",
-        "detail": "production e1af50f9, trunk master e1af50f9",
-        "failing": false
-      },
-      "verify": {
-        "state": "verified",
-        "detail": "deploy (1 job, run 49390546480) on the served e1af50f9",
-        "job": "deploy",
-        "run": "https://github.com/korczis/prismatic-site/actions/runs/49390546480",
         "failing": false
       }
     },
@@ -338,44 +233,23 @@
       }
     },
     {
-      "name": "Grand Finale",
-      "url": "https://ifever.dev/en/",
-      "repo": "grand-finale",
-      "source": "https://github.com/korczis/grand-finale",
-      "trunk": "main",
-      "head": "744d4ed488acc422bc4b2ca8edf98a27ff1d6606",
-      "served": "744d4ed488acc422bc4b2ca8edf98a27ff1d6606",
+      "name": "Prismatic site",
+      "url": "https://korczis.github.io/prismatic-site/",
+      "repo": "prismatic-site",
+      "source": "https://github.com/korczis/prismatic-site",
+      "trunk": "master",
+      "head": "e1af50f9a2653cf9afd0056f8a2804b75ccc3ca0",
+      "served": "e1af50f9a2653cf9afd0056f8a2804b75ccc3ca0",
       "deploy": {
         "state": "current",
-        "detail": "production 744d4ed4, trunk main 744d4ed4",
+        "detail": "production e1af50f9, trunk master e1af50f9",
         "failing": false
       },
       "verify": {
         "state": "verified",
-        "detail": "verify (1 job, run 52116769777) on the served 744d4ed4",
-        "job": "verify",
-        "run": "https://github.com/korczis/grand-finale/actions/runs/52116769777",
-        "failing": false
-      }
-    },
-    {
-      "name": "Prismatic Pocket",
-      "url": "https://korczis.github.io/prismatic-flipperzero/",
-      "repo": "prismatic-flipperzero",
-      "source": "https://github.com/korczis/prismatic-flipperzero",
-      "trunk": "main",
-      "head": "3af19a01fafab1c38435cf1db129dcad244e0a8f",
-      "served": "3af19a01fafab1c38435cf1db129dcad244e0a8f",
-      "deploy": {
-        "state": "current",
-        "detail": "production 3af19a01 (revision.txt), trunk main 3af19a01",
-        "failing": false
-      },
-      "verify": {
-        "state": "verified",
-        "detail": "Verify production (1 job, run 49577960644) on the served 3af19a01",
-        "job": "Verify production",
-        "run": "https://github.com/korczis/prismatic-flipperzero/actions/runs/49577960644",
+        "detail": "deploy (1 job, run 49390546480) on the served e1af50f9",
+        "job": "deploy",
+        "run": "https://github.com/korczis/prismatic-site/actions/runs/49390546480",
         "failing": false
       }
     },
@@ -401,23 +275,23 @@
       }
     },
     {
-      "name": "Nette benchmark",
-      "url": "https://korczis.github.io/nette-benchmark/",
-      "repo": "nette-benchmark",
-      "source": "https://github.com/korczis/nette-benchmark",
+      "name": "Crisis map",
+      "url": "https://korczis.github.io/crisis-map/",
+      "repo": "crisis-map",
+      "source": "https://github.com/korczis/crisis-map",
       "trunk": "main",
-      "head": "487946f2d2c0ed97916dd772aaf7a3936707a18f",
-      "served": "487946f2d2c0ed97916dd772aaf7a3936707a18f",
+      "head": "ae47eb39dff9ff2895113f386f69fe81a278ff6e",
+      "served": "ae47eb39dff9ff2895113f386f69fe81a278ff6e",
       "deploy": {
         "state": "current",
-        "detail": "production 487946f2, trunk main 487946f2",
+        "detail": "production ae47eb39 (revision.txt), trunk main ae47eb39",
         "failing": false
       },
       "verify": {
         "state": "verified",
-        "detail": "Verify production in a browser (1 job, run 51824040300) on the served 487946f2",
-        "job": "Verify production in a browser",
-        "run": "https://github.com/korczis/nette-benchmark/actions/runs/51824040300",
+        "detail": "Verify production (1 job, run 49793586449) on the served ae47eb39",
+        "job": "Verify production",
+        "run": "https://github.com/korczis/crisis-map/actions/runs/49793586449",
         "failing": false
       }
     },
@@ -443,6 +317,69 @@
       }
     },
     {
+      "name": "homenet",
+      "url": "https://korczis.github.io/homenet-public/",
+      "repo": "homenet-public",
+      "source": "https://github.com/korczis/homenet-public",
+      "trunk": "main",
+      "head": "988cbf103df6b65080e9cf586ddd8411ca3b84af",
+      "served": "988cbf103df6b65080e9cf586ddd8411ca3b84af",
+      "deploy": {
+        "state": "current",
+        "detail": "production 988cbf10 (revision.txt), trunk main 988cbf10",
+        "failing": false
+      },
+      "verify": {
+        "state": "verified",
+        "detail": "Verify production (1 job, run 52104183535) on the served 988cbf10",
+        "job": "Verify production",
+        "run": "https://github.com/korczis/homenet-public/actions/runs/52104183535",
+        "failing": false
+      }
+    },
+    {
+      "name": "Catharsis as a Service",
+      "url": "https://korczis.github.io/catharsis-as-a-service/",
+      "repo": "catharsis-as-a-service",
+      "source": "https://github.com/korczis/catharsis-as-a-service",
+      "trunk": "main",
+      "head": "f4a0a91034524ceef3d07bade070cba32ab2399f",
+      "served": "f4a0a91034524ceef3d07bade070cba32ab2399f",
+      "deploy": {
+        "state": "current",
+        "detail": "production f4a0a910, trunk main f4a0a910",
+        "failing": false
+      },
+      "verify": {
+        "state": "verified",
+        "detail": "Verify production (1 job, run 49598556454) on the served f4a0a910",
+        "job": "Verify production",
+        "run": "https://github.com/korczis/catharsis-as-a-service/actions/runs/49598556454",
+        "failing": false
+      }
+    },
+    {
+      "name": "Nette benchmark",
+      "url": "https://korczis.github.io/nette-benchmark/",
+      "repo": "nette-benchmark",
+      "source": "https://github.com/korczis/nette-benchmark",
+      "trunk": "main",
+      "head": "487946f2d2c0ed97916dd772aaf7a3936707a18f",
+      "served": "487946f2d2c0ed97916dd772aaf7a3936707a18f",
+      "deploy": {
+        "state": "current",
+        "detail": "production 487946f2, trunk main 487946f2",
+        "failing": false
+      },
+      "verify": {
+        "state": "verified",
+        "detail": "Verify production in a browser (1 job, run 51824040300) on the served 487946f2",
+        "job": "Verify production in a browser",
+        "run": "https://github.com/korczis/nette-benchmark/actions/runs/51824040300",
+        "failing": false
+      }
+    },
+    {
       "name": "csv2psql",
       "url": "https://korczis.github.io/csv2psql/",
       "repo": "csv2psql",
@@ -460,6 +397,69 @@
         "detail": "Verify production (1 job, run 50190296559) on the served 9e3bb5a4",
         "job": "Verify production",
         "run": "https://github.com/korczis/csv2psql/actions/runs/50190296559",
+        "failing": false
+      }
+    },
+    {
+      "name": "masscan surfaces",
+      "url": "https://korczis.github.io/masscan/",
+      "repo": "masscan",
+      "source": "https://github.com/korczis/masscan",
+      "trunk": "master",
+      "head": "17361bab8d25df05ebd909bc2924ec78fa5c8068",
+      "served": "17361bab8d25df05ebd909bc2924ec78fa5c8068",
+      "deploy": {
+        "state": "current",
+        "detail": "production 17361bab (revision.txt), trunk master 17361bab",
+        "failing": false
+      },
+      "verify": {
+        "state": "verified",
+        "detail": "What a reader gets (1 job, run 50477117566) on the served 17361bab",
+        "job": "What a reader gets",
+        "run": "https://github.com/korczis/masscan/actions/runs/50477117566",
+        "failing": false
+      }
+    },
+    {
+      "name": "Kompendium",
+      "url": "https://korczis.github.io/kompendium-epistemicke-anihilace/",
+      "repo": "kompendium-epistemicke-anihilace",
+      "source": "https://github.com/korczis/kompendium-epistemicke-anihilace",
+      "trunk": "main",
+      "head": "b83be7a225320e5e34e77ee791105dda0416f902",
+      "served": "b83be7a225320e5e34e77ee791105dda0416f902",
+      "deploy": {
+        "state": "current",
+        "detail": "production b83be7a2 (revision.txt), trunk main b83be7a2",
+        "failing": false
+      },
+      "verify": {
+        "state": "verified",
+        "detail": "Verify production (1 job, run 49577979075) on the served b83be7a2",
+        "job": "Verify production",
+        "run": "https://github.com/korczis/kompendium-epistemicke-anihilace/actions/runs/49577979075",
+        "failing": false
+      }
+    },
+    {
+      "name": "Prismatic Pocket",
+      "url": "https://korczis.github.io/prismatic-flipperzero/",
+      "repo": "prismatic-flipperzero",
+      "source": "https://github.com/korczis/prismatic-flipperzero",
+      "trunk": "main",
+      "head": "3af19a01fafab1c38435cf1db129dcad244e0a8f",
+      "served": "3af19a01fafab1c38435cf1db129dcad244e0a8f",
+      "deploy": {
+        "state": "current",
+        "detail": "production 3af19a01 (revision.txt), trunk main 3af19a01",
+        "failing": false
+      },
+      "verify": {
+        "state": "verified",
+        "detail": "Verify production (1 job, run 49577960644) on the served 3af19a01",
+        "job": "Verify production",
+        "run": "https://github.com/korczis/prismatic-flipperzero/actions/runs/49577960644",
         "failing": false
       }
     }

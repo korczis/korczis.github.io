@@ -3,7 +3,7 @@
 title = "Rayon"
 description = "A data-parallelism library for Rust: turn an iterator into a parallel one and the work-stealing pool spreads it across cores."
 template = "term.html"
-weight = 192
+weight = 196
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

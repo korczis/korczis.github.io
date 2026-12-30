@@ -3,7 +3,7 @@
 title = "Ueberauth"
 description = "Autentizační framework pro Elixir se strategiemi pro poskytovatele OAuth."
 template = "term.html"
-weight = 221
+weight = 225
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

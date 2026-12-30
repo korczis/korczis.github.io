@@ -3,7 +3,7 @@
 title = "Core Data"
 description = "Apple's framework for an app's object graph and its persistence, usually in SQLite."
 template = "term.html"
-weight = 68
+weight = 70
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

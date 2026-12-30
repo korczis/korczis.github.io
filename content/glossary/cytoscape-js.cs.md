@@ -3,7 +3,7 @@
 title = "Cytoscape.js"
 description = "Knihovna pro kreslení a analýzu grafů (sítí uzlů a hran) v prohlížeči."
 template = "term.html"
-weight = 77
+weight = 79
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

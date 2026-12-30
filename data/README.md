@@ -26,6 +26,7 @@ The facts pages are derived from: measured snapshots (never edited by hand) and 
 | `link-graph.json` |  |
 | `nav.toml` | The site's navigation, once |
 | `og.json` |  |
+| `order.json` |  |
 | `page-depth.json` |  |
 | `page-depth.rhai` | The floors every page of the site stands on (rule project.pages-are-papers), read by crates/page-depth |
 | `pf.json` |  |
@@ -33,6 +34,7 @@ The facts pages are derived from: measured snapshots (never edited by hand) and 
 | `pictures.toml` | Pictures this site shows from another host (rule project.pictures-are-png, gate no-jpeg-site) |
 | `posts.json` |  |
 | `production.json` |  |
+| `project-order.rhai` | The order of the projects on every page (rule project.projects-ordered), by the owner's order of 2026-12-30 |
 | `projects.toml` | Curated catalogue of the projects this hub shows |
 | `quality.json` |  |
 | `recent.json` |  |

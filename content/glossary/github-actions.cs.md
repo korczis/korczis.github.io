@@ -3,7 +3,7 @@
 title = "GitHub Actions"
 description = "Průběžná integrace GitHubu: workflow s úlohami, které sestaví, otestují a nasadí repozitář při každém pushi nebo podle plánu."
 template = "term.html"
-weight = 111
+weight = 115
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

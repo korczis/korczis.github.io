@@ -3,7 +3,7 @@
 title = "Emscripten"
 description = "Kompilátorová sada, která převádí C a C++ do WebAssembly a JavaScriptu pro prohlížeč."
 template = "term.html"
-weight = 89
+weight = 93
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

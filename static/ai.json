@@ -3,9 +3,9 @@
  "description": "The Majordomus layer of korczis/korczis.github.io: every object of .ai/ with its MCP resource URI",
  "source": "majordomus run objects.list, capabilities.list",
  "majordomus": "1.5.1",
- "tree": "613608d84b119ea92381e208475a595055f01a2ee66c7150a634c6ae0d5d2184",
+ "tree": "f447305c468f07ae2ca540e8ec02f51bfa9af0857046d943662d204e18a305c2",
  "counts": {
-  "objects": 201,
+  "objects": 202,
   "kinds": {
    "adr": 11,
    "context": 21,
@@ -19,14 +19,14 @@
    "policy": 1,
    "profile": 4,
    "prompt": 4,
-   "rule": 103,
+   "rule": 104,
    "scope": 1,
    "skill": 1,
    "taxonomy": 8
   },
-  "capabilities": 442,
+  "capabilities": 443,
   "mcp_tools": 220,
-  "mcp_resources": 259,
+  "mcp_resources": 260,
   "http_routes": 224
  },
  "objects": [
@@ -1477,6 +1477,14 @@
    "title": "Every picture is a PNG or an SVG this site serves itself; no JPEG anywhere",
    "description": "No tracked file is a JPEG and no source names one; every picture a built page names (img, source, poster, CSS, og:image, twitter:image) is a PNG or SVG this build serves, or sits on a host data/pictures.toml lists with its reason; a picture another repository serves is copied here first.",
    "path": ".ai/repo/rules/project/pictures-are-png.v1.md"
+  },
+  {
+   "uri": "majordomus://rule/project.projects-ordered@1",
+   "kind": "rule",
+   "identity": "project.projects-ordered@1",
+   "title": "Projects stand from the most finished and interesting to the least, the ones that divide readers last",
+   "description": "One policy, data/project-order.rhai, gives each project its points for being finished and interesting and names the projects that stand last with the reason; crates/project-order orders by it, scripts/build-order.mjs writes the order into the data every page reads, and the order gates refuse any list that differs.",
+   "path": ".ai/repo/rules/project/projects-ordered.v1.md"
   },
   {
    "uri": "majordomus://rule/project.quality-ratchet@1",

@@ -3,7 +3,7 @@
 title = "Majordomus"
 description = "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta."
 template = "work.html"
-weight = 9
+weight = 8
 updated = "2026-12-25T04:06:51Z"
 
 [taxonomies]
@@ -17,7 +17,7 @@ og_description = "AI agenti tvrdí, že je hotovo; Majordomus je nutí to dolož
 og_image = "og/cs-work-prismatic-majordomus.png"
 schema = "project"
 keywords = ["Majordomus", "prismatic-majordomus", "Inženýrství AI", "Rust", "Shell", "JavaScript", "agentic-ai", "ai", "ai-agents", "ai-governance", "claude-code", "cli", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["rust", "shell", "javascript", "html", "css", "python", "mcp", "zola", "webassembly", "git", "yaml", "json-schema", "openapi", "rhai", "tailwind-css", "flowbite-pro", "alpine-js", "cytoscape-js", "apache-echarts", "mermaid", "p5-js", "github-actions", "github-pages", "ai-agent", "repository", "commit", "open-source"]
+terms = ["rust", "shell", "javascript", "html", "css", "python", "mcp", "zola", "webassembly", "git", "yaml", "json-schema", "openapi", "rhai", "ed25519", "tailwind-css", "flowbite-pro", "alpine-js", "cytoscape-js", "apache-echarts", "mermaid", "p5-js", "github-actions", "github-pages", "ai-agent", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "catharsis-as-a-service", "crisis-map", "data-atlas", "grand-finale", "homenet-public", "kompendium-epistemicke-anihilace", "korczis.github.io", "llm", "majordomus-reel", "masscan", "oscilla", "prismatic", "prismatic-boxer", "prismatic-flipperzero", "prismatic-site", "sig", "sonic-playground", "u-tygra", "waveglass", "weapon", "znojemska-trzni-ochrana"]
 
 [[extra.viz]]

@@ -3,7 +3,7 @@
 title = "Crossbeam"
 description = "Rust tools for concurrent programming: channels, scoped threads, lock-free queues and epoch-based memory reclamation."
 template = "term.html"
-weight = 74
+weight = 76
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

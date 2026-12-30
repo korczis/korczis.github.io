@@ -18,6 +18,7 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `build-interfaces.mjs` | The site's machine interfaces, derived |
 | `build-llms.mjs` | Derives static/llms.txt and static/llms-full.txt (https://llmstxt.org) from zola.toml, the front matter of the top-level pages, data/projects.toml and data/index.json, so a language model reading the site gets the same catalogue a person sees, in plain Markdown |
 | `build-og.mjs` | Derives the Open Graph images (1200x630) from each page's front matter |
+| `build-order.mjs` | Puts the projects in their order (rule project.projects-ordered) |
 | `build-pf.mjs` | Derives the New Year card, /pf/ in every language |
 | `build-posts.mjs` | Derives what the site shows of its blog besides the text (rule project.blog-pictures), all of it from content/blog/ through scripts/lib/posts.mjs |
 | `build-readmes.mjs` | Describes every directory in Markdown (rule project.directories-described) |
@@ -54,6 +55,7 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `check-noise.mjs` | Unit tests of scripts/lib/noise.mjs, the console errors the browser audit leaves out, on the messages Chrome writes |
 | `check-numerals.mjs` | Number agreement over the built site (rule project.numerals-agree) |
 | `check-og.mjs` | Tests of the social card rules of a built site (scripts/lib/og-site.mjs) on small fixture sites |
+| `check-order.mjs` | Tests of the projects' order (rule project.projects-ordered) on a copy of this repository's data |
 | `check-papers.mjs` | Tests of what makes every page checkable (rules project.pages-are-papers, project.rust-core) |
 | `check-pf.mjs` | Tests of the New Year card (scripts/lib/pf.mjs) on a scratch tree, with a renderer that writes only a PNG header |
 | `check-pictures.mjs` | Tests of the picture gate (scripts/pictures.mjs, rule project.pictures-are-png) on scratch trees |

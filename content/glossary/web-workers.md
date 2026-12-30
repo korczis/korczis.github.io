@@ -3,7 +3,7 @@
 title = "Web Workers"
 description = "Browser threads that run JavaScript or WebAssembly off the page's main thread, so heavy computation does not freeze the interface."
 template = "term.html"
-weight = 231
+weight = 235
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

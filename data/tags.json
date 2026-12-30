@@ -1196,16 +1196,16 @@
    ]
   },
   "Glossary": {
-   "pages": 288,
+   "pages": 292,
    "projects": 0,
    "posts": 0,
-   "terms": 288,
+   "terms": 292,
    "others": 0,
    "newest": null,
    "with": [
     {
      "name": "Technology",
-     "pages": 198
+     "pages": 202
     },
     {
      "name": "Concept",
@@ -1857,11 +1857,11 @@
     "latte",
     "alpine-js",
     "apache-echarts",
+    "axum",
     "commit",
     "dockerfile",
     "eex",
-    "elixir",
-    "flowbite-pro"
+    "elixir"
    ]
   },
   "Lean": {
@@ -3928,16 +3928,16 @@
    ]
   },
   "Technology": {
-   "pages": 198,
+   "pages": 202,
    "projects": 0,
    "posts": 0,
-   "terms": 198,
+   "terms": 202,
    "others": 0,
    "newest": null,
    "with": [
     {
      "name": "Glossary",
-     "pages": 198
+     "pages": 202
     }
    ],
    "builds_on": [
@@ -7189,11 +7189,11 @@
     "latte",
     "alpine-js",
     "apache-echarts",
+    "axum",
     "commit",
     "dockerfile",
     "eex",
-    "elixir",
-    "flowbite-pro"
+    "elixir"
    ]
   },
   "Lean": {
@@ -8786,16 +8786,16 @@
    ]
   },
   "Slovník": {
-   "pages": 288,
+   "pages": 292,
    "projects": 0,
    "posts": 0,
-   "terms": 288,
+   "terms": 292,
    "others": 0,
    "newest": null,
    "with": [
     {
      "name": "Technologie",
-     "pages": 198
+     "pages": 202
     },
     {
      "name": "Koncept",
@@ -9171,16 +9171,16 @@
    ]
   },
   "Technologie": {
-   "pages": 198,
+   "pages": 202,
    "projects": 0,
    "posts": 0,
-   "terms": 198,
+   "terms": 202,
    "others": 0,
    "newest": null,
    "with": [
     {
      "name": "Slovník",
-     "pages": 198
+     "pages": 202
     }
    ],
    "builds_on": [

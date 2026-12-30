@@ -1,6 +1,6 @@
 +++
 title = "O jeden stroj víc"
-description = "Web se přestal nasazovat, i když na jeho kód nikdo nesáhl. Dvě věci v něm byly zapsané ručně a data obě přerostla."
+description = "Web se přestal nasazovat, i když na jeho kód nikdo nesáhl. Některé věci v něm byly zapsané ručně a data je přerostla."
 date = "2026-12-26"
 template = "post.html"
 

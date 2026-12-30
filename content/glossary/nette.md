@@ -3,7 +3,7 @@
 title = "Nette"
 description = "A PHP framework from the Czech Republic for server-rendered web applications: presenters answer requests, a container wires the services and Latte renders the pages."
 template = "term.html"
-weight = 157
+weight = 161
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

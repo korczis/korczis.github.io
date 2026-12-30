@@ -3,7 +3,7 @@
 title = "Claude API"
 description = "Anthropic's API to the Claude models: messages, tool use and agents that read, reason and act."
 template = "term.html"
-weight = 64
+weight = 65
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

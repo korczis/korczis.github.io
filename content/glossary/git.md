@@ -3,7 +3,7 @@
 title = "Git"
 description = "The distributed version-control system: every clone holds the full history of commits, branches and tags."
 template = "term.html"
-weight = 110
+weight = 114
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

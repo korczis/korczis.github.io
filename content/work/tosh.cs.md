@@ -3,7 +3,7 @@
 title = "tosh"
 description = "tosh: archivní projekt z kategorie Web, hlavní jazyk Elixir, 2019; poslední commit 20. ledna 2019."
 template = "work.html"
-weight = 82
+weight = 75
 updated = "2019-01-20T22:31:07Z"
 
 [taxonomies]
@@ -17,7 +17,7 @@ og_description = "tosh: Web, Elixir, JavaScript a CSS, 2019, archiv. Zdrojový k
 og_image = "og/cs-work-tosh.png"
 schema = "project"
 keywords = ["tosh", "Web", "Elixir", "JavaScript", "CSS", "2019", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
-terms = ["elixir", "javascript", "css", "html", "dockerfile", "phoenix", "ecto", "postgresql", "webpack", "rust", "static-site-generator", "repository", "commit", "open-source"]
+terms = ["elixir", "javascript", "css", "html", "dockerfile", "phoenix", "ecto", "postgresql", "webpack", "rust", "elk", "static-site-generator", "repository", "commit", "open-source"]
 related_work = ["the-scratch"]
 
 [[extra.viz]]

@@ -3,7 +3,7 @@
 title = "Web Audio"
 description = "Rozhraní prohlížeče pro generování, zpracování a analýzu zvuku v reálném čase."
 template = "term.html"
-weight = 229
+weight = 233
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

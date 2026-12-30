@@ -3,7 +3,7 @@
 title = "GitHub Actions"
 description = "GitHub's continuous integration: workflows of jobs that build, test and deploy a repository on every push or on a schedule."
 template = "term.html"
-weight = 111
+weight = 115
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

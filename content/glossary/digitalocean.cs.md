@@ -3,7 +3,7 @@
 title = "DigitalOcean"
 description = "Poskytovatel cloudu s virtuálními stroji (droplety), spravovanými databázemi a Kubernetes za jednoduché ceny."
 template = "term.html"
-weight = 81
+weight = 83
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

@@ -3,7 +3,7 @@
 title = "HTTPX"
 description = "HTTP klient pro Python se synchronním i asynchronním API a podporou HTTP/2."
 template = "term.html"
-weight = 130
+weight = 134
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

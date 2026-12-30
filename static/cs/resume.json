@@ -131,7 +131,7 @@
    "keywords": [
     "kanec",
     "crisis-map",
-    "kompendium-epistemicke-anihilace"
+    "simple_geocoder"
    ]
   },
   {
@@ -147,9 +147,9 @@
    "name": "Rust",
    "url": "https://korczis.github.io/cs/glossary/rust/",
    "keywords": [
-    "weapon",
     "grand-finale",
-    "prismatic-majordomus"
+    "prismatic-majordomus",
+    "sig"
    ]
   },
   {
@@ -175,8 +175,8 @@
    "url": "https://korczis.github.io/cs/glossary/html/",
    "keywords": [
     "catharsis-as-a-service",
-    "osint-case-ratcliffe-moscow-2026",
-    "ApolloCrawler-github-io"
+    "ApolloCrawler-github-io",
+    "korczis-com"
    ]
   },
   {
@@ -219,9 +219,9 @@
    "name": "C",
    "url": "https://korczis.github.io/cs/glossary/c/",
    "keywords": [
+    "skull-c",
     "masscan",
-    "prismatic-flipperzero",
-    "skull-c"
+    "prismatic-flipperzero"
    ]
   },
   {
@@ -324,36 +324,36 @@
    "name": "Flowbite Pro",
    "url": "https://korczis.github.io/cs/glossary/flowbite-pro/",
    "keywords": [
-    "Prismatic BoxER",
     "algoglyph",
+    "Prismatic BoxER",
     "waveglass",
-    "Kompendium",
-    "weapon",
     "Prismatic site",
-    "U Tygra"
+    "U Tygra",
+    "Kompendium",
+    "weapon"
    ]
   },
   {
    "name": "Alpine.js",
    "url": "https://korczis.github.io/cs/glossary/alpine-js/",
    "keywords": [
-    "Prismatic BoxER",
     "algoglyph",
-    "Kompendium",
-    "weapon",
+    "Prismatic BoxER",
     "Prismatic site",
-    "U Tygra"
+    "U Tygra",
+    "Kompendium",
+    "weapon"
    ]
   },
   {
    "name": "Apache ECharts",
    "url": "https://korczis.github.io/cs/glossary/apache-echarts/",
    "keywords": [
-    "Prismatic BoxER",
     "algoglyph",
+    "Prismatic BoxER",
     "waveglass",
-    "Kompendium",
     "Prismatic site",
+    "Kompendium",
     "Prismatic Pocket"
    ]
   },
@@ -362,10 +362,10 @@
    "url": "https://korczis.github.io/cs/glossary/mcp/",
    "keywords": [
     "Majordomus",
-    "homenet",
-    "masscan surfaces",
+    "SIG",
     "Crisis map",
-    "SIG"
+    "homenet",
+    "masscan surfaces"
    ]
   },
   {
@@ -373,10 +373,10 @@
    "url": "https://korczis.github.io/cs/glossary/zola/",
    "keywords": [
     "Majordomus",
-    "Kompendium",
-    "Prismatic site",
     "Grand Finale",
-    "U Tygra"
+    "Prismatic site",
+    "U Tygra",
+    "Kompendium"
    ]
   },
   {
@@ -384,26 +384,26 @@
    "url": "https://korczis.github.io/cs/glossary/webassembly/",
    "keywords": [
     "Prismatic BoxER",
+    "Grand Finale",
     "waveglass",
-    "SIG",
-    "Grand Finale"
+    "SIG"
    ]
   },
   {
    "name": "Rhai",
    "url": "https://korczis.github.io/cs/glossary/rhai/",
    "keywords": [
-    "weapon",
+    "Grand Finale",
     "SIG",
-    "Grand Finale"
+    "weapon"
    ]
   },
   {
    "name": "p5.js",
    "url": "https://korczis.github.io/cs/glossary/p5-js/",
    "keywords": [
-    "Prismatic BoxER",
-    "algoglyph"
+    "algoglyph",
+    "Prismatic BoxER"
    ]
   },
   {
@@ -521,6 +521,18 @@
  ],
  "projects": [
   {
+   "name": "algoglyph",
+   "description": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+   "url": "https://korczis.github.io/algoglyph/",
+   "keywords": [
+    "TypeScript",
+    "p5.js",
+    "Apache ECharts",
+    "Alpine.js",
+    "Flowbite Pro"
+   ]
+  },
+  {
    "name": "Majordomus",
    "description": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
    "url": "https://majordomus.dev",
@@ -528,15 +540,6 @@
     "Rust",
     "MCP",
     "Zola"
-   ]
-  },
-  {
-   "name": "Oscilla",
-   "description": "Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu.",
-   "url": "https://korczis.github.io/oscilla/",
-   "keywords": [
-    "JavaScript",
-    "Web Audio"
    ]
   },
   {
@@ -555,15 +558,23 @@
    ]
   },
   {
-   "name": "algoglyph",
-   "description": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
-   "url": "https://korczis.github.io/algoglyph/",
+   "name": "Grand Finale",
+   "description": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
+   "url": "https://ifever.dev/en/",
    "keywords": [
-    "TypeScript",
-    "p5.js",
-    "Apache ECharts",
-    "Alpine.js",
-    "Flowbite Pro"
+    "Rust",
+    "Rhai",
+    "WebAssembly",
+    "Zola"
+   ]
+  },
+  {
+   "name": "Oscilla",
+   "description": "Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu.",
+   "url": "https://korczis.github.io/oscilla/",
+   "keywords": [
+    "JavaScript",
+    "Web Audio"
    ]
   },
   {
@@ -576,18 +587,6 @@
     "Rust",
     "WebAssembly",
     "Apache ECharts",
-    "Flowbite Pro"
-   ]
-  },
-  {
-   "name": "Kompendium",
-   "description": "Kniha, web a wiki: mechanismy, detekční signatury, obrana a zotavení, propojené do grafu, který můžete prozkoumat.",
-   "url": "https://korczis.github.io/kompendium-epistemicke-anihilace/",
-   "keywords": [
-    "Zola",
-    "Cytoscape.js",
-    "Apache ECharts",
-    "Alpine.js",
     "Flowbite Pro"
    ]
   },
@@ -608,64 +607,22 @@
    ]
   },
   {
-   "name": "homenet",
-   "description": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
-   "url": "https://korczis.github.io/homenet-public/",
-   "keywords": [
-    "Next.js",
-    "React",
-    "ECharts",
-    "MCP"
-   ]
-  },
-  {
-   "name": "weapon",
-   "description": "Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.",
-   "url": "https://korczis.github.io/weapon/",
-   "keywords": [
-    "Rust",
-    "Rhai",
-    "Cytoscape.js",
-    "Alpine.js",
-    "Flowbite Pro"
-   ]
-  },
-  {
-   "name": "masscan surfaces",
-   "description": "Fork programu masscan Roberta Grahama, který skenuje stejně jako originál. Jeden kontrakt, ověřovaný proti zdrojovému kódu masscanu v C, dává každé volbě a funkci typované HTTP API se Swagger UI, nástroje MCP, nástroje WebMCP v prohlížeči, GraphQL s GraphiQL, webovou stránku a příkazovou řádku, vše v jednom procesu, o který se může starat systemd. Síť a rychlost určuje provozovatel, dlouhé skeny jsou úlohy s událostmi a každá operace má své testy, příklad, benchmark a stránku.",
-   "url": "https://korczis.github.io/masscan/",
-   "keywords": [
-    "C",
-    "Rust",
-    "MCP",
-    "GraphQL",
-    "OpenAPI"
-   ]
-  },
-  {
-   "name": "Crisis map",
-   "description": "Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI.",
-   "url": "https://korczis.github.io/crisis-map/",
-   "keywords": [
-    "Elixir",
-    "PostGIS",
-    "MCP"
-   ]
-  },
-  {
-   "name": "Catharsis as a Service",
-   "description": "Digitální artefakt Sig Nihl / Prismatic.",
-   "url": "https://korczis.github.io/catharsis-as-a-service/",
-   "keywords": [
-    "HTML"
-   ]
-  },
-  {
    "name": "Sonic Playground",
    "description": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
    "url": "https://korczis.github.io/sonic-playground/",
    "keywords": [
     "Elixir"
+   ]
+  },
+  {
+   "name": "SIG",
+   "description": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
+   "url": "https://korczis.github.io/sig/",
+   "keywords": [
+    "Rust",
+    "WebAssembly",
+    "Rhai",
+    "MCP"
    ]
   },
   {
@@ -681,25 +638,111 @@
    ]
   },
   {
-   "name": "SIG",
-   "description": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
-   "url": "https://korczis.github.io/sig/",
+   "name": "U Tygra",
+   "description": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
+   "url": "https://korczis.github.io/u-tygra/",
    "keywords": [
-    "Rust",
-    "WebAssembly",
-    "Rhai",
+    "Zola",
+    "Alpine.js",
+    "Flowbite Pro",
+    "Firebase",
+    "Playwright"
+   ]
+  },
+  {
+   "name": "Crisis map",
+   "description": "Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI.",
+   "url": "https://korczis.github.io/crisis-map/",
+   "keywords": [
+    "Elixir",
+    "PostGIS",
     "MCP"
    ]
   },
   {
-   "name": "Grand Finale",
-   "description": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
-   "url": "https://ifever.dev/en/",
+   "name": "maze-rs",
+   "description": "Algoritmy generování bludišť z knihy, v Rustu.",
+   "url": "https://korczis.github.io/maze-rs/",
    "keywords": [
+    "Rust"
+   ]
+  },
+  {
+   "name": "homenet",
+   "description": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+   "url": "https://korczis.github.io/homenet-public/",
+   "keywords": [
+    "Next.js",
+    "React",
+    "ECharts",
+    "MCP"
+   ]
+  },
+  {
+   "name": "Catharsis as a Service",
+   "description": "Digitální artefakt Sig Nihl / Prismatic.",
+   "url": "https://korczis.github.io/catharsis-as-a-service/",
+   "keywords": [
+    "HTML"
+   ]
+  },
+  {
+   "name": "Nette benchmark",
+   "description": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, akademií interaktivních lekcí, surovými daty a opravou vlastního prvního výsledku.",
+   "url": "https://korczis.github.io/nette-benchmark/",
+   "keywords": [
+    "PHP",
+    "Nette",
+    "Docker"
+   ]
+  },
+  {
+   "name": "csv2psql",
+   "description": "Převádí CSV na příkazy insert nebo update pro PostgreSQL.",
+   "url": "https://korczis.github.io/csv2psql/",
+   "keywords": [
+    "Ruby",
+    "PostgreSQL"
+   ]
+  },
+  {
+   "name": "json2csv",
+   "description": "Malý převodník pro příkazovou řádku v Ruby.",
+   "url": "https://github.com/korczis/json2csv",
+   "keywords": [
+    "Ruby"
+   ]
+  },
+  {
+   "name": "big-png",
+   "description": "Kompresní kuriozita: obrovské PNG v malém souboru.",
+   "url": "https://github.com/korczis/big-png",
+   "keywords": [
+    "Python"
+   ]
+  },
+  {
+   "name": "masscan surfaces",
+   "description": "Fork programu masscan Roberta Grahama, který skenuje stejně jako originál. Jeden kontrakt, ověřovaný proti zdrojovému kódu masscanu v C, dává každé volbě a funkci typované HTTP API se Swagger UI, nástroje MCP, nástroje WebMCP v prohlížeči, GraphQL s GraphiQL, webovou stránku a příkazovou řádku, vše v jednom procesu, o který se může starat systemd. Síť a rychlost určuje provozovatel, dlouhé skeny jsou úlohy s událostmi a každá operace má své testy, příklad, benchmark a stránku.",
+   "url": "https://korczis.github.io/masscan/",
+   "keywords": [
+    "C",
     "Rust",
-    "Rhai",
-    "WebAssembly",
-    "Zola"
+    "MCP",
+    "GraphQL",
+    "OpenAPI"
+   ]
+  },
+  {
+   "name": "Kompendium",
+   "description": "Kniha, web a wiki: mechanismy, detekční signatury, obrana a zotavení, propojené do grafu, který můžete prozkoumat.",
+   "url": "https://korczis.github.io/kompendium-epistemicke-anihilace/",
+   "keywords": [
+    "Zola",
+    "Cytoscape.js",
+    "Apache ECharts",
+    "Alpine.js",
+    "Flowbite Pro"
    ]
   },
   {
@@ -714,58 +757,15 @@
    ]
   },
   {
-   "name": "U Tygra",
-   "description": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
-   "url": "https://korczis.github.io/u-tygra/",
+   "name": "weapon",
+   "description": "Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.",
+   "url": "https://korczis.github.io/weapon/",
    "keywords": [
-    "Zola",
+    "Rust",
+    "Rhai",
+    "Cytoscape.js",
     "Alpine.js",
-    "Flowbite Pro",
-    "Firebase",
-    "Playwright"
-   ]
-  },
-  {
-   "name": "Nette benchmark",
-   "description": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, akademií interaktivních lekcí, surovými daty a opravou vlastního prvního výsledku.",
-   "url": "https://korczis.github.io/nette-benchmark/",
-   "keywords": [
-    "PHP",
-    "Nette",
-    "Docker"
-   ]
-  },
-  {
-   "name": "json2csv",
-   "description": "Malý převodník pro příkazovou řádku v Ruby.",
-   "url": "https://github.com/korczis/json2csv",
-   "keywords": [
-    "Ruby"
-   ]
-  },
-  {
-   "name": "maze-rs",
-   "description": "Algoritmy generování bludišť z knihy, v Rustu.",
-   "url": "https://korczis.github.io/maze-rs/",
-   "keywords": [
-    "Rust"
-   ]
-  },
-  {
-   "name": "csv2psql",
-   "description": "Převádí CSV na příkazy insert nebo update pro PostgreSQL.",
-   "url": "https://korczis.github.io/csv2psql/",
-   "keywords": [
-    "Ruby",
-    "PostgreSQL"
-   ]
-  },
-  {
-   "name": "big-png",
-   "description": "Kompresní kuriozita: obrovské PNG v malém souboru.",
-   "url": "https://github.com/korczis/big-png",
-   "keywords": [
-    "Python"
+    "Flowbite Pro"
    ]
   }
  ],
