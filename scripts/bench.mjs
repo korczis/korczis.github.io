@@ -18,6 +18,7 @@ import { feed, isPost, postOf, posts } from './lib/posts.mjs';
 import { profiles } from './lib/tags.mjs';
 import { ask } from './lib/core.mjs';
 import { core as orderCore } from './build-order.mjs';
+import { core as releaseCore, shell } from './version.mjs';
 import { CUTS, property, ratchet } from './lib/demos.mjs';
 
 const ROOT = join(import.meta.dirname, '..');
@@ -68,6 +69,7 @@ function registry() {
     { id: 'depth_page', budget: 20, code: 'crates/page-depth/src/lib.rs', measure: () => median(() => sample.forEach((request) => { const { error } = ask(core, request); if (error) throw new Error(`depth_page: ${error}`); }), 5) / sample.length },
     // Timed by the binary itself: a child's processor time is not this process's.
     { id: 'project_order', budget: 20, code: 'crates/project-order/src/lib.rs', measure: () => orderCore(ROOT, ['15']) },
+    { id: 'release_version', budget: 20, code: 'crates/release-version/src/lib.rs', measure: () => releaseCore(shell, { tags: ['v1.0.0'], commits: Array.from({ length: 200 }, (_, i) => `fix(part): change ${i}`) }, ['15']) },
   ];
 }
 

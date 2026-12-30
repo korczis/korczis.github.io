@@ -302,6 +302,7 @@ from it:
 | data/screens.json measures the lists data/projects.toml names, and every picture it records is a PNG this site holds | `node scripts/screens.mjs --check` | check, verify, CI | `project.data-measured` |
 | A relation between projects is proven by a line of public source or shown nowhere; every line of scripts/integrations.mjs run | `node --test --experimental-test-coverage --test-coverage-include=scripts/integrations.mjs --test-coverage-lines=100 scripts/check-integrations.mjs` | check, verify, CI | `project.data-measured` |
 | data/integrations.json proves the relations data/integrations.toml declares | `node scripts/integrations.mjs --check` | check, verify, CI | `project.data-measured` |
+| The version of a landing is told from its tags and commits, an old commit is refused, and the wiring that tags every landing is intact; every line of scripts/version.mjs run | `node --test --experimental-test-coverage --test-coverage-include=scripts/version.mjs --test-coverage-lines=100 scripts/check-version.mjs` | check, verify, CI | `project.version-is-released` |
 | The done check answers not yet or could not tell unless merged, served and verified, and its wiring (finish gate, policy, browser audit) is intact; every line of scripts/done.mjs run | `node --test --experimental-test-coverage --test-coverage-include=scripts/done.mjs --test-coverage-lines=100 scripts/check-done.mjs` | check, verify, CI | `project.deployed-is-current` |
 | The coverage gate refuses an added line no test ran (proven on a scratch repository) | `node scripts/coverage.mjs --self-test` | check, verify, CI | `project.new-code-tested` |
 | Experience data matches its schema | `node scripts/check-experience.mjs` | check, verify, CI |  |
@@ -368,6 +369,7 @@ from it:
 | Every route in a real browser at 390 px, one test each: its status, one h1 and one main, no console error or failed request, every picture loaded, no overflow, the complete head with a PNG card of its own | `npm run --silent test:e2e` | ci.yml validate on the build it deploys, before the deploy; pages.yml verify against production | `project.every-route-tested` |
 | Every live project is reached from its work page in a browser; its served revision.txt is judged against its trunk | `node scripts/check-live.mjs` | pages.yml after deploy; monitor.yml daily with --commits | `project.data-measured` |
 | Every live project serves its trunk (not behind it past the grace) and passed the production browser check it declares, or names why it has none | `node scripts/deployed.mjs` | monitor.yml daily | `project.deployed-is-current` |
+| Production shows a version, in its footer and version.json, whose tag is on the commit it serves | `node scripts/version.mjs --served` | monitor.yml daily; scripts/done.mjs at finish | `project.version-is-released` |
 | The measured data is younger than 24 hours | `node scripts/check-fresh.mjs` | monitor.yml daily | `project.data-measured` |
 | Stale dossiers stay within the re-mining budget and age | `node scripts/dossiers-stale.mjs --check` | monitor.yml daily | `project.dossiers-inferred` |
 | The crawler list and its note were checked against the vendors' pages within max_age_days | `node scripts/check-discoverability.mjs --freshness` | monitor.yml daily | `project.bot-discoverability` |
@@ -375,6 +377,11 @@ from it:
 <!-- gates:end -->
 
 ## Deploy
+
+The version is never typed (rule `project.version-is-released`): `scripts/version.mjs` computes it from
+the last tag and the commits since, every build carries it (`version.json`, the footer of every page),
+and the job "Tag the version" tags the commit as soon as production serves it. `node
+scripts/version.mjs` prints what the next landing releases, `--served` asks production.
 
 A push to `master` runs `.github/workflows/pages.yml` in three stages:
 

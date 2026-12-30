@@ -9,6 +9,7 @@
 /static/js/vendor/
 /static/fonts/
 /static/wasm/
+/static/version.json
 
 # Local noise.
 .DS_Store

@@ -6,6 +6,8 @@
     The "site" column always exists and also carries the email, llms.txt and the source. -#}
 {%- set fnav = load_data(path="data/nav.toml") %}
 {%- set fgh = load_data(path="data/github.json") %}
+{#- What this build is (rule project.version-is-released): written before every build by scripts/version.mjs. -#}
+{%- set fver = load_data(path="static/version.json") %}
 {#- Tera 2 has no array append: the groups are kept as ",work,evidence," and split;
     the empty ends of the split are skipped. -#}
 {%- set_global fseen = "," %}
@@ -39,6 +41,7 @@
         {%- if g == "site" %}
         <li><a href="{{ get_url(path='llms.txt') }}" class="{{ flink }}">llms.txt</a></li>
         <li><a href="{{ config.extra.repo_url }}" class="{{ flink }}">{{ trans(key="source", lang=lang) | safe }}</a></li>
+        <li><a href="{{ get_url(path='version.json') }}" class="{{ flink }}"{% if fver.version %} data-version="{{ fver.version }}"{% endif %}>{% if fver.version %}{{ trans(key="version", lang=lang) | safe }} {{ fver.version }} · {{ fver.revision | truncate(length=8, end="") }}{% else %}{{ trans(key="version_unreleased", lang=lang) | safe }}{% endif %}</a></li>
         {%- endif %}
       </ul>
     </nav>

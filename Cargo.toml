@@ -2,7 +2,7 @@
 # page that shows it (rule project.rust-core). One lockfile, crates.io only.
 [workspace]
 resolver = "2"
-members = ["crates/page-depth", "crates/project-order"]
+members = ["crates/page-depth", "crates/project-order", "crates/release-version"]
 
 [profile.release]
 opt-level = "s"

@@ -360,6 +360,27 @@
      }
     }
    }
+  },
+  "/version.json": {
+   "get": {
+    "operationId": "version_json",
+    "summary": "The version this build of the site releases, and its commit",
+    "tags": [
+     "data"
+    ],
+    "responses": {
+     "200": {
+      "description": "The file, as published",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object"
+        }
+       }
+      }
+     }
+    }
+   }
   }
  }
 }

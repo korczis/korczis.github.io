@@ -32,6 +32,9 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: node scripts/deployed.mjs
+      - name: The version production shows is tagged on the commit it serves (scripts/version.mjs)
+        if: ${{ !cancelled() }}
+        run: node scripts/version.mjs --served
       - name: The data is fresh (the six-hourly refresh lands)
         if: ${{ !cancelled() }}
         run: node scripts/check-fresh.mjs

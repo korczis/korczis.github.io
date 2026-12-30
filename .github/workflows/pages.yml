@@ -21,6 +21,7 @@ jobs:
     uses: ./.github/workflows/ci.yml
     with:
       runner: ${{ vars.PAGES_RUNNER || 'ubuntu-latest' }}
+      release: ${{ github.ref == 'refs/heads/master' }}
     secrets: inherit
     permissions:
       contents: read
@@ -141,7 +142,7 @@ jobs:
         run: |
           set -euo pipefail
           cd site
-          paths=$( { echo index.html; ls -d -- */index.html cs/*/index.html 2>/dev/null || true; ls -- js/*.js js/vendor/*.js js/viz/*.js css/*.css 2>/dev/null || true; ls -- llms*.txt sitemap.xml site.json favicon.svg 2>/dev/null || true; } | sort -u)
+          paths=$( { echo index.html; ls -d -- */index.html cs/*/index.html 2>/dev/null || true; ls -- js/*.js js/vendor/*.js js/viz/*.js css/*.css 2>/dev/null || true; ls -- llms*.txt sitemap.xml site.json version.json favicon.svg 2>/dev/null || true; } | sort -u)
           count=0
           for file in $paths; do
             path="${file%index.html}"
@@ -188,3 +189,21 @@ jobs:
           path: ${{ runner.temp }}/shots
           retention-days: 7
           if-no-files-found: ignore
+
+  # The version the pages show becomes a tag as soon as production serves it, on exactly that commit
+  # (rule project.version-is-released). It does not wait for the browser checks: a build that is
+  # served and then fails them has used its number, and the next one takes another.
+  release:
+    name: Tag the version
+    needs: deploy
+    runs-on: ${{ vars.PAGES_RUNNER || 'ubuntu-latest' }}
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup
+        with:
+          zola: 'false'
+      - name: Production serves this commit, so its version is tagged
+        run: node scripts/version.mjs --tag

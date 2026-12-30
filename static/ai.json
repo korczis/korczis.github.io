@@ -3,11 +3,11 @@
  "description": "The Majordomus layer of korczis/korczis.github.io: every object of .ai/ with its MCP resource URI",
  "source": "majordomus run objects.list, capabilities.list",
  "majordomus": "1.5.1",
- "tree": "f447305c468f07ae2ca540e8ec02f51bfa9af0857046d943662d204e18a305c2",
+ "tree": "93e5815dba4b1443aa13672fda7627c978c74e5a4532368da82c42443d1b8adf",
  "counts": {
-  "objects": 202,
+  "objects": 204,
   "kinds": {
-   "adr": 11,
+   "adr": 12,
    "context": 21,
    "critique": 2,
    "document": 10,
@@ -19,14 +19,14 @@
    "policy": 1,
    "profile": 4,
    "prompt": 4,
-   "rule": 104,
+   "rule": 105,
    "scope": 1,
    "skill": 1,
    "taxonomy": 8
   },
-  "capabilities": 443,
+  "capabilities": 445,
   "mcp_tools": 220,
-  "mcp_resources": 260,
+  "mcp_resources": 262,
   "http_routes": 224
  },
  "objects": [
@@ -117,6 +117,14 @@
    "title": "Node graphs are Cytoscape.js laid out by ELK through one component, charts stay on ECharts",
    "description": "Node graphs are Cytoscape.js laid out by ELK through one component, charts stay on ECharts",
    "path": ".ai/repo/adrs/0011-node-graphs-are-cytoscape-laid-out-by-elk.md"
+  },
+  {
+   "uri": "majordomus://adr/adr-0012",
+   "kind": "adr",
+   "identity": "adr-0012",
+   "title": "The version is allocated by the landing and tagged once production serves it",
+   "description": "The version is allocated by the landing and tagged once production serves it",
+   "path": ".ai/repo/adrs/0012-the-version-is-allocated-by-the-landing-and-tagged-when-served.md"
   },
   {
    "uri": "majordomus://context/ai.layer",
@@ -1549,6 +1557,14 @@
    "title": "Every page is built on Flowbite Pro",
    "description": "The site is the owner's licensed Flowbite Pro application shell and blocks on Tailwind 4 and the flowbite 4 plugin; no other kit, no Pro source file committed.",
    "path": ".ai/repo/rules/project/ui-uses-flowbite-pro.v1.md"
+  },
+  {
+   "uri": "majordomus://rule/project.version-is-released@1",
+   "kind": "rule",
+   "identity": "project.version-is-released@1",
+   "title": "Every landing shows its version on the site and is tagged with it, by the pipeline",
+   "description": "The version is the last tag raised by the commits since, computed by crates/release-version under data/release-version.rhai, stamped into the build before the gates read it, shown in the footer of every page and in version.json, and tagged by the Pages run on the commit production serves.",
+   "path": ".ai/repo/rules/project/version-is-released.v1.md"
   },
   {
    "uri": "majordomus://rule/project.viz-component-layer@1",

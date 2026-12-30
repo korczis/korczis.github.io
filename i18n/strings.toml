@@ -329,6 +329,10 @@ cs = "Snímek"
 en = "Version"
 cs = "Verze"
 
+[version_unreleased]
+en = "Unreleased build"
+cs = "Nevydané sestavení"
+
 [published]
 en = "Published"
 cs = "Vydáno"
