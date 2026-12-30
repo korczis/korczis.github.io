@@ -5,7 +5,7 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-export const PINNED_BY = ['.github/workflows/ci.yml', '.github/workflows/refresh.yml'];
+export const PINNED_BY = ['.github/workflows/ci.yml', '.github/workflows/refresh.yml', '.github/workflows/pages.yml'];
 
 export function majordomusPin(root) {
   const pins = PINNED_BY.map((file) => {

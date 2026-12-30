@@ -166,6 +166,7 @@ export function wiring(files) {
     ['pages.yml does not build a release', job(files.pages, 'ci').includes("release: ${{ github.ref == 'refs/heads/master' }}")],
     ['ci.yml does not hand the release to the build', job(files.ci, 'validate').includes('RELEASE: ${{ inputs.release }}')],
     ['the landing does not tag itself', release.includes('run: node scripts/version.mjs --tag') && release.includes('contents: write') && release.includes('needs: deploy')],
+    ['the tag is pushed without what the push hook needs', /majordomus\.dev\/install\.sh[\s\S]*GITHUB_PATH[\s\S]*version\.mjs --tag/.test(release)],
     ['the tag may be skipped', !/^\s*(?:- )?(?:if|continue-on-error):/m.test(release)],
     ['the Monitor does not ask for the tag', files.monitor.includes('run: node scripts/version.mjs --served')],
   ];
@@ -180,6 +181,7 @@ for (const [file, from, to, problem] of [
   ['pages', "      release: ${{ github.ref == 'refs/heads/master' }}\n", '', 'pages.yml does not build a release'],
   ['ci', 'RELEASE: ', 'OTHER: ', 'ci.yml does not hand the release to the build'],
   ['pages', 'version.mjs --tag', 'version.mjs', 'the landing does not tag itself'],
+  ['pages', 'majordomus.dev/install.sh', 'example.test/other.sh', 'the tag is pushed without what the push hook needs'],
   ['pages', '    name: Tag the version\n', '    name: Tag the version\n    if: false\n', 'the tag may be skipped'],
   ['pages', '        run: node scripts/version.mjs --tag', '        continue-on-error: true\n        run: node scripts/version.mjs --tag', 'the tag may be skipped'],
   ['monitor', 'version.mjs --served', 'version.mjs', 'the Monitor does not ask for the tag'],

@@ -380,7 +380,8 @@ from it:
 
 The version is never typed (rule `project.version-is-released`): `scripts/version.mjs` computes it from
 the last tag and the commits since, every build carries it (`version.json`, the footer of every page),
-and the job "Tag the version" tags the commit as soon as production serves it. `node
+and the job "Tag the version" tags the commit as soon as production serves it,
+pushing through the same pre-push hook as anyone (so it installs majordomus first). `node
 scripts/version.mjs` prints what the next landing releases, `--served` asks production.
 
 A push to `master` runs `.github/workflows/pages.yml` in three stages:
