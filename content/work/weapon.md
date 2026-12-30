@@ -17,8 +17,18 @@ og_description = "A penetration testing tool in Rust whose scan command stays in
 og_image = "og/work-weapon.png"
 schema = "project"
 keywords = ["weapon", "Security and OSINT", "Rust", "JavaScript", "HTML", "ceh", "ethical-hacking", "mcp", "openapi", "purple-team", "rhai", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["rust", "javascript", "html", "css", "lean", "shell", "rhai", "cytoscape-js", "alpine-js", "flowbite-pro", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "github-pages", "repository", "commit", "open-source"]
-related_work = []
+terms = ["rust", "javascript", "html", "css", "lean", "shell", "rhai", "cytoscape-js", "alpine-js", "flowbite-pro", "mcp", "openapi", "webassembly", "zola", "tailwind-css", "playwright", "github-actions", "github-pages", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
+related_work = ["algoglyph", "masscan", "prismatic-majordomus", "waveglass"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -40,5 +50,9 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 Its source is on [GitHub](https://github.com/korczis/weapon).
 
 Related work in [Security and OSINT](@/projects/security.md): [Grand Finale](@/work/grand-finale.md) (2026), [masscan surfaces](@/work/masscan.md) (2014–2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) (2026) and [Prismatic site](@/work/prismatic-site.md) (2026).
+
+Its dossier, inferred from its files, relates it to [algoglyph](@/work/algoglyph.md), [masscan surfaces](@/work/masscan.md), [Majordomus](@/work/prismatic-majordomus.md) and [waveglass](@/work/waveglass.md).
+
+The dossiers of [algoglyph](@/work/algoglyph.md), [masscan surfaces](@/work/masscan.md), [Majordomus](@/work/prismatic-majordomus.md) and [waveglass](@/work/waveglass.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

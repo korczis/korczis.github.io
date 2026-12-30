@@ -19,7 +19,7 @@ limits = "Without the variable only errors are shown, so a silent program may ju
 aliases = []
 reference = { title = "env_logger documentation", url = "https://docs.rs/env_logger/" }
 pages = ["work/graph-flow.md", "work/maze-rs.md", "work/rocksdb-indexer.md", "work/wims.md"]
-related = ["commit", "open-source", "repository", "rust", "clap", "serde", "data-visualisation", "css"]
+related = ["commit", "open-source", "repository", "rust", "clap", "serde", "data-visualisation", "alpine-js"]
 og_title = "env_logger: glossary"
 og_image = "og/glossary-env-logger.png"
 keywords = ["env_logger", "Technology", "Glossary", "Tomas Korcak"]

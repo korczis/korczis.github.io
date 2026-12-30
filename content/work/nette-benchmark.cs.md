@@ -17,8 +17,18 @@ og_description = "Kolik stojí vykreslit stránku při každém požadavku: změ
 og_image = "og/cs-work-nette-benchmark.png"
 schema = "project"
 keywords = ["Nette benchmark", "nette-benchmark", "Web", "JavaScript", "Latte", "HTML", "benchmark", "elixir", "lean4", "nette", "php", "reproducible-research", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["javascript", "latte", "html", "php", "rust", "elixir", "nette", "dockerfile", "static-site-generator", "github-pages", "repository", "commit", "open-source"]
-related_work = []
+terms = ["javascript", "latte", "html", "php", "rust", "elixir", "nette", "dockerfile", "eex", "nodejs", "lean", "tailwind-css", "flowbite-pro", "alpine-js", "apache-echarts", "p5-js", "playwright", "mcp", "github-actions", "github-pages", "static-site-generator", "repository", "commit", "open-source"]
+related_work = ["korczis.github.io", "rest-hello-world-benchmark"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -40,5 +50,9 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 Zdrojový kód: [GitHub](https://github.com/korczis/nette-benchmark).
 
 Související práce v kategorii [Web](@/projects/web.cs.md): [the-scratch](@/work/the-scratch.cs.md) (2017–2018), [tosh](@/work/tosh.cs.md) (2019), [web-spa](@/work/web-spa.cs.md) (2017) a [korczis.github.io](@/work/korczis-github-io.cs.md) (2024–2026).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [korczis.github.io](@/work/korczis-github-io.cs.md) a [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md).
+
+Za související ho označují dossiery projektů [korczis.github.io](@/work/korczis-github-io.cs.md) a [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

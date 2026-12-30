@@ -17,8 +17,8 @@ og_description = "The masscan port scanner, every function typed over HTTP, MCP,
 og_image = "og/work-masscan.png"
 schema = "project"
 keywords = ["masscan surfaces", "masscan", "Security and OSINT", "JavaScript", "Rust", "ai-agents", "claude-code", "graphql", "mcp", "mcp-server", "2014–2026", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
-terms = ["c", "javascript", "rust", "html", "shell", "css", "mcp", "graphql", "openapi", "webmcp", "nodejs", "flowbite-pro", "alpine-js", "cytoscape-js", "apache-echarts", "playwright", "github-actions", "github-pages", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
-related_work = ["homenet-public", "korczis.github.io", "prismatic-majordomus"]
+terms = ["c", "javascript", "rust", "html", "shell", "css", "mcp", "graphql", "openapi", "webmcp", "nodejs", "flowbite-pro", "alpine-js", "cytoscape-js", "apache-echarts", "p5-js", "playwright", "github-actions", "github-pages", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
+related_work = ["homenet-public", "korczis.github.io", "prismatic-majordomus", "weapon"]
 
 [[extra.viz]]
 id = "architecture"
@@ -53,6 +53,8 @@ Its source is on [GitHub](https://github.com/korczis/masscan) and [GitLab](https
 
 Related work in [Security and OSINT](@/projects/security.md): [Grand Finale](@/work/grand-finale.md) (2026), [weapon](@/work/weapon.md) (2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) (2026) and [Prismatic site](@/work/prismatic-site.md) (2026).
 
-Its dossier, inferred from its files, relates it to [homenet](@/work/homenet-public.md), [korczis.github.io](@/work/korczis-github-io.md) and [Majordomus](@/work/prismatic-majordomus.md).
+Its dossier, inferred from its files, relates it to [homenet](@/work/homenet-public.md), [korczis.github.io](@/work/korczis-github-io.md), [Majordomus](@/work/prismatic-majordomus.md) and [weapon](@/work/weapon.md).
+
+The dossiers of [homenet](@/work/homenet-public.md), [korczis.github.io](@/work/korczis-github-io.md), [Majordomus](@/work/prismatic-majordomus.md) and [weapon](@/work/weapon.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

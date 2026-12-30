@@ -18,8 +18,8 @@ how = "A rule takes the proposed state as data and answers allow or refuse with 
 limits = "Only what can be read from data can be decided; judgement cannot. A rule without a way to grant an exception gets switched off as a whole. One must also prove that the rule refuses what it should, or it may be passing everything."
 aliases = []
 reference = { title = "Open Policy Agent: policy as code", url = "https://www.openpolicyagent.org/docs/latest/" }
-pages = ["academy/a-list-that-only-shrinks.md", "blog/the-gate-that-demanded-the-leak.md", "quality.md", "services/_index.md", "services/ai-engineering-governance.md", "skills/_index.md", "skills/policy-as-code.md"]
-related = ["github-actions", "javascript", "ai-agent", "alpine-js", "attack-surface", "audit-trail", "contestability", "flowbite-pro"]
+pages = ["academy/a-list-that-only-shrinks.md", "blog/one-machine-more.md", "blog/the-gate-that-demanded-the-leak.md", "quality.md", "services/_index.md", "services/ai-engineering-governance.md", "skills/_index.md", "skills/policy-as-code.md"]
+related = ["github-actions", "javascript", "ai-agent", "alpine-js", "attack-surface", "audit-trail", "contestability", "data-visualisation"]
 og_title = "Policy as code: glossary"
 og_image = "og/glossary-policy-as-code.png"
 keywords = ["Policy as code", "Concept", "Glossary", "Tomas Korcak"]

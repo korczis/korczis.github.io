@@ -19,7 +19,7 @@ limits = "Names and order of parameters in the old functions follow no pattern. 
 aliases = []
 reference = { title = "php.net", url = "https://www.php.net/" }
 pages = ["projects/web.md", "work/docks.md", "work/nette-benchmark.md"]
-related = ["dockerfile", "repository", "commit", "elixir", "html", "javascript", "nette", "open-source"]
+related = ["dockerfile", "repository", "alpine-js", "commit", "elixir", "flowbite-pro", "html", "javascript"]
 og_title = "PHP: glossary"
 og_image = "og/glossary-php.png"
 keywords = ["PHP", "Programming language", "Glossary", "Tomas Korcak"]

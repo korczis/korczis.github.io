@@ -17,8 +17,18 @@ og_description = "Nástroj pro penetrační testy v Rustu, jehož příkaz scan 
 og_image = "og/cs-work-weapon.png"
 schema = "project"
 keywords = ["weapon", "Bezpečnost a OSINT", "Rust", "JavaScript", "HTML", "ceh", "ethical-hacking", "mcp", "openapi", "purple-team", "rhai", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["rust", "javascript", "html", "css", "lean", "shell", "rhai", "cytoscape-js", "alpine-js", "flowbite-pro", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "github-pages", "repository", "commit", "open-source"]
-related_work = []
+terms = ["rust", "javascript", "html", "css", "lean", "shell", "rhai", "cytoscape-js", "alpine-js", "flowbite-pro", "mcp", "openapi", "webassembly", "zola", "tailwind-css", "playwright", "github-actions", "github-pages", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
+related_work = ["algoglyph", "masscan", "prismatic-majordomus", "waveglass"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -40,5 +50,9 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 Zdrojový kód: [GitHub](https://github.com/korczis/weapon).
 
 Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [Grand Finale](@/work/grand-finale.cs.md) (2026), [masscan surfaces](@/work/masscan.cs.md) (2014–2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026) a [Prismatic site](@/work/prismatic-site.cs.md) (2026).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algoglyph](@/work/algoglyph.cs.md), [masscan surfaces](@/work/masscan.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md) a [waveglass](@/work/waveglass.cs.md).
+
+Za související ho označují dossiery projektů [algoglyph](@/work/algoglyph.cs.md), [masscan surfaces](@/work/masscan.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md) a [waveglass](@/work/waveglass.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

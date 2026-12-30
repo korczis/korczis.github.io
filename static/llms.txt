@@ -133,6 +133,7 @@ Lessons in English and Czech on how this site checks itself, each with a live de
 
 Short dated posts, each in English and Czech; Atom feeds https://korczis.github.io/atom.xml and https://korczis.github.io/cs/atom.xml.
 
+- [One machine more](https://korczis.github.io/blog/one-machine-more/) (2026-12-26): A site stopped deploying although nobody had touched its code. Two things in it were typed by hand, and the data outgrew both of them.
 - [The property nobody waited for](https://korczis.github.io/blog/the-property-nobody-waited-for/) (2026-12-25): Every post here now draws its picture from its own text. Its property tests passed at once, and most of the defects planted to test them passed too.
 - [Being late is a sign of disrespect](https://korczis.github.io/blog/why-would-your-time-be-worth-more/) (2026-12-23): Or: what the fuck makes you think your time is worth more than mine? An essay on lateness, respect and what the experiments measured.
 - [Every flag of masscan, typed](https://korczis.github.io/blog/every-flag-of-masscan-typed/) (2026-12-18): A fork that gives a port scanner's whole command line an HTTP API, MCP, WebMCP and GraphQL from one contract, checked against its C source.

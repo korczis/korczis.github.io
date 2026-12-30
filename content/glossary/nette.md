@@ -19,7 +19,7 @@ limits = "Most of its community and much of the help is Czech, so a foreign team
 aliases = []
 reference = { title = "Nette documentation", url = "https://doc.nette.org/en/" }
 pages = ["projects/web.md", "work/nette-benchmark.md"]
-related = ["dockerfile", "elixir", "html", "javascript", "php", "repository", "static-site-generator", "alpine-js"]
+related = ["alpine-js", "dockerfile", "elixir", "flowbite-pro", "html", "javascript", "php", "playwright"]
 og_title = "Nette: glossary"
 og_image = "og/glossary-nette.png"
 keywords = ["Nette", "Technology", "Glossary", "Tomas Korcak"]

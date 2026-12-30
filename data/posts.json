@@ -1,6 +1,30 @@
 {
  "schema": "korczis-hub-posts/v1",
  "posts": {
+  "one-machine-more": {
+   "date": "2026-12-26",
+   "works": [],
+   "posts": [],
+   "commits": [],
+   "figure": "pairs",
+   "accent": "#fb7185",
+   "langs": {
+    "cs": {
+     "path": "/cs/blog/one-machine-more/",
+     "title": "O jeden stroj víc",
+     "cover": "covers/cs-one-machine-more.svg",
+     "card": "og/cs-blog-one-machine-more.png",
+     "alt": "Tabulka: Zapsáno ručně → Co to přerostlo · Co viděl čtenář. seznam tolerovaných jmen: z dat zmizel repozitář · starý web; výška kresby: do sítě přibyl stroj · starý web."
+    },
+    "en": {
+     "path": "/blog/one-machine-more/",
+     "title": "One machine more",
+     "cover": "covers/one-machine-more.svg",
+     "card": "og/blog-one-machine-more.png",
+     "alt": "Table: Typed by hand → What outgrew it · What the reader saw. a list of tolerated names: a repository left the data · an old site; the height of a drawing: a machine joined the network · an old site."
+    }
+   }
+  },
   "the-property-nobody-waited-for": {
    "date": "2026-12-25",
    "works": [],

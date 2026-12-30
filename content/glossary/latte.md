@@ -19,7 +19,7 @@ limits = "The filter that prints a value unchanged switches the protection off a
 aliases = []
 reference = { title = "Latte documentation", url = "https://latte.nette.org/en/" }
 pages = ["work/nette-benchmark.md"]
-related = ["commit", "dockerfile", "elixir", "github-pages", "html", "javascript", "nette", "open-source"]
+related = ["alpine-js", "apache-echarts", "commit", "dockerfile", "eex", "elixir", "flowbite-pro", "github-actions"]
 og_title = "Latte: glossary"
 og_image = "og/glossary-latte.png"
 keywords = ["Latte", "Programming language", "Glossary", "Tomas Korcak"]

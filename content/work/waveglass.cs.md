@@ -17,8 +17,8 @@ og_description = "Softwarově definované rádio v prohlížeči: WFM, NFM a AM,
 og_image = "og/cs-work-waveglass.png"
 schema = "project"
 keywords = ["waveglass", "Věda a vizualizace", "JavaScript", "Rust", "Lean", "echarts", "fm-radio", "hackrf", "mcp", "sdr", "soapysdr", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["javascript", "rust", "lean", "rhai", "html", "css", "python", "webassembly", "apache-echarts", "flowbite-pro", "numpy", "software-defined-radio", "web-audio", "web-workers", "mcp", "webmcp", "openapi", "tailwind-css", "alpine-js", "playwright", "axe-core", "systemd", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
-related_work = ["algoglyph", "oscilla", "prismatic-majordomus"]
+terms = ["javascript", "rust", "lean", "rhai", "html", "css", "python", "webassembly", "apache-echarts", "flowbite-pro", "software-defined-radio", "web-audio", "web-workers", "mcp", "webmcp", "openapi", "cytoscape-js", "tailwind-css", "alpine-js", "zola", "playwright", "axe-core", "systemd", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["algoglyph", "oscilla", "prismatic-majordomus", "weapon"]
 
 [[extra.viz]]
 id = "architecture"
@@ -53,8 +53,8 @@ Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md)
 
 Jeho zdrojový kód dokládá, na čem staví: [algoglyph](@/work/algoglyph.cs.md) (knihovna).
 
-Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algoglyph](@/work/algoglyph.cs.md), [Oscilla](@/work/oscilla.cs.md) a [Majordomus](@/work/prismatic-majordomus.cs.md).
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algoglyph](@/work/algoglyph.cs.md), [Oscilla](@/work/oscilla.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md) a [weapon](@/work/weapon.cs.md).
 
-Za související ho označují dossiery projektů [algoglyph](@/work/algoglyph.cs.md), [Oscilla](@/work/oscilla.cs.md) a [Majordomus](@/work/prismatic-majordomus.cs.md).
+Za související ho označují dossiery projektů [algoglyph](@/work/algoglyph.cs.md), [Oscilla](@/work/oscilla.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md) a [weapon](@/work/weapon.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

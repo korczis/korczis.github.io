@@ -18,7 +18,7 @@ og_image = "og/work-homenet-public.png"
 schema = "project"
 keywords = ["homenet", "homenet-public", "Systems and infrastructure", "JavaScript", "TypeScript", "CSS", "2026", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["javascript", "typescript", "css", "shell", "nextjs", "react", "apache-echarts", "mcp", "tailwind-css", "flowbite-pro", "cytoscape-js", "mermaid", "vitest", "playwright", "github-actions", "github-pages", "repository", "commit", "open-source"]
-related_work = ["algoglyph", "korczis.github.io", "masscan", "prismatic-majordomus"]
+related_work = ["algoglyph", "grand-finale", "korczis.github.io", "masscan", "prismatic-majordomus"]
 
 [[extra.viz]]
 id = "architecture"
@@ -51,8 +51,8 @@ Its source is on [GitHub](https://github.com/korczis/homenet-public).
 
 Related work in [Systems and infrastructure](@/projects/systems.md): [gh-exec-3000](@/work/gh-exec-3000.md) (2022), [server-archlinux](@/work/server-archlinux.md) (2019), [zdeny-docker](@/work/zdeny-docker.md) (2019) and [server-atomic](@/work/server-atomic.md) (2019).
 
-Its dossier, inferred from its files, relates it to [algoglyph](@/work/algoglyph.md), [korczis.github.io](@/work/korczis-github-io.md) and [Majordomus](@/work/prismatic-majordomus.md).
+Its dossier, inferred from its files, relates it to [algoglyph](@/work/algoglyph.md), [Grand Finale](@/work/grand-finale.md), [korczis.github.io](@/work/korczis-github-io.md), [masscan surfaces](@/work/masscan.md) and [Majordomus](@/work/prismatic-majordomus.md).
 
-The dossiers of [algoglyph](@/work/algoglyph.md), [korczis.github.io](@/work/korczis-github-io.md), [masscan surfaces](@/work/masscan.md) and [Majordomus](@/work/prismatic-majordomus.md) name it as related.
+The dossiers of [algoglyph](@/work/algoglyph.md), [Grand Finale](@/work/grand-finale.md), [korczis.github.io](@/work/korczis-github-io.md), [masscan surfaces](@/work/masscan.md) and [Majordomus](@/work/prismatic-majordomus.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

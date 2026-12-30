@@ -443,6 +443,21 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/blog/one-machine-more/",
+   "lang": "en",
+   "title": "One machine more: how data outgrew a site nobody had changed",
+   "description": "A site stopped deploying although nobody had touched its code. Two things in it were typed by hand, and the data outgrew both of them.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-one-machine-more.png",
+   "keywords": [
+    "Testing",
+    "Web",
+    "Systems and infrastructure",
+    "Tomas Korcak"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/blog/one-paragraph-on-sixty-pages/",
    "lang": "en",
    "title": "One paragraph on sixty pages · Tomas Korcak",
@@ -1204,6 +1219,21 @@
     "Dijkstra",
     "Hledání A*",
     "Interaktivní učení",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/one-machine-more/",
+   "lang": "cs",
+   "title": "O jeden stroj víc: jak data přerostla web, který nikdo neměnil",
+   "description": "Web se přestal nasazovat, i když na jeho kód nikdo nesáhl. Dvě věci v něm byly zapsané ručně a data obě přerostla.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-one-machine-more.png",
+   "keywords": [
+    "Testování",
+    "Web",
+    "Systémy a infrastruktura",
     "Tomáš Korčák"
    ]
   },

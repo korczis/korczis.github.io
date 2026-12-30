@@ -18,7 +18,7 @@ og_image = "og/work-rest-hello-world-benchmark.png"
 schema = "project"
 keywords = ["rest-hello-world-benchmark", "Tools", "Elixir", "CSS", "HTML", "2022", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["elixir", "css", "html", "javascript", "go", "makefile", "phoenix", "plug", "cowboy", "open-source", "repository", "commit"]
-related_work = ["cs-benchmark", "docker-conf2015", "el-magico-cache", "kanec"]
+related_work = ["cs-benchmark", "docker-conf2015", "el-magico-cache", "kanec", "nette-benchmark"]
 
 [[extra.viz]]
 id = "architecture"
@@ -47,8 +47,8 @@ Its source is on [GitHub](https://github.com/korczis/rest-hello-world-benchmark)
 
 Related work in [Tools](@/projects/tools.md): [prismatic](@/work/prismatic.md) (2025), [kanec](@/work/kanec.md) (2019–2026), [astudo](@/work/astudo.md) (2022) and [el-magico-cache](@/work/el-magico-cache.md) (2023).
 
-Its dossier, inferred from its files, relates it to [cs-benchmark](@/work/cs-benchmark.md), [el-magico-cache](@/work/el-magico-cache.md) and [kanec](@/work/kanec.md).
+Its dossier, inferred from its files, relates it to [cs-benchmark](@/work/cs-benchmark.md), [el-magico-cache](@/work/el-magico-cache.md), [kanec](@/work/kanec.md) and [Nette benchmark](@/work/nette-benchmark.md).
 
-The dossiers of [cs-benchmark](@/work/cs-benchmark.md), [docker-conf2015](@/work/docker-conf2015.md), [el-magico-cache](@/work/el-magico-cache.md) and [kanec](@/work/kanec.md) name it as related.
+The dossiers of [cs-benchmark](@/work/cs-benchmark.md), [docker-conf2015](@/work/docker-conf2015.md), [el-magico-cache](@/work/el-magico-cache.md), [kanec](@/work/kanec.md) and [Nette benchmark](@/work/nette-benchmark.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 5 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

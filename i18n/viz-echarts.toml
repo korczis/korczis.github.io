@@ -1,18 +1,26 @@
-# The ECharts visuals (static/js/viz/graph.js, languages.js, skillset.js): their simulator
-# controls, tooltips and list notes.
+# The node graph (static/js/viz/graph.js, Cytoscape.js laid out by ELK) and the ECharts visuals
+# (languages.js, skillset.js): their simulator controls, tooltips and list notes.
 
-# --- graph.js: the ecosystem as a force simulation ---------------------------------------------
-[js_graph_repulsion]
-en = "Repulsion"
-cs = "Odpuzování"
+# --- graph.js: the ecosystem as a network ------------------------------------------------------
+[js_graph_layout]
+en = "Layout"
+cs = "Rozložení"
 
-[js_graph_edge_length]
-en = "Edge length"
-cs = "Délka hran"
+[js_graph_layout_network]
+en = "Network, related nodes together"
+cs = "Síť, příbuzné uzly u sebe"
 
-[js_graph_gravity]
-en = "Gravity"
-cs = "Gravitace"
+[js_graph_layout_rings]
+en = "Rings, best connected in the middle"
+cs = "Kruhy, nejpropojenější uprostřed"
+
+[js_graph_least]
+en = "Fewest links of a technology"
+cs = "Nejméně spojení technologie"
+
+[js_graph_spread]
+en = "Spread"
+cs = "Rozestup"
 
 [js_graph_group]
 en = "Group projects"
@@ -31,16 +39,16 @@ en = "Not grouped (stack only)"
 cs = "Neseskupovat (jen technologie)"
 
 [js_graph_labels]
-en = "Show every label"
-cs = "Zobrazit všechny popisky"
+en = "Show every name"
+cs = "Zobrazit všechna jména"
 
 [js_graph_zoom]
 en = "Zoom"
 cs = "Přiblížení"
 
-[js_graph_reheat]
-en = "Lay out again"
-cs = "Rozložit znovu"
+[js_graph_reset]
+en = "Reset"
+cs = "Obnovit výchozí"
 
 [js_graph_projects]
 en = "Projects"

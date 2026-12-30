@@ -87,6 +87,11 @@
    "png": "e684e6f43a3f9e79",
    "by": "pngquant 3.0.3"
   },
+  "blog-one-machine-more": {
+   "svg": "4db2dadb69383e39",
+   "png": "8e60f1db116b295c",
+   "by": "pngquant 3.0.3"
+  },
   "blog-one-paragraph-on-sixty-pages": {
    "svg": "4d869468bf8a35ac",
    "png": "3d1253b52a4af4ec",
@@ -355,6 +360,11 @@
   "cs-blog-guess-first-then-run-both": {
    "svg": "ac0b52e395bc6fbe",
    "png": "dfd28607a12496ab",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-blog-one-machine-more": {
+   "svg": "ff138cd4151d73d1",
+   "png": "ef0a117a16f19a50",
    "by": "pngquant 3.0.3"
   },
   "cs-blog-one-paragraph-on-sixty-pages": {
@@ -2818,8 +2828,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-tag-systemy-a-infrastruktura": {
-   "svg": "b2291f6ed6132c4b",
-   "png": "2af98409d3f1fa16",
+   "svg": "63e73efab19d880b",
+   "png": "aea2f43159fae976",
    "by": "pngquant 3.0.3"
   },
   "cs-tag-technologie": {
@@ -2833,8 +2843,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-tag-testovani": {
-   "svg": "6af58fc1a6f960a3",
-   "png": "22b5b29df8b0df4d",
+   "svg": "00699bc71f8cddd4",
+   "png": "d9339dbc7e1234d8",
    "by": "pngquant 3.0.3"
   },
   "cs-tag-tex": {
@@ -2878,9 +2888,9 @@
    "by": "pngquant 4.0.3"
   },
   "cs-tag-web": {
-   "svg": "ea8373dfe91a30b6",
-   "png": "f72e2eb0ca7c2042",
-   "by": "pngquant 4.0.3"
+   "svg": "75a8828898b083b5",
+   "png": "52934dcb267aab9a",
+   "by": "pngquant 3.0.3"
   },
   "cs-tag-xslt": {
    "svg": "4d97984a28451e7a",
@@ -6283,8 +6293,8 @@
    "by": "pngquant 3.0.3"
   },
   "tag-systems-and-infrastructure": {
-   "svg": "a49ea7bebc7d515b",
-   "png": "c6d68ce71c3ec0b0",
+   "svg": "a345bfab6f1bf2f4",
+   "png": "9c50d2ad90c5989c",
    "by": "pngquant 3.0.3"
   },
   "tag-technology": {
@@ -6298,8 +6308,8 @@
    "by": "pngquant 3.0.3"
   },
   "tag-testing": {
-   "svg": "32d175554e827f0b",
-   "png": "4d76ead033eae1e6",
+   "svg": "c19807299fe5138b",
+   "png": "8ddb981255f1f8ad",
    "by": "pngquant 3.0.3"
   },
   "tag-tex": {
@@ -6333,9 +6343,9 @@
    "by": "pngquant 4.0.3"
   },
   "tag-web": {
-   "svg": "cb3bf9a70496279e",
-   "png": "ff99a2b7b45ff974",
-   "by": "pngquant 4.0.3"
+   "svg": "0a8a600dda38319c",
+   "png": "0cd7ae0d7b9401b0",
+   "by": "pngquant 3.0.3"
   },
   "tag-web-and-media-forensics": {
    "svg": "2c471784810fadf5",

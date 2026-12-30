@@ -19,7 +19,7 @@ limits = "Jména a pořadí parametrů starých funkcí nemají řád. Dlouhá s
 aliases = []
 reference = { title = "php.net", url = "https://www.php.net/" }
 pages = ["projects/web.cs.md", "work/docks.cs.md", "work/nette-benchmark.cs.md"]
-related = ["dockerfile", "repository", "commit", "elixir", "html", "javascript", "nette", "open-source"]
+related = ["dockerfile", "repository", "alpine-js", "commit", "elixir", "flowbite-pro", "html", "javascript"]
 og_title = "PHP: slovník"
 og_image = "og/cs-glossary-php.png"
 keywords = ["PHP", "Programovací jazyk", "Slovník", "Tomáš Korčák"]

@@ -18,8 +18,8 @@ how = "A workflow builds the site, uploads the folder as an artifact and a deplo
 limits = "It serves files only: no code on the server, no redirects by rule and no headers of your choice. A site should stay under one gigabyte. Visitors may see an old copy for some ten minutes after a deployment."
 aliases = ["github-pages"]
 reference = { title = "GitHub Pages documentation", url = "https://docs.github.com/en/pages" }
-pages = ["interfaces.md", "production.md", "services/_index.md", "skills/_index.md", "skills/audit-trail.md", "skills/compliance-mapping.md", "skills/geospatial-analysis.md", "skills/interactive-visualisation.md", "skills/llm-agents.md", "skills/narrative-analysis.md", "skills/osint-investigation.md", "skills/policy-as-code.md", "skills/registry-intelligence.md", "stack.md", "work/algoglyph.md", "work/apollon.md", "work/astronomists.md", "work/bubbler.md", "work/catharsis-as-a-service.md", "work/crisis-map.md", "work/csv2psql.md", "work/data-atlas.md", "work/homenet-public.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-com.md", "work/korczis-github-io.md", "work/majordomus-reel.md", "work/masscan.md", "work/maze-rs.md", "work/nette-benchmark.md", "work/oscilla.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/prismatic-blog.md", "work/prismatic-boxer.md", "work/prismatic-flipperzero.md", "work/prismatic-majordomus.md", "work/prismatic-site.md", "work/sig.md", "work/sonic-playground.md", "work/u-tygra.md", "work/vomaste-cz.md", "work/waveglass.md", "work/weapon.md", "work/znojemska-trzni-ochrana.md"]
-related = ["javascript", "html", "github-actions", "flowbite-pro", "commit", "playwright", "repository", "open-source"]
+pages = ["interfaces.md", "production.md", "services/_index.md", "skills/_index.md", "skills/audit-trail.md", "skills/compliance-mapping.md", "skills/geospatial-analysis.md", "skills/interactive-visualisation.md", "skills/knowledge-graph.md", "skills/llm-agents.md", "skills/market-intelligence.md", "skills/narrative-analysis.md", "skills/osint-investigation.md", "skills/policy-as-code.md", "skills/registry-intelligence.md", "stack.md", "work/algoglyph.md", "work/apollon.md", "work/astronomists.md", "work/bubbler.md", "work/catharsis-as-a-service.md", "work/crisis-map.md", "work/csv2psql.md", "work/data-atlas.md", "work/grand-finale.md", "work/homenet-public.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-com.md", "work/korczis-github-io.md", "work/majordomus-reel.md", "work/masscan.md", "work/maze-rs.md", "work/nette-benchmark.md", "work/oscilla.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/prismatic-blog.md", "work/prismatic-boxer.md", "work/prismatic-flipperzero.md", "work/prismatic-majordomus.md", "work/prismatic-site.md", "work/sig.md", "work/sonic-playground.md", "work/u-tygra.md", "work/vomaste-cz.md", "work/waveglass.md", "work/weapon.md", "work/znojemska-trzni-ochrana.md"]
+related = ["javascript", "html", "flowbite-pro", "github-actions", "playwright", "alpine-js", "tailwind-css", "commit"]
 og_title = "GitHub Pages: glossary"
 og_image = "og/glossary-github-pages.png"
 keywords = ["GitHub Pages", "Technology", "Glossary", "Tomas Korcak"]
@@ -42,12 +42,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-GitHub Pages is part of 27 of my public repositories, from 2014 to 2026.
+GitHub Pages is part of 30 of my public repositories, from 2014 to 2026.
 
-What it was for: [Science and visualisation](@/projects/science.md) (5), [Media and art](@/projects/media.md) (4), [Tools](@/projects/tools.md) (4) and [AI engineering](@/projects/ai.md) (3).
+What it was for: [Science and visualisation](@/projects/science.md) (5), [Security and OSINT](@/projects/security.md) (5), [Media and art](@/projects/media.md) (4) and [Tools](@/projects/tools.md) (4).
 
 Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [waveglass](@/work/waveglass.md): Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.
 
-25 of these projects run as live sites.
+28 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses GitHub Pages: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links GitHub Pages to the repositories and to the other languages and technologies they use together.

@@ -18,7 +18,7 @@ how = "The page registers functions with a name, a description and a schema of t
 limits = "It is a proposal, available only for trials, and its form still changes. A page can offer no tool to someone who has not opened it. A call acts with the rights of the person signed in, so anything that changes data should ask them."
 aliases = []
 reference = { title = "WebMCP draft (W3C Web Machine Learning Community Group)", url = "https://github.com/webmachinelearning/webmcp" }
-pages = ["blog/every-flag-of-masscan-typed.md", "work/algoglyph.md", "work/masscan.md", "work/waveglass.md"]
+pages = ["blog/every-flag-of-masscan-typed.md", "work/algoglyph.md", "work/grand-finale.md", "work/masscan.md", "work/waveglass.md"]
 related = ["mcp", "rust", "alpine-js", "apache-echarts", "commit", "flowbite-pro", "github-actions", "github-pages"]
 og_title = "WebMCP: glossary"
 og_image = "og/glossary-webmcp.png"
@@ -42,12 +42,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-WebMCP is part of 3 of my public repositories, from 2014 to 2026.
+WebMCP is part of 4 of my public repositories, from 2014 to 2026.
 
-What it was for: [Science and visualisation](@/projects/science.md) (2) and [Security and OSINT](@/projects/security.md) (1).
+What it was for: [Science and visualisation](@/projects/science.md) (2) and [Security and OSINT](@/projects/security.md) (2).
 
-Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [waveglass](@/work/waveglass.md): Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools; [masscan surfaces](@/work/masscan.md): A fork of Robert Graham's masscan that scans as the original does. One contract, checked against masscan's C source, gives every option and function a typed HTTP API with Swagger UI, MCP tools, WebMCP tools in the browser, GraphQL with GraphiQL, a web page and a command line, in one process that systemd can keep running. The operator sets the network and the rate, long scans are jobs with events, and each operation has its tests, example, benchmark and page.
+Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [waveglass](@/work/waveglass.md): Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools; [Grand Finale](@/work/grand-finale.md): A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.
 
-3 of these projects run as live sites.
+4 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses WebMCP: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links WebMCP to the repositories and to the other languages and technologies they use together.

@@ -4,14 +4,21 @@
   "sources": {
     "github": "https://github.com/korczis/korczis.github.io",
     "gitlab": null,
-    "commit": "8fbc0023f6bd75c08c220c1b7c944a362cb20ea2",
-    "read_at": "2026-12-17",
+    "commit": "8c680beaa221f314025a9e30215cbb2a708c60bc",
+    "read_at": "2026-12-30",
     "read": [
-      "README.md",
+      "README.md (diff since 8fbc0023f6bd75c08c220c1b7c944a362cb20ea2)",
       "package.json",
       "top-level tree",
-      "content/",
-      "commit history since 746b41e33824fab7b19a5d772f1b8002c5e61e9e"
+      "content/blog/",
+      "data/routes.json",
+      "data/spotlight.toml",
+      "data/integrations.json",
+      "data/pf.toml",
+      "scripts/integrations.mjs",
+      "scripts/lib/services.mjs",
+      ".ai/repo/rules/project/every-route-tested.v1.md",
+      "commit history since 8fbc0023f6bd75c08c220c1b7c944a362cb20ea2"
     ]
   },
   "provenance": "inferred",
@@ -25,8 +32,8 @@
     "cs": "Portfolio pokrývající mnoho repozitářů na dvou forgích zastará v okamžiku, kdy se píše ručně, a deklarované dovednosti bez důkazů mnoho neznamenají. Počty, jazyky a aktivita se rozjíždějí, stránky jednotlivých projektů znásobují údržbu a popis práce pro klienty hrozí prozrazením toho, co má zůstat soukromé."
   },
   "solution": {
-    "en": "Curated words live in hand-written TOML, while measured data such as the repository index, recent activity and GitHub snapshot are written by scripts through gh and glab and refreshed by a scheduled workflow. The refresh also reads the commit each live project's production serves against its trunk, with the verdict of its production browser check, and raises a quality ratchet whose hard metrics may never fall below their bar. A derive step regenerates work, service, skill, case and glossary pages, llms.txt, a JSON Resume, Open Graph cards and machine-readable interface files. Repository dossiers are inferred from each repository's files, labelled so, and re-mined daily by a scheduled agent when they fall behind their repository's head. One gate manifest runs locally, in CI and in the refresh, including an NDA denylist and a coverage gate that refuses any changed line no test ran; the deploy then checks that production is byte-identical to the validated artefact.",
-    "cs": "Kurátorovaný text je v ručně psaném TOML, zatímco naměřená data jako index repozitářů, nedávná aktivita a snapshot GitHubu zapisují skripty přes gh a glab a obnovuje je plánovaný workflow. Obnova také čte, který commit servíruje produkce každého živého projektu oproti jeho hlavní větvi, i s verdiktem jeho prohlížečové kontroly produkce, a zvedá ráčnu kvality, jejíž tvrdé metriky nesmějí klesnout pod svou laťku. Krok derive přegeneruje stránky repozitářů, služeb, dovedností, případových studií i glosáře, llms.txt, JSON Resume, karty Open Graph a strojově čitelné popisy rozhraní. Dossiery repozitářů se odvozují z jejich souborů, jsou tak i označené a plánovaný agent je denně přečte znovu, když zaostanou za hlavou svého repozitáře. Jeden manifest bran běží lokálně, v CI i při obnově dat včetně NDA denylistu a brány pokrytí, která odmítne každý změněný řádek, který žádný test nespustil; nasazení pak ověří, že produkce je bajtově shodná s ověřeným artefaktem."
+    "en": "Curated words live in hand-written TOML, while measured data such as the repository index, recent activity and GitHub snapshot are written by scripts through gh and glab and refreshed by a scheduled workflow. The refresh also reads the commit each live project's production serves against its trunk, with the verdict of its production browser check, and raises a quality ratchet whose hard metrics may never fall below their bar. It measures the one project the landing spotlights from that project's own production, and proves each relation between projects by a line of public source. A derive step regenerates work, service, skill, case and glossary pages, llms.txt, a JSON Resume, Open Graph cards and machine-readable interface files. Repository dossiers are inferred from each repository's files, labelled so, and re-mined daily by a scheduled agent when they fall behind their repository's head. One gate manifest runs locally, in CI and in the refresh, including an NDA denylist and a coverage gate that refuses any changed line no test ran, and every route of the build is opened in a browser by its own test; the deploy then checks that production is byte-identical to the validated artefact.",
+    "cs": "Kurátorovaný text je v ručně psaném TOML, zatímco naměřená data jako index repozitářů, nedávná aktivita a snapshot GitHubu zapisují skripty přes gh a glab a obnovuje je plánovaný workflow. Obnova také čte, který commit servíruje produkce každého živého projektu oproti jeho hlavní větvi, i s verdiktem jeho prohlížečové kontroly produkce, a zvedá ráčnu kvality, jejíž tvrdé metriky nesmějí klesnout pod svou laťku. Projekt, na který úvodní stránka upozorňuje, měří z jeho vlastní produkce a každý vztah mezi projekty dokládá řádkem veřejného zdrojového kódu. Krok derive přegeneruje stránky repozitářů, služeb, dovedností, případových studií i glosáře, llms.txt, JSON Resume, karty Open Graph a strojově čitelné popisy rozhraní. Dossiery repozitářů se odvozují z jejich souborů, jsou tak i označené a plánovaný agent je denně přečte znovu, když zaostanou za hlavou svého repozitáře. Jeden manifest bran běží lokálně, v CI i při obnově dat včetně NDA denylistu a brány pokrytí, která odmítne každý změněný řádek, který žádný test nespustil, a každou cestu sestaveného webu otevře v prohlížeči její vlastní test; nasazení pak ověří, že produkce je bajtově shodná s ověřeným artefaktem."
   },
   "highlights": [
     {
@@ -50,8 +57,20 @@
       "cs": "Stránka /production/ ukazuje u každého živého projektu servírovaný commit oproti hlavní větvi a jeho prohlížečovou kontrolu; denní Monitor selže, když produkce živého projektu zůstává za hlavní větví."
     },
     {
-      "en": "A tagged blog with every post in English and Czech, an Atom feed per language and a gate that refuses a post missing a language or left as a draft.",
-      "cs": "Blog se štítky, každý příspěvek v angličtině i češtině, Atom feed pro každý jazyk a brána, která odmítne příspěvek bez jednoho jazyka nebo ponechaný jako koncept."
+      "en": "A tagged blog with every post in English and Czech, an Atom and a JSON feed per language, a picture drawn from each post's own text and a gate that refuses a post missing a language or left as a draft.",
+      "cs": "Blog se štítky, každý příspěvek v angličtině i češtině, Atom i JSON feed pro každý jazyk, obrázek nakreslený z vlastního textu příspěvku a brána, která odmítne příspěvek bez jednoho jazyka nebo ponechaný jako koncept."
+    },
+    {
+      "en": "One Playwright test per route, derived from the build and never listed by hand: data/routes.json counts 1480 routes, half English and half Czech, and the same suite runs against production after the deploy.",
+      "cs": "Jeden test v Playwrightu pro každou cestu, odvozený ze sestaveného webu a nikdy nepsaný ručně: data/routes.json počítá 1480 cest, napůl anglických a napůl českých, a stejná sada běží po nasazení i proti produkci."
+    },
+    {
+      "en": "Relations between projects are shown only when a named file on the using project's trunk still holds the text that proves them, with a permanent link to the line.",
+      "cs": "Vztah mezi projekty se ukáže jen tehdy, když pojmenovaný soubor v hlavní větvi projektu, který druhý používá, stále obsahuje text, jenž ho dokládá, a to s trvalým odkazem na řádek."
+    },
+    {
+      "en": "A generated New Year card at /pf/ with one firework per live project, to share, download or embed.",
+      "cs": "Generované novoroční přání na /pf/ s jedním ohňostrojem za každý živý projekt, ke sdílení, stažení i vložení na web."
     },
     {
       "en": "Gates for numerals that agree with their word, a landing contract, structured data matching the page and the Majordomus mesh declaration.",
@@ -82,7 +101,7 @@
     "GitHub Pages"
   ],
   "architecture": {
-    "mermaid": "flowchart LR\n  Forge[GitHub and GitLab] --> Measure[Measured index and snapshots]\n  Live[Live project production] --> Measure\n  Repos[Repository files] --> Dossiers[Inferred dossiers]\n  Toml[Curated TOML, CV and blog] --> Derive[npm run derive]\n  Measure --> Derive\n  Dossiers --> Derive\n  Derive --> Pages[Work, service, case and glossary pages]\n  Derive --> Machine[llms.txt, resume and ai.json]\n  Pages --> Zola[Zola build]\n  Machine --> Zola\n  Zola --> Gates[Gate manifest, coverage and browser audit]\n  Gates --> Deploy[GitHub Pages, verified in production]",
+    "mermaid": "flowchart LR\n  Forge[GitHub and GitLab] --> Measure[Measured index and snapshots]\n  Live[Live project production] --> Measure\n  Repos[Repository files] --> Dossiers[Inferred dossiers]\n  Toml[Curated TOML, CV and blog] --> Derive[npm run derive]\n  Measure --> Derive\n  Dossiers --> Derive\n  Derive --> Pages[Work, service, case and glossary pages]\n  Derive --> Machine[llms.txt, resume and ai.json]\n  Pages --> Zola[Zola build]\n  Machine --> Zola\n  Zola --> Gates[Gate manifest, coverage and route tests]\n  Gates --> Deploy[GitHub Pages, verified in production]",
     "caption": {
       "en": "Curated text, measured forge data and inferred dossiers meet in a derive step; one gate manifest decides what is deployed, and production is checked against the artefact.",
       "cs": "Kurátorovaný text, naměřená data z forgí a odvozené dossiery se potkávají v kroku derive; o nasazení rozhoduje jeden manifest bran a produkce se ověřuje proti artefaktu."
@@ -101,8 +120,11 @@
     "u-tygra",
     "korczis-github-com",
     "korczis.gitlab.io",
+    "grand-finale",
     "homenet-public",
-    "sig"
+    "sig",
+    "nette-benchmark",
+    "masscan"
   ],
   "confidence": "high"
 }

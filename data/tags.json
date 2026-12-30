@@ -8,7 +8,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.md",
-    "day": "2026-12-25"
+    "day": "2026-12-26"
    },
    "with": [
     {
@@ -264,7 +264,7 @@
    "others": 0,
    "newest": {
     "file": "work/homenet-public.md",
-    "day": "2026-12-25"
+    "day": "2026-12-27"
    },
    "with": [
     {
@@ -714,8 +714,8 @@
     "alpine-js",
     "flowbite-pro",
     "github-actions",
-    "dockerfile",
-    "github-pages"
+    "github-pages",
+    "dockerfile"
    ]
   },
   "Data integration": {
@@ -908,13 +908,13 @@
    ],
    "builds_on": [
     "skill",
+    "html",
     "javascript",
     "alpine-js",
-    "html",
     "flowbite-pro",
-    "claude-api",
+    "github-actions",
     "dockerfile",
-    "github-actions"
+    "claude-api"
    ]
   },
   "Elixir": {
@@ -1235,7 +1235,7 @@
    "others": 1,
    "newest": {
     "file": "projects/security.md",
-    "day": "2026-12-25"
+    "day": "2026-12-29"
    },
    "with": [
     {
@@ -1259,7 +1259,7 @@
      "pages": 1
     },
     {
-     "name": "osint-case-ratcliffe-moscow-2026",
+     "name": "weapon",
      "pages": 1
     }
    ],
@@ -1313,19 +1313,19 @@
    ]
   },
   "HTML": {
-   "pages": 34,
-   "projects": 34,
+   "pages": 35,
+   "projects": 35,
    "posts": 0,
    "terms": 0,
    "others": 0,
    "newest": {
-    "file": "work/grand-finale.md",
-    "day": "2026-12-25"
+    "file": "work/korczis-github-io.md",
+    "day": "2026-12-29"
    },
    "with": [
     {
      "name": "JavaScript",
-     "pages": 27
+     "pages": 28
     },
     {
      "name": "CSS",
@@ -1336,12 +1336,12 @@
      "pages": 8
     },
     {
-     "name": "Python",
-     "pages": 7
+     "name": "Web",
+     "pages": 8
     },
     {
-     "name": "Web",
-     "pages": 7
+     "name": "Python",
+     "pages": 6
     },
     {
      "name": "Shell",
@@ -1360,15 +1360,15 @@
      "pages": 4
     },
     {
-     "name": "Science and visualisation",
+     "name": "Rust",
+     "pages": 4
+    },
+    {
+     "name": "Security and OSINT",
      "pages": 4
     },
     {
      "name": "Ruby",
-     "pages": 3
-    },
-    {
-     "name": "Rust",
      "pages": 3
     }
    ],
@@ -1586,19 +1586,19 @@
    ]
   },
   "JavaScript": {
-   "pages": 87,
-   "projects": 79,
+   "pages": 88,
+   "projects": 80,
    "posts": 8,
    "terms": 0,
    "others": 0,
    "newest": {
-    "file": "blog/the-property-nobody-waited-for.md",
-    "day": "2026-12-25"
+    "file": "work/algoglyph.md",
+    "day": "2026-12-29"
    },
    "with": [
     {
      "name": "HTML",
-     "pages": 27
+     "pages": 28
     },
     {
      "name": "Data and GIS",
@@ -1622,18 +1622,18 @@
     },
     {
      "name": "Rust",
-     "pages": 10
+     "pages": 12
     },
     {
      "name": "Shell",
      "pages": 10
     },
     {
-     "name": "Python",
-     "pages": 8
+     "name": "Media and art",
+     "pages": 7
     },
     {
-     "name": "Media and art",
+     "name": "Python",
      "pages": 7
     },
     {
@@ -1641,7 +1641,7 @@
      "pages": 7
     },
     {
-     "name": "TypeScript",
+     "name": "Security and OSINT",
      "pages": 6
     }
    ],
@@ -1841,11 +1841,11 @@
    },
    "with": [
     {
-     "name": "JavaScript",
+     "name": "HTML",
      "pages": 1
     },
     {
-     "name": "PHP",
+     "name": "JavaScript",
      "pages": 1
     },
     {
@@ -1855,13 +1855,48 @@
    ],
    "builds_on": [
     "latte",
+    "alpine-js",
+    "apache-echarts",
     "commit",
     "dockerfile",
-    "github-pages",
-    "javascript",
-    "nette",
-    "open-source",
-    "php"
+    "eex",
+    "elixir",
+    "flowbite-pro"
+   ]
+  },
+  "Lean": {
+   "pages": 1,
+   "projects": 1,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/waveglass.md",
+    "day": "2026-12-29"
+   },
+   "with": [
+    {
+     "name": "JavaScript",
+     "pages": 1
+    },
+    {
+     "name": "Rust",
+     "pages": 1
+    },
+    {
+     "name": "Science and visualisation",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "lean",
+    "alpine-js",
+    "apache-echarts",
+    "axe-core",
+    "commit",
+    "css",
+    "cytoscape-js",
+    "data-visualisation"
    ]
   },
   "Learning and experiments": {
@@ -2072,7 +2107,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.md",
-    "day": "2026-12-25"
+    "day": "2026-12-26"
    },
    "with": [
     {
@@ -2387,7 +2422,7 @@
    "others": 1,
    "newest": {
     "file": "projects/web.md",
-    "day": "2026-12-25"
+    "day": "2026-12-29"
    },
    "with": [
     {
@@ -2550,7 +2585,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.md",
-    "day": "2026-12-25"
+    "day": "2026-12-29"
    },
    "with": [
     {
@@ -2614,26 +2649,18 @@
    ]
   },
   "PHP": {
-   "pages": 2,
-   "projects": 2,
+   "pages": 1,
+   "projects": 1,
    "posts": 0,
    "terms": 0,
    "others": 0,
    "newest": {
-    "file": "work/nette-benchmark.md",
-    "day": "2026-12-25"
+    "file": "work/docks.md",
+    "day": "2017-03-05"
    },
    "with": [
     {
      "name": "Dockerfile",
-     "pages": 1
-    },
-    {
-     "name": "JavaScript",
-     "pages": 1
-    },
-    {
-     "name": "Latte",
      "pages": 1
     },
     {
@@ -2643,21 +2670,17 @@
     {
      "name": "Systems and infrastructure",
      "pages": 1
-    },
-    {
-     "name": "Web",
-     "pages": 1
     }
    ],
    "builds_on": [
     "php",
     "commit",
-    "dockerfile",
-    "open-source",
-    "repository",
-    "shell",
     "couchbase",
-    "elasticsearch"
+    "dockerfile",
+    "elasticsearch",
+    "mongodb",
+    "nominatim",
+    "open-source"
    ]
   },
   "Policy as code": {
@@ -2700,7 +2723,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.md",
-    "day": "2026-12-25"
+    "day": "2026-12-29"
    },
    "with": [
     {
@@ -2778,7 +2801,7 @@
    "others": 1,
    "newest": {
     "file": "projects/security.md",
-    "day": "2026-12-25"
+    "day": "2026-12-29"
    },
    "with": [
     {
@@ -2794,7 +2817,7 @@
      "pages": 1
     },
     {
-     "name": "osint-case-ratcliffe-moscow-2026",
+     "name": "weapon",
      "pages": 1
     }
    ],
@@ -2804,9 +2827,9 @@
     "audit-trail",
     "c",
     "cpp",
+    "cytoscape-js",
     "data-integration",
-    "decision-support-system",
-    "due-diligence"
+    "decision-support-system"
    ]
   },
   "Programming language": {
@@ -2834,23 +2857,23 @@
    ]
   },
   "Python": {
-   "pages": 15,
-   "projects": 13,
+   "pages": 14,
+   "projects": 12,
    "posts": 2,
    "terms": 0,
    "others": 0,
    "newest": {
-    "file": "work/waveglass.md",
-    "day": "2026-12-25"
+    "file": "work/sonic-playground.md",
+    "day": "2026-12-16"
    },
    "with": [
     {
      "name": "JavaScript",
-     "pages": 8
+     "pages": 7
     },
     {
      "name": "HTML",
-     "pages": 7
+     "pages": 6
     },
     {
      "name": "Tools",
@@ -2873,15 +2896,15 @@
      "pages": 2
     },
     {
-     "name": "Science and visualisation",
-     "pages": 2
-    },
-    {
      "name": "Dockerfile",
      "pages": 1
     },
     {
      "name": "Makefile",
+     "pages": 1
+    },
+    {
+     "name": "Science and visualisation",
      "pages": 1
     },
     {
@@ -2900,8 +2923,8 @@
     "repository",
     "html",
     "javascript",
-    "tailwind-css",
-    "shell"
+    "shell",
+    "tailwind-css"
    ]
   },
   "R": {
@@ -3126,23 +3149,23 @@
    ]
   },
   "Rust": {
-   "pages": 33,
-   "projects": 25,
+   "pages": 35,
+   "projects": 27,
    "posts": 8,
    "terms": 0,
    "others": 0,
    "newest": {
     "file": "work/algoglyph.md",
-    "day": "2026-12-25"
+    "day": "2026-12-29"
    },
    "with": [
     {
      "name": "JavaScript",
-     "pages": 10
+     "pages": 12
     },
     {
      "name": "Science and visualisation",
-     "pages": 8
+     "pages": 9
     },
     {
      "name": "Tools",
@@ -3153,15 +3176,19 @@
      "pages": 6
     },
     {
+     "name": "Security and OSINT",
+     "pages": 5
+    },
+    {
      "name": "AI engineering",
      "pages": 4
     },
     {
-     "name": "Makefile",
+     "name": "HTML",
      "pages": 4
     },
     {
-     "name": "Security and OSINT",
+     "name": "Makefile",
      "pages": 4
     },
     {
@@ -3170,10 +3197,6 @@
     },
     {
      "name": "Data and GIS",
-     "pages": 3
-    },
-    {
-     "name": "HTML",
      "pages": 3
     },
     {
@@ -3191,8 +3214,8 @@
     "open-source",
     "repository",
     "javascript",
-    "blog",
     "html",
+    "mcp",
     "webassembly"
    ]
   },
@@ -3239,7 +3262,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.md",
-    "day": "2026-12-25"
+    "day": "2026-12-26"
    },
    "with": [
     {
@@ -3314,12 +3337,12 @@
    "others": 1,
    "newest": {
     "file": "projects/science.md",
-    "day": "2026-12-25"
+    "day": "2026-12-29"
    },
    "with": [
     {
      "name": "Rust",
-     "pages": 8
+     "pages": 9
     },
     {
      "name": "JavaScript",
@@ -3331,14 +3354,10 @@
     },
     {
      "name": "HTML",
-     "pages": 4
+     "pages": 3
     },
     {
      "name": "Elixir",
-     "pages": 2
-    },
-    {
-     "name": "Python",
      "pages": 2
     },
     {
@@ -3358,6 +3377,10 @@
      "pages": 1
     },
     {
+     "name": "Lean",
+     "pages": 1
+    },
+    {
      "name": "Oscilla",
      "pages": 1
     },
@@ -3374,31 +3397,31 @@
     "rust",
     "javascript",
     "blog",
-    "webassembly"
+    "alpine-js"
    ]
   },
   "Security and OSINT": {
-   "pages": 12,
-   "projects": 8,
+   "pages": 13,
+   "projects": 9,
    "posts": 3,
    "terms": 0,
    "others": 1,
    "newest": {
     "file": "projects/security.md",
-    "day": "2026-12-25"
+    "day": "2026-12-29"
    },
    "with": [
     {
      "name": "JavaScript",
-     "pages": 5
+     "pages": 6
     },
     {
      "name": "Rust",
-     "pages": 4
+     "pages": 5
     },
     {
      "name": "HTML",
-     "pages": 3
+     "pages": 4
     },
     {
      "name": "Shell",
@@ -3524,7 +3547,7 @@
    "others": 0,
    "newest": {
     "file": "work/korczis-github-io.md",
-    "day": "2026-12-25"
+    "day": "2026-12-29"
    },
    "with": [
     {
@@ -3616,7 +3639,7 @@
     "flowbite-pro",
     "github-actions",
     "dockerfile",
-    "claude-api"
+    "playwright"
    ]
   },
   "Smarty": {
@@ -3799,14 +3822,14 @@
    ]
   },
   "Systems and infrastructure": {
-   "pages": 23,
+   "pages": 24,
    "projects": 18,
-   "posts": 4,
+   "posts": 5,
    "terms": 0,
    "others": 1,
    "newest": {
     "file": "projects/systems.md",
-    "day": "2026-12-25"
+    "day": "2026-12-27"
    },
    "with": [
     {
@@ -3830,6 +3853,10 @@
      "pages": 2
     },
     {
+     "name": "Testing",
+     "pages": 2
+    },
+    {
      "name": "CSS",
      "pages": 1
     },
@@ -3846,15 +3873,11 @@
      "pages": 1
     },
     {
-     "name": "Testing",
-     "pages": 1
-    },
-    {
      "name": "TypeScript",
      "pages": 1
     },
     {
-     "name": "docks",
+     "name": "Web",
      "pages": 1
     }
    ],
@@ -3865,8 +3888,8 @@
     "shell",
     "dockerfile",
     "ansible",
-    "python",
-    "blog"
+    "blog",
+    "python"
    ]
   },
   "TeX": {
@@ -3968,14 +3991,14 @@
    ]
   },
   "Testing": {
-   "pages": 14,
+   "pages": 15,
    "projects": 0,
-   "posts": 14,
+   "posts": 15,
    "terms": 0,
    "others": 0,
    "newest": {
-    "file": "blog/the-property-nobody-waited-for.md",
-    "day": "2026-12-25"
+    "file": "blog/one-machine-more.md",
+    "day": "2026-12-26"
    },
    "with": [
     {
@@ -3984,7 +4007,7 @@
     },
     {
      "name": "Web",
-     "pages": 4
+     "pages": 5
     },
     {
      "name": "Science and visualisation",
@@ -3992,6 +4015,10 @@
     },
     {
      "name": "Security and OSINT",
+     "pages": 2
+    },
+    {
+     "name": "Systems and infrastructure",
      "pages": 2
     },
     {
@@ -4015,10 +4042,6 @@
      "pages": 1
     },
     {
-     "name": "Systems and infrastructure",
-     "pages": 1
-    },
-    {
      "name": "Tools",
      "pages": 1
     },
@@ -4029,8 +4052,8 @@
    ],
    "builds_on": [
     "blog",
-    "javascript",
     "github-actions",
+    "javascript",
     "static-site-generator",
     "decision-support-system",
     "flipper-zero",
@@ -4046,7 +4069,7 @@
    "others": 1,
    "newest": {
     "file": "projects/tools.md",
-    "day": "2026-12-23"
+    "day": "2026-12-28"
    },
    "with": [
     {
@@ -4117,7 +4140,7 @@
    "others": 0,
    "newest": {
     "file": "work/algoglyph.md",
-    "day": "2026-12-25"
+    "day": "2026-12-29"
    },
    "with": [
     {
@@ -4184,7 +4207,7 @@
    "others": 1,
    "newest": {
     "file": "projects/web.md",
-    "day": "2026-12-25"
+    "day": "2026-12-29"
    },
    "with": [
     {
@@ -4216,14 +4239,14 @@
    ]
   },
   "Web": {
-   "pages": 22,
+   "pages": 23,
    "projects": 16,
-   "posts": 5,
+   "posts": 6,
    "terms": 0,
    "others": 1,
    "newest": {
-    "file": "blog/the-property-nobody-waited-for.md",
-    "day": "2026-12-25"
+    "file": "projects/web.md",
+    "day": "2026-12-29"
    },
    "with": [
     {
@@ -4236,14 +4259,14 @@
     },
     {
      "name": "HTML",
-     "pages": 7
-    },
-    {
-     "name": "Elixir",
-     "pages": 4
+     "pages": 8
     },
     {
      "name": "Testing",
+     "pages": 5
+    },
+    {
+     "name": "Elixir",
      "pages": 4
     },
     {
@@ -4267,11 +4290,11 @@
      "pages": 1
     },
     {
-     "name": "PHP",
+     "name": "SCSS",
      "pages": 1
     },
     {
-     "name": "SCSS",
+     "name": "Systems and infrastructure",
      "pages": 1
     }
    ],
@@ -4281,8 +4304,8 @@
     "commit",
     "javascript",
     "open-source",
-    "css",
     "html",
+    "css",
     "blog"
    ]
   },
@@ -4435,7 +4458,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.md",
-    "day": "2026-12-25"
+    "day": "2026-12-29"
    },
    "with": [
     {
@@ -4513,7 +4536,7 @@
    "others": 1,
    "newest": {
     "file": "projects/tools.md",
-    "day": "2026-12-23"
+    "day": "2026-12-28"
    },
    "with": [
     {
@@ -4552,7 +4575,7 @@
    "others": 1,
    "newest": {
     "file": "projects/tools.md",
-    "day": "2026-12-23"
+    "day": "2026-12-28"
    },
    "with": [
     {
@@ -4591,7 +4614,7 @@
    "others": 1,
    "newest": {
     "file": "projects/systems.md",
-    "day": "2026-12-25"
+    "day": "2026-12-27"
    },
    "with": [
     {
@@ -4702,7 +4725,7 @@
    "others": 1,
    "newest": {
     "file": "projects/systems.md",
-    "day": "2026-12-25"
+    "day": "2026-12-27"
    },
    "with": [
     {
@@ -4780,7 +4803,7 @@
    "others": 1,
    "newest": {
     "file": "projects/systems.md",
-    "day": "2026-12-25"
+    "day": "2026-12-27"
    },
    "with": [
     {
@@ -4855,7 +4878,7 @@
    "others": 1,
    "newest": {
     "file": "projects/tools.md",
-    "day": "2026-12-23"
+    "day": "2026-12-28"
    },
    "with": [
     {
@@ -4894,7 +4917,7 @@
    "others": 1,
    "newest": {
     "file": "projects/tools.md",
-    "day": "2026-12-23"
+    "day": "2026-12-28"
    },
    "with": [
     {
@@ -4933,7 +4956,7 @@
    "others": 1,
    "newest": {
     "file": "projects/web.md",
-    "day": "2026-12-25"
+    "day": "2026-12-29"
    },
    "with": [
     {
@@ -4972,7 +4995,7 @@
    "others": 1,
    "newest": {
     "file": "projects/web.md",
-    "day": "2026-12-25"
+    "day": "2026-12-29"
    },
    "with": [
     {
@@ -5050,7 +5073,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.md",
-    "day": "2026-12-25"
+    "day": "2026-12-26"
    },
    "with": [
     {
@@ -5089,7 +5112,7 @@
    "others": 1,
    "newest": {
     "file": "projects/security.md",
-    "day": "2026-12-25"
+    "day": "2026-12-29"
    },
    "with": [
     {
@@ -5105,7 +5128,7 @@
      "pages": 1
     },
     {
-     "name": "osint-case-ratcliffe-moscow-2026",
+     "name": "weapon",
      "pages": 1
     }
    ],
@@ -5115,9 +5138,9 @@
     "audit-trail",
     "c",
     "cpp",
+    "cytoscape-js",
     "data-integration",
-    "decision-support-system",
-    "due-diligence"
+    "decision-support-system"
    ]
   },
   "openttd-prismatic-bridge": {
@@ -5156,45 +5179,6 @@
     "javascript",
     "python",
     "repository"
-   ]
-  },
-  "osint-case-ratcliffe-moscow-2026": {
-   "pages": 1,
-   "projects": 0,
-   "posts": 0,
-   "terms": 0,
-   "others": 1,
-   "newest": {
-    "file": "projects/security.md",
-    "day": "2026-12-25"
-   },
-   "with": [
-    {
-     "name": "Grand Finale",
-     "pages": 1
-    },
-    {
-     "name": "Prismatic site",
-     "pages": 1
-    },
-    {
-     "name": "Security and OSINT",
-     "pages": 1
-    },
-    {
-     "name": "masscan surfaces",
-     "pages": 1
-    }
-   ],
-   "builds_on": [
-    "alpine-js",
-    "apache-echarts",
-    "audit-trail",
-    "c",
-    "cpp",
-    "data-integration",
-    "decision-support-system",
-    "due-diligence"
    ]
   },
   "peg-parser": {
@@ -5280,7 +5264,7 @@
    "others": 1,
    "newest": {
     "file": "projects/systems.md",
-    "day": "2026-12-25"
+    "day": "2026-12-27"
    },
    "with": [
     {
@@ -5358,7 +5342,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.md",
-    "day": "2026-12-25"
+    "day": "2026-12-29"
    },
    "with": [
     {
@@ -5389,6 +5373,45 @@
     "javascript"
    ]
   },
+  "weapon": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/security.md",
+    "day": "2026-12-29"
+   },
+   "with": [
+    {
+     "name": "Grand Finale",
+     "pages": 1
+    },
+    {
+     "name": "Prismatic site",
+     "pages": 1
+    },
+    {
+     "name": "Security and OSINT",
+     "pages": 1
+    },
+    {
+     "name": "masscan surfaces",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "alpine-js",
+    "apache-echarts",
+    "audit-trail",
+    "c",
+    "cpp",
+    "cytoscape-js",
+    "data-integration",
+    "decision-support-system"
+   ]
+  },
   "znojemska-trzni-ochrana": {
    "pages": 1,
    "projects": 0,
@@ -5397,7 +5420,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.md",
-    "day": "2026-12-25"
+    "day": "2026-12-26"
    },
    "with": [
     {
@@ -5659,27 +5682,27 @@
    ]
   },
   "Bezpečnost a OSINT": {
-   "pages": 12,
-   "projects": 8,
+   "pages": 13,
+   "projects": 9,
    "posts": 3,
    "terms": 0,
    "others": 1,
    "newest": {
     "file": "projects/security.cs.md",
-    "day": "2026-12-25"
+    "day": "2026-12-29"
    },
    "with": [
     {
      "name": "JavaScript",
-     "pages": 5
+     "pages": 6
     },
     {
      "name": "Rust",
-     "pages": 4
+     "pages": 5
     },
     {
      "name": "HTML",
-     "pages": 3
+     "pages": 4
     },
     {
      "name": "Shell",
@@ -5798,7 +5821,7 @@
    "others": 0,
    "newest": {
     "file": "work/homenet-public.cs.md",
-    "day": "2026-12-25"
+    "day": "2026-12-27"
    },
    "with": [
     {
@@ -6080,8 +6103,8 @@
     "alpine-js",
     "flowbite-pro",
     "github-actions",
-    "dockerfile",
-    "github-pages"
+    "github-pages",
+    "dockerfile"
    ]
   },
   "Dockerfile": {
@@ -6172,7 +6195,7 @@
     "flowbite-pro",
     "github-actions",
     "dockerfile",
-    "claude-api"
+    "playwright"
    ]
   },
   "Due diligence": {
@@ -6242,13 +6265,13 @@
    ],
    "builds_on": [
     "skill",
+    "html",
     "javascript",
     "alpine-js",
-    "html",
     "flowbite-pro",
-    "claude-api",
+    "github-actions",
     "dockerfile",
-    "github-actions"
+    "claude-api"
    ]
   },
   "Elixir": {
@@ -6493,7 +6516,7 @@
    "others": 1,
    "newest": {
     "file": "projects/security.cs.md",
-    "day": "2026-12-25"
+    "day": "2026-12-29"
    },
    "with": [
     {
@@ -6517,7 +6540,7 @@
      "pages": 1
     },
     {
-     "name": "osint-case-ratcliffe-moscow-2026",
+     "name": "weapon",
      "pages": 1
     }
    ],
@@ -6571,19 +6594,19 @@
    ]
   },
   "HTML": {
-   "pages": 34,
-   "projects": 34,
+   "pages": 35,
+   "projects": 35,
    "posts": 0,
    "terms": 0,
    "others": 0,
    "newest": {
-    "file": "work/grand-finale.cs.md",
-    "day": "2026-12-25"
+    "file": "work/korczis-github-io.cs.md",
+    "day": "2026-12-29"
    },
    "with": [
     {
      "name": "JavaScript",
-     "pages": 27
+     "pages": 28
     },
     {
      "name": "CSS",
@@ -6594,12 +6617,12 @@
      "pages": 8
     },
     {
-     "name": "Python",
-     "pages": 7
+     "name": "Web",
+     "pages": 8
     },
     {
-     "name": "Web",
-     "pages": 7
+     "name": "Python",
+     "pages": 6
     },
     {
      "name": "Nástroje",
@@ -6610,6 +6633,10 @@
      "pages": 5
     },
     {
+     "name": "Bezpečnost a OSINT",
+     "pages": 4
+    },
+    {
      "name": "Elixir",
      "pages": 4
     },
@@ -6618,12 +6645,8 @@
      "pages": 4
     },
     {
-     "name": "Věda a vizualizace",
+     "name": "Rust",
      "pages": 4
-    },
-    {
-     "name": "Bezpečnost a OSINT",
-     "pages": 3
     },
     {
      "name": "Ruby",
@@ -6827,7 +6850,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.cs.md",
-    "day": "2026-12-25"
+    "day": "2026-12-26"
    },
    "with": [
     {
@@ -6911,19 +6934,19 @@
    ]
   },
   "JavaScript": {
-   "pages": 87,
-   "projects": 79,
+   "pages": 88,
+   "projects": 80,
    "posts": 8,
    "terms": 0,
    "others": 0,
    "newest": {
-    "file": "blog/the-property-nobody-waited-for.cs.md",
-    "day": "2026-12-25"
+    "file": "work/algoglyph.cs.md",
+    "day": "2026-12-29"
    },
    "with": [
     {
      "name": "HTML",
-     "pages": 27
+     "pages": 28
     },
     {
      "name": "Data a GIS",
@@ -6947,18 +6970,18 @@
     },
     {
      "name": "Rust",
-     "pages": 10
+     "pages": 12
     },
     {
      "name": "Shell",
      "pages": 10
     },
     {
-     "name": "Python",
-     "pages": 8
+     "name": "Média a umění",
+     "pages": 7
     },
     {
-     "name": "Média a umění",
+     "name": "Python",
      "pages": 7
     },
     {
@@ -6966,7 +6989,7 @@
      "pages": 7
     },
     {
-     "name": "TypeScript",
+     "name": "Bezpečnost a OSINT",
      "pages": 6
     }
    ],
@@ -7150,11 +7173,11 @@
    },
    "with": [
     {
-     "name": "JavaScript",
+     "name": "HTML",
      "pages": 1
     },
     {
-     "name": "PHP",
+     "name": "JavaScript",
      "pages": 1
     },
     {
@@ -7164,13 +7187,48 @@
    ],
    "builds_on": [
     "latte",
+    "alpine-js",
+    "apache-echarts",
     "commit",
     "dockerfile",
-    "github-pages",
-    "javascript",
-    "nette",
-    "open-source",
-    "php"
+    "eex",
+    "elixir",
+    "flowbite-pro"
+   ]
+  },
+  "Lean": {
+   "pages": 1,
+   "projects": 1,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/waveglass.cs.md",
+    "day": "2026-12-29"
+   },
+   "with": [
+    {
+     "name": "JavaScript",
+     "pages": 1
+    },
+    {
+     "name": "Rust",
+     "pages": 1
+    },
+    {
+     "name": "Věda a vizualizace",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "lean",
+    "alpine-js",
+    "apache-echarts",
+    "axe-core",
+    "commit",
+    "css",
+    "cytoscape-js",
+    "data-visualisation"
    ]
   },
   "MCP": {
@@ -7219,7 +7277,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.cs.md",
-    "day": "2026-12-25"
+    "day": "2026-12-26"
    },
    "with": [
     {
@@ -7545,7 +7603,7 @@
    "others": 1,
    "newest": {
     "file": "projects/web.cs.md",
-    "day": "2026-12-25"
+    "day": "2026-12-29"
    },
    "with": [
     {
@@ -7584,7 +7642,7 @@
    "others": 1,
    "newest": {
     "file": "projects/tools.cs.md",
-    "day": "2026-12-23"
+    "day": "2026-12-28"
    },
    "with": [
     {
@@ -7779,7 +7837,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.cs.md",
-    "day": "2026-12-25"
+    "day": "2026-12-29"
    },
    "with": [
     {
@@ -7811,26 +7869,18 @@
    ]
   },
   "PHP": {
-   "pages": 2,
-   "projects": 2,
+   "pages": 1,
+   "projects": 1,
    "posts": 0,
    "terms": 0,
    "others": 0,
    "newest": {
-    "file": "work/nette-benchmark.cs.md",
-    "day": "2026-12-25"
+    "file": "work/docks.cs.md",
+    "day": "2017-03-05"
    },
    "with": [
     {
      "name": "Dockerfile",
-     "pages": 1
-    },
-    {
-     "name": "JavaScript",
-     "pages": 1
-    },
-    {
-     "name": "Latte",
      "pages": 1
     },
     {
@@ -7840,21 +7890,17 @@
     {
      "name": "Systémy a infrastruktura",
      "pages": 1
-    },
-    {
-     "name": "Web",
-     "pages": 1
     }
    ],
    "builds_on": [
     "php",
     "commit",
-    "dockerfile",
-    "open-source",
-    "repository",
-    "shell",
     "couchbase",
-    "elasticsearch"
+    "dockerfile",
+    "elasticsearch",
+    "mongodb",
+    "nominatim",
+    "open-source"
    ]
   },
   "Podpora rozhodování": {
@@ -7929,7 +7975,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.cs.md",
-    "day": "2026-12-25"
+    "day": "2026-12-29"
    },
    "with": [
     {
@@ -8007,7 +8053,7 @@
    "others": 1,
    "newest": {
     "file": "projects/security.cs.md",
-    "day": "2026-12-25"
+    "day": "2026-12-29"
    },
    "with": [
     {
@@ -8023,7 +8069,7 @@
      "pages": 1
     },
     {
-     "name": "osint-case-ratcliffe-moscow-2026",
+     "name": "weapon",
      "pages": 1
     }
    ],
@@ -8033,9 +8079,9 @@
     "audit-trail",
     "c",
     "cpp",
+    "cytoscape-js",
     "data-integration",
-    "decision-support-system",
-    "due-diligence"
+    "decision-support-system"
    ]
   },
   "Programovací jazyk": {
@@ -8143,23 +8189,23 @@
    ]
   },
   "Python": {
-   "pages": 15,
-   "projects": 13,
+   "pages": 14,
+   "projects": 12,
    "posts": 2,
    "terms": 0,
    "others": 0,
    "newest": {
-    "file": "work/waveglass.cs.md",
-    "day": "2026-12-25"
+    "file": "work/sonic-playground.cs.md",
+    "day": "2026-12-16"
    },
    "with": [
     {
      "name": "JavaScript",
-     "pages": 8
+     "pages": 7
     },
     {
      "name": "HTML",
-     "pages": 7
+     "pages": 6
     },
     {
      "name": "Nástroje",
@@ -8182,10 +8228,6 @@
      "pages": 2
     },
     {
-     "name": "Věda a vizualizace",
-     "pages": 2
-    },
-    {
      "name": "Bezpečnost a OSINT",
      "pages": 1
     },
@@ -8200,6 +8242,10 @@
     {
      "name": "Squirrel",
      "pages": 1
+    },
+    {
+     "name": "Testování",
+     "pages": 1
     }
    ],
    "builds_on": [
@@ -8209,8 +8255,8 @@
     "repository",
     "html",
     "javascript",
-    "tailwind-css",
-    "shell"
+    "shell",
+    "tailwind-css"
    ]
   },
   "Případové studie": {
@@ -8435,26 +8481,26 @@
    ]
   },
   "Rust": {
-   "pages": 33,
-   "projects": 25,
+   "pages": 35,
+   "projects": 27,
    "posts": 8,
    "terms": 0,
    "others": 0,
    "newest": {
     "file": "work/algoglyph.cs.md",
-    "day": "2026-12-25"
+    "day": "2026-12-29"
    },
    "with": [
     {
      "name": "JavaScript",
-     "pages": 10
-    },
-    {
-     "name": "Nástroje",
-     "pages": 8
+     "pages": 12
     },
     {
      "name": "Věda a vizualizace",
+     "pages": 9
+    },
+    {
+     "name": "Nástroje",
      "pages": 8
     },
     {
@@ -8463,6 +8509,10 @@
     },
     {
      "name": "Bezpečnost a OSINT",
+     "pages": 5
+    },
+    {
+     "name": "HTML",
      "pages": 4
     },
     {
@@ -8482,10 +8532,6 @@
      "pages": 3
     },
     {
-     "name": "HTML",
-     "pages": 3
-    },
-    {
      "name": "Shell",
      "pages": 3
     },
@@ -8500,8 +8546,8 @@
     "open-source",
     "repository",
     "javascript",
-    "blog",
     "html",
+    "mcp",
     "webassembly"
    ]
   },
@@ -8548,7 +8594,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.cs.md",
-    "day": "2026-12-25"
+    "day": "2026-12-26"
    },
    "with": [
     {
@@ -8644,7 +8690,7 @@
    "others": 0,
    "newest": {
     "file": "work/korczis-github-io.cs.md",
-    "day": "2026-12-25"
+    "day": "2026-12-29"
    },
    "with": [
     {
@@ -9019,14 +9065,14 @@
    ]
   },
   "Systémy a infrastruktura": {
-   "pages": 23,
+   "pages": 24,
    "projects": 18,
-   "posts": 4,
+   "posts": 5,
    "terms": 0,
    "others": 1,
    "newest": {
     "file": "projects/systems.cs.md",
-    "day": "2026-12-25"
+    "day": "2026-12-27"
    },
    "with": [
     {
@@ -9050,6 +9096,10 @@
      "pages": 2
     },
     {
+     "name": "Testování",
+     "pages": 2
+    },
+    {
      "name": "CSS",
      "pages": 1
     },
@@ -9066,15 +9116,11 @@
      "pages": 1
     },
     {
-     "name": "Testování",
-     "pages": 1
-    },
-    {
      "name": "TypeScript",
      "pages": 1
     },
     {
-     "name": "docks",
+     "name": "Web",
      "pages": 1
     }
    ],
@@ -9085,8 +9131,8 @@
     "shell",
     "dockerfile",
     "ansible",
-    "python",
-    "blog"
+    "blog",
+    "python"
    ]
   },
   "TeX": {
@@ -9188,14 +9234,14 @@
    ]
   },
   "Testování": {
-   "pages": 14,
+   "pages": 15,
    "projects": 0,
-   "posts": 14,
+   "posts": 15,
    "terms": 0,
    "others": 0,
    "newest": {
-    "file": "blog/the-property-nobody-waited-for.cs.md",
-    "day": "2026-12-25"
+    "file": "blog/one-machine-more.cs.md",
+    "day": "2026-12-26"
    },
    "with": [
     {
@@ -9204,10 +9250,14 @@
     },
     {
      "name": "Web",
-     "pages": 4
+     "pages": 5
     },
     {
      "name": "Bezpečnost a OSINT",
+     "pages": 2
+    },
+    {
+     "name": "Systémy a infrastruktura",
      "pages": 2
     },
     {
@@ -9235,10 +9285,6 @@
      "pages": 1
     },
     {
-     "name": "Systémy a infrastruktura",
-     "pages": 1
-    },
-    {
      "name": "TypeScript",
      "pages": 1
     },
@@ -9249,8 +9295,8 @@
    ],
    "builds_on": [
     "blog",
-    "javascript",
     "github-actions",
+    "javascript",
     "static-site-generator",
     "decision-support-system",
     "flipper-zero",
@@ -9302,7 +9348,7 @@
    "others": 0,
    "newest": {
     "file": "work/algoglyph.cs.md",
-    "day": "2026-12-25"
+    "day": "2026-12-29"
    },
    "with": [
     {
@@ -9369,7 +9415,7 @@
    "others": 1,
    "newest": {
     "file": "projects/web.cs.md",
-    "day": "2026-12-25"
+    "day": "2026-12-29"
    },
    "with": [
     {
@@ -9479,12 +9525,12 @@
    "others": 1,
    "newest": {
     "file": "projects/science.cs.md",
-    "day": "2026-12-25"
+    "day": "2026-12-29"
    },
    "with": [
     {
      "name": "Rust",
-     "pages": 8
+     "pages": 9
     },
     {
      "name": "JavaScript",
@@ -9496,14 +9542,10 @@
     },
     {
      "name": "HTML",
-     "pages": 4
+     "pages": 3
     },
     {
      "name": "Elixir",
-     "pages": 2
-    },
-    {
-     "name": "Python",
      "pages": 2
     },
     {
@@ -9523,6 +9565,10 @@
      "pages": 1
     },
     {
+     "name": "Lean",
+     "pages": 1
+    },
+    {
      "name": "Oscilla",
      "pages": 1
     },
@@ -9539,18 +9585,18 @@
     "rust",
     "javascript",
     "blog",
-    "webassembly"
+    "alpine-js"
    ]
   },
   "Web": {
-   "pages": 22,
+   "pages": 23,
    "projects": 16,
-   "posts": 5,
+   "posts": 6,
    "terms": 0,
    "others": 1,
    "newest": {
-    "file": "blog/the-property-nobody-waited-for.cs.md",
-    "day": "2026-12-25"
+    "file": "projects/web.cs.md",
+    "day": "2026-12-29"
    },
    "with": [
     {
@@ -9563,14 +9609,14 @@
     },
     {
      "name": "HTML",
-     "pages": 7
-    },
-    {
-     "name": "Elixir",
-     "pages": 4
+     "pages": 8
     },
     {
      "name": "Testování",
+     "pages": 5
+    },
+    {
+     "name": "Elixir",
      "pages": 4
     },
     {
@@ -9594,11 +9640,11 @@
      "pages": 1
     },
     {
-     "name": "PHP",
+     "name": "SCSS",
      "pages": 1
     },
     {
-     "name": "SCSS",
+     "name": "Systémy a infrastruktura",
      "pages": 1
     }
    ],
@@ -9608,8 +9654,8 @@
     "commit",
     "javascript",
     "open-source",
-    "css",
     "html",
+    "css",
     "blog"
    ]
   },
@@ -9833,7 +9879,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.cs.md",
-    "day": "2026-12-25"
+    "day": "2026-12-29"
    },
    "with": [
     {
@@ -9911,7 +9957,7 @@
    "others": 1,
    "newest": {
     "file": "projects/tools.cs.md",
-    "day": "2026-12-23"
+    "day": "2026-12-28"
    },
    "with": [
     {
@@ -9950,7 +9996,7 @@
    "others": 1,
    "newest": {
     "file": "projects/tools.cs.md",
-    "day": "2026-12-23"
+    "day": "2026-12-28"
    },
    "with": [
     {
@@ -9989,7 +10035,7 @@
    "others": 1,
    "newest": {
     "file": "projects/systems.cs.md",
-    "day": "2026-12-25"
+    "day": "2026-12-27"
    },
    "with": [
     {
@@ -10100,7 +10146,7 @@
    "others": 1,
    "newest": {
     "file": "projects/systems.cs.md",
-    "day": "2026-12-25"
+    "day": "2026-12-27"
    },
    "with": [
     {
@@ -10178,7 +10224,7 @@
    "others": 1,
    "newest": {
     "file": "projects/systems.cs.md",
-    "day": "2026-12-25"
+    "day": "2026-12-27"
    },
    "with": [
     {
@@ -10253,7 +10299,7 @@
    "others": 1,
    "newest": {
     "file": "projects/tools.cs.md",
-    "day": "2026-12-23"
+    "day": "2026-12-28"
    },
    "with": [
     {
@@ -10292,7 +10338,7 @@
    "others": 1,
    "newest": {
     "file": "projects/tools.cs.md",
-    "day": "2026-12-23"
+    "day": "2026-12-28"
    },
    "with": [
     {
@@ -10331,7 +10377,7 @@
    "others": 1,
    "newest": {
     "file": "projects/web.cs.md",
-    "day": "2026-12-25"
+    "day": "2026-12-29"
    },
    "with": [
     {
@@ -10370,7 +10416,7 @@
    "others": 1,
    "newest": {
     "file": "projects/web.cs.md",
-    "day": "2026-12-25"
+    "day": "2026-12-29"
    },
    "with": [
     {
@@ -10448,7 +10494,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.cs.md",
-    "day": "2026-12-25"
+    "day": "2026-12-26"
    },
    "with": [
     {
@@ -10487,7 +10533,7 @@
    "others": 1,
    "newest": {
     "file": "projects/security.cs.md",
-    "day": "2026-12-25"
+    "day": "2026-12-29"
    },
    "with": [
     {
@@ -10503,7 +10549,7 @@
      "pages": 1
     },
     {
-     "name": "osint-case-ratcliffe-moscow-2026",
+     "name": "weapon",
      "pages": 1
     }
    ],
@@ -10513,9 +10559,9 @@
     "audit-trail",
     "c",
     "cpp",
+    "cytoscape-js",
     "data-integration",
-    "decision-support-system",
-    "due-diligence"
+    "decision-support-system"
    ]
   },
   "openttd-prismatic-bridge": {
@@ -10554,45 +10600,6 @@
     "javascript",
     "python",
     "repository"
-   ]
-  },
-  "osint-case-ratcliffe-moscow-2026": {
-   "pages": 1,
-   "projects": 0,
-   "posts": 0,
-   "terms": 0,
-   "others": 1,
-   "newest": {
-    "file": "projects/security.cs.md",
-    "day": "2026-12-25"
-   },
-   "with": [
-    {
-     "name": "Bezpečnost a OSINT",
-     "pages": 1
-    },
-    {
-     "name": "Grand Finale",
-     "pages": 1
-    },
-    {
-     "name": "Prismatic site",
-     "pages": 1
-    },
-    {
-     "name": "masscan surfaces",
-     "pages": 1
-    }
-   ],
-   "builds_on": [
-    "alpine-js",
-    "apache-echarts",
-    "audit-trail",
-    "c",
-    "cpp",
-    "data-integration",
-    "decision-support-system",
-    "due-diligence"
    ]
   },
   "peg-parser": {
@@ -10678,7 +10685,7 @@
    "others": 1,
    "newest": {
     "file": "projects/systems.cs.md",
-    "day": "2026-12-25"
+    "day": "2026-12-27"
    },
    "with": [
     {
@@ -10756,7 +10763,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.cs.md",
-    "day": "2026-12-25"
+    "day": "2026-12-29"
    },
    "with": [
     {
@@ -10787,6 +10794,45 @@
     "javascript"
    ]
   },
+  "weapon": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/security.cs.md",
+    "day": "2026-12-29"
+   },
+   "with": [
+    {
+     "name": "Bezpečnost a OSINT",
+     "pages": 1
+    },
+    {
+     "name": "Grand Finale",
+     "pages": 1
+    },
+    {
+     "name": "Prismatic site",
+     "pages": 1
+    },
+    {
+     "name": "masscan surfaces",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "alpine-js",
+    "apache-echarts",
+    "audit-trail",
+    "c",
+    "cpp",
+    "cytoscape-js",
+    "data-integration",
+    "decision-support-system"
+   ]
+  },
   "znojemska-trzni-ochrana": {
    "pages": 1,
    "projects": 0,
@@ -10795,7 +10841,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.cs.md",
-    "day": "2026-12-25"
+    "day": "2026-12-26"
    },
    "with": [
     {

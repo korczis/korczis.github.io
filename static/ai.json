@@ -3,11 +3,11 @@
  "description": "The Majordomus layer of korczis/korczis.github.io: every object of .ai/ with its MCP resource URI",
  "source": "majordomus run objects.list, capabilities.list",
  "majordomus": "1.5.1",
- "tree": "370a8bf2c0c66f63843177afcc3455fa5f86e72c2bae0e56a9284775892fd7e8",
+ "tree": "613608d84b119ea92381e208475a595055f01a2ee66c7150a634c6ae0d5d2184",
  "counts": {
-  "objects": 200,
+  "objects": 201,
   "kinds": {
-   "adr": 10,
+   "adr": 11,
    "context": 21,
    "critique": 2,
    "document": 10,
@@ -24,9 +24,9 @@
    "skill": 1,
    "taxonomy": 8
   },
-  "capabilities": 441,
+  "capabilities": 442,
   "mcp_tools": 220,
-  "mcp_resources": 258,
+  "mcp_resources": 259,
   "http_routes": 224
  },
  "objects": [
@@ -109,6 +109,14 @@
    "title": "Offer-first landing - two primary paths, the cases before the catalogue, honest labels and Czech typography",
    "description": "Offer-first landing - two primary paths, the cases before the catalogue, honest labels and Czech typography",
    "path": ".ai/repo/adrs/0010-offer-first-landing-two-primary-paths-cases-before-the-catalo.md"
+  },
+  {
+   "uri": "majordomus://adr/adr-0011",
+   "kind": "adr",
+   "identity": "adr-0011",
+   "title": "Node graphs are Cytoscape.js laid out by ELK through one component, charts stay on ECharts",
+   "description": "Node graphs are Cytoscape.js laid out by ELK through one component, charts stay on ECharts",
+   "path": ".ai/repo/adrs/0011-node-graphs-are-cytoscape-laid-out-by-elk.md"
   },
   {
    "uri": "majordomus://context/ai.layer",
@@ -1539,7 +1547,7 @@
    "kind": "rule",
    "identity": "project.viz-component-layer@1",
    "title": "Every visual goes through one component layer",
-   "description": "p5.js, D3 and Apache ECharts are constructed only in static/js/viz/<name>.js, registered with KorczisHub.viz, lazy-loaded, themed from the CSS tokens and given a text alternative.",
+   "description": "p5.js, D3 and Apache ECharts are constructed only in static/js/viz/<name>.js and Cytoscape.js with ELK only in static/js/graph-view.js, registered with KorczisHub.viz, lazy-loaded, themed from the CSS tokens and given a text alternative.",
    "path": ".ai/repo/rules/project/viz-component-layer.v1.md"
   },
   {
@@ -1547,7 +1555,7 @@
    "kind": "rule",
    "identity": "project.viz-ergonomics@1",
    "title": "Every visual is a maximizable simulator on the best library",
-   "description": "Every visual that is not declared static can be maximized to the viewport, deep-linked, restored with Escape, and is a model the visitor drives through declared parameters whose state lives in the address; charts and graphs are Apache ECharts through the layer, D3 is for bespoke layouts and physics, p5 for generative art.",
+   "description": "Every visual that is not declared static can be maximized to the viewport, deep-linked, restored with Escape, and is a model the visitor drives through declared parameters whose state lives in the address; charts are Apache ECharts through the layer, node graphs Cytoscape.js laid out by ELK through one component, D3 is for bespoke layouts and physics, p5 for generative art.",
    "path": ".ai/repo/rules/project/viz-ergonomics.v1.md"
   },
   {

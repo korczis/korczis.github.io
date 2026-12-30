@@ -18,8 +18,8 @@ how = "Setup runs once and draw runs for every frame. Drawing functions use a cu
 limits = "Ease is paid for in speed: many moving points run faster in WebGL or in plain canvas code. A sketch that draws forever drains a battery, so it should stop when it is out of view or when the reader asks for less motion."
 aliases = ["p5js"]
 reference = { title = "p5js.org", url = "https://p5js.org/" }
-pages = ["projects/science.md", "services/interactive-data-products.md", "stack.md", "work/algoglyph.md", "work/astronomists.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/majordomus-reel.md", "work/oscilla.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sonic-playground.md"]
-related = ["flowbite-pro", "apache-echarts", "github-pages", "javascript", "repository", "tailwind-css", "alpine-js", "commit"]
+pages = ["projects/science.md", "services/interactive-data-products.md", "stack.md", "work/algoglyph.md", "work/astronomists.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/majordomus-reel.md", "work/masscan.md", "work/nette-benchmark.md", "work/oscilla.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sonic-playground.md"]
+related = ["flowbite-pro", "apache-echarts", "github-pages", "javascript", "repository", "alpine-js", "commit", "html"]
 og_title = "p5.js: glossary"
 og_image = "og/glossary-p5-js.png"
 keywords = ["p5.js", "Technology", "Glossary", "Tomas Korcak"]
@@ -42,12 +42,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-p5.js is part of 9 of my public repositories, from 2024 to 2026.
+p5.js is part of 11 of my public repositories, from 2014 to 2026.
 
-What it was for: [Science and visualisation](@/projects/science.md) (3), [Media and art](@/projects/media.md) (2), [AI engineering](@/projects/ai.md) (1) and [Knowledge](@/projects/knowledge.md) (1).
+What it was for: [Science and visualisation](@/projects/science.md) (3), [Media and art](@/projects/media.md) (2), [Web](@/projects/web.md) (2) and [AI engineering](@/projects/ai.md) (1).
 
 Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [astronomists](@/work/astronomists.md).
 
-8 of these projects run as live sites.
+10 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses p5.js: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links p5.js to the repositories and to the other languages and technologies they use together.

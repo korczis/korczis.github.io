@@ -18,8 +18,8 @@ how = "A module is a set of typed functions over a simple stack and one block of
 limits = "It does not touch the page itself; each exchange goes through JavaScript, and text must be copied. For small tasks a script is just as fast. A program with a bug in memory still has it inside, only the damage stays within the module."
 aliases = ["Wasm"]
 reference = { title = "MDN: WebAssembly", url = "https://developer.mozilla.org/en-US/docs/WebAssembly" }
-pages = ["academy/_index.md", "academy/a-floor-you-can-prove.md", "blog/guess-first-then-run-both.md", "blog/one-wrong-bit-makes-two.md", "blog/read-the-punch-before-the-filter.md", "blog/unknown-is-not-silence.md", "projects/ai.md", "projects/science.md", "projects/security.md", "work/algoglyph.md", "work/grand-finale.md", "work/kompendium-epistemicke-anihilace.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md", "work/waveglass.md"]
-related = ["rust", "javascript", "rhai", "repository", "alpine-js", "apache-echarts", "flowbite-pro", "html"]
+pages = ["academy/_index.md", "academy/a-floor-you-can-prove.md", "blog/guess-first-then-run-both.md", "blog/one-wrong-bit-makes-two.md", "blog/read-the-punch-before-the-filter.md", "blog/unknown-is-not-silence.md", "projects/ai.md", "projects/science.md", "projects/security.md", "work/algoglyph.md", "work/grand-finale.md", "work/kompendium-epistemicke-anihilace.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md", "work/waveglass.md", "work/weapon.md"]
+related = ["rust", "javascript", "rhai", "repository", "alpine-js", "flowbite-pro", "apache-echarts", "html"]
 og_title = "WebAssembly: glossary"
 og_image = "og/glossary-webassembly.png"
 keywords = ["WebAssembly", "Technology", "Glossary", "Tomas Korcak"]
@@ -42,12 +42,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-WebAssembly is part of 7 of my public repositories, from 2026 to 2026.
+WebAssembly is part of 8 of my public repositories, from 2026 to 2026.
 
-What it was for: [Science and visualisation](@/projects/science.md) (3), [AI engineering](@/projects/ai.md) (2), [Knowledge](@/projects/knowledge.md) (1) and [Security and OSINT](@/projects/security.md) (1).
+What it was for: [Science and visualisation](@/projects/science.md) (3), [AI engineering](@/projects/ai.md) (2), [Security and OSINT](@/projects/security.md) (2) and [Knowledge](@/projects/knowledge.md) (1).
 
-Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [waveglass](@/work/waveglass.md): Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools; [Grand Finale](@/work/grand-finale.md): A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.
+Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [waveglass](@/work/waveglass.md): Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools; [weapon](@/work/weapon.md): Drives masscan, a software radio and your own scripts from one place, over a command line, an HTTP API with Swagger UI, and MCP tools. Its scan command starts only inside the scope agreed with the client and written in a file; scripts you run through it are not checked against that scope. The site has written-up use cases and the services offered.
 
-7 of these projects run as live sites.
+8 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses WebAssembly: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links WebAssembly to the repositories and to the other languages and technologies they use together.

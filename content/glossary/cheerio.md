@@ -19,7 +19,7 @@ limits = "Scripts in the page do not run, so content they add is missing; look f
 aliases = []
 reference = { title = "Cheerio", url = "https://cheerio.js.org/" }
 pages = ["skills/data-integration.md", "skills/web-automation.md", "work/microcrawler-crawler-sreality-cz.md", "work/microcrawler-crawler-xkcd-com.md", "work/microcrawler-crawler-yelp-com.md", "work/microcrawler-js.md", "work/microcrawler-ng.md"]
-related = ["javascript", "nodejs", "commit", "gis", "open-source", "repository", "babel", "shell"]
+related = ["javascript", "nodejs", "commit", "gis", "open-source", "repository", "babel", "alpine-js"]
 og_title = "Cheerio: glossary"
 og_image = "og/glossary-cheerio.png"
 keywords = ["Cheerio", "Technology", "Glossary", "Tomas Korcak"]

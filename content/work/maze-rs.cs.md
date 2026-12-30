@@ -17,8 +17,8 @@ og_description = "Bludiště pro programátory, v Rustu. Živý web. maze-rs: V�
 og_image = "og/cs-work-maze-rs.png"
 schema = "project"
 keywords = ["maze-rs", "Věda a vizualizace", "JavaScript", "Rust", "HTML", "2016–2026", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
-terms = ["javascript", "rust", "html", "css", "shell", "clap", "serde", "rand", "env-logger", "playwright", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
-related_work = ["algorithms", "maze", "maze-js", "reading"]
+terms = ["javascript", "rust", "html", "css", "shell", "clap", "serde", "rand", "env-logger", "nodejs", "tailwind-css", "flowbite-pro", "alpine-js", "playwright", "axe-core", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["algoglyph", "algorithms", "maze", "maze-js", "reading"]
 
 [[extra.viz]]
 id = "architecture"
@@ -51,8 +51,8 @@ Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md)
 
 Zdrojový kód těchto projektů dokládá, že na něm staví: [algoglyph](@/work/algoglyph.cs.md) (přepis, ne závislost).
 
-Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algorithms](@/work/algorithms.cs.md), [maze](@/work/maze.cs.md), [maze-js](@/work/maze-js.cs.md) a [reading](@/work/reading.cs.md).
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algoglyph](@/work/algoglyph.cs.md), [algorithms](@/work/algorithms.cs.md), [maze](@/work/maze.cs.md), [maze-js](@/work/maze-js.cs.md) a [reading](@/work/reading.cs.md).
 
-Za související ho označují dossiery projektů [maze](@/work/maze.cs.md), [maze-js](@/work/maze-js.cs.md) a [reading](@/work/reading.cs.md).
+Za související ho označují dossiery projektů [algoglyph](@/work/algoglyph.cs.md), [algorithms](@/work/algorithms.cs.md), [maze](@/work/maze.cs.md), [maze-js](@/work/maze-js.cs.md) a [reading](@/work/reading.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

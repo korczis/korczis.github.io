@@ -19,7 +19,7 @@ limits = "The macros add to compile time. Unknown fields are ignored unless forb
 aliases = ["serde_json"]
 reference = { title = "serde", url = "https://serde.rs/" }
 pages = ["work/maze-rs.md", "work/rocksdb-indexer.md", "work/sli2dli.md", "work/wims.md"]
-related = ["commit", "open-source", "repository", "rust", "clap", "env-logger", "css", "csv"]
+related = ["commit", "open-source", "repository", "rust", "clap", "env-logger", "alpine-js", "axe-core"]
 og_title = "serde: glossary"
 og_image = "og/glossary-serde.png"
 keywords = ["serde", "Technology", "Glossary", "Tomas Korcak"]

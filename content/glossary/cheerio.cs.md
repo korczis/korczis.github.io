@@ -19,7 +19,7 @@ limits = "Skripty na stránce neběží, takže jimi přidaný obsah chybí; nej
 aliases = []
 reference = { title = "Cheerio", url = "https://cheerio.js.org/" }
 pages = ["skills/data-integration.cs.md", "skills/web-automation.cs.md", "work/microcrawler-crawler-sreality-cz.cs.md", "work/microcrawler-crawler-xkcd-com.cs.md", "work/microcrawler-crawler-yelp-com.cs.md", "work/microcrawler-js.cs.md", "work/microcrawler-ng.cs.md"]
-related = ["javascript", "nodejs", "commit", "gis", "open-source", "repository", "babel", "shell"]
+related = ["javascript", "nodejs", "commit", "gis", "open-source", "repository", "babel", "alpine-js"]
 og_title = "Cheerio: slovník"
 og_image = "og/cs-glossary-cheerio.png"
 keywords = ["Cheerio", "Technologie", "Slovník", "Tomáš Korčák"]

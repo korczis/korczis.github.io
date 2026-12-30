@@ -19,7 +19,7 @@ limits = "Filtr, který hodnotu vypíše beze změny, ochranu vypne a při kontr
 aliases = []
 reference = { title = "Latte documentation", url = "https://latte.nette.org/en/" }
 pages = ["work/nette-benchmark.cs.md"]
-related = ["commit", "dockerfile", "elixir", "github-pages", "html", "javascript", "nette", "open-source"]
+related = ["alpine-js", "apache-echarts", "commit", "dockerfile", "eex", "elixir", "flowbite-pro", "github-actions"]
 og_title = "Latte: slovník"
 og_image = "og/cs-glossary-latte.png"
 keywords = ["Latte", "Programovací jazyk", "Slovník", "Tomáš Korčák"]

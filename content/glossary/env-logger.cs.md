@@ -19,7 +19,7 @@ limits = "Bez proměnné se ukážou jen chyby, takže tichý program může bý
 aliases = []
 reference = { title = "env_logger documentation", url = "https://docs.rs/env_logger/" }
 pages = ["work/graph-flow.cs.md", "work/maze-rs.cs.md", "work/rocksdb-indexer.cs.md", "work/wims.cs.md"]
-related = ["commit", "open-source", "repository", "rust", "clap", "serde", "data-visualisation", "css"]
+related = ["commit", "open-source", "repository", "rust", "clap", "serde", "data-visualisation", "alpine-js"]
 og_title = "env_logger: slovník"
 og_image = "og/cs-glossary-env-logger.png"
 keywords = ["env_logger", "Technologie", "Slovník", "Tomáš Korčák"]

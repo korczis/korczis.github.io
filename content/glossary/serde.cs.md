@@ -19,7 +19,7 @@ limits = "Makra prodlužují překlad. Neznámá pole se přeskočí, pokud se t
 aliases = ["serde_json"]
 reference = { title = "serde", url = "https://serde.rs/" }
 pages = ["work/maze-rs.cs.md", "work/rocksdb-indexer.cs.md", "work/sli2dli.cs.md", "work/wims.cs.md"]
-related = ["commit", "open-source", "repository", "rust", "clap", "env-logger", "css", "csv"]
+related = ["commit", "open-source", "repository", "rust", "clap", "env-logger", "alpine-js", "axe-core"]
 og_title = "serde: slovník"
 og_image = "og/cs-glossary-serde.png"
 keywords = ["serde", "Technologie", "Slovník", "Tomáš Korčák"]

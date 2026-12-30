@@ -18,8 +18,8 @@ how = "Folders of Markdown become sections and pages, front matter picks a templ
 limits = "It has no plugins, so what templates cannot do must happen before or after the build. New versions sometimes change template rules, and the version should be pinned. Anything that differs per visitor needs JavaScript or a server."
 aliases = []
 reference = { title = "getzola.org", url = "https://www.getzola.org/documentation/getting-started/overview/" }
-pages = ["_index.md", "blog/daily-bilingual-blog.md", "blog/one-paragraph-on-sixty-pages.md", "blog/the-build-nobody-tested.md", "projects/ai.md", "projects/knowledge.md", "projects/security.md", "projects/web.md", "services/interactive-data-products.md", "stack.md", "work/astronomists.md", "work/catharsis-as-a-service.md", "work/grand-finale.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/korczis-gitlab-io.md", "work/prismatic-blog.md", "work/prismatic-majordomus.md", "work/prismatic-site.md", "work/sonic-playground.md", "work/u-tygra.md", "work/vomaste-cz.md", "work/znojemska-trzni-ochrana.md"]
-related = ["repository", "commit", "flowbite-pro", "html", "javascript", "open-source", "alpine-js", "css"]
+pages = ["_index.md", "blog/daily-bilingual-blog.md", "blog/one-paragraph-on-sixty-pages.md", "blog/the-build-nobody-tested.md", "projects/ai.md", "projects/knowledge.md", "projects/security.md", "projects/web.md", "services/interactive-data-products.md", "stack.md", "work/astronomists.md", "work/catharsis-as-a-service.md", "work/grand-finale.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/korczis-gitlab-io.md", "work/prismatic-blog.md", "work/prismatic-majordomus.md", "work/prismatic-site.md", "work/sonic-playground.md", "work/u-tygra.md", "work/vomaste-cz.md", "work/waveglass.md", "work/weapon.md", "work/znojemska-trzni-ochrana.md"]
+related = ["repository", "flowbite-pro", "commit", "html", "javascript", "alpine-js", "github-pages", "open-source"]
 og_title = "Zola: glossary"
 og_image = "og/glossary-zola.png"
 keywords = ["Zola", "Technology", "Glossary", "Tomas Korcak"]
@@ -42,12 +42,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Zola is part of 13 of my public repositories, from 2024 to 2026.
+Zola is part of 15 of my public repositories, from 2024 to 2026.
 
-What it was for: [Media and art](@/projects/media.md) (3), [Web](@/projects/web.md) (3), [AI engineering](@/projects/ai.md) (2) and [Security and OSINT](@/projects/security.md) (2).
+What it was for: [Media and art](@/projects/media.md) (3), [Security and OSINT](@/projects/security.md) (3), [Web](@/projects/web.md) (3) and [AI engineering](@/projects/ai.md) (2).
 
-Most recently: [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [astronomists](@/work/astronomists.md); [Grand Finale](@/work/grand-finale.md): A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.
+Most recently: [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [waveglass](@/work/waveglass.md): Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools; [weapon](@/work/weapon.md): Drives masscan, a software radio and your own scripts from one place, over a command line, an HTTP API with Swagger UI, and MCP tools. Its scan command starts only inside the scope agreed with the client and written in a file; scripts you run through it are not checked against that scope. The site has written-up use cases and the services offered.
 
-11 of these projects run as live sites.
+13 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses Zola: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links Zola to the repositories and to the other languages and technologies they use together.

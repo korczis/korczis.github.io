@@ -18,8 +18,8 @@ how = "S každým prohlížečem mluví jedním spojením a každému testu dá 
 limits = "Jeho WebKit není Safari v telefonu, takže skutečné zařízení se může chovat jinak. Prohlížeče patří k jedné verzi knihovny a musí se instalovat s ní. Testy přes celou aplikaci jsou pomalé a nemají opakovat to, co pokryje test jednotky."
 aliases = []
 reference = { title = "Playwright documentation", url = "https://playwright.dev/docs/intro" }
-pages = ["blog/the-font-nobody-had-ever-seen.cs.md", "blog/the-sound-that-survives-a-page.cs.md", "blog/wait-for-the-thing-not-the-time.cs.md", "blog/withheld-until-it-is-safe.cs.md", "production.cs.md", "projects/web.cs.md", "services/_index.cs.md", "services/digital-investigation.cs.md", "services/due-diligence.cs.md", "skills/_index.cs.md", "skills/audit-trail.cs.md", "skills/compliance-mapping.cs.md", "skills/decision-support.cs.md", "skills/document-extraction.cs.md", "skills/due-diligence.cs.md", "skills/interactive-visualisation.cs.md", "skills/knowledge-graph.cs.md", "skills/llm-agents.cs.md", "skills/market-intelligence.cs.md", "skills/osint-investigation.cs.md", "skills/policy-as-code.cs.md", "work/algoglyph.cs.md", "work/astronomists.cs.md", "work/catharsis-as-a-service.cs.md", "work/crisis-map.cs.md", "work/csv2psql.cs.md", "work/data-atlas.cs.md", "work/homenet-public.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/korczis-github-io.cs.md", "work/masscan.cs.md", "work/maze-rs.cs.md", "work/oscilla.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-flipperzero.cs.md", "work/prismatic-site.cs.md", "work/sig.cs.md", "work/sonic-playground.cs.md", "work/u-tygra.cs.md", "work/vomaste-cz.cs.md", "work/waveglass.cs.md", "work/znojemska-trzni-ochrana.cs.md", "_index.cs.md"]
-related = ["javascript", "html", "github-actions", "github-pages", "alpine-js", "flowbite-pro", "tailwind-css", "shell"]
+pages = ["blog/the-font-nobody-had-ever-seen.cs.md", "blog/the-sound-that-survives-a-page.cs.md", "blog/wait-for-the-thing-not-the-time.cs.md", "blog/withheld-until-it-is-safe.cs.md", "production.cs.md", "projects/web.cs.md", "services/_index.cs.md", "services/digital-investigation.cs.md", "services/due-diligence.cs.md", "skills/_index.cs.md", "skills/audit-trail.cs.md", "skills/compliance-mapping.cs.md", "skills/data-integration.cs.md", "skills/decision-support.cs.md", "skills/document-extraction.cs.md", "skills/due-diligence.cs.md", "skills/interactive-visualisation.cs.md", "skills/knowledge-graph.cs.md", "skills/llm-agents.cs.md", "skills/market-intelligence.cs.md", "skills/osint-investigation.cs.md", "skills/policy-as-code.cs.md", "work/algoglyph.cs.md", "work/astronomists.cs.md", "work/catharsis-as-a-service.cs.md", "work/crisis-map.cs.md", "work/csv2psql.cs.md", "work/data-atlas.cs.md", "work/grand-finale.cs.md", "work/homenet-public.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/korczis-github-io.cs.md", "work/masscan.cs.md", "work/maze-rs.cs.md", "work/nette-benchmark.cs.md", "work/oscilla.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-flipperzero.cs.md", "work/prismatic-site.cs.md", "work/sig.cs.md", "work/sonic-playground.cs.md", "work/u-tygra.cs.md", "work/vomaste-cz.cs.md", "work/waveglass.cs.md", "work/weapon.cs.md", "work/znojemska-trzni-ochrana.cs.md", "_index.cs.md"]
+related = ["javascript", "html", "alpine-js", "flowbite-pro", "github-pages", "github-actions", "tailwind-css", "shell"]
 og_title = "Playwright: slovník"
 og_image = "og/cs-glossary-playwright.png"
 keywords = ["Playwright", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -42,13 +42,13 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Playwright je součástí 22 mých veřejných repozitářů, od roku 2014 do 2026.
+Playwright je součástí 25 mých veřejných repozitářů, od roku 2014 do 2026.
 
-K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (5), [Bezpečnost a OSINT](@/projects/security.cs.md) (3), [Nástroje](@/projects/tools.cs.md) (3) a [Inženýrství AI](@/projects/ai.cs.md) (2).
+K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (5), [Bezpečnost a OSINT](@/projects/security.cs.md) (5), [Nástroje](@/projects/tools.cs.md) (3) a [Web](@/projects/web.cs.md) (3).
 
 Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [korczis.github.io](@/work/korczis-github-io.cs.md); [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.
 
-21 z těchto projektů běží jako živé weby.
+24 z těchto projektů běží jako živé weby.
 
 Používal jsem ho také v klientské práci pod dohodami o mlčenlivosti. Role: Architekt, Vedoucí inženýr, Inženýr AI a Datový inženýr. Co se řešilo: Agenti s LLM, Podpora rozhodování, Transformace s AI a Auditní stopa. Případy užití níže popisují princip a záměr této práce; žádný klient, osoba, datum ani číslo nejsou uvedeny.
 

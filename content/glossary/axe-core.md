@@ -18,7 +18,7 @@ how = "The script is put into a finished page and walks its elements with a set 
 limits = "It aims at reporting no false alarms, so it stays silent when unsure. Whether a description is true or the order makes sense it cannot tell. It sees the page only in its present state; a menu must be opened before it is checked."
 aliases = []
 reference = { title = "axe-core on GitHub", url = "https://github.com/dequelabs/axe-core" }
-pages = ["skills/compliance-mapping.md", "skills/narrative-analysis.md", "skills/policy-as-code.md", "skills/registry-intelligence.md", "skills/web-automation.md", "work/algoglyph.md", "work/crisis-map.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/oscilla.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/prismatic-boxer.md", "work/prismatic-site.md", "work/sig.md", "work/sonic-playground.md", "work/u-tygra.md", "work/waveglass.md", "work/znojemska-trzni-ochrana.md"]
+pages = ["skills/compliance-mapping.md", "skills/narrative-analysis.md", "skills/policy-as-code.md", "skills/registry-intelligence.md", "skills/web-automation.md", "work/algoglyph.md", "work/crisis-map.md", "work/csv2psql.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/maze-rs.md", "work/oscilla.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/prismatic-boxer.md", "work/prismatic-site.md", "work/sig.md", "work/sonic-playground.md", "work/u-tygra.md", "work/waveglass.md", "work/znojemska-trzni-ochrana.md"]
 related = ["html", "javascript", "alpine-js", "flowbite-pro", "github-pages", "github-actions", "playwright", "commit"]
 og_title = "axe-core: glossary"
 og_image = "og/glossary-axe-core.png"
@@ -42,12 +42,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-axe-core is part of 13 of my public repositories, from 2024 to 2026.
+axe-core is part of 15 of my public repositories, from 2014 to 2026.
 
-What it was for: [Science and visualisation](@/projects/science.md) (4), [AI engineering](@/projects/ai.md) (2), [Security and OSINT](@/projects/security.md) (2) and [Web](@/projects/web.md) (2).
+What it was for: [Science and visualisation](@/projects/science.md) (5), [AI engineering](@/projects/ai.md) (2), [Security and OSINT](@/projects/security.md) (2) and [Web](@/projects/web.md) (2).
 
 Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [waveglass](@/work/waveglass.md): Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.
 
-12 of these projects run as live sites.
+14 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses axe-core: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links axe-core to the repositories and to the other languages and technologies they use together.

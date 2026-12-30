@@ -3,8 +3,8 @@ id: project.viz-ergonomics
 version: 1
 kind: rule
 title: Every visual is a maximizable simulator on the best library
-description: Every visual that is not declared static can be maximized to the viewport, deep-linked, restored with Escape, and is a model the visitor drives through declared parameters whose state lives in the address; charts and graphs are Apache ECharts through the layer, D3 is for bespoke layouts and physics, p5 for generative art.
-statement: Build every visual as a simulator through the layer in static/js/site.js — return controls() with at least one parameter that changes the model, resize() for the box the layer gives it, items() for its list twin — or declare it static with the reason; never construct a toolbar, a maximize view, a resize observer, a URL state or a navigation of your own; use Apache ECharts for charts and graphs, never Chart.js or Cytoscape.
+description: Every visual that is not declared static can be maximized to the viewport, deep-linked, restored with Escape, and is a model the visitor drives through declared parameters whose state lives in the address; charts are Apache ECharts through the layer, node graphs Cytoscape.js laid out by ELK through one component, D3 is for bespoke layouts and physics, p5 for generative art.
+statement: Build every visual as a simulator through the layer in static/js/site.js — return controls() with at least one parameter that changes the model, resize() for the box the layer gives it, items() for its list twin — or declare it static with the reason; never construct a toolbar, a maximize view, a resize observer, a URL state or a navigation of your own; use Apache ECharts for charts and KorczisGraph (static/js/graph-view.js, Cytoscape.js laid out by ELK) for node graphs, never Chart.js or a second graph component.
 status: active
 class: blocking
 depends_on: [project.viz-component-layer@1, project.ui-quality-gate@1]
@@ -41,22 +41,28 @@ Done once in the layer, both hold for every visual, including the next one.
   for a visual that is decorative and `aria-hidden` (the hero glyphs).
 - **One motion, one navigation.** Durations come from `ctx.motion()` (zero under reduced motion);
   navigation goes through `ctx.go(url, event)`, so Ctrl/Cmd-click opens a new tab as a link would.
-- **The best library for the job.** Charts and graphs (bars, sunburst, treemap, sankey, graph,
-  time series) are Apache ECharts through the layer, following the owner's standard
+- **The best library for the job.** Charts (bars, sunburst, treemap, sankey, time series) are Apache ECharts through the layer, following the owner's standard
   (`~/.claude/skills/echarts-viz-layer`): custom drill with an HTML breadcrumb, Ctrl-wheel zoom,
   the validated palette from the `--hub-*` tokens. D3 stays for bespoke layouts and force physics,
-  p5 for generative art. Chart.js and Cytoscape are not part of the bundle.
+  p5 for generative art. Chart.js is not part of the bundle.
+- **Node graphs are Cytoscape.js laid out by ELK** (ADR 0011, the owner's order of 2026-12-18),
+  through the one component `static/js/graph-view.js` (`lib: 'graph'`): cards that never cover each
+  other, edges that say their kind by colour and dash, a legend that takes a kind out, the edges of a
+  node lit under the pointer. One finger and a plain wheel scroll the page, also from a card; two
+  fingers, Ctrl or Cmd + wheel and a mouse drag move the graph.
 
 # Failure behaviour
 
 `scripts/check-viz-layer.mjs` exits 1, naming the file and the missing piece, on a non-static
 visual without `controls` or `items`, with its own ResizeObserver, its own navigation
 (`location.href =`, `window.open(`), its own address reading (`.search`, `.searchParams`,
-`URLSearchParams`), colour literals, or a Chart.js or Cytoscape reference.
+`URLSearchParams`), colour literals, a Chart.js reference, Cytoscape or ELK outside
+`static/js/graph-view.js`, or an animation inside it.
 `scripts/audit-ui.mjs` (checkFrames) exits 1 when a visual on any page does not maximize to the
 viewport, does not redraw to the maximized box, does not restore with Escape and return focus,
 does not open from `?viz=<id>`, declares no parameter, or loses a parameter across a reload of its
-address.
+address, and when a node graph has cards that cover each other, a node or edge that does not answer the
+pointer, or a finger that opens a page instead of scrolling it.
 
 # Verification
 

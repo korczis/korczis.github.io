@@ -19,7 +19,7 @@ limits = "The standard generator may change with a version, so a stored seed the
 aliases = []
 reference = { title = "The Rust Rand Book", url = "https://rust-random.github.io/book/" }
 pages = ["blog/the-maze-that-filtered-itself-slow.md", "work/maze-rs.md", "work/skull-rust.md"]
-related = ["rust", "commit", "open-source", "repository", "blog", "clap", "css", "data-visualisation"]
+related = ["rust", "commit", "open-source", "repository", "alpine-js", "axe-core", "blog", "clap"]
 og_title = "rand: glossary"
 og_image = "og/glossary-rand.png"
 keywords = ["rand", "Technology", "Glossary", "Tomas Korcak"]

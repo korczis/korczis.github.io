@@ -1,0 +1,107 @@
+{
+  "schema": "korczis-hub-dossier/v1",
+  "repo": "grand-finale",
+  "sources": {
+    "github": "https://github.com/korczis/grand-finale",
+    "gitlab": null,
+    "commit": "744d4ed488acc422bc4b2ca8edf98a27ff1d6606",
+    "read_at": "2026-12-30",
+    "read": [
+      "README.md",
+      "SECURITY.md",
+      "Cargo.toml",
+      "package.json",
+      "crates/ (tree and READMEs)",
+      "crates/gf-engine/Cargo.toml",
+      "crates/gf-connect/src/ (module docs)",
+      "modules/connectors/README.md",
+      "modules/connectors/ (tree)",
+      "registry/README.md",
+      "registry/features.toml (ids and statuses)",
+      "registry/tools.toml",
+      "registry/capabilities/ (names and surfaces)",
+      "formal/README.md",
+      "formal/invariants.toml and formal/threats.toml (counted)",
+      "fixtures/ (tree)",
+      "fixtures/safety/README.md",
+      "docs/wiki/Coordination-and-Distribution.md",
+      "docs/wiki/WASM-and-Browser-Editor.md",
+      "docs/wiki/Features.md",
+      "docs/wiki/Ecosystem-Dependencies.md",
+      ".github/workflows/ (job and step names)"
+    ]
+  },
+  "provenance": "inferred",
+  "kind": "app",
+  "summary": {
+    "en": "Grand Finale is a programmable safeguard for continuity, safety and digital legacy: a person declares in advance when they check in, who is asked when they fall silent, how that is verified and what may then happen. A deterministic Rust engine evaluates the plan against a log of signed evidence and produces a trace of what it would do. The release is a simulation only: every channel is simulated, every document synthetic, and every real adapter is registered as inert. The same engine runs on the command line and, as WebAssembly, in the plan editor of a Czech and English site.",
+    "cs": "Grand Finale je programovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz: člověk předem určí, kdy se ozývá, koho se ptát, když se odmlčí, jak se to ověří a co se pak smí stát. Deterministický engine v Rustu vyhodnotí plán nad záznamem podepsaných důkazů a vydá stopu toho, co by udělal. Toto vydání jen simuluje: každý kanál je simulovaný, každý dokument syntetický a každý skutečný adaptér je registrovaný jako inertní. Stejný engine běží v příkazové řádce i jako WebAssembly v editoru plánů na česko-anglickém webu."
+  },
+  "problem": {
+    "en": "Someone who goes missing, is detained, in hospital or simply out of reach can no longer decide who gets their documents, access or instructions. A plain dead man's switch treats silence as proof, so a lost signal or a failed channel can release something that cannot be taken back, such as a journalist's source.",
+    "cs": "Kdo se ztratí, je zadržený, v nemocnici nebo prostě mimo dosah, už nemůže rozhodnout, kdo dostane jeho dokumenty, přístupy nebo pokyny. Obyčejný spínač mrtvého muže bere ticho jako důkaz, takže výpadek signálu nebo kanálu může uvolnit něco, co už nejde vzít zpět, třeba novinářův zdroj."
+  },
+  "solution": {
+    "en": "A plan is a typed, acyclic graph of one cycle: schedule, challenge, window, policy branch, friends' attestations, quorum, action, pause and complete. Silence counts only when the channel was verifiably healthy for the whole window; otherwise the outcome is unknown, and unknown pauses. A static check requires every path to an action to pass an elapsed window and a met quorum, and at run time the action also needs signed acknowledgments from coordinators and a hold, during which a signed stand-down wins. Statements are canonical JSON signed with Ed25519 and bound to the plan digest, the cycle and a fresh nonce. Rhai policies run in a sandbox with no host functions and can only propose a route. Connectors sit behind one contract and one gateway, their own rules may only refuse, and no coordinator runs on a network yet: agreement between nodes is simulated in one process.",
+    "cs": "Plán je typovaný acyklický graf jednoho cyklu: rozvrh, výzva, okno, větvení podle politiky, svědectví přátel, kvorum, akce, pauza a dokončení. Ticho platí, jen když byl kanál po celé okno prokazatelně zdravý; jinak je výsledek neznámý a neznámý výsledek plán pozastaví. Statická kontrola vyžaduje, aby každá cesta k akci prošla uplynulým oknem a splněným kvorem, a za běhu akce potřebuje ještě podepsaná potvrzení koordinátorů a čekací lhůtu, během níž vyhraje podepsané odvolání. Výroky jsou kanonický JSON podepsaný Ed25519 a vázaný na otisk plánu, cyklus a čerstvou jednorázovou hodnotu. Politiky v Rhai běží v sandboxu bez hostitelských funkcí a cestu mohou jen navrhnout. Konektory stojí za jedním kontraktem a jednou bránou, jejich vlastní pravidla smějí jen odmítat a žádný koordinátor zatím neběží na síti: shoda uzlů se simuluje v jednom procesu."
+  },
+  "highlights": [
+    {
+      "en": "Deterministic by design: the same plan, evidence log and time give a byte-identical trace and digest; the evaluator has no clock, randomness or I/O.",
+      "cs": "Deterministický záměrně: stejný plán, záznam důkazů a čas dají bajtově shodnou stopu i otisk; vyhodnocení nemá hodiny, náhodu ani vstup a výstup."
+    },
+    {
+      "en": "A hand-written Lean 4 model carries a theorem for each of 18 safety invariants; four of them have a recorded gap between the proof and the tested engine, and a table of 26 threats states the status of each answer.",
+      "cs": "Ručně psaný model v Lean 4 má větu pro každý z 18 bezpečnostních invariantů; čtyři z nich mají zapsanou mezeru mezi důkazem a testovaným enginem a tabulka 26 hrozeb uvádí stav každé odpovědi."
+    },
+    {
+      "en": "A catalogue of 60 connectors, one folder each, of which 31 are built with typed settings and Rhai rules; a built one can be tried in the reader's browser or states why it cannot.",
+      "cs": "Katalog 60 konektorů, každý ve vlastní složce; 31 z nich je postavených s typovaným nastavením a pravidly v Rhai a postavený konektor jde vyzkoušet v prohlížeči čtenáře, nebo uvádí, proč to nejde."
+    },
+    {
+      "en": "Safety Sessions for a watched journey, with position evidence and geofences, replayed from signed synthetic fixtures against recorded traces.",
+      "cs": "Bezpečnostní relace pro hlídanou cestu s důkazy o poloze a geografickými hranicemi, přehrávané ze syntetických podepsaných dat proti zaznamenaným stopám."
+    },
+    {
+      "en": "Nine read-and-simulate tools declared once and offered as forms on the API page, over WebMCP and by a local MCP server; none of them releases, signs, sends or reads a key.",
+      "cs": "Devět nástrojů pro čtení a simulaci deklarovaných jednou a nabízených jako formuláře na stránce API, přes WebMCP i místním MCP serverem; žádný nic neuvolní, nepodepíše, neodešle ani nečte klíč."
+    },
+    {
+      "en": "Pages, forms, schemas and the JSON API are generated from registries and module folders, and CI refuses a stale generated file; the Playwright suite runs again on production after each deploy.",
+      "cs": "Stránky, formuláře, schémata i JSON API se generují z registrů a složek modulů a CI odmítne zastaralý vygenerovaný soubor; sada Playwright po každém nasazení proběhne znovu na produkci."
+    }
+  ],
+  "stack": [
+    "Rust",
+    "Rhai",
+    "WebAssembly",
+    "Lean 4",
+    "Ed25519",
+    "Zola",
+    "Tailwind CSS",
+    "Flowbite",
+    "Alpine.js",
+    "Cytoscape.js",
+    "ELK",
+    "Apache ECharts",
+    "Playwright",
+    "Model Context Protocol",
+    "WebMCP",
+    "GitHub Actions",
+    "GitHub Pages"
+  ],
+  "architecture": {
+    "mermaid": "flowchart LR\n  Plan[Signed plan] --> Val[Validator]\n  Val --> Eng[Deterministic engine]\n  In[Detection connectors] --> Log[Signed evidence log]\n  Log --> Eng\n  Pol[Rhai policy sandbox] --> Eng\n  Eng --> Trace[Decision trace]\n  Eng --> Out[Simulated outbox]\n  Eng --> Cli[Command line]\n  Eng --> Wasm[WebAssembly module]\n  Wasm --> Site[Site and plan editor]\n  Reg[Registries and module folders] --> Site",
+    "caption": {
+      "en": "A validated plan, the evidence log and a sandboxed policy meet in one engine that writes a trace and simulated effects; the command line and the browser share it, and the site is generated from the registries.",
+      "cs": "Ověřený plán, záznam důkazů a politika v sandboxu se potkají v jednom enginu, který zapisuje stopu a simulované účinky; sdílí ho příkazová řádka i prohlížeč a web se generuje z registrů."
+    }
+  },
+  "related": [
+    "algoglyph",
+    "prismatic-majordomus",
+    "korczis.github.io",
+    "homenet-public"
+  ],
+  "confidence": "high"
+}

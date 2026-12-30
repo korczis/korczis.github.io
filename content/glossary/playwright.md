@@ -18,8 +18,8 @@ how = "It speaks to each browser over one connection and gives every test a fres
 limits = "Its WebKit is not Safari on a phone, so a real device can still differ. Browsers belong to one version of the library and must be installed with it. Tests through the whole application are slow, and few of them should repeat what a unit test covers."
 aliases = []
 reference = { title = "Playwright documentation", url = "https://playwright.dev/docs/intro" }
-pages = ["blog/the-font-nobody-had-ever-seen.md", "blog/the-sound-that-survives-a-page.md", "blog/wait-for-the-thing-not-the-time.md", "blog/withheld-until-it-is-safe.md", "production.md", "projects/web.md", "services/_index.md", "services/digital-investigation.md", "services/due-diligence.md", "skills/_index.md", "skills/audit-trail.md", "skills/compliance-mapping.md", "skills/decision-support.md", "skills/document-extraction.md", "skills/due-diligence.md", "skills/interactive-visualisation.md", "skills/knowledge-graph.md", "skills/llm-agents.md", "skills/market-intelligence.md", "skills/osint-investigation.md", "skills/policy-as-code.md", "work/algoglyph.md", "work/astronomists.md", "work/catharsis-as-a-service.md", "work/crisis-map.md", "work/csv2psql.md", "work/data-atlas.md", "work/homenet-public.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/masscan.md", "work/maze-rs.md", "work/oscilla.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/prismatic-boxer.md", "work/prismatic-flipperzero.md", "work/prismatic-site.md", "work/sig.md", "work/sonic-playground.md", "work/u-tygra.md", "work/vomaste-cz.md", "work/waveglass.md", "work/znojemska-trzni-ochrana.md", "_index.md"]
-related = ["javascript", "html", "github-actions", "github-pages", "alpine-js", "flowbite-pro", "tailwind-css", "shell"]
+pages = ["blog/the-font-nobody-had-ever-seen.md", "blog/the-sound-that-survives-a-page.md", "blog/wait-for-the-thing-not-the-time.md", "blog/withheld-until-it-is-safe.md", "production.md", "projects/web.md", "services/_index.md", "services/digital-investigation.md", "services/due-diligence.md", "skills/_index.md", "skills/audit-trail.md", "skills/compliance-mapping.md", "skills/data-integration.md", "skills/decision-support.md", "skills/document-extraction.md", "skills/due-diligence.md", "skills/interactive-visualisation.md", "skills/knowledge-graph.md", "skills/llm-agents.md", "skills/market-intelligence.md", "skills/osint-investigation.md", "skills/policy-as-code.md", "work/algoglyph.md", "work/astronomists.md", "work/catharsis-as-a-service.md", "work/crisis-map.md", "work/csv2psql.md", "work/data-atlas.md", "work/grand-finale.md", "work/homenet-public.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/masscan.md", "work/maze-rs.md", "work/nette-benchmark.md", "work/oscilla.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/prismatic-boxer.md", "work/prismatic-flipperzero.md", "work/prismatic-site.md", "work/sig.md", "work/sonic-playground.md", "work/u-tygra.md", "work/vomaste-cz.md", "work/waveglass.md", "work/weapon.md", "work/znojemska-trzni-ochrana.md", "_index.md"]
+related = ["javascript", "html", "alpine-js", "flowbite-pro", "github-pages", "github-actions", "tailwind-css", "shell"]
 og_title = "Playwright: glossary"
 og_image = "og/glossary-playwright.png"
 keywords = ["Playwright", "Technology", "Glossary", "Tomas Korcak"]
@@ -42,13 +42,13 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Playwright is part of 22 of my public repositories, from 2014 to 2026.
+Playwright is part of 25 of my public repositories, from 2014 to 2026.
 
-What it was for: [Science and visualisation](@/projects/science.md) (5), [Security and OSINT](@/projects/security.md) (3), [Tools](@/projects/tools.md) (3) and [AI engineering](@/projects/ai.md) (2).
+What it was for: [Science and visualisation](@/projects/science.md) (5), [Security and OSINT](@/projects/security.md) (5), [Tools](@/projects/tools.md) (3) and [Web](@/projects/web.md) (3).
 
 Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [waveglass](@/work/waveglass.md): Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.
 
-21 of these projects run as live sites.
+24 of these projects run as live sites.
 
 I also used it in client work under confidentiality agreements. Roles: Architect, Lead engineer, AI engineer and Data engineer. What was solved: LLM agents, Decision support, AI transformation and Audit trail. The use cases below give the principle and the intent of that work; no client, person, date or number is named.
 

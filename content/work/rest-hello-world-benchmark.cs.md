@@ -18,7 +18,7 @@ og_image = "og/cs-work-rest-hello-world-benchmark.png"
 schema = "project"
 keywords = ["rest-hello-world-benchmark", "Nástroje", "Elixir", "CSS", "HTML", "2022", "GitHub", "Tomáš Korčák", "korczis"]
 terms = ["elixir", "css", "html", "javascript", "go", "makefile", "phoenix", "plug", "cowboy", "open-source", "repository", "commit"]
-related_work = ["cs-benchmark", "docker-conf2015", "el-magico-cache", "kanec"]
+related_work = ["cs-benchmark", "docker-conf2015", "el-magico-cache", "kanec", "nette-benchmark"]
 
 [[extra.viz]]
 id = "architecture"
@@ -47,8 +47,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/rest-hello-world-benchmark).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [prismatic](@/work/prismatic.cs.md) (2025), [kanec](@/work/kanec.cs.md) (2019–2026), [astudo](@/work/astudo.cs.md) (2022) a [el-magico-cache](@/work/el-magico-cache.cs.md) (2023).
 
-Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [cs-benchmark](@/work/cs-benchmark.cs.md), [el-magico-cache](@/work/el-magico-cache.cs.md) a [kanec](@/work/kanec.cs.md).
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [cs-benchmark](@/work/cs-benchmark.cs.md), [el-magico-cache](@/work/el-magico-cache.cs.md), [kanec](@/work/kanec.cs.md) a [Nette benchmark](@/work/nette-benchmark.cs.md).
 
-Za související ho označují dossiery projektů [cs-benchmark](@/work/cs-benchmark.cs.md), [docker-conf2015](@/work/docker-conf2015.cs.md), [el-magico-cache](@/work/el-magico-cache.cs.md) a [kanec](@/work/kanec.cs.md).
+Za související ho označují dossiery projektů [cs-benchmark](@/work/cs-benchmark.cs.md), [docker-conf2015](@/work/docker-conf2015.cs.md), [el-magico-cache](@/work/el-magico-cache.cs.md), [kanec](@/work/kanec.cs.md) a [Nette benchmark](@/work/nette-benchmark.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 5 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

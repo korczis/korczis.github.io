@@ -17,7 +17,7 @@ og_description = "CSV do SQL příkazů pro PostgreSQL. Živý web. csv2psql: N�
 og_image = "og/cs-work-csv2psql.png"
 schema = "project"
 keywords = ["csv2psql", "Nástroje", "JavaScript", "Ruby", "HTML", "2014–2026", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
-terms = ["javascript", "ruby", "html", "css", "shell", "postgresql", "gli", "rspec", "github-actions", "github-pages", "playwright", "open-source", "repository", "commit"]
+terms = ["javascript", "ruby", "html", "css", "shell", "postgresql", "gli", "rspec", "nodejs", "tailwind-css", "flowbite-pro", "alpine-js", "playwright", "axe-core", "github-actions", "github-pages", "open-source", "repository", "commit"]
 related_work = ["ctu-cz", "esri", "gooddata-lcm-tool", "jetel", "json2csv", "sli2dli", "streamflow", "zeman-ucet"]
 
 [[extra.viz]]
