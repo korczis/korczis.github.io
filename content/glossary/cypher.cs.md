@@ -14,6 +14,8 @@ seo_title = "Cypher (programovací jazyk)"
 term = "cypher"
 kind = "language"
 definition = "Deklarativní dotazovací jazyk pro grafy s vlastnostmi: vzory uzlů a vztahů zapsané jako ASCII art."
+how = "Dotaz nakreslí, co hledá: uzly v kulatých závorkách, vztahy jako šipky s typem a směrem. Databáze najde každé místo, kam kresba sedí. Hvězdička s čísly sleduje vztah přes několik kroků a výsledky lze počítat po skupinách."
+limits = "Dva vzory bez společného uzlu se navzájem násobí a dotaz neskončí. Cesta bez horní meze udělá totéž. Databáze podporují různé části jazyka; sjednotit je má norma GQL z roku 2024."
 aliases = []
 reference = { title = "openCypher", url = "https://opencypher.org/" }
 pages = ["work/kuzu-ex.cs.md"]

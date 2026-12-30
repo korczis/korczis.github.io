@@ -14,6 +14,8 @@ seo_title = "Broadway (technologie)"
 term = "broadway"
 kind = "technology"
 definition = "Knihovna Elixiru pro souběžné vícestupňové datové pipeline s back-pressure, dávkováním a řízeným selháním."
+how = "Producent čte ze zdroje, třeba RabbitMQ nebo Kafky, procesory zpracovávají zprávy souběžně a batchery sdružují výsledky do levného zápisu. Zpráva se potvrdí po dokončení práce a nepovedená se označí, aniž by zastavila ostatní."
+limits = "Zprávy mohou přijít dvakrát a v jiném pořadí, takže zápis musí snést opakování a pořadí platí jen v rámci oddílu. Je určený pro proudící data; úloha na určitý čas patří do knihovny, jako je Oban."
 aliases = []
 reference = { title = "Broadway on HexDocs", url = "https://hexdocs.pm/broadway/" }
 pages = ["services/continuous-monitoring.cs.md", "services/digital-investigation.cs.md", "services/reputation-intelligence.cs.md", "work/prismatic.cs.md"]

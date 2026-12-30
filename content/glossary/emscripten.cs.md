@@ -14,6 +14,8 @@ seo_title = "Emscripten (technologie)"
 term = "emscripten"
 kind = "technology"
 definition = "Kompilátorová sada, která převádí C a C++ do WebAssembly a JavaScriptu pro prohlížeč."
+how = "LLVM přeloží kód v C do WebAssembly a nástroj přidá JavaScript, který ho načte a napodobí, co program čeká: soubory, standardní výstup i volání OpenGL převedená na WebGL. Funkce označené k exportu pak lze volat ze stránky."
+limits = "Prohlížeč nezná blokující čekání, takže program s vlastní nekonečnou smyčkou se musí upravit. Vlákna vyžadují zvláštní hlavičky serveru. Pro Rust existují přímé nástroje a malá knihovna v C napodobující vrstvu vůbec nepotřebuje."
 aliases = []
 reference = { title = "Emscripten documentation", url = "https://emscripten.org/docs/" }
 pages = ["work/skull-emscripten.cs.md"]

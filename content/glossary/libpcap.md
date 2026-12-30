@@ -14,6 +14,8 @@ seo_title = "libpcap (technology)"
 term = "libpcap"
 kind = "technology"
 definition = "The C library for packet capture behind tcpdump and Wireshark: it reads raw network traffic and filters it with BPF expressions."
+how = "The program opens an interface, and an expression such as port 53 is compiled to a small filter that runs in the kernel, so uninteresting packets are never copied. Those that pass are handed over with a time or saved to a file many tools can read."
+limits = "It needs elevated rights. On a fast line a slow reader loses packets, and the count of losses must be read. Most content today is encrypted, so one sees who talks and how much. Listening on someone else's network requires consent."
 aliases = []
 reference = { title = "tcpdump and libpcap", url = "https://www.tcpdump.org/" }
 pages = ["work/charon.md", "work/peacemaker.md"]

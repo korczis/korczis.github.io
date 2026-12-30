@@ -14,6 +14,8 @@ seo_title = "etcd (technology)"
 term = "etcd"
 kind = "technology"
 definition = "A distributed, consistent key-value store (Raft) for configuration and service discovery; Kubernetes keeps its state in it."
+how = "One of the servers is elected leader and every write goes through it; the write counts once a majority has stored it. A client can watch a key and learn of each change in order. A key may carry a lease and vanish when its owner stops renewing it."
+limits = "Without a majority nothing can be written, so three servers survive the loss of one and two servers of none. It is meant for a few gigabytes of settings, not for data. A slow disk makes it elect leaders again and again."
 aliases = []
 reference = { title = "etcd documentation", url = "https://etcd.io/docs/" }
 pages = ["work/apollon.md", "work/cluster-kubernetes.md", "work/microcrawler.md"]

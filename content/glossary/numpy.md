@@ -14,6 +14,8 @@ seo_title = "NumPy (technology)"
 term = "numpy"
 kind = "technology"
 definition = "The array library under scientific Python: n-dimensional arrays and vectorised maths that run as compiled code."
+how = "An array is one block of memory with a shape and a type, so an operation runs as a compiled loop over all of it. Slicing makes a view of the same memory, not a copy. Arrays of different shapes are stretched to match by broadcasting."
+limits = "Changing a slice changes the original, which surprises people. Integers have a fixed size and overflow without a warning. The whole array must fit in memory, and it runs on the processor; graphics cards need CuPy, JAX or PyTorch."
 aliases = []
 reference = { title = "NumPy documentation", url = "https://numpy.org/doc/stable/" }
 pages = ["work/apollo-box.md", "work/docker-datasciencetoolbox.md", "work/waveglass.md"]

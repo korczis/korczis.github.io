@@ -14,6 +14,8 @@ seo_title = "Express (technology)"
 term = "express"
 kind = "technology"
 definition = "A minimal web framework for Node.js: routes and middleware for HTTP servers and APIs."
+how = "An application is a list of functions. Each gets the request, the response and a way to pass on, and may answer or change something for the next. Order in the file is order of execution, and a function with four parameters takes the errors."
+limits = "Structure, validation and security headers are left to you. Before version 5 a rejected promise in a handler was lost and the request hung. Where speed or types matter, Fastify and Hono are newer choices."
 aliases = ["Express.js"]
 reference = { title = "Express", url = "https://expressjs.com/" }
 pages = ["work/annasabatova-cz.md", "work/apollocrawler-com.md", "work/craftsmen.md", "work/docker-conf2015.md", "work/gooddata-proxy.md", "work/lethe-it.md", "work/microscratch.md", "work/node-proxy-upload.md"]

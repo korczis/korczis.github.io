@@ -14,6 +14,8 @@ seo_title = "Web scraping (koncept)"
 term = "web-scraping"
 kind = "concept"
 definition = "Programové získávání dat z webových stránek, od jednoduchých požadavků po řízený prohlížeč, v mezích podmínek webu a zákona."
+how = "Program stáhne stránku, hledané části najde podle místa ve stromu a po odkazech jde dál. Mezi požadavky drží pauzu, pamatuje si, co už viděl, a ukládá i surovou stránku, takže vytěžení lze zopakovat bez další návštěvy."
+limits = "Při změně vzhledu se rozbije, často tiše tím, že nevrátí nic. Podmínky užití, práva k databázi a ochrana osobních údajů kladou meze, které na technice vidět nejsou. Kde existuje rozhraní pro programy, je to lepší cesta."
 aliases = []
 reference = { title = "Wikipedia: web scraping", url = "https://en.wikipedia.org/wiki/Web_scraping" }
 pages = ["services/_index.cs.md", "services/attack-surface.cs.md", "services/digital-investigation.cs.md", "skills/_index.cs.md", "skills/web-automation.cs.md"]

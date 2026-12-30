@@ -14,6 +14,8 @@ seo_title = "Django (technologie)"
 term = "django"
 kind = "technology"
 definition = "Webový framework pro Python, který přináší ORM, migrace, administraci a šablony."
+how = "Adresa se přiřadí pohledu, pohled si řekne modelům o data a šablona vykreslí odpověď. Modely jsou třídy v Pythonu, ze kterých Django odvodí tabulky, migrace mezi jejich verzemi i funkční administraci."
+limits = "Hodně rozhodne za vás, což se vyplatí, když aplikaci tvoří záznamy, které lidé upravují. Asynchronní pohledy existují, databázová vrstva ale stále běží hlavně ve vláknech. Dotazy jsou líné, takže cenu stránky ukáže až jejich spočítání."
 aliases = []
 reference = { title = "Django documentation", url = "https://docs.djangoproject.com/" }
 pages = ["work/pdf-renderer.cs.md"]

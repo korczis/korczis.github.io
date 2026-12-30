@@ -14,6 +14,8 @@ seo_title = "Dramatiq (technology)"
 term = "dramatiq"
 kind = "technology"
 definition = "A background-task library for Python over RabbitMQ or Redis, with retries and rate limits."
+how = "A decorated function becomes an actor. Calling its send method puts a message on a queue, and a worker process picks it up and runs it. A message is acknowledged only after the work ends, so one lost with a crashed worker is delivered again."
+limits = "Delivery again means a task can run twice, so it must be safe to repeat. Results are not kept unless a backend is added. It has no scheduler for periodic work; something outside must send those messages."
 aliases = []
 reference = { title = "Dramatiq documentation", url = "https://dramatiq.io/" }
 pages = ["work/pdf-renderer.md"]

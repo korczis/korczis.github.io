@@ -14,6 +14,8 @@ seo_title = "Squirrel (programovací jazyk)"
 term = "squirrel"
 kind = "language"
 definition = "Malý vložitelný skriptovací jazyk; OpenTTD v něm spouští své AI hráče a herní skripty."
+how = "Skripty se přeloží na bajtkód pro malý virtuální stroj uvnitř hostitelského programu, který jim nabízí vlastní funkce. Paměť se uvolňuje počítáním odkazů. Skript lze uprostřed pozastavit a později v něm pokračovat, což se hodí hrám."
+limits = "Komunita je malá, s málo knihovnami a nástroji; na stejný úkol se obvykle volí Lua. Mimo hostitelský program je skript málo platný. Objekty, které na sebe ukazují, se samy neuvolní."
 aliases = []
 reference = { title = "Squirrel on GitHub", url = "https://github.com/albertodemichelis/squirrel" }
 pages = ["blog/the-locomotive-without-power.cs.md", "work/openttd-prismatic-bridge.cs.md"]

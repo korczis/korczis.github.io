@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+
+{#- One lesson of the academy (content/academy/, rule project.academy-in-sync): the demonstration first,
+    then the text with the repository's own code (scripts/build-academy.mjs writes it in), its table
+    of contents beside it, the tasks with their answers and the lessons before and after. The
+    concepts and the references follow from the base layout. #}
+{% block content %}
+{%- set home = get_url(path="@/academy/_index.md", lang=lang) -%}
+{%- set xl = "" %}{% if lang != config.default_language %}{% set xl = "." ~ lang %}{% endif -%}
+{%- set all = get_section(path="academy/_index" ~ xl ~ ".md") -%}
+{%- set_global nth = "" %}{% for l in all.pages %}{% if l.permalink == page.permalink %}{% set_global nth = loop.index ~ "" %}{% endif %}{% endfor -%}
+{{ <page_header title={page.title} lead={page.description} parent={trans(key="nav_academy", lang=lang)} parent_url={home} lang={lang} icon="book" /> }}
+
+<div class="space-y-4 px-4 pt-6">
+  <p class="tabular text-sm text-gray-600 dark:text-gray-400" data-lesson-number="{{ nth }}">{{ trans(key="lesson_number", lang=lang) | replace(from="{n}", to=nth) }} · {{ trans(key="lesson_minutes", lang=lang) | replace(from="{n}", to=page.extra.minutes ~ "") }}</p>
+  {% include "partials/academy-demo.html" %}
+  <div class="grid grid-cols-1 gap-4 xl:grid-cols-[minmax(0,1fr)_18rem]">
+    <article class="min-w-0 rounded-lg bg-white p-4 shadow dark:bg-gray-800 sm:p-6 xl:p-8" aria-label="{{ page.title }}" data-lesson>
+      <div class="format format-blue max-w-none dark:format-invert lg:format-lg">{% include "partials/post-body.html" %}</div>
+    </article>
+    <aside class="min-w-0 print:hidden" aria-label="{{ trans(key='lesson_toc', lang=lang) }}">
+      <div class="xl:sticky xl:top-20">
+        {% <card labelledby="toc-title"> %}
+          {{ <card_head id="toc-title" title={trans(key="lesson_toc", lang=lang)} /> }}
+          <ol class="space-y-2 text-sm">
+            {%- for h in page.toc %}
+            <li><a href="{{ h.permalink | safe }}" class="tap text-gray-700 hover:text-primary-700 hover:underline dark:text-gray-300 dark:hover:text-primary-300">{{ h.title }}</a></li>
+            {%- endfor %}
+          </ol>
+        {% </card> %}
+      </div>
+    </aside>
+  </div>
+
+  {% <card labelledby="tasks-title" attrs='data-tasks'> %}
+    {{ <card_head id="tasks-title" title={trans(key="lesson_tasks", lang=lang)} lead={trans(key="lesson_tasks_lead", lang=lang)} /> }}
+    <ol class="space-y-4">
+      {%- for t in page.extra.tasks %}
+      <li id="task-{{ t.id }}" class="rounded-lg border border-gray-200 p-4 dark:border-gray-700">
+        <p class="font-medium text-gray-900 dark:text-white">{{ loop.index }}. {{ t.ask }}</p>
+        <details class="mt-2">
+          <summary class="inline-flex min-h-11 cursor-pointer items-center text-sm font-medium text-primary-700 hover:underline dark:text-primary-400">{{ trans(key="lesson_answer", lang=lang) }}</summary>
+          <p class="mt-1 text-gray-600 dark:text-gray-400">{{ t.answer }}</p>
+        </details>
+      </li>
+      {%- endfor %}
+    </ol>
+  {% </card> %}
+
+  {#- Sorted by weight, Zola's lower page is the lesson before and its higher the one after. #}
+  {%- if page.lower %}{% set lo = page.lower %}{% else %}{% set lo = {"permalink": "", "title": "", "description": ""} %}{% endif %}
+  {%- if page.higher %}{% set hi = page.higher %}{% else %}{% set hi = {"permalink": "", "title": "", "description": ""} %}{% endif %}
+  {{ <pager lang={lang} label={trans(key="lesson_order", lang=lang)} prev_href={lo.permalink} prev_title={lo.title} prev_note={lo.description} next_href={hi.permalink} next_title={hi.title} next_note={hi.description} /> }}
+</div>
+{% endblock content %}

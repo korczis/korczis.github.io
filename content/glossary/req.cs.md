@@ -14,6 +14,8 @@ seo_title = "Req (technologie)"
 term = "req"
 kind = "technology"
 definition = "HTTP klient pro Elixir nad Finch se vším potřebným: opakování, dekódování a skládatelné kroky."
+how = "Požadavek je struktura, která projde seznamem kroků před odesláním a dalším po příchodu odpovědi. Rozbalení, dekódování JSON, přesměrování i opakování nepovedeného bezpečného požadavku jsou takové kroky, zapnuté ve výchozím stavu, a doplněk přidá další."
+limits = "Výchozí chování, které pomáhá ve skriptu, může v službě překvapit: opakování pomalou chybu ještě prodlouží. Když doplněk požadavek podepisuje, záleží na pořadí kroků. Pro plnou kontrolu nad spojeními se použije přímo Finch pod ním."
 aliases = []
 reference = { title = "Req on HexDocs", url = "https://hexdocs.pm/req/Req.html" }
 pages = ["work/prismatic.cs.md"]

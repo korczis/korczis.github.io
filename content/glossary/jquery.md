@@ -14,6 +14,8 @@ seo_title = "jQuery (technology)"
 term = "jquery"
 kind = "technology"
 definition = "A JavaScript library that made DOM manipulation, events and AJAX uniform across browsers."
+how = "A selector returns a set of elements, and every method applies to the whole set and returns it again, so calls form a chain. Events can be caught on a parent for elements that come later. It once hid the differences between browsers."
+limits = "Browsers now do most of this themselves. State ends up in the page itself, which gets confusing as the application grows. Old versions have known holes, for example when foreign HTML is inserted. A working site needs no hurried removal."
 aliases = []
 reference = { title = "jQuery API Documentation", url = "https://api.jquery.com/" }
 pages = ["work/annasabatova-cz.md", "work/apollo-crawler-extension.md", "work/gooddata-rails-app.md", "work/korczis-com.md", "work/microcrawler-browser.md", "work/nestravenkam.md", "work/pavian-eu.md"]

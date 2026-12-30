@@ -14,6 +14,8 @@ seo_title = "Protocol Buffers (technology)"
 term = "protobuf"
 kind = "technology"
 definition = "Google's language-neutral binary serialisation format, with schemas in .proto files compiled to code."
+how = "Each field has a number, and only the number, a type and the value are written, so messages are small. An unknown number is skipped, which lets old and new programs talk to each other. A compiler makes classes for each language from the same file."
+limits = "A person cannot read the bytes, and without the schema their meaning is a guess. A number once used must never be given to another field. A missing number and a zero look alike unless the field is marked optional."
 aliases = ["protobuf"]
 reference = { title = "Protocol Buffers documentation", url = "https://protobuf.dev/" }
 pages = ["blog/waiting-for-the-right-newline.md", "skills/chain-of-custody.md", "work/astudo.md", "work/bcnode-old.md", "work/the-scratch.md"]

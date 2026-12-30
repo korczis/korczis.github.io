@@ -14,6 +14,8 @@ seo_title = "Poetry (technologie)"
 term = "poetry"
 kind = "technology"
 definition = "Správa závislostí a balíčkování pro Python se zámkovým souborem a izolovanými prostředími."
+how = "Soubor pyproject.toml říká, co projekt chce, řešitel najde verze, které k sobě pasují, a poetry.lock zapíše přesný výsledek i s otisky. Instalace podle zámku dá každému stroji stejnou sadu ve vlastním virtuálním prostředí."
+limits = "Řešení velkého stromu umí být pomalé, protože některé balíčky prozradí závislosti až po stažení. Zámek má vlastní formát, takže pro jiné nástroje je potřeba export. Spravuje balíčky Pythonu, ne interpret ani systémové knihovny."
 aliases = []
 reference = { title = "Poetry documentation", url = "https://python-poetry.org/docs/" }
 pages = ["work/pdf-renderer.cs.md"]

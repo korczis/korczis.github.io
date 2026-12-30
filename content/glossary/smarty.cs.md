@@ -14,6 +14,8 @@ seo_title = "Smarty (programovací jazyk)"
 term = "smarty"
 kind = "language"
 definition = "Šablonovací systém pro PHP, který odděluje prezentaci od aplikační logiky."
+how = "Šablona se jednou přeloží na soubor PHP a běží z něj, dokud se nezmění. Značky vypisují hodnoty, opakují bloky a posílají hodnotu přes modifikátory, třeba pro datum. Potomek nahradí pojmenované bloky rodiče."
+limits = "Hodnoty se ve výchozím stavu neošetřují, takže každý zapomenutý modifikátor otevírá cestu vloženým skriptům. Potkáte ho hlavně ve starších obchodech a systémech. Novější projekty v PHP mají Twig, Blade nebo Latte, které ošetřují samy."
 aliases = []
 reference = { title = "smarty.net", url = "https://www.smarty.net/" }
 pages = ["work/cluster-kubernetes.cs.md"]

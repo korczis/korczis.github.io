@@ -14,6 +14,8 @@ seo_title = "RocksDB (technologie)"
 term = "rocksdb"
 kind = "technology"
 definition = "Vestavěné úložiště klíč–hodnota nad LSM stromem, laděné pro rychlá úložiště a velkou zátěž zápisy."
+how = "Zápisy jdou do záznamu a do seřazené tabulky v paměti, která se po naplnění uloží jako neměnný soubor. Práce na pozadí soubory slévá do úrovní a zahazuje přepsané. Čtení jde od nejnovějšího k nejstaršímu a soubory přeskakuje podle Bloomova filtru."
+limits = "Jedna hodnota se při slévání úrovní zapíše na disk mnohokrát. Nastavení jsou desítky a výchozí sedí málokomu. Ukládá bajty pod klíčem: bez dotazů, bez sítě a s jediným zapisujícím procesem."
 aliases = []
 reference = { title = "RocksDB wiki", url = "https://github.com/facebook/rocksdb/wiki" }
 pages = ["skills/chain-of-custody.cs.md", "work/bcnode-old.cs.md", "work/rocksdb-indexer.cs.md"]

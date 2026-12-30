@@ -14,6 +14,8 @@ seo_title = "Napadnutelnost (koncept)"
 term = "contestability"
 kind = "concept"
 definition = "Vlastnost rozhodnutí, které lze zpochybnit: jeho důkazy, předpoklady, nejistota i odpovědná osoba jsou zaznamenané."
+how = "Rozhodnutí se zapíše s podklady, předpoklady, mírou jistoty a jménem toho, kdo za ně odpovídá. Koho se týká, ten pak může ukázat na jednu z těchto věcí a říct, proč je špatně, a stejné kroky lze s opravou zopakovat."
+limits = "Samotné vysvětlení nestačí: bez člověka, který smí výsledek změnit, není co napadnout. Záznam vedený jen když se hodí schová právě sporné případy. Podle GDPR lze u čistě automatického rozhodnutí se závažným dopadem žádat o přezkoumání člověkem."
 aliases = []
 reference = { title = "OECD AI principles: accountability", url = "https://oecd.ai/en/dashboards/ai-principles/P9" }
 pages = ["blog/when-silence-means-consent.cs.md", "services/_index.cs.md", "services/ai-engineering-governance.cs.md", "services/compliance-screening.cs.md", "services/decision-support-ai.cs.md", "services/m-and-a.cs.md", "skills/_index.cs.md", "skills/contestable-decisions.cs.md"]

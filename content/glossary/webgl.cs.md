@@ -14,6 +14,8 @@ seo_title = "WebGL (technologie)"
 term = "webgl"
 kind = "technology"
 definition = "API prohlížeče pro 2D a 3D grafiku akcelerovanou GPU, založené na OpenGL ES a kreslené do canvasu."
+how = "Stránka pošle grafické kartě body a textury a dva malé programy v GLSL, které přeloží ovladač návštěvníka. Jeden počítá pozice, druhý barvy, pro tisíce bodů najednou. Výsledek se objeví v prvku canvas."
+limits = "Ovladače se liší, takže shader, který tady funguje, jinde selže. Prohlížeč může kontext kdykoli odebrat a stránka ho musí postavit znovu. Obecné výpočty jsou nepohodlné; pro ně vznikl nástupce WebGPU."
 aliases = []
 reference = { title = "MDN: WebGL", url = "https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API" }
 pages = ["blog/a-grammar-from-music-to-picture.cs.md", "blog/withheld-until-it-is-safe.cs.md", "work/maze.cs.md", "work/sonic-playground.cs.md"]

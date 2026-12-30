@@ -14,6 +14,8 @@ seo_title = "fleet (technology)"
 term = "fleet"
 kind = "technology"
 definition = "CoreOS's distributed init system: it scheduled systemd units across a cluster of machines, a predecessor of Kubernetes scheduling."
+how = "A unit file of systemd was sent to the cluster with a few extra lines, for example not to run beside another of its kind. An agent on each machine offered itself, a decision was written to etcd and the chosen machine started the unit."
+limits = "It counted units, not memory or processors, and did not notice a sick application. The authors ended it in favour of Kubernetes and removed it from the system in 2018. It is interesting as history: the same ideas, in a hundredth of the size."
 aliases = []
 reference = { title = "fleet on GitHub (archived)", url = "https://github.com/coreos/fleet" }
 pages = ["work/apollon.md", "work/microcrawler.md"]

@@ -14,6 +14,8 @@ seo_title = "Three.js (technology)"
 term = "three-js"
 kind = "technology"
 definition = "A JavaScript 3D library over WebGL: scenes, cameras, meshes, materials and lights in the browser."
+how = "A scene is a tree of objects; each mesh joins a shape with a material. For every frame the library sorts what the camera can see, sets up the shaders and draws. Many copies of one shape can be sent to the graphics card as a single call."
+limits = "Memory on the card is not freed by itself; shapes and textures must be disposed of. Releases often change names of things. A model of tens of megabytes stops a phone, and a scene needs a text for those who cannot see it."
 aliases = ["three.js"]
 reference = { title = "three.js manual", url = "https://threejs.org/manual/" }
 pages = ["work/algoglyph.md", "work/ctu-cz.md", "work/maze.md", "work/prismatic-boxer.md", "work/sonic-playground.md"]

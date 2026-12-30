@@ -14,6 +14,8 @@ seo_title = "CoreOS (technology)"
 term = "coreos"
 kind = "technology"
 definition = "A minimal Linux distribution built to run containers, with automatic updates and etcd for cluster configuration."
+how = "The system partition is read only and exists twice. An update is written to the unused copy and the machine starts from it, so a bad one is undone by starting from the other. Everything else runs in containers, and a file read at the first start sets the machine up."
+limits = "The original ended in 2020 after Red Hat bought the company; Fedora CoreOS and Flatcar carry the idea on. Installing a program by hand goes against the design. It makes sense for many equal machines, less for one server looked after by a person."
 aliases = ["Container Linux"]
 reference = { title = "Fedora CoreOS documentation", url = "https://docs.fedoraproject.org/en-US/fedora-coreos/" }
 pages = ["work/apollon.md", "work/cluster.md", "work/microcrawler.md", "work/server-coreos.md"]

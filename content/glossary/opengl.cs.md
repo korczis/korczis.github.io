@@ -14,6 +14,8 @@ seo_title = "OpenGL (technologie)"
 term = "opengl"
 kind = "technology"
 definition = "Multiplatformní grafické API pro 2D a 3D vykreslování na GPU, se shadery psanými v GLSL."
+how = "Body jdou na kartu v bufferech, jeden malý program každý umístí na obrazovku a druhý obarví každý pixel mezi nimi. Rozhraní je velká sada přepínačů: nastaví se stav a pak se požádá o kreslení. Ovladač z toho udělá příkazy pro kartu."
+limits = "Zapomenutý přepínač ovlivní něco jinde a chyba často ukáže jen černé okno. Vývoj skončil verzí 4.6 v roce 2017 a Apple ho označuje za zastaralé. Vulkan a Metal jsou rychlejší a chtějí mnohem víc kódu."
 aliases = []
 reference = { title = "Khronos: OpenGL", url = "https://www.khronos.org/opengl/" }
 pages = ["work/happ.cs.md", "work/haskell-world.cs.md"]

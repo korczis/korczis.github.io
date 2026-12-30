@@ -14,6 +14,8 @@ seo_title = "jq (technology)"
 term = "jq"
 kind = "technology"
 definition = "A command-line processor that filters and transforms JSON with a small functional language."
+how = "A program is a filter: it takes a JSON value and gives none, one or many. Filters are joined by a pipe, a dot steps into an object and brackets walk a list. Building new objects uses the same notation as JSON, so the filter resembles its result."
+limits = "A whole document is read into memory before the first answer; the streaming mode is awkward. Very large integers can lose precision. A filter longer than a few lines is easier to maintain in a real language."
 aliases = []
 reference = { title = "jq manual", url = "https://jqlang.github.io/jq/manual/" }
 pages = ["skills/narrative-analysis.md", "work/apollo-box.md", "work/docker-datasciencetoolbox.md", "work/osint-case-ratcliffe-moscow-2026.md"]

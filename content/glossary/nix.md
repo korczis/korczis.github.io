@@ -14,6 +14,8 @@ seo_title = "Nix (programming language)"
 term = "nix"
 kind = "language"
 definition = "A language and package manager for reproducible, declarative system configuration."
+how = "Every package is built in isolation from declared inputs and stored under a path that contains a hash of them. Different versions therefore live side by side, an upgrade switches a link, and going back switches it again. A lock file pins the inputs."
+limits = "The language and its error messages are hard to learn. Programs that expect libraries in the usual system folders need patching. The store takes a lot of disk until old generations are collected."
 aliases = ["NixOS"]
 reference = { title = "nix.dev", url = "https://nix.dev/" }
 pages = ["work/el-magico-cache.md", "work/server-nixos.md"]

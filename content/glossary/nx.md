@@ -14,6 +14,8 @@ seo_title = "Nx (technology)"
 term = "nx"
 kind = "technology"
 definition = "Numerical Elixir: multi-dimensional tensors with compilers to CPU and GPU, the base of machine learning on the BEAM."
+how = "Code marked defn is not run line by line: it is traced into a graph of operations, and a backend such as EXLA compiles the graph for the processor or the graphics card. Gradients are derived from the same graph. Tensors never change in place."
+limits = "Inside defn only a part of Elixir is allowed, and shapes must be known when it compiles. The built-in backend is written in Elixir and slow, meant for trying things. Most published work assumes Python, so ports need patience."
 aliases = []
 reference = { title = "Nx on HexDocs", url = "https://hexdocs.pm/nx/Nx.html" }
 pages = ["work/prism.md"]

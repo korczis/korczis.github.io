@@ -14,6 +14,8 @@ seo_title = "Mongoose (technologie)"
 term = "mongoose"
 kind = "technology"
 definition = "Objektově-dokumentový mapper pro MongoDB v Node.js se schématy, validací a dotazy."
+how = "Schéma dává dokumentům tvar, který databáze nevyžaduje. Modely z něj před uložením ověřují data, kolem operací spouštějí háčky a populate dohledá uložený identifikátor druhým dotazem, podobně jako spojení tabulek provedené v aplikaci."
+limits = "Pravidla platí jen pro zápisy, které jdou přes něj; jiný program může uložit cokoli. Některé aktualizace ověření přeskočí, pokud se nezapne. Plné dokumenty mají režii, takže čtení mnoha řádků má chtít obyčejné objekty."
 aliases = []
 reference = { title = "Mongoose", url = "https://mongoosejs.com/docs/" }
 pages = ["work/apollocrawler-com.cs.md", "work/craftsmen.cs.md", "work/lethe-it.cs.md"]

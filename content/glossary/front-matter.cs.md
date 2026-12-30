@@ -14,6 +14,8 @@ seo_title = "Front matter (koncept)"
 term = "front-matter"
 kind = "concept"
 definition = "Strukturovaná data na začátku obsahového souboru (tady TOML), která popisují stránku generátoru i strojům."
+how = "Generátor přečte blok mezi dvěma značkami na začátku jako data a zbytek jako text. Pole vyberou šablonu, seřadí seznamy a doplní titulek, popis i štítky. Před sestavením je může zkontrolovat schéma."
+limits = "Pole nemají společnou normu, takže přechod k jinému generátoru znamená je přejmenovat. Údaj napsaný tady i v textu se jednou rozejde. Dlouhý blok je znamení, že data mají mít vlastní soubor."
 aliases = []
 reference = { title = "Zola: page front matter", url = "https://www.getzola.org/documentation/content/page/#front-matter" }
 pages = ["_index.cs.md", "blog/daily-bilingual-blog.cs.md", "hire-machines.cs.md"]

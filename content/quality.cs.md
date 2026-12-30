@@ -6,7 +6,7 @@ path = "cs/quality"
 
 [extra]
 article_title = "Proč se web smí jen zlepšovat"
-terms = ["majordomus", "github-actions", "commit", "repository", "json-ld", "open-graph", "i18n", "apache-echarts"]
+terms = ["majordomus", "github-actions", "commit", "repository", "json-ld", "open-graph", "i18n", "apache-echarts", "policy-as-code", "rust", "rhai", "lean"]
 seo_title = "Kvalita: měřená, nikdy pod svou laťkou · Tomáš Korčák"
 og_title = "Naměřená kvalita a laťka, pod kterou nesmí klesnout."
 og_image = "og/cs-quality.png"

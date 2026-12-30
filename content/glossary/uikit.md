@@ -14,6 +14,8 @@ seo_title = "UIKit (technology)"
 term = "uikit"
 kind = "technology"
 definition = "Apple's framework for the user interface of iOS apps: views, controllers, events."
+how = "The screen is a tree of views, each controller owns a part of it, and the system calls the controller as it appears and disappears. Touches travel up a chain of responders until something handles them. Constraints compute positions for every screen size."
+limits = "State and screen are kept in step by hand, which is where most bugs come from. All of it must run on the main thread. SwiftUI covers new screens with less code, while UIKit remains where fine control is needed, and the two can be mixed."
 aliases = []
 reference = { title = "UIKit documentation", url = "https://developer.apple.com/documentation/uikit" }
 pages = ["work/bc-apple.md", "work/minervaeye.md", "work/readingphonenumbersinrealtime.md"]

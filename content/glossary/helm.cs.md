@@ -14,6 +14,8 @@ seo_title = "Helm (technologie)"
 term = "helm"
 kind = "technology"
 definition = "Správce balíčků pro Kubernetes: charty, které šablonují, verzují a instalují sady prostředků clusteru."
+how = "Chart je složka šablon a výchozích hodnot. Instalace doplní šablony vašimi hodnotami, výsledek pošle do clusteru a zapíše ho jako očíslované vydání, takže nepovedenou aktualizaci lze vrátit na předchozí číslo."
+limits = "Šablony vyrábějí YAML jako text, takže jedno špatné odsazení výstup rozbije. Návrat obnoví zdroje, ne data v databázi. Ruční změny v clusteru si nevšimne; to hlídají nástroje jako Argo CD."
 aliases = []
 reference = { title = "Helm documentation", url = "https://helm.sh/docs/" }
 pages = ["work/cluster-kubernetes.cs.md"]

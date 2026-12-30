@@ -14,6 +14,8 @@ seo_title = "Flipper Zero (technologie)"
 term = "flipper-zero"
 kind = "technology"
 definition = "Kapesní multinástroj pro rádiové protokoly a hardware s displejem 128x64; jeho firmware spouští aplikace třetích stran psané v C."
+how = "Malý procesor řídí samostatné čipy pro rádio pod jedním gigahertzem, bezkontaktní karty a infračervené ovládání, k tomu piny pro další elektroniku. Aplikace se překládají pro jednu verzi firmwaru, načítají z karty a dělí se o pár tlačítek a displej."
+limits = "Pracovní paměť má kolem 256 kilobajtů na všechno. Plovoucí kódy aut ani moderní šifrované karty se přehráním neotevřou. Zákon platí dál: signál nebo kartu lze zkoušet jen se souhlasem vlastníka."
 aliases = []
 reference = { title = "Flipper Zero developer documentation", url = "https://developer.flipper.net/flipperzero/doxygen/" }
 pages = ["blog/waiting-for-the-right-newline.cs.md", "blog/when-the-docstring-is-wrong.cs.md", "projects/knowledge.cs.md", "work/prismatic-flipperzero.cs.md"]

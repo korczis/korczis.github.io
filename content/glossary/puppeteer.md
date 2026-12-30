@@ -14,6 +14,8 @@ seo_title = "Puppeteer (technology)"
 term = "puppeteer"
 kind = "technology"
 definition = "A Node.js library that drives Chrome over the DevTools protocol: screenshots, PDFs, scraping and recorded browser sessions."
+how = "The script opens a connection to the browser and sends it commands: go to an address, click, run a function inside the page and return the result. Waiting for an element or a network answer replaces guessing with pauses. Requests can be watched and changed on the way."
+limits = "Each browser takes hundreds of megabytes, so a crawler that needs only HTML should not start one. Selectors break when the page changes. For tests across several browsers Playwright offers more, including automatic waiting."
 aliases = []
 reference = { title = "Puppeteer documentation", url = "https://pptr.dev/" }
 pages = ["work/majordomus-reel.md"]

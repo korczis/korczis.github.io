@@ -14,6 +14,8 @@ seo_title = "Ecto (technology)"
 term = "ecto"
 kind = "technology"
 definition = "Elixir's database toolkit: schemas, changesets that validate data, composable queries and migrations, most often over PostgreSQL."
+how = "A schema ties a table to a struct. A changeset holds proposed changes with their errors and is the only way in. Queries are written in Elixir, checked when compiled and sent as parameters, so text from a user never becomes SQL."
+limits = "Related data is never loaded by itself; it must be asked for, which prevents hidden queries and annoys beginners. Rules such as uniqueness hold only when the database has the constraint too. Very unusual queries end as fragments of SQL."
 aliases = []
 reference = { title = "Ecto documentation", url = "https://hexdocs.pm/ecto/" }
 pages = ["skills/media-forensics.md", "skills/registry-intelligence.md", "work/crisis-map.md", "work/kanec.md", "work/llm.md", "work/prismatic.md", "work/test-elixir.md", "work/the-psycho.md", "work/tosh.md"]

@@ -14,6 +14,8 @@ seo_title = "Kibana (technologie)"
 term = "kibana"
 kind = "technology"
 definition = "Rozhraní pro dashboardy a průzkum dat v sadě Elastic, nad daty uloženými v Elasticsearch."
+how = "Každý pohled je dotaz poslaný Elasticsearchi a vykreslený v prohlížeči. Časové rozmezí a filtry nahoře platí pro všechny panely. V režimu prozkoumávání se čtou jednotlivé dokumenty a postupně zužují."
+limits = "Čte jen toto jediné úložiště a jeho verze musí odpovídat. Počty různých hodnot jsou přibližné. Přehledy se ukládají v clusteru, takže se mají exportovat a držet u kódu."
 aliases = []
 reference = { title = "Kibana Guide", url = "https://www.elastic.co/guide/en/kibana/current/index.html" }
 pages = ["work/cluster-kubernetes.cs.md", "work/happ.cs.md", "work/microcrawler-js.cs.md", "work/server-ansible.cs.md", "work/test-elixir.cs.md"]

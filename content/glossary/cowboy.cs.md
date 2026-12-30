@@ -14,6 +14,8 @@ seo_title = "Cowboy (technologie)"
 term = "cowboy"
 kind = "technology"
 definition = "HTTP a WebSocket server pro Erlang a Elixir; Phoenix přes něj obsluhuje své požadavky."
+how = "Každé spojení má vlastní proces a u HTTP/2 i každý požadavek, takže nepovedená obsluha se jiných nedotkne. Adresy se obsluhám přiřazují podle přeložené tabulky. Spojení se může změnit na WebSocket a zůstat otevřené jako proces."
+limits = "Je to server, ne framework: bez šablon a relací. Meze velikosti a času je třeba rozmyslet, než se postaví proti internetu. Nové projekty v Phoenixu začínají s Banditem, psaným v Elixiru."
 aliases = []
 reference = { title = "Cowboy User Guide", url = "https://ninenines.eu/docs/en/cowboy/2.12/guide/" }
 pages = ["work/el-magico-cache.cs.md", "work/job-processor.cs.md", "work/kanec.cs.md", "work/rest-hello-world-benchmark.cs.md"]

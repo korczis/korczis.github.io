@@ -14,6 +14,8 @@ seo_title = "fail2ban (technology)"
 term = "fail2ban"
 kind = "technology"
 definition = "An intrusion-prevention daemon: it reads server logs and bans addresses that keep failing to authenticate."
+how = "A jail joins three things: a log to follow, a pattern that recognises a failed attempt and an action. When one address fails too often within a set time, the action adds it to the firewall, and after the ban ends it is removed again."
+limits = "An attack spread over thousands of addresses stays under the limit of each. A change in the format of the log silently disables a pattern. Keys instead of passwords remove the reason for most of these attempts."
 aliases = []
 reference = { title = "fail2ban on GitHub", url = "https://github.com/fail2ban/fail2ban" }
 pages = ["work/server-ansible.md", "work/server-atomic.md"]

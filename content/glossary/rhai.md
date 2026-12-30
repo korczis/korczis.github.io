@@ -14,10 +14,12 @@ seo_title = "Rhai (technology)"
 term = "rhai"
 kind = "technology"
 definition = "A small scripting language embedded in Rust programs, sandboxed by default, used to let data or users supply logic without recompiling."
+how = "The host creates an engine, registers the functions and types a script may use and runs the text. Numbers, strings, arrays and maps look like JavaScript, functions are declared with fn. Limits on steps, depth and size stop a script that runs away."
+limits = "It walks a syntax tree and is far slower than Rust, so it belongs to decisions and not to inner loops. Errors in types appear only when the line runs. The limits are off until the host sets them."
 aliases = []
 reference = { title = "The Rhai Book", url = "https://rhai.rs/book/" }
-pages = ["blog/a-proof-with-a-hole-is-a-goal.md", "blog/a-receptionist-that-cites-and-waits.md", "blog/unknown-is-not-silence.md", "projects/ai.md", "projects/security.md", "work/algoglyph.md", "work/grand-finale.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md", "work/waveglass.md", "work/weapon.md"]
-related = ["rust", "javascript", "repository", "webassembly", "html", "alpine-js", "commit", "flowbite-pro"]
+pages = ["academy/_index.md", "academy/a-floor-you-can-prove.md", "blog/a-proof-with-a-hole-is-a-goal.md", "blog/a-receptionist-that-cites-and-waits.md", "blog/unknown-is-not-silence.md", "projects/ai.md", "projects/security.md", "quality.md", "work/algoglyph.md", "work/grand-finale.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md", "work/waveglass.md"]
+related = ["rust", "webassembly", "javascript", "repository", "apache-echarts", "commit", "github-actions", "html"]
 og_title = "Rhai: glossary"
 og_image = "og/glossary-rhai.png"
 keywords = ["Rhai", "Technology", "Glossary", "Tomas Korcak"]
@@ -40,12 +42,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Rhai is part of 7 of my public repositories, from 2026 to 2026.
+Rhai is part of 5 of my public repositories, from 2026 to 2026.
 
-What it was for: [Science and visualisation](@/projects/science.md) (3), [AI engineering](@/projects/ai.md) (2) and [Security and OSINT](@/projects/security.md) (2).
+What it was for: [AI engineering](@/projects/ai.md) (2), [Science and visualisation](@/projects/science.md) (2) and [Security and OSINT](@/projects/security.md) (1).
 
-Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [waveglass](@/work/waveglass.md): Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools; [weapon](@/work/weapon.md): Drives masscan, a software radio and your own scripts from one place, over a command line, an HTTP API with Swagger UI, and MCP tools. Its scan command starts only inside the scope agreed with the client and written in a file; scripts you run through it are not checked against that scope. The site has written-up use cases and the services offered.
+Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Grand Finale](@/work/grand-finale.md): A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed; [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.
 
-7 of these projects run as live sites.
+5 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses Rhai: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links Rhai to the repositories and to the other languages and technologies they use together.

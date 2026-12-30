@@ -1,0 +1,14 @@
+# The Cargo workspace: what the site computes in Rust, as a native gate and as WebAssembly for the
+# page that shows it (rule project.rust-core). One lockfile, crates.io only.
+[workspace]
+resolver = "2"
+members = ["crates/page-depth"]
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+
+[profile.dev]
+opt-level = 1

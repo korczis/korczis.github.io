@@ -14,6 +14,8 @@ seo_title = "CouchDB (technologie)"
 term = "couchdb"
 kind = "technology"
 definition = "Dokumentová databáze Apache: JSON dokumenty přes HTTP, pohledy MapReduce a replikace multi-master."
+how = "Každý dokument nese revizi a změna musí jmenovat tu, kterou mění, jinak je odmítnuta jako konflikt. Pohledy staví funkce map a reduce a doplňují se postupně. Replikace kopíruje změny mezi libovolnými dvěma databázemi, i po dlouhé době bez spojení."
+limits = "Replikace konfliktní verze uchová a vybere vítěze, sloučit je ale musí aplikace. První sestavení pohledu nad mnoha daty je pomalé. Smazané dokumenty po sobě nechají značku a soubor je třeba zhutňovat."
 aliases = []
 reference = { title = "Apache CouchDB documentation", url = "https://docs.couchdb.org/" }
 pages = ["skills/change-monitoring.cs.md", "work/microcrawler-couchapp.cs.md", "work/microscratch.cs.md"]

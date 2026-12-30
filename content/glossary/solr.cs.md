@@ -14,6 +14,8 @@ seo_title = "Solr (technologie)"
 term = "solr"
 kind = "technology"
 definition = "Vyhledávací server Apache nad knihovnou Lucene: fulltextové vyhledávání, fasety a indexování za HTTP API."
+how = "Schéma říká, jak se každé pole rozdělí na slova a upraví, třeba na malá písmena nebo kmen. Index drží Lucene. V clusteru se kolekce dělí na části s kopiemi a ZooKeeper drží nastavení a ví, kdo běží."
+limits = "Změna zpracování pole znamená vše znovu zaindexovat. ZooKeeper je další systém k provozování. Většinu nových projektů získal snazším začátkem Elasticsearch, v hledání textu ale oba stojí na stejné knihovně."
 aliases = ["Apache Solr"]
 reference = { title = "Apache Solr reference guide", url = "https://solr.apache.org/guide/" }
 pages = ["work/apollocrawler-com.cs.md", "work/craftsmen.cs.md", "work/solr-core-minimal.cs.md"]

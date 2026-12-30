@@ -14,6 +14,8 @@ seo_title = "Graphviz (technologie)"
 term = "graphviz"
 kind = "technology"
 definition = "Software pro vizualizaci grafů: jazyk DOT popisuje uzly a hrany a layoutové enginy je vykreslí."
+how = "Text vypíše uzly a hrany a zvolený algoritmus najde pozice. Ten jménem dot řadí orientované grafy do vrstev a v každé hledá pořadí s málo kříženími, neato bere hrany jako pružiny. Výsledek se zapíše jako SVG, PDF nebo obrázek."
+limits = "Přesně určit pozici znamená bojovat s algoritmem. Nad několik set uzlů je obrázek správný a nečitelný. Kreslí nehybný obraz; prozkoumávání grafu potřebuje knihovnu v prohlížeči."
 aliases = []
 reference = { title = "Graphviz documentation", url = "https://graphviz.org/documentation/" }
 pages = ["work/dj-schnapps.cs.md"]

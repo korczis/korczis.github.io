@@ -14,6 +14,8 @@ seo_title = "GraphQL (technologie)"
 term = "graphql"
 kind = "technology"
 definition = "Dotazovací jazyk pro API, ve kterém si klient řekne přesně o pole, která potřebuje, podle typovaného schématu."
+how = "Schéma vypisuje typy a pole mezi nimi. Klient napíše dotaz ve tvaru odpovědi, jakou chce, server ho ověří proti schématu a pro každé pole zavolá funkci. Čtení, změny i odběry mají jednu adresu."
+limits = "Běžné ukládání HTTP nefunguje, protože vše jde na jednu adresu. Vnořený dotaz může být velmi drahý, takže hloubka a cena potřebují meze. Chyby přicházejí se stavem 200. S jedním klientem jsou jednodušší prosté adresy."
 aliases = []
 reference = { title = "GraphQL", url = "https://graphql.org/learn/" }
 pages = ["blog/every-flag-of-masscan-typed.cs.md", "projects/security.cs.md", "work/babel-plugin-transform-graphql.cs.md", "work/gooddata-graphql.cs.md", "work/mapoffacts.cs.md", "work/masscan.cs.md", "work/the-scratch.cs.md", "work/zaas.cs.md"]

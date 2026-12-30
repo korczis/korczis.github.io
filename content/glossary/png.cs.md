@@ -14,6 +14,8 @@ seo_title = "PNG (technologie)"
 term = "png"
 kind = "technology"
 definition = "Portable Network Graphics: bezztrátový rastrový formát obrázků složený z bloků, s kompresí DEFLATE a alfa kanálem."
+how = "Každý řádek bodů se nejdřív nahradí rozdíly od sousedů podle jednoho z pěti filtrů, protože rozdíly se lépe zhušťují. Výsledek se zabalí beze ztráty. Každý blok má kontrolní součet a neznámé druhy bloků programy přeskočí."
+limits = "Fotografie vyjdou několikrát větší než ve ztrátových formátech. Kresby s málo barvami se hodně zmenší s paletou. Snímek obrazovky může nést skryté textové bloky a ořez v některých programech kdysi nechal odstraněnou část uvnitř."
 aliases = []
 reference = { title = "W3C: PNG specification", url = "https://www.w3.org/TR/png/" }
 pages = ["pf.cs.md", "work/big-png.cs.md", "work/social-icons.cs.md"]

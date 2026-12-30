@@ -14,6 +14,8 @@ seo_title = "GitHub API (technology)"
 term = "github-api"
 kind = "technology"
 definition = "GitHub's REST and GraphQL APIs for repositories, issues, pull requests, users and events; this site reads its data from them."
+how = "One interface has an address for each thing, the other takes a query for exactly the fields wanted. Lists come in pages with a link to the next. An answer has a tag, and asking again with it costs nothing when nothing changed. Webhooks report events by themselves."
+limits = "Without signing in only sixty requests an hour are allowed. A token should have the narrowest rights and an end date. Counts such as stars or languages describe a repository from outside and say little about its quality."
 aliases = []
 reference = { title = "GitHub REST API documentation", url = "https://docs.github.com/en/rest" }
 pages = ["blog/ask-git-before-the-api.md", "work/github-extractor.md"]

@@ -14,6 +14,8 @@ seo_title = "Web Audio (technology)"
 term = "web-audio"
 kind = "technology"
 definition = "The browser API for generating, processing and analysing sound in real time."
+how = "Sources, filters and gains are nodes connected into a graph that ends at the loudspeaker. Sound is computed on a thread of its own in blocks of 128 samples. Changes are planned against the audio clock, so rhythm does not depend on the page."
+limits = "Browsers keep it silent until the visitor clicks. Delay between action and sound differs by device and can be long with wireless headphones. A sudden jump in volume clicks, so values must be ramped."
 aliases = ["Web Audio API"]
 reference = { title = "MDN Web Docs: Web Audio API", url = "https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API" }
 pages = ["blog/a-grammar-from-music-to-picture.md", "blog/the-sound-that-survives-a-page.md", "blog/wait-for-the-thing-not-the-time.md", "projects/science.md", "services/interactive-data-products.md", "work/oscilla.md", "work/prismatic-boxer.md", "work/sonic-playground.md", "work/waveglass.md"]

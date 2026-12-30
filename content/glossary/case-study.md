@@ -14,6 +14,8 @@ seo_title = "Case study (concept)"
 term = "case-study"
 kind = "concept"
 definition = "An account of one piece of work: the context, the role, what was delivered, its scale and the evidence, with the limits of what can be published."
+how = "The account follows one order: the situation, the question, what was done, what changed, and how that is known. Figures are measured from the work itself. Under a confidentiality agreement the client is described by sector, and numbers are rounded down."
+limits = "One case proves that something was possible once, not that it always works. The author chooses which cases to tell. What cannot be named cannot be checked by a reader either, so the page has to say so."
 aliases = []
 reference = { title = "Wikipedia: Case study", url = "https://en.wikipedia.org/wiki/Case_study" }
 pages = ["cases/_index.md", "cases/financial-group.md", "cases/real-estate.md"]

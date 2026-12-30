@@ -48,6 +48,7 @@ attention to UI, UX and consistency.
   list twin's link resolves; a Czech page links only into the Czech tree.
 - The public site is audited the same way after every deployment (`pages.yml` job `verify`) and
   daily (`monitor.yml`), with `scripts/check-live.mjs` reaching every linked live project from its work page in a browser.
+  The daily run judges the commit production serves (`revision.txt`), never the trunk's tip.
 
 # Failure behaviour
 

@@ -14,6 +14,8 @@ seo_title = "JSON-LD (concept)"
 term = "json-ld"
 kind = "concept"
 definition = "Linked data in JSON embedded in a page, telling search engines and machines what the page is about (schema.org)."
+how = "A context maps short names to addresses of concepts, usually those of schema.org. An identifier lets one page speak about the same person or thing as another. It sits in a script element that browsers do not run and search engines read."
+limits = "It must describe what the visitor also sees; claims found nowhere on the page break the rules of search engines. Valid data is no promise of a richer result. The vocabulary is wide, and only a small part has a visible effect."
 aliases = []
 reference = { title = "json-ld.org", url = "https://json-ld.org/" }
 pages = ["_index.md", "blog/daily-bilingual-blog.md", "hire-machines.md", "interfaces.md", "quality.md", "work/sonic-playground.md", "work/vomaste-cz.md"]

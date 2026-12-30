@@ -14,6 +14,8 @@ seo_title = "PEG.js (technologie)"
 term = "peg-js"
 kind = "technology"
 definition = "Generátor parserů pro JavaScript: z gramatiky ve tvaru parsing expression grammar vznikne rychlý parser s dobrými chybovými hláškami."
+how = "Gramatika vypisuje pravidla a vedle každého kus JavaScriptu říká, co vrátit. Možnosti se zkoušejí v pořadí a vyhraje první, která sedí, takže gramatika není nikdy nejednoznačná. Výstupem je funkce, která vezme text a dá hodnotu, nebo chybu s místem."
+limits = "Kratší možnost uvedená jako první tiše zakryje delší. Pravidlo nesmí začínat samo sebou, takže výrazy jako odčítání chtějí pozornost. Původní projekt už nikdo neudržuje; pokračuje v něm Peggy."
 aliases = ["Peggy"]
 reference = { title = "Peggy (the maintained PEG.js)", url = "https://peggyjs.org/" }
 pages = ["work/peg-loader.cs.md", "work/peg-parser.cs.md"]

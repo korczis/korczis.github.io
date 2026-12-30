@@ -14,6 +14,8 @@ seo_title = "Guardian (technologie)"
 term = "guardian"
 kind = "technology"
 definition = "Knihovna pro autentizaci tokeny v Elixiru, nejčastěji vydávající JSON Web Tokeny."
+how = "Modul aplikace říká, jak se z uživatele stane předmět tokenu a jak se podle něj uživatel zase najde. Knihovna token podepíše, při každém požadavku ho zkontroluje v řetězci plugů a uživatele uloží tam, kde ho najdou controllery."
+limits = "Podepsaný token platí, dokud nevyprší, takže odhlášení vyžaduje evidenci tokenů v databázi. Kdo drží podpisový klíč, může být kýmkoli. Pro stránky vykreslené jedním serverem je jednodušší obyčejná cookie s relací."
 aliases = []
 reference = { title = "Guardian documentation", url = "https://hexdocs.pm/guardian/" }
 pages = ["work/mapoffacts.cs.md", "work/maze.cs.md", "work/the-scratch.cs.md"]

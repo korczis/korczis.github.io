@@ -14,6 +14,8 @@ seo_title = "Java (programovací jazyk)"
 term = "java"
 kind = "language"
 definition = "Objektově orientovaný jazyk nad Java Virtual Machine, dlouho výchozí volba podnikového softwaru."
+how = "Třídy se přeloží na bajtkód, který virtuální stroj načítá podle potřeby, sleduje a překládá tam, kde program tráví čas. Paměť se uklízí automaticky. Od verze 21 dělají virtuální vlákna čekání levným bez zpětných volání."
+limits = "Startuje pomalu a bere víc paměti než nativní program, pokud se nepřeloží předem přes GraalVM. Obecné typy se při překladu smažou, takže za běhu nejsou známé. Mnoho firem zůstává u deset let starých verzí."
 aliases = []
 reference = { title = "dev.java", url = "https://dev.java/learn/" }
 pages = ["projects/learning.cs.md", "work/ares-api.cs.md", "work/docker-datasciencetoolbox.cs.md", "work/docker-dstk.cs.md", "work/magic.cs.md", "work/skull-java.cs.md"]

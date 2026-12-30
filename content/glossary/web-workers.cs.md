@@ -14,6 +14,8 @@ seo_title = "Web Workers (technologie)"
 term = "web-workers"
 kind = "technology"
 definition = "Vlákna prohlížeče, která spouštějí JavaScript nebo WebAssembly mimo hlavní vlákno stránky, takže náročný výpočet nezamrazí rozhraní."
+how = "Worker je samostatný skript s vlastní pamětí a bez přístupu ke stránce. Obě strany si posílají zprávy a data se kopírují, pokud se nepředá jejich vlastnictví, což nestojí nic. S určitými hlavičkami serveru mohou paměť sdílet."
+limits = "Spuštění stojí čas a paměť, takže se vyplatí až u práce delší než pár desítek milisekund. Běžící výpočet nelze přerušit jinak než ukončením workeru. Chyby uvnitř se musí poslat ven, jinak se o nich nikdo nedozví."
 aliases = ["Web Worker"]
 reference = { title = "MDN Web Docs: Web Workers API", url = "https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API" }
 pages = ["work/oscilla.cs.md", "work/waveglass.cs.md"]

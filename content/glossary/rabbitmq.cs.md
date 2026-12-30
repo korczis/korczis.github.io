@@ -14,6 +14,8 @@ seo_title = "RabbitMQ (technologie)"
 term = "rabbitmq"
 kind = "technology"
 definition = "Message broker, který směruje zprávy mezi producenty a konzumenty přes exchange a fronty (AMQP)."
+how = "Producent posílá do exchange a ta podle pravidel zvaných bindings zprávu rozdělí do front. Konzument každou po dokončení potvrdí; bez toho ji broker předá jinému. Limit nepotvrzených zpráv chrání pomalého konzumenta před zahlcením."
+limits = "Zpráva může přijít dvakrát, takže práce musí snést opakování. Fronty mají být skoro prázdné; miliony čekajících zpráv všechno zpomalí. Přečtená zpráva zmizí, takže přehrání historie patří streamům nebo Kafce."
 aliases = ["AMQP"]
 reference = { title = "RabbitMQ documentation", url = "https://www.rabbitmq.com/docs" }
 pages = ["work/apollo-crawler.cs.md", "work/ares.cs.md", "work/cluster-kubernetes.cs.md", "work/docks.cs.md", "work/microcrawler-elixir.cs.md", "work/microcrawler-js.cs.md", "work/pdf-renderer.cs.md"]

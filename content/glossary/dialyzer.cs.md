@@ -14,6 +14,8 @@ seo_title = "Dialyzer (technologie)"
 term = "dialyzer"
 kind = "technology"
 definition = "Nástroj statické analýzy z Erlang/OTP, který pomocí success typingu nachází typové chyby a mrtvý kód."
+how = "Z přeloženého kódu odvodí, co může každá funkce přijmout a vrátit, a hlásí jen volání, která nikdy nemohou uspět. Anotace proto nepotřebuje, i když ho uvedené typy zpřesní. Tabulka známých typů knihoven se spočítá jednou a uloží."
+limits = "Mlčení není důkaz: co může selhat, ale mohlo by i uspět, nehlásí. Hlášení se čtou těžko a jedna chyba jich vyrobí mnoho. První běh trvá minuty. Část této práce se postupně učí sám překladač Elixiru."
 aliases = []
 reference = { title = "Erlang/OTP: Dialyzer", url = "https://www.erlang.org/doc/apps/dialyzer/dialyzer.html" }
 pages = ["work/job-processor.cs.md"]

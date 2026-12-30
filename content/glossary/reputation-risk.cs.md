@@ -14,6 +14,8 @@ seo_title = "Reputační riziko (koncept)"
 term = "reputation-risk"
 kind = "concept"
 definition = "Riziko, že to, co se o organizaci nebo osobě říká, pravdivé či ne, ji stojí důvěru, zákazníky nebo hodnotu; sleduje se přes negativní zprávy."
+how = "Jména a jejich varianty se sledují ve zprávách, rejstřících a na sociálních sítích. Každá zmínka se přiřadí správné osobě, posoudí podle zdroje a závažnosti a porovná v čase, aby se vlna odlišila od běžného šumu."
+limits = "Lidé stejného jména se snadno zamění a škodu nese nevinný. Počítání negativních slov nerozumí ironii ani popření. Starý uzavřený případ se musí uvádět i s tím, jak skončil."
 aliases = []
 reference = { title = "Wikipedia: reputational risk", url = "https://en.wikipedia.org/wiki/Reputational_risk" }
 pages = ["services/_index.cs.md", "services/digital-forensics.cs.md", "services/reputation-intelligence.cs.md", "skills/_index.cs.md", "skills/narrative-analysis.cs.md"]

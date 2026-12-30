@@ -14,6 +14,8 @@ seo_title = "OAuth (technology)"
 term = "oauth"
 kind = "technology"
 definition = "The authorisation framework that lets an application act on a user's behalf with a scoped token instead of a password."
+how = "The application sends the user to the provider, where they sign in and agree. The provider returns a short-lived code, which the application exchanges for a token, proving that it is the one that started. The token carries limited rights and expires; another one renews it."
+limits = "It says what an application may do, not who the person is; OpenID Connect adds that. A return address checked loosely gives the code to an attacker. Whoever holds the token can use it, so it has no place in an address or a log."
 aliases = ["OAuth 2.0"]
 reference = { title = "OAuth 2.0", url = "https://oauth.net/2/" }
 pages = ["work/sandbox.md"]

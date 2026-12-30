@@ -14,6 +14,8 @@ seo_title = "CMake (programovací jazyk)"
 term = "cmake"
 kind = "language"
 definition = "Generátor buildovacích systémů pro C a C++: jeden popis projektu vytvoří Makefile, soubory Ninja nebo projekty IDE na libovolné platformě."
+how = "Projekt se popíše cíli a tím, co každý potřebuje. První krok prozkoumá překladač a knihovny a zapíše soubory pro skutečný nástroj sestavení, druhý ho spustí. Nastavení cíle se šíří k těm, kdo ho používají."
+limits = "Jazyk bere všechno jako text a překvapí i zkušené. Staré rady na internetu nastavují věci globálně a působí potíže. Knihovny hledá, ale nestahuje; to dělá vcpkg nebo Conan."
 aliases = []
 reference = { title = "CMake documentation", url = "https://cmake.org/cmake/help/latest/" }
 pages = ["projects/learning.cs.md", "skills/infrastructure-osint.cs.md", "work/algorithms.cs.md", "work/happ.cs.md", "work/peacemaker.cs.md", "work/skull-c.cs.md", "work/skull-cpp.cs.md"]

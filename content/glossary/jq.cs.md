@@ -14,6 +14,8 @@ seo_title = "jq (technologie)"
 term = "jq"
 kind = "technology"
 definition = "Procesor pro příkazovou řádku, který filtruje a transformuje JSON malým funkcionálním jazykem."
+how = "Program je filtr: vezme hodnotu JSON a vrátí žádnou, jednu, nebo mnoho. Filtry spojuje svislítko, tečka vstoupí do objektu a hranaté závorky projdou seznam. Nové objekty se skládají stejným zápisem jako JSON, takže se filtr podobá výsledku."
+limits = "Celý dokument se před první odpovědí načte do paměti; proudový režim je nepohodlný. Velmi velká celá čísla mohou ztratit přesnost. Filtr delší než pár řádků se lépe udržuje ve skutečném jazyce."
 aliases = []
 reference = { title = "jq manual", url = "https://jqlang.github.io/jq/manual/" }
 pages = ["skills/narrative-analysis.cs.md", "work/apollo-box.cs.md", "work/docker-datasciencetoolbox.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md"]

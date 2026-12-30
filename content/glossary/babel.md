@@ -14,6 +14,8 @@ seo_title = "Babel (technology)"
 term = "babel"
 kind = "technology"
 definition = "A JavaScript compiler that rewrites modern syntax into code older browsers and runtimes understand."
+how = "Source is parsed to a tree, plugins rewrite parts of it and the tree is printed as code. A preset picks the plugins needed for the browsers one lists. Functions that old browsers lack are not syntax and have to be supplied by polyfills."
+limits = "Types are removed without being checked. Aiming at browsers nobody uses makes code larger and slower. Current browsers understand nearly all of today's language, and esbuild or SWC do the rest much faster."
 aliases = []
 reference = { title = "Babel documentation", url = "https://babeljs.io/docs/" }
 pages = ["skills/chain-of-custody.md", "skills/web-automation.md", "work/babel-plugin-transform-graphql.md", "work/bcnode-old.md", "work/gooddata-proxy.md", "work/microcrawler-browser.md", "work/microcrawler-js.md", "work/microcrawler-ng.md", "work/peg-parser.md"]

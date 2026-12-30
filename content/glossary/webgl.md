@@ -14,6 +14,8 @@ seo_title = "WebGL (technology)"
 term = "webgl"
 kind = "technology"
 definition = "The browser API for GPU-accelerated 2D and 3D graphics, based on OpenGL ES and drawn into a canvas."
+how = "The page sends points and textures to the graphics card and two small programs in GLSL, which are compiled by the visitor's driver. One computes positions, the other colours, for thousands of pixels at once. The result appears in a canvas element."
+limits = "Drivers differ, so a shader that works here may fail there. The browser can take the context away at any time, and the page must build it again. General computing is awkward; its successor WebGPU was made for that."
 aliases = []
 reference = { title = "MDN: WebGL", url = "https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API" }
 pages = ["blog/a-grammar-from-music-to-picture.md", "blog/withheld-until-it-is-safe.md", "work/maze.md", "work/sonic-playground.md"]

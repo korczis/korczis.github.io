@@ -14,6 +14,8 @@ seo_title = "Rustler (technologie)"
 term = "rustler"
 kind = "technology"
 definition = "Knihovna pro psaní nativních funkcí Erlangu (NIF) v Rustu, díky které může kód v Elixiru volat rychlý a paměťově bezpečný Rust."
+how = "Makro udělá z funkce v Rustu funkci, kterou zavolá Elixir, a převede argumenty oběma směry. Knihovna se překládá spolu s projektem. Panika v Rustu se změní v chybu v Elixiru, místo aby ukončila celý stroj."
+limits = "Volání musí skončit asi do milisekundy, nebo patří na dirty scheduler, protože ho nelze přerušit. Kopírování velkých dat může stát víc než získaná rychlost. Uživatel bez Rustu potřebuje předem přeložený soubor."
 aliases = []
 reference = { title = "Rustler on GitHub", url = "https://github.com/rusterlium/rustler" }
 pages = ["work/astudo.cs.md", "work/gauc-ex.cs.md", "work/korczis-gitlab-io.cs.md", "work/magic.cs.md", "work/meili-rsex.cs.md", "work/rustler-mix.cs.md", "work/rustler-test.cs.md", "work/the-scratch.cs.md", "work/zaas.cs.md"]

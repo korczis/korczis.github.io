@@ -14,6 +14,8 @@ seo_title = "Rayon (technologie)"
 term = "rayon"
 kind = "technology"
 definition = "Knihovna datového paralelismu pro Rust: z iterátoru udělá paralelní a pool s kradením práce ho rozloží na jádra."
+how = "Práce se znovu a znovu půlí a každou půlku si může vzít nečinné vlákno; když žádné není, pokračuje totéž. Překladač zajistí, že uzávěry nesdílejí nic nebezpečně. Při sesbírání se výsledky vrátí v původním pořadí."
+limits = "Velmi malé úlohy stojí víc rozdělit než udělat. Je na počítání, ne na čekání: vlákno zablokované na souboru ostatním chybí. Součet desetinných čísel se může mezi běhy nepatrně lišit, protože se mění pořadí sčítání."
 aliases = ["rayon"]
 reference = { title = "Rayon on docs.rs", url = "https://docs.rs/rayon/" }
 pages = ["work/streamflow.cs.md"]

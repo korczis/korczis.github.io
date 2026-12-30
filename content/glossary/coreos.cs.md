@@ -14,6 +14,8 @@ seo_title = "CoreOS (technologie)"
 term = "coreos"
 kind = "technology"
 definition = "Minimalistická distribuce Linuxu stavěná pro běh kontejnerů, s automatickými aktualizacemi a etcd pro konfiguraci clusteru."
+how = "Systémový oddíl je jen pro čtení a existuje dvakrát. Aktualizace se zapíše do nepoužité kopie a stroj z ní nastartuje, takže špatnou vrátí start z té druhé. Všechno ostatní běží v kontejnerech a stroj nastaví soubor čtený při prvním startu."
+limits = "Původní systém skončil v roce 2020 po koupi firmy Red Hatem; myšlenku nesou dál Fedora CoreOS a Flatcar. Ruční instalace programu jde proti návrhu. Smysl má pro mnoho stejných strojů, méně pro jeden server, o který se stará člověk."
 aliases = ["Container Linux"]
 reference = { title = "Fedora CoreOS documentation", url = "https://docs.fedoraproject.org/en-US/fedora-coreos/" }
 pages = ["work/apollon.cs.md", "work/cluster.cs.md", "work/microcrawler.cs.md", "work/server-coreos.cs.md"]

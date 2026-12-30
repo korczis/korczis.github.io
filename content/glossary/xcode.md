@@ -14,6 +14,8 @@ seo_title = "Xcode (technology)"
 term = "xcode"
 kind = "technology"
 definition = "Apple's development environment for building, testing and shipping apps for its platforms."
+how = "A project lists targets, each target its files, settings and the product it builds, and a scheme says what to run and test. The same build runs from the command line with xcodebuild. Simulators and Instruments, the profiler, come with it."
+limits = "It runs only on macOS and takes tens of gigabytes. The project file merges badly, so teams often generate it. Signing depends on certificates that expire, and a simulator does not show how an app performs on a real phone."
 aliases = []
 reference = { title = "Xcode documentation", url = "https://developer.apple.com/documentation/xcode" }
 pages = ["work/bc-apple.md", "work/minervaeye.md", "work/readingphonenumbersinrealtime.md"]

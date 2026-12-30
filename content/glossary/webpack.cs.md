@@ -14,6 +14,8 @@ seo_title = "webpack (technologie)"
 term = "webpack"
 kind = "technology"
 definition = "Bundler, který prochází importy javascriptové aplikace a balí její moduly, styly a další soubory do souborů, které načte prohlížeč."
+how = "Ze vstupního souboru sestaví graf všeho, co se importuje, a každý soubor prožene loadery, které ze stylů či obrázků udělají moduly. Doplňky pracují s celkem. Graf se rozdělí na části a některé se načtou, až si o ně program řekne."
+limits = "Nastavení přeroste ve věc, na kterou se člověk bojí sáhnout. Je pomalejší než novější nástroje v Go nebo Rustu. Slučitelnou náhradu nabízí Rspack a nové projekty většinou začínají s Vite."
 aliases = []
 reference = { title = "webpack documentation", url = "https://webpack.js.org/concepts/" }
 pages = ["work/bcnode-old.cs.md", "work/czech-stats.cs.md", "work/gooddata-proxy.cs.md", "work/kanec.cs.md", "work/mapoffacts.cs.md", "work/microcrawler-browser.cs.md", "work/peg-loader.cs.md", "work/peg-parser.cs.md", "work/the-scratch.cs.md", "work/tosh.cs.md", "work/web-spa.cs.md"]

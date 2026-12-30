@@ -14,6 +14,8 @@ seo_title = "Detekce změn (koncept)"
 term = "change-detection"
 kind = "concept"
 definition = "Zachycení, že se zdroj změnil, a posouzení, zda na změně záleží, aby upozornění něco znamenalo."
+how = "Zdroj se čte v intervalech, části, které se liší vždy, třeba datum a reklama, se odstraní a zbytek se porovná s uloženou verzí. Rozdíl se popíše řečí věci: nový jednatel, ne změněný řádek."
+limits = "Co se mezi dvěma čteními změnilo a vrátilo, zůstane neviděno. Nový vzhled stránky vypadá jako změna všeho. Když se čtení nepovede, poctivý výsledek zní nevím, ne beze změny."
 aliases = []
 reference = { title = "Wikipedia: change detection", url = "https://en.wikipedia.org/wiki/Change_detection" }
 pages = ["services/_index.cs.md", "services/attack-surface.cs.md", "services/continuous-monitoring.cs.md", "services/digital-investigation.cs.md", "services/reputation-intelligence.cs.md", "skills/_index.cs.md", "skills/change-monitoring.cs.md"]

@@ -14,6 +14,8 @@ seo_title = "HTML5 Boilerplate (technologie)"
 term = "html5-boilerplate"
 kind = "technology"
 definition = "Startovací šablona pro front-end: ověřený základ HTML, výchozích stylů a konfigurace serveru pro nový web."
+how = "Je to složka ke zkopírování: stránka s dobře zvolenými značkami v hlavičce, základní styl, který srovnává prohlížeče, styl pro tisk a nastavení serverů s kompresí, ukládáním a bezpečnostními hlavičkami. Komentáře vysvětlují každé rozhodnutí."
+limits = "Komponenty ani návrh neobsahuje a už založený projekt neaktualizuje. Část řešila potíže prohlížečů, které dnes neexistují. Dnes slouží víc jako seznam k porovnání než jako začátek."
 aliases = []
 reference = { title = "HTML5 Boilerplate", url = "https://html5boilerplate.com/" }
 pages = ["work/annasabatova-cz.cs.md", "work/nestravenkam.cs.md"]

@@ -14,6 +14,8 @@ seo_title = "Rollup (technology)"
 term = "rollup"
 kind = "technology"
 definition = "A JavaScript module bundler that tree-shakes ES modules into compact bundles, common for libraries."
+how = "It starts at an entry file, follows static imports and places the used code of all modules into one scope, so there is no loader left around them. Whatever no one imports is dropped. Plugins resolve packages, transform files and split the output."
+limits = "CommonJS packages need a plugin and sometimes defeat it. Code with side effects must be kept, so a careless package stays whole. It has no development server; Vite adds one and is moving to Rolldown, a rewrite in Rust."
 aliases = []
 reference = { title = "Rollup documentation", url = "https://rollupjs.org/introduction/" }
 pages = ["work/dispatcher.md"]

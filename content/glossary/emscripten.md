@@ -14,6 +14,8 @@ seo_title = "Emscripten (technology)"
 term = "emscripten"
 kind = "technology"
 definition = "The compiler toolchain that turns C and C++ into WebAssembly and JavaScript for the browser."
+how = "LLVM compiles the C code to WebAssembly, and the tool adds the JavaScript that loads it and imitates what the program expects: files, standard output, OpenGL calls mapped to WebGL. Functions marked for export can then be called from the page."
+limits = "The browser has no blocking wait, so a program built around its own endless loop must be rearranged. Threads need special headers on the server. For Rust there are direct tools, and a small C library may need no imitation layer at all."
 aliases = []
 reference = { title = "Emscripten documentation", url = "https://emscripten.org/docs/" }
 pages = ["work/skull-emscripten.md"]

@@ -14,6 +14,8 @@ seo_title = "Mnesia (technology)"
 term = "mnesia"
 kind = "technology"
 definition = "The distributed database built into Erlang/OTP: tables of Erlang terms, in memory or on disk, replicated across nodes with transactions."
+how = "Tables live inside the same virtual machine as the program and hold ordinary Erlang terms, so reading needs no conversion and no network. A transaction takes locks across the nodes that hold a copy. Each table is kept in memory, on disk or both, node by node."
+limits = "When the network splits, both halves go on and their data must be reconciled by hand. Tables stored only on disk are limited to two gigabytes unless fragmented. It suits settings and sessions in one cluster, not a growing archive."
 aliases = []
 reference = { title = "Erlang/OTP: Mnesia user's guide", url = "https://www.erlang.org/doc/apps/mnesia/mnesia_overview.html" }
 pages = ["work/edna.md"]

@@ -14,6 +14,8 @@ seo_title = "OAuth (technologie)"
 term = "oauth"
 kind = "technology"
 definition = "Autorizační rámec, díky kterému aplikace jedná jménem uživatele s omezeným tokenem místo hesla."
+how = "Aplikace pošle uživatele k poskytovateli, tam se přihlásí a udělí souhlas. Poskytovatel vrátí krátce platný kód a aplikace ho vymění za token, přičemž doloží, že začala ona. Token má omezená práva a vyprší; obnovuje ho jiný."
+limits = "Říká, co aplikace smí, ne kdo je daný člověk; to doplňuje OpenID Connect. Volně ověřená návratová adresa vydá kód útočníkovi. Kdo token drží, ten ho použije, takže nepatří do adresy ani do záznamu."
 aliases = ["OAuth 2.0"]
 reference = { title = "OAuth 2.0", url = "https://oauth.net/2/" }
 pages = ["work/sandbox.cs.md"]

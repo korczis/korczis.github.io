@@ -14,6 +14,8 @@ seo_title = "Nominatim (technologie)"
 term = "nominatim"
 kind = "technology"
 definition = "Geokodér OpenStreetMap: převádí adresy na souřadnice a souřadnice zpět na adresy."
+how = "Mapa se nahraje do PostgreSQL a každému objektu se z okolních oblastí spočítá adresa. Dotaz se rozdělí na slova, přiřadí místům a ulicím a seřadí podle toho, jak dobře sedí a jak je místo významné."
+limits = "Veřejný server dovolí jeden dotaz za sekundu a žádné hromadné zpracování. Instance pro celou planetu potřebuje asi terabajt a dny nahrávání; jedna země je zvládnutelná. Překlep nenajde nic a chybějící číslo domu vrátí jen ulici."
 aliases = []
 reference = { title = "Nominatim documentation", url = "https://nominatim.org/release-docs/latest/" }
 pages = ["skills/geospatial-analysis.cs.md", "work/cluster-kubernetes.cs.md", "work/crisis-map.cs.md", "work/docks.cs.md", "work/simple-geocoder.cs.md"]

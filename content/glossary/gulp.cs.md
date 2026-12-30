@@ -14,6 +14,8 @@ seo_title = "gulp (technologie)"
 term = "gulp"
 kind = "technology"
 definition = "Streamovací build systém pro JavaScript, jehož úlohy jsou kód: soubory proudí přes pluginy."
+how = "Úloha načte soubory do proudu, prožene je malými doplňky a výsledek zapíše jednou na konci. Úlohy jsou funkce v JavaScriptu spojené za sebou nebo souběžně a hlídač je po změně souboru spustí znovu."
+limits = "O importech nic neví, takže aplikaci bundler nenahradí. Mnoho doplňků už nikdo neudržuje. Chyba uvnitř proudu umí ukončit hlídání, pokud ji nikdo neošetří."
 aliases = []
 reference = { title = "gulp.js", url = "https://gulpjs.com/docs/en/getting-started/quick-start" }
 pages = ["work/lethe-it.cs.md", "work/microcrawler-browser.cs.md", "work/microscratch.cs.md"]

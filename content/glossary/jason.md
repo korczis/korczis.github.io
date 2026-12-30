@@ -14,6 +14,8 @@ seo_title = "Jason (technology)"
 term = "jason"
 kind = "technology"
 definition = "The JSON parser and generator most Elixir projects use, Phoenix included."
+how = "Decoding reads the text once and builds maps with text keys. Encoding works through a protocol, so each struct says which of its fields may leave. The code is written in Elixir with attention to how the virtual machine handles binaries, and no native part is needed."
+limits = "Turning keys into atoms from foreign data can fill a table that is never emptied. A struct without the protocol raises an error, which is a safeguard. Since Erlang 27 the platform has a JSON module of its own."
 aliases = []
 reference = { title = "Jason documentation", url = "https://hexdocs.pm/jason/" }
 pages = ["skills/media-forensics.md", "work/distance-calculator.md", "work/job-processor.md", "work/kuzu-ex.md", "work/llm.md"]

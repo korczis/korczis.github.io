@@ -14,6 +14,8 @@ seo_title = "Ruby (programming language)"
 term = "ruby"
 kind = "language"
 definition = "A dynamic, expressive language designed for programmer happiness; many of the older tools here are Ruby."
+how = "Everything is an object, and calling a method means sending it a message that the object may also answer dynamically. Blocks pass a piece of code to a method, which is how libraries here read like small languages."
+limits = "The standard interpreter runs one Ruby thread at a time, so parallel computing takes several processes. Methods created while running are hard to find by search. It is slower than compiled languages, which matters less when the time goes to a database."
 aliases = ["Bundler", "RubyGems", "Rake", "RVM", "ERB"]
 reference = { title = "ruby-lang.org", url = "https://www.ruby-lang.org/en/about/" }
 pages = ["about.md", "projects/data.md", "projects/learning.md", "projects/security.md", "projects/systems.md", "projects/tools.md", "work/algorithms-ruby.md", "work/apollo-crawler.md", "work/apollon.md", "work/ares.md", "work/cluster.md", "work/codecademy.md", "work/csv2psql.md", "work/docker-dstk.md", "work/docker-gooddata-ruby.md", "work/esri.md", "work/gdc-dumpator.md", "work/gooddata-connectors-metadata.md", "work/gooddata-lcm-tool.md", "work/gooddata-rails-app.md", "work/gooddata-ruby-examples.md", "work/grache-test.md", "work/grache.md", "work/home.md", "work/jetel.md", "work/json2csv.md", "work/kpmap-ruby.md", "work/sandbox.md", "work/skull-ruby.md", "work/skull.md", "work/skype-adapter-client.md", "work/zeman-ucet.md", "work/zlown.md"]

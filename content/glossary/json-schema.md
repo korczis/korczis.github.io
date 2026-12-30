@@ -14,6 +14,8 @@ seo_title = "JSON Schema (technology)"
 term = "json-schema"
 kind = "technology"
 definition = "A vocabulary for describing and validating the structure of JSON documents."
+how = "The schema is itself a JSON document. Each keyword is a condition: a type, required properties, a range, a pattern, or a combination of other schemas. A validator walks the data and the schema together and lists every place where a condition fails."
+limits = "What is not mentioned is allowed, so a misspelt property passes unless extra ones are forbidden. Rules that compare two values are mostly beyond it. Several drafts are in use, and tools support different ones."
 aliases = []
 reference = { title = "JSON Schema", url = "https://json-schema.org/" }
 pages = ["work/comtesse.md", "work/prismatic-majordomus.md", "work/sonic-playground.md", "work/vomaste-cz.md"]

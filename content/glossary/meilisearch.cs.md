@@ -14,6 +14,8 @@ seo_title = "Meilisearch (technologie)"
 term = "meilisearch"
 kind = "technology"
 definition = "Rychlý open-source vyhledávač s tolerancí překlepů a filtry, použitý pro fulltext nad sebranými důkazy."
+how = "Dokumenty se pošlou přes HTTP a zaindexují na pozadí. Hledání snese pár překlepů, u posledního slova stačí začátek a výsledky řadí podle seznamu pravidel: kolik slov sedí, kolik je chyb, jak blízko jsou. Umí přidat i hledání podle významu."
+limits = "Je určený pro rychlé hledání lidmi, ne pro rozbor záznamů. Index žije na jednom stroji. Filtrovat lze jen podle předem uvedených polí a české tvary slov se shodují hlavně podle začátku."
 aliases = []
 reference = { title = "Meilisearch documentation", url = "https://www.meilisearch.com/docs" }
 pages = ["services/digital-investigation.cs.md", "services/due-diligence.cs.md", "work/comtesse.cs.md", "work/meili-rsex.cs.md", "work/prism.cs.md"]

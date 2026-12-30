@@ -14,6 +14,8 @@ seo_title = "esbuild (technologie)"
 term = "esbuild"
 kind = "technology"
 definition = "Extrémně rychlý bundler a minifikátor JavaScriptu a CSS napsaný v Go; Phoenix s ním sestavuje své assety."
+how = "Soubory se čtou, rozebírají a spojují souběžně na všech jádrech, s málo průchody kódem a se vším v paměti. V jednom běhu odstraní typy, spojí moduly, zahodí nepoužité exporty a zkrátí jména, obvykle hluboko pod sekundu."
+limits = "Typy odstraní, ale nekontroluje. Dělení kódu na části funguje jen pro ES moduly a na velmi staré prohlížeče nedosáhne. Doplňky jsou záměrně jednoduché, takže neobvyklé postupy končí u Rollupu nebo webpacku."
 aliases = []
 reference = { title = "esbuild documentation", url = "https://esbuild.github.io/" }
 pages = ["work/korczis-github-io.cs.md", "work/oscilla.cs.md", "work/prismatic-site.cs.md", "work/vomaste-cz.cs.md"]

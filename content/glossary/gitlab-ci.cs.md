@@ -14,6 +14,8 @@ seo_title = "GitLab CI (technologie)"
 term = "gitlab-ci"
 kind = "technology"
 definition = "Pipeline vestavěné v GitLabu: úlohy popsané v .gitlab-ci.yml běží při každém pushi a merge requestu."
+how = "Úlohy patří do fází; v jedné fázi běží společně a další začne, až projdou. S uvedenými závislostmi může úloha začít dřív. Každá běží v kontejneru na runneru, artefakty předávají soubory a soubory pravidel může sdílet mnoho projektů."
+limits = "Pravidla, kdy se úloha spustí, se skládají překvapivě, až po dvě pipeline na jednu změnu. Mezipaměť může kdykoli chybět, takže úloha se bez ní musí obejít. Vlastní runner je stroj, který spouští kód z každé větve."
 aliases = ["GitLab CI/CD"]
 reference = { title = "GitLab CI/CD", url = "https://docs.gitlab.com/ee/ci/" }
 pages = ["skills/media-forensics.cs.md", "work/dispatcher.cs.md", "work/distance-calculator.cs.md", "work/dj-schnapps.cs.md", "work/happ.cs.md", "work/hydra.cs.md", "work/job-processor.cs.md", "work/korczis-gitlab-io.cs.md", "work/kuzu-ex.cs.md", "work/llm.cs.md", "work/meili-rsex.cs.md", "work/prismatic.cs.md", "work/u-tygra.cs.md"]

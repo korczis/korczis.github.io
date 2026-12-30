@@ -14,6 +14,8 @@ seo_title = "Tokio (technology)"
 term = "tokio"
 kind = "technology"
 definition = "The asynchronous runtime for Rust: an event loop, tasks, timers and non-blocking I/O for network services."
+how = "An async function becomes a state machine that gives up the thread whenever it waits. The runtime keeps many such tasks on a few threads, asks the operating system which sockets are ready, and wakes the tasks concerned. Idle threads steal work from busy ones."
+limits = "A long computation inside a task blocks everything else on that thread; it belongs to spawn_blocking or Rayon. A dropped future stops at its last wait, so half-finished work must be expected. Libraries tied to another runtime do not mix easily."
 aliases = ["tokio"]
 reference = { title = "Tokio tutorial", url = "https://tokio.rs/tokio/tutorial" }
 pages = ["work/astudo.md", "work/streamflow.md"]

@@ -14,6 +14,8 @@ seo_title = "Cowboy (technology)"
 term = "cowboy"
 kind = "technology"
 definition = "An HTTP and WebSocket server for Erlang and Elixir; Phoenix serves its requests through it."
+how = "Every connection has its own process, and with HTTP/2 every request as well, so one failing handler touches no other. Addresses are matched to handlers by a compiled table. A connection can change to WebSocket and stay open as a process."
+limits = "It is a server and not a framework: no templates, no sessions. Settings for size and time limits have to be thought through before it faces the internet. New Phoenix projects start with Bandit, written in Elixir."
 aliases = []
 reference = { title = "Cowboy User Guide", url = "https://ninenines.eu/docs/en/cowboy/2.12/guide/" }
 pages = ["work/el-magico-cache.md", "work/job-processor.md", "work/kanec.md", "work/rest-hello-world-benchmark.md"]

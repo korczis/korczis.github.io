@@ -14,6 +14,8 @@ seo_title = "Phoenix (technologie)"
 term = "phoenix"
 kind = "technology"
 definition = "Webový framework Elixiru; LiveView vykresluje interaktivní stránky na serveru a přes socket posílá jen změny."
+how = "Požadavek projde řetězcem plugů k controlleru nebo živému pohledu. Živý pohled je proces na serveru, který drží stav jedné stránky; při změně putují socketem jen změněné hodnoty a vloží se do stránky."
+limits = "Živá stránka potřebuje spojení, takže se nehodí pro práci offline ani pro okamžité reakce, jako je tažení, na které je skript. Každá otevřená stránka drží paměť serveru. Nasazení všechny znovu připojí a formuláře to musí přežít."
 aliases = ["Phoenix LiveView", "LiveView", "phoenix_live_view", "Phoenix LiveDashboard"]
 reference = { title = "Phoenix Framework", url = "https://www.phoenixframework.org/" }
 pages = ["services/attack-surface.cs.md", "services/continuous-monitoring.cs.md", "services/decision-support-ai.cs.md", "services/due-diligence.cs.md", "services/m-and-a.cs.md", "services/reputation-intelligence.cs.md", "work/astudo.cs.md", "work/corvidae.cs.md", "work/crisis-map.cs.md", "work/czech-stats.cs.md", "work/dj-schnapps.cs.md", "work/edna.cs.md", "work/gooddata-graphql.cs.md", "work/happ.cs.md", "work/hydra.cs.md", "work/kanec.cs.md", "work/korczis-gitlab-io.cs.md", "work/magic.cs.md", "work/mapoffacts.cs.md", "work/maze.cs.md", "work/mindscape.cs.md", "work/prismatic.cs.md", "work/rest-hello-world-benchmark.cs.md", "work/test-elixir.cs.md", "work/the-psycho.cs.md", "work/the-scratch.cs.md", "work/tosh.cs.md", "work/web-spa.cs.md", "work/zaas.cs.md"]

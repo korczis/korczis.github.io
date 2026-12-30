@@ -14,6 +14,8 @@ seo_title = "JSON Schema (technologie)"
 term = "json-schema"
 kind = "technology"
 definition = "Slovník pro popis a validaci struktury dokumentů JSON."
+how = "Schéma je samo dokumentem JSON. Každé klíčové slovo je podmínka: typ, povinné vlastnosti, rozsah, vzor, nebo kombinace dalších schémat. Validátor prochází data a schéma zároveň a vypíše každé místo, kde podmínka neplatí."
+limits = "Co není zmíněno, je dovoleno, takže překlep ve jménu vlastnosti projde, pokud se další vlastnosti nezakážou. Pravidla, která porovnávají dvě hodnoty, většinou nezvládne. Používá se několik verzí a nástroje podporují různé."
 aliases = []
 reference = { title = "JSON Schema", url = "https://json-schema.org/" }
 pages = ["work/comtesse.cs.md", "work/prismatic-majordomus.cs.md", "work/sonic-playground.cs.md", "work/vomaste-cz.cs.md"]

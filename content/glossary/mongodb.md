@@ -14,6 +14,8 @@ seo_title = "MongoDB (technology)"
 term = "mongodb"
 kind = "technology"
 definition = "A document database that stores records as JSON-like documents without a fixed schema."
+how = "A document holds what belongs together, so one read brings a whole order with its items. Queries can use indexes on inner fields, and a pipeline of stages filters, groups and joins. A set of copies elects a leader that takes the writes."
+limits = "The missing schema moves into the application, where old shapes accumulate. A document may have at most 16 megabytes. When everything refers to everything, a relational database serves better, and it can store JSON too."
 aliases = []
 reference = { title = "MongoDB Manual", url = "https://www.mongodb.com/docs/manual/" }
 pages = ["skills/media-forensics.md", "work/apollo-crawler.md", "work/apollocrawler-com.md", "work/ares.md", "work/craftsmen.md", "work/docks.md", "work/gooddata-connectors-metadata.md", "work/lethe-it.md"]

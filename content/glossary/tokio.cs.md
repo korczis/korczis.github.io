@@ -14,6 +14,8 @@ seo_title = "Tokio (technologie)"
 term = "tokio"
 kind = "technology"
 definition = "Asynchronní runtime pro Rust: smyčka událostí, úlohy, časovače a neblokující I/O pro síťové služby."
+how = "Asynchronní funkce se přeloží na stavový automat, který při každém čekání uvolní vlákno. Běhové prostředí drží mnoho takových úloh na několika vláknech, ptá se systému, které sokety jsou připravené, a budí příslušné úlohy. Nečinná vlákna si berou práci od vytížených."
+limits = "Dlouhý výpočet uvnitř úlohy zablokuje vše ostatní na daném vlákně; patří do spawn_blocking nebo Rayonu. Zahozená úloha skončí u posledního čekání, takže je třeba počítat s nedokončenou prací. Knihovny vázané na jiné prostředí se kombinují těžko."
 aliases = ["tokio"]
 reference = { title = "Tokio tutorial", url = "https://tokio.rs/tokio/tutorial" }
 pages = ["work/astudo.cs.md", "work/streamflow.cs.md"]

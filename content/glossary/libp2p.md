@@ -14,6 +14,8 @@ seo_title = "libp2p (technology)"
 term = "libp2p"
 kind = "technology"
 definition = "A modular networking stack for peer-to-peer applications: transports, discovery, routing and pub-sub."
+how = "Each participant is named by a hash of its public key, not by an address. Two of them agree on a transport, encryption and several streams over one connection. Others are found through a distributed table, and messages spread by passing them to neighbours."
+limits = "Getting through home routers does not always succeed and then a relay is needed. Implementations in different languages do not support the same parts. Anyone may join with many identities, so trust has to come from somewhere else."
 aliases = []
 reference = { title = "libp2p documentation", url = "https://docs.libp2p.io/" }
 pages = ["skills/chain-of-custody.md", "work/bcnode-extra-scripts.md", "work/bcnode-old.md", "work/js-libp2p-umbrella.md"]

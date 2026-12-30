@@ -14,6 +14,8 @@ seo_title = "Source criticism (concept)"
 term = "source-criticism"
 kind = "concept"
 definition = "Judging a source before believing it: who made it, when, how and why, and whether independent sources agree."
+how = "Two questions are kept apart: how reliable is the source in general, and how credible is this statement. Origin, purpose, distance from the event and dependence on others are examined, and the result is written down as a grade beside the claim."
+limits = "A reliable source can be wrong and a poor one right, so a grade never replaces checking. Agreement means little when all quote the same report. People judge sources they like more kindly, and a written scale only softens that."
 aliases = []
 reference = { title = "Wikipedia: source criticism", url = "https://en.wikipedia.org/wiki/Source_criticism" }
 pages = ["blog/a-receptionist-that-cites-and-waits.md", "blog/perfect-recall-on-five-punches.md", "blog/when-the-docstring-is-wrong.md", "blog/why-would-your-time-be-worth-more.md", "services/_index.md", "services/digital-forensics.md", "services/due-diligence.md", "services/reputation-intelligence.md", "skills/_index.md", "skills/source-reliability.md"]

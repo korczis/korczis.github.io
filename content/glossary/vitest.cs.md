@@ -14,6 +14,8 @@ seo_title = "Vitest (technologie)"
 term = "vitest"
 kind = "technology"
 definition = "Rychlý spouštěč testů pro JavaScript a TypeScript postavený na Vite, s API kompatibilním s Jestem."
+how = "Používá nastavení Vite z projektu, takže testy vidí stejné zkratky, doplňky a převody jako aplikace. Soubory běží v oddělených procesech a při sledování se znovu spustí jen testy dotčené změnou. Režim browser je pustí ve skutečném prohlížeči."
+limits = "Bez tohoto režimu stránku napodobuje jsdom, který nemá rozvržení a nic nekreslí. Typy se bez vyžádání nekontrolují. Knihovně bez sestavování může stačit testování zabudované v Node."
 aliases = []
 reference = { title = "Vitest guide", url = "https://vitest.dev/guide/" }
 pages = ["work/algoglyph.cs.md", "work/dispatcher.cs.md", "work/homenet-public.cs.md", "work/prismatic-boxer.cs.md"]

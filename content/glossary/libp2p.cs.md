@@ -14,6 +14,8 @@ seo_title = "libp2p (technologie)"
 term = "libp2p"
 kind = "technology"
 definition = "Modulární síťová vrstva pro aplikace peer-to-peer: transporty, vyhledávání, směrování a pub-sub."
+how = "Každý účastník se jmenuje podle otisku svého veřejného klíče, ne podle adresy. Dva se dohodnou na přenosu, šifrování a více proudech v jednom spojení. Ostatní se najdou v distribuované tabulce a zprávy se šíří předáváním sousedům."
+limits = "Průchod domácími routery se vždy nepodaří a pak je potřeba prostředník. Implementace v různých jazycích neumí stejné části. Kdokoli se může připojit s mnoha identitami, takže důvěra musí přijít odjinud."
 aliases = []
 reference = { title = "libp2p documentation", url = "https://docs.libp2p.io/" }
 pages = ["skills/chain-of-custody.cs.md", "work/bcnode-extra-scripts.cs.md", "work/bcnode-old.cs.md", "work/js-libp2p-umbrella.cs.md"]

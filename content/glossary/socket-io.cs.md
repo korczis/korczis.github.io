@@ -14,6 +14,8 @@ seo_title = "Socket.IO (technologie)"
 term = "socket-io"
 kind = "technology"
 definition = "Knihovna pro obousměrnou komunikaci mezi prohlížečem a serverem v reálném čase, přes WebSocket se záložními cestami."
+how = "Spojení začne běžnými požadavky a přejde na WebSocket, když to jde. Zprávy mají jména a mohou žádat potvrzení. Sokety vstupují do místností a zpráva do místnosti dojde všem členům; po výpadku se klient připojí sám."
+limits = "Má vlastní protokol, takže obyčejný klient WebSocketu se s ním nedomluví. Zprávy poslané během výpadku se ztratí, pokud se nenastaví obnova. S více servery je potřeba adaptér a držet požadavky na jednom stroji."
 aliases = ["socket.io"]
 reference = { title = "Socket.IO documentation", url = "https://socket.io/docs/v4/" }
 pages = ["work/apollocrawler-com.cs.md", "work/bc-apple.cs.md", "work/craftsmen.cs.md", "work/lethe-it.cs.md", "work/microscratch.cs.md"]

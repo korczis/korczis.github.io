@@ -14,6 +14,8 @@ seo_title = "ESLint (technology)"
 term = "eslint"
 kind = "technology"
 definition = "A configurable linter that finds problems and enforces style in JavaScript and TypeScript code."
+how = "The code is parsed into a tree, and each rule listens for the kinds of nodes it cares about and reports what it finds, often with a fix. The configuration is a JavaScript file that lists rules for sets of files. Plugins add rules for a framework."
+limits = "Most rules see one file at a time. Rules that need types make a run several times slower. A rule everyone switches off with a comment is worse than none, and layout is better left to a formatter."
 aliases = []
 reference = { title = "ESLint", url = "https://eslint.org/docs/latest/" }
 pages = ["work/babel-plugin-transform-graphql.md", "work/dispatcher.md", "work/peg-parser.md"]

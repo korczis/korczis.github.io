@@ -14,6 +14,8 @@ seo_title = "Firebase (technologie)"
 term = "firebase"
 kind = "technology"
 definition = "Aplikační platforma Googlu: dokumentová databáze (Firestore), autentizace a hosting s bezpečnostními pravidly, která určují, kdo smí který dokument číst a zapisovat."
+how = "Aplikace mluví s databází přímo z prohlížeče nebo telefonu a o každé změně se dozví. Protože mezi nimi nestojí server, o každém čtení a zápisu rozhodují pravidla uložená u dat podle identity uživatele a obsahu."
+limits = "Volné pravidlo zveřejní všechno, takže pravidla potřebují vlastní testy. Dotazy jsou jednoduché, bez obecného spojování, a každý přečtený dokument se účtuje. Odchod znamená přepis, protože data i logika mají jeho tvar."
 aliases = ["Cloud Firestore", "Firestore"]
 reference = { title = "Firebase documentation", url = "https://firebase.google.com/docs" }
 pages = ["projects/web.cs.md", "work/u-tygra.cs.md"]

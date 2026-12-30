@@ -14,6 +14,8 @@ seo_title = "GitHub API (technologie)"
 term = "github-api"
 kind = "technology"
 definition = "REST a GraphQL API GitHubu pro repozitáře, issues, pull requesty, uživatele a události; tento web z nich čte svá data."
+how = "Jedno rozhraní má adresu pro každou věc, druhé bere dotaz přesně na požadovaná pole. Seznamy přicházejí po stránkách s odkazem na další. Odpověď má značku a opakovaný dotaz s ní nic nestojí, když se nic nezměnilo. Webhooky hlásí události samy."
+limits = "Bez přihlášení je dovoleno jen šedesát dotazů za hodinu. Token má mít co nejužší práva a datum konce. Čísla jako hvězdičky nebo jazyky popisují repozitář zvenčí a o kvalitě říkají málo."
 aliases = []
 reference = { title = "GitHub REST API documentation", url = "https://docs.github.com/en/rest" }
 pages = ["blog/ask-git-before-the-api.cs.md", "work/github-extractor.cs.md"]

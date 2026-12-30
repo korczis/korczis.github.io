@@ -14,6 +14,8 @@ seo_title = "Vitest (technology)"
 term = "vitest"
 kind = "technology"
 definition = "A fast test runner for JavaScript and TypeScript built on Vite, with a Jest-compatible API."
+how = "It uses the project's own Vite configuration, so tests see the same aliases, plugins and transformations as the application. Files run in separate workers, and in watch mode only the tests touched by a change run again. A browser mode runs them in a real one."
+limits = "Without that mode the page is imitated by jsdom, which has no layout and draws nothing. Types are not checked unless asked. A library with no build step may need nothing beyond the runner inside Node."
 aliases = []
 reference = { title = "Vitest guide", url = "https://vitest.dev/guide/" }
 pages = ["work/algoglyph.md", "work/dispatcher.md", "work/homenet-public.md", "work/prismatic-boxer.md"]

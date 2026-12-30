@@ -14,6 +14,8 @@ seo_title = "Xcode (technologie)"
 term = "xcode"
 kind = "technology"
 definition = "Vývojové prostředí Applu pro stavbu, testování a vydávání aplikací pro jeho platformy."
+how = "Projekt obsahuje cíle, každý cíl své soubory, nastavení a výsledný produkt, a schéma říká, co spustit a testovat. Stejný překlad běží i z příkazové řádky přes xcodebuild. Součástí jsou simulátory a profiler Instruments."
+limits = "Běží jen na macOS a zabere desítky gigabajtů. Soubor projektu se špatně slučuje, takže ho týmy často generují. Podepisování závisí na certifikátech, které vyprší, a simulátor neukáže, jak rychlá je aplikace na skutečném telefonu."
 aliases = []
 reference = { title = "Xcode documentation", url = "https://developer.apple.com/documentation/xcode" }
 pages = ["work/bc-apple.cs.md", "work/minervaeye.cs.md", "work/readingphonenumbersinrealtime.cs.md"]

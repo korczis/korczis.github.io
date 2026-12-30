@@ -14,6 +14,8 @@ seo_title = "curl (technology)"
 term = "curl"
 kind = "technology"
 definition = "The command-line tool and library (libcurl) for transferring data over URLs: HTTP, FTP and dozens of other protocols."
+how = "The address decides the protocol, and options change the request: its method, headers, data. The tool is a thin cover over a library that also lives in phones, cars and televisions. A verbose mode prints every line sent and received."
+limits = "An answer with status 404 is a success to it unless the option fail is given, which breaks scripts quietly. A password on the command line is seen by others on the machine. Piping a downloaded script into a shell runs what nobody has read."
 aliases = ["libcurl"]
 reference = { title = "curl documentation", url = "https://curl.se/docs/" }
 pages = ["work/ctu-cz.md", "work/grache-test.md"]

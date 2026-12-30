@@ -14,6 +14,8 @@ seo_title = "XML (technologie)"
 term = "xml"
 kind = "technology"
 definition = "Rozšiřitelný značkovací jazyk: strom značkovaných elementů a atributů, výměnný formát feedů, kancelářských dokumentů a starších API."
+how = "Prvky se vnořují do jednoho stromu a popisují je atributy. Jmenné prostory dovolí, aby se v jednom dokumentu sešly slovníky různých autorů. Schéma umí přesně říct, co kde smí být, a XPath ukáže na kteroukoli část stromu."
+limits = "Je upovídané a zda je údaj atribut, nebo prvek, je věc vkusu. Parser, který sleduje vnější entity, lze přimět k přečtení souborů serveru, takže to musí být vypnuté. Pro prostá data mezi programy je lehčí JSON."
 aliases = []
 reference = { title = "W3C: Extensible Markup Language (XML)", url = "https://www.w3.org/XML/" }
 pages = ["work/rocnikac4.cs.md", "work/solr-core-minimal.cs.md"]

@@ -14,6 +14,8 @@ seo_title = "Redux (technology)"
 term = "redux"
 kind = "technology"
 definition = "A predictable state container: the whole state in one store, changed only by actions through pure reducer functions."
+how = "A component sends an action, a plain object that says what happened. The reducer takes the old state and the action and returns a new state without changing the old one. Because every change passes one place, it can be logged, replayed and undone."
+limits = "Small applications pay in ceremony for problems they do not have; the official Redux Toolkit removes much of it. Data that belongs to a server is better kept by a library made for caching it. State used by one component can stay there."
 aliases = []
 reference = { title = "Redux documentation", url = "https://redux.js.org/" }
 pages = ["work/gooddata-graphql.md", "work/maze.md"]

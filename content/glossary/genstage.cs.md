@@ -14,6 +14,8 @@ seo_title = "GenStage (technologie)"
 term = "genstage"
 kind = "technology"
 definition = "Chování v Elixiru pro producenty a konzumenty, kteří si předávají události se zpětným tlakem; stojí na něm Broadway a Flow."
+how = "Poptávka teče proti proudu: spotřebitel si řekne o určitý počet událostí a producent jich smí poslat nejvýš tolik. Pomalý spotřebitel tak zpomalí zdroj, místo aby se utopil ve zprávách. Prostřední stupně zároveň přijímají i vyrábějí."
+limits = "Události žijí v paměti a s pádem stupně zmizí, takže co musí přežít, potřebuje frontu mimo. Psát stupně ručně chce pečlivost. Pro čtení z brokeru je kratší cestou Broadway, pro výpočty nad daty Flow."
 aliases = []
 reference = { title = "GenStage on HexDocs", url = "https://hexdocs.pm/gen_stage/GenStage.html" }
 pages = ["work/prismatic.cs.md"]

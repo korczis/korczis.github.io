@@ -14,6 +14,8 @@ seo_title = "MongoDB (technologie)"
 term = "mongodb"
 kind = "technology"
 definition = "Dokumentová databáze, která ukládá záznamy jako dokumenty podobné JSON bez pevného schématu."
+how = "Dokument drží, co k sobě patří, takže jedno čtení přinese celou objednávku i s položkami. Dotazy umí indexy i nad vnitřními poli a řetěz kroků filtruje, seskupuje a spojuje. Sada kopií volí vedoucího, který přijímá zápisy."
+limits = "Chybějící schéma se přesune do aplikace, kde se hromadí staré tvary. Dokument smí mít nejvýš 16 megabajtů. Když všechno odkazuje na všechno, poslouží lépe relační databáze, a ta umí ukládat i JSON."
 aliases = []
 reference = { title = "MongoDB Manual", url = "https://www.mongodb.com/docs/manual/" }
 pages = ["skills/media-forensics.cs.md", "work/apollo-crawler.cs.md", "work/apollocrawler-com.cs.md", "work/ares.cs.md", "work/craftsmen.cs.md", "work/docks.cs.md", "work/gooddata-connectors-metadata.cs.md", "work/lethe-it.cs.md"]

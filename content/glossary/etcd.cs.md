@@ -14,6 +14,8 @@ seo_title = "etcd (technologie)"
 term = "etcd"
 kind = "technology"
 definition = "Distribuované, konzistentní úložiště klíč–hodnota (Raft) pro konfiguraci a vyhledávání služeb; Kubernetes v něm drží svůj stav."
+how = "Jeden ze serverů je zvolen vedoucím a každý zápis jde přes něj; platí, jakmile ho uloží většina. Klient může klíč sledovat a o každé změně se dozví v pořadí. Klíč může mít nájem a zmizí, když ho vlastník přestane obnovovat."
+limits = "Bez většiny nelze zapsat nic, takže tři servery přežijí ztrátu jednoho a dva žádného. Je určený pro pár gigabajtů nastavení, ne pro data. Pomalý disk způsobí, že se vedoucí volí stále znovu."
 aliases = []
 reference = { title = "etcd documentation", url = "https://etcd.io/docs/" }
 pages = ["work/apollon.cs.md", "work/cluster-kubernetes.cs.md", "work/microcrawler.cs.md"]

@@ -14,6 +14,8 @@ seo_title = "Elasticsearch (technology)"
 term = "elasticsearch"
 kind = "technology"
 definition = "A distributed search and analytics engine over JSON documents, with full-text search and aggregations."
+how = "Text is broken into terms, and an index keeps, for each term, the documents that contain it. An index is split into shards spread over machines, and a query is sent to all and merged. Results are ranked by how rare and how frequent the words are."
+limits = "A new document is visible only after about a second, and it is no primary store for data one cannot rebuild. The type of a field cannot be changed without indexing again. Memory needs care, and a cluster needs someone to run it."
 aliases = []
 reference = { title = "Elasticsearch Guide", url = "https://www.elastic.co/guide/en/elasticsearch/reference/current/index.html" }
 pages = ["work/cluster-kubernetes.md", "work/docks.md", "work/happ.md", "work/jetel.md", "work/microcrawler-elixir.md", "work/microcrawler-js.md", "work/server-ansible.md", "work/test-elixir.md"]

@@ -8,6 +8,7 @@ The Tera 2 templates Zola renders the pages with.
 | --- | --- |
 | `404.html` | Flowbite Pro 404-pages/default, as a dashboard card on the gray-50 page like every other page |
 | `about.html` |  |
+| `academy.html` | The academy (content/academy/, rule project.academy-in-sync) |
 | `atom.xml` | The blog's Atom feed, one per language (/atom.xml, /cs/atom.xml |
 | `base.html` | A tag page's twin in the other language |
 | `blog.html` | The blog (content/blog/, rule project.blog-bilingual), Flowbite Pro publisher blocks adapted to the application shell |
@@ -20,6 +21,7 @@ The Tera 2 templates Zola renders the pages with.
 | `hire.html` | The markdown twin of this page (rule project.bot-discoverability) |
 | `index.html` | The landing (rule project.landing-contract) |
 | `interfaces.html` | Everything below is derived |
+| `lesson.html` | One lesson of the academy (content/academy/, rule project.academy-in-sync) |
 | `palette.json` | The command palette's index, one per language (/palette.json, /cs/palette.json) |
 | `pf.html` | oEmbed discovery (https://oembed.com) |
 | `post.html` | One blog post (content/blog/&lt;slug>.md and its translation |

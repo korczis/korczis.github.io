@@ -14,6 +14,8 @@ seo_title = "Squirrel (programming language)"
 term = "squirrel"
 kind = "language"
 definition = "A small embeddable scripting language; OpenTTD runs its AI players and game scripts in it."
+how = "Scripts are compiled to bytecode for a small virtual machine inside the host program, which offers its own functions to them. Memory is freed by counting references. A script can be paused in the middle and continued later, which suits games."
+limits = "Its community is small, with few libraries and tools; Lua is the usual choice for the same task. Outside its host a script is of little use. Objects that point at each other need help to be freed."
 aliases = []
 reference = { title = "Squirrel on GitHub", url = "https://github.com/albertodemichelis/squirrel" }
 pages = ["blog/the-locomotive-without-power.md", "work/openttd-prismatic-bridge.md"]

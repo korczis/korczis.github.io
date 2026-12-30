@@ -14,6 +14,8 @@ seo_title = "Couchbase (technologie)"
 term = "couchbase"
 kind = "technology"
 definition = "Distribuovaná dokumentová databáze s mezipamětí v operační paměti a dotazovacím jazykem N1QL podobným SQL."
+how = "Dokumenty se rozdělí mezi uzly podle otisku klíče a klient ví, kterého se zeptat. Zápis se potvrdí z paměti a na disk se uloží hned poté. Indexy, dotazy a hledání jsou samostatné služby, které mohou mít vlastní stroje."
+limits = "Dotaz těsně po zápisu ho nemusí vidět, pokud se nevyžádá přísnější nastavení. Čtení podle klíče je mnohem rychlejší než dotazem. Na malý projekt je těžký a licence novějších verzí omezuje bezplatné užití."
 aliases = []
 reference = { title = "Couchbase documentation", url = "https://docs.couchbase.com/home/index.html" }
 pages = ["skills/web-automation.cs.md", "work/cluster-kubernetes.cs.md", "work/docks.cs.md", "work/gauc-ex.cs.md", "work/jetel.cs.md", "work/microcrawler-elixir.cs.md", "work/microcrawler-js.cs.md", "work/the-scratch.cs.md", "work/wangsta.cs.md"]

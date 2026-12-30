@@ -14,6 +14,8 @@ seo_title = "Vite (technologie)"
 term = "vite"
 kind = "technology"
 definition = "Front-endový build nástroj s vývojovým serverem nad nativními ES moduly a produkčními balíky z Rollupu."
+how = "Při vývoji posílá zdrojové soubory jako nativní moduly a každý převede, až když si o něj prohlížeč řekne, takže start nezávisí na velikosti projektu. Závislosti sbalí jednou předem. Produkční sestavení je samostatný, optimalizovaný balík."
+limits = "Oba režimy se liší, takže se chyba může ukázat až v produkci; od toho je příkaz preview. Typy jen odstraní a nekontroluje, takže překladač TypeScriptu musí běžet zvlášť. Velmi staré prohlížeče potřebují doplněk."
 aliases = []
 reference = { title = "Vite guide", url = "https://vite.dev/guide/" }
 pages = ["work/algoglyph.cs.md", "work/prismatic-boxer.cs.md"]

@@ -14,6 +14,8 @@ seo_title = "Next.js (technology)"
 term = "nextjs"
 kind = "technology"
 definition = "A React framework that renders pages ahead of time; a static export is plain files any host serves, with no server of its own."
+how = "Folders define the addresses. Components run on the server by default and send finished HTML; those marked for the client also ship their code and come alive in the browser. A page may be rendered at build time, on request, or again after a set time."
+limits = "Several layers of caching interact, and stale data is hard to explain. A static export gives up everything that needs a server. The rules changed much between major versions, so advice must match the version."
 aliases = ["NextJS"]
 reference = { title = "Next.js documentation", url = "https://nextjs.org/docs" }
 pages = ["projects/systems.md", "work/homenet-public.md"]

@@ -14,6 +14,8 @@ seo_title = "Tera (technologie)"
 term = "tera"
 kind = "technology"
 definition = "Šablonovací engine pro Rust inspirovaný Jinja2: dědičnost, makra, filtry; statický generátor Zola s ním vykresluje stránky."
+how = "Šablony se rozeberou jednou a spojí dědičností: potomek vyplní bloky rodiče. Program předá kontext hodnot a filtry je cestou ven mění. V souborech s příponou HTML se vypisované hodnoty ošetřují."
+limits = "Chyby ve jménech se ukážou až při vykreslení, na rozdíl od šablon přeložených do programu, jako je Askama. Složitější výpočty jsou neohrabané a patří do dat. Druhá verze změnila syntaxi, takže starší šablony se musí přepsat."
 aliases = []
 reference = { title = "Tera documentation", url = "https://keats.github.io/tera/docs/" }
 pages = ["blog/one-paragraph-on-sixty-pages.cs.md", "work/korczis-github-io.cs.md", "work/prismatic-site.cs.md", "work/u-tygra.cs.md", "work/vomaste-cz.cs.md"]

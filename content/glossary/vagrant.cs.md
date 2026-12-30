@@ -14,6 +14,8 @@ seo_title = "Vagrant (technologie)"
 term = "vagrant"
 kind = "technology"
 definition = "Nástroj, který podle souboru Vagrantfile staví reprodukovatelné vývojové virtuální stroje."
+how = "Soubor Vagrantfile jmenuje základní obraz, síť, sdílené složky a skripty, které nastavení dokončí. Jeden příkaz stroj vytvoří přes poskytovatele, třeba VirtualBox, druhý ho zruší a kolega dostane z téhož souboru stejný."
+limits = "Celý virtuální stroj startuje pomaleji a bere víc paměti než kontejner, a ten ho proto ve vývoji většinou nahradil. Hodí se dál tam, kde práce potřebuje vlastní jádro nebo celý systém. Základní obrazy stárnou, pokud je někdo nesestaví znovu."
 aliases = []
 reference = { title = "Vagrant documentation", url = "https://developer.hashicorp.com/vagrant/docs" }
 pages = ["work/apollo-box.cs.md", "work/k8s-orbis-pictus.cs.md", "work/server-archlinux.cs.md"]

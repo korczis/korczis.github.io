@@ -14,6 +14,8 @@ seo_title = "OpenStreetMap (technology)"
 term = "openstreetmap"
 kind = "technology"
 definition = "The free, editable map of the world built by volunteers, with open data for geocoding, routing and tiles."
+how = "The map knows three things: points, lines through points, and relations that group them. What they are is said by free tags, such as a road of a certain class. Anyone with an account can edit, each change is kept, and the whole database can be downloaded."
+limits = "Detail depends on who lives nearby, rich in one town and thin in the next. Tags follow customs, not rules. The licence asks for credit and for sharing a changed database under the same terms, and the public tile server is not for heavy use."
 aliases = []
 reference = { title = "OpenStreetMap wiki", url = "https://wiki.openstreetmap.org/" }
 pages = ["work/simple-geocoder.md"]

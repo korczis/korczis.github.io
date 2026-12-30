@@ -14,6 +14,8 @@ seo_title = "Ruby on Rails (technologie)"
 term = "ruby-on-rails"
 kind = "technology"
 definition = "Webový framework pro Ruby postavený na konvencích místo konfigurace: Active Record, routování, migrace a generátory."
+how = "Části spojují jména: tabulka orders má třídu Order a podle ní se řídí controller i pohledy. Sloupce si třídy za běhu přečtou z databáze. Migrace zapisují každou změnu tabulek a generátory vytvoří obvyklé soubory."
+limits = "Mnoho se děje skrytě a nováček nenajde kde. Čtení souvisejících záznamů ve smyčce pošle dotaz pro každý. Callbacky v modelech přerostou v řetězy, na které se nikdo neodváží sáhnout. Přechod přes několik hlavních verzí je samostatný projekt."
 aliases = ["Rails"]
 reference = { title = "Ruby on Rails guides", url = "https://guides.rubyonrails.org/" }
 pages = ["work/gooddata-rails-app.cs.md"]

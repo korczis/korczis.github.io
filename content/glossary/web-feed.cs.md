@@ -14,6 +14,8 @@ seo_title = "Webový feed (Atom) (technologie)"
 term = "web-feed"
 kind = "technology"
 definition = "Strojově čitelný seznam nejnovějších záznamů webu, který čtečka pravidelně stahuje, takže čtenář web sleduje, aniž by ho navštěvoval; tento blog vydává jeden Atom feed pro každý jazyk."
+how = "Soubor na stálé adrese vypisuje poslední položky, každou s trvalým identifikátorem, titulkem, časem a textem. Čtečka se na něj občas zeptá a ukáže, co ještě neviděla. Odkaz v hlavičce stránky dovolí čtečce najít kanál samotné."
+limits = "Existují dvě rodiny, RSS a Atom, a RSS je volné v datech i značkách. Když se identifikátor změní, všechno se objeví jako nové. Autor se o čtenářích dozví málo, což mnozí z nich považují za výhodu."
 aliases = ["Atom", "RSS", "Atom feed"]
 reference = { title = "RFC 4287: The Atom Syndication Format", url = "https://www.rfc-editor.org/rfc/rfc4287" }
 pages = ["blog/_index.cs.md", "blog/daily-bilingual-blog.cs.md"]

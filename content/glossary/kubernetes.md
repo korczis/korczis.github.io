@@ -14,6 +14,8 @@ seo_title = "Kubernetes (technology)"
 term = "kubernetes"
 kind = "technology"
 definition = "A system that runs containers across a cluster: scheduling, scaling, networking and rollouts declared as resources."
+how = "One states what should run, and controllers keep comparing it with what does run and correct the difference. The scheduler chooses a machine by free resources. A service gives a changing group of containers one stable name."
+limits = "It is a large system to run and secure, and a small application rarely needs it. Without stated limits one container can starve the rest. It restarts what crashed, which can hide a fault for months."
 aliases = ["k8s", "kubectl", "kube-aws"]
 reference = { title = "Kubernetes documentation", url = "https://kubernetes.io/docs/concepts/overview/" }
 pages = ["skills/data-room.md", "skills/entity-resolution.md", "skills/insolvency-monitoring.md", "skills/m-and-a-screening.md", "skills/risk-scoring.md", "work/apollon.md", "work/cluster-kubernetes.md", "work/cluster.md", "work/k8s-orbis-pictus.md", "_index.md"]

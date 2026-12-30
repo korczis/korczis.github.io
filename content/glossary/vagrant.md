@@ -14,6 +14,8 @@ seo_title = "Vagrant (technology)"
 term = "vagrant"
 kind = "technology"
 definition = "A tool that builds reproducible development virtual machines from a Vagrantfile."
+how = "The Vagrantfile names a base image, the network and shared folders, and the scripts that finish the setup. One command creates the machine through a provider such as VirtualBox, another destroys it, and a colleague gets the same one from the same file."
+limits = "A full virtual machine starts slower and takes more memory than a container, so containers replaced it for most development. It still fits when the work needs its own kernel or a whole operating system. Base images age unless someone rebuilds them."
 aliases = []
 reference = { title = "Vagrant documentation", url = "https://developer.hashicorp.com/vagrant/docs" }
 pages = ["work/apollo-box.md", "work/k8s-orbis-pictus.md", "work/server-archlinux.md"]

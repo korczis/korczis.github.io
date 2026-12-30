@@ -14,6 +14,8 @@ seo_title = "Ollama (technologie)"
 term = "ollama"
 kind = "technology"
 definition = "Běhové prostředí, které servíruje otevřené jazykové modely na vlastním hardwaru, takže citlivý materiál neopustí stroj."
+how = "Příkaz stáhne model ve zhuštěné podobě, kde každá váha zabere jen několik bitů místo šestnácti, a místní server odpovídá přes HTTP. Na grafickou kartu umístí tolik vrstev, kolik se vejde, a zbytek počítá procesor."
+limits = "Zhuštění stojí část kvality a modely, které se vejdou do notebooku, jsou slabší než velké hostované. Výchozí kontext je krátký a delší text se ořízne bez hlasitého varování. Pro mnoho uživatelů najednou je rychlejší server, jako je vLLM."
 aliases = []
 reference = { title = "Ollama", url = "https://ollama.com/" }
 pages = ["services/decision-support-ai.cs.md", "services/reputation-intelligence.cs.md"]

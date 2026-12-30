@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{#- The academy (content/academy/, rule project.academy-in-sync): the lessons in order, each a card
+    that is a link as a whole, with its time and what it lets the reader try. The page's own text
+    follows from partials/article.html. #}
+{% block content %}
+{{ <page_header title={section.title} lead={section.description} lang={lang} icon="book" /> }}
+
+<div class="space-y-4 px-4 pt-6">
+  <ol class="grid grid-cols-1 gap-4 md:grid-cols-2 2xl:grid-cols-3" aria-label="{{ trans(key='lesson_order', lang=lang) }}" data-lessons>
+    {%- for l in section.pages %}
+    <li class="flex">
+      <a href="{{ l.permalink }}" class="group flex w-full flex-col rounded-lg bg-white p-5 shadow transition hover:shadow-md focus:outline-none focus:ring-4 focus:ring-primary-300 dark:bg-gray-800 dark:focus:ring-primary-800">
+        <span class="text-sm font-semibold text-primary-700 dark:text-primary-300">{{ trans(key="lesson_number", lang=lang) | replace(from="{n}", to=loop.index ~ "") }}</span>
+        <h2 class="mt-1 text-xl font-bold text-gray-900 group-hover:text-primary-700 dark:text-white dark:group-hover:text-primary-300">{{ l.title }}</h2>
+        <p class="mt-2 text-gray-600 dark:text-gray-400" data-quoted>{{ l.description }}</p>
+        <p class="tabular mt-4 text-sm text-gray-600 dark:text-gray-400">{{ trans(key="lesson_minutes", lang=lang) | replace(from="{n}", to=l.extra.minutes ~ "") }} · {{ trans(key="lesson_demo_mark", lang=lang) }}</p>
+        <span class="mt-auto inline-flex items-center pt-4 text-sm font-medium text-primary-700 dark:text-primary-400">{{ trans(key="lesson_open", lang=lang) }}{{ <icon name="arrow-right" class="ml-1 h-4 w-4" /> }}</span>
+      </a>
+    </li>
+    {%- endfor %}
+  </ol>
+</div>
+{% endblock content %}

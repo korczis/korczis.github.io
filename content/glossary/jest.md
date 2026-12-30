@@ -14,6 +14,8 @@ seo_title = "Jest (technology)"
 term = "jest"
 kind = "technology"
 definition = "A JavaScript test framework with assertions, mocks and snapshot tests in one package."
+how = "Test files run in parallel worker processes, each with a module registry of its own, so one file cannot leak into another. A module can be replaced as a whole by a mock. A snapshot stores a printed result and compares it next time."
+limits = "Native ES modules still need an experimental switch, and TypeScript needs a transformer. Large snapshots get approved without being read, and then they test nothing. Projects built with Vite usually pick Vitest, which shares its interface."
 aliases = []
 reference = { title = "Jest documentation", url = "https://jestjs.io/docs/getting-started" }
 pages = ["skills/chain-of-custody.md", "work/bcnode-old.md", "work/peg-parser.md"]

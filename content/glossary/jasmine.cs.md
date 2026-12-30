@@ -14,6 +14,8 @@ seo_title = "Jasmine (technologie)"
 term = "jasmine"
 kind = "technology"
 definition = "Testovací framework pro JavaScript ve stylu BDD se specifikacemi describe/it, matchery a spy, bez dalších závislostí."
+how = "Blok describe sdružuje specifikace, každý blok it obsahuje očekávání a beforeEach připraví čistý stav. Spy nahradí funkci a zapisuje její volání. Falešné hodiny dovolí v testu posunout čas bez čekání."
+limits = "Nemá vlastní balení kódu, měření pokrytí ani nahrazování modulů, takže větší projekty kolem ní skládají další nástroje. Rozšířil ji Angular; nové projekty mimo něj obvykle začínají s Vitestem nebo testy zabudovanými v Node."
 aliases = []
 reference = { title = "Jasmine documentation", url = "https://jasmine.github.io/" }
 pages = ["work/lola.cs.md"]

@@ -14,6 +14,8 @@ seo_title = "Clippy (technologie)"
 term = "clippy"
 kind = "technology"
 definition = "Linter pro Rust: stovky kontrol, které chytají chyby a navrhují idiomatičtější kód."
+how = "Běží jako fáze překladače, takže vidí typy, a ne jen text. Pravidla jsou ve skupinách: téměř jisté chyby zastaví překlad, jiná varují před stylem, složitostí nebo pomalostí. K mnoha z nich patří oprava, kterou nástroj sám provede."
+limits = "Nová vydání přidávají pravidla, takže překlad, který bere varování jako chyby, potřebuje pevnou verzi nástrojů. Skupina pedantic je záměrně upovídaná. Posuzuje tvar kódu a neříká nic o tom, zda je výsledek správný."
 aliases = []
 reference = { title = "Clippy documentation", url = "https://doc.rust-lang.org/clippy/" }
 pages = ["work/rustas.cs.md"]

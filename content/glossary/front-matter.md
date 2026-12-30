@@ -14,6 +14,8 @@ seo_title = "Front matter (concept)"
 term = "front-matter"
 kind = "concept"
 definition = "Structured data at the top of a content file (here TOML) that describes the page to the generator and to machines."
+how = "The generator reads the block between two marks at the top as data and the rest as text. The fields choose the template, order the lists and fill in the title, the description and the tags. A schema can check them before the build."
+limits = "Fields have no common standard, so moving to another generator means renaming them. A fact typed here and also in the text will one day differ. A long block is a sign that the data should live in a file of its own."
 aliases = []
 reference = { title = "Zola: page front matter", url = "https://www.getzola.org/documentation/content/page/#front-matter" }
 pages = ["_index.md", "blog/daily-bilingual-blog.md", "hire-machines.md"]

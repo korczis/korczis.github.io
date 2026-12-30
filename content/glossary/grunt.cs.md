@@ -14,6 +14,8 @@ seo_title = "Grunt (technologie)"
 term = "grunt"
 kind = "technology"
 definition = "Raný spouštěč úloh pro JavaScript nastavovaný souborem Gruntfile: spojování, minifikace, testy."
+how = "Úlohy dodávají doplňky a jeden velký objekt s nastavením každé říká, které soubory má číst a kam psát. Pojmenovaný seznam úloh běží po řadě a každý krok čte z disku, co předchozí zapsal."
+limits = "Zápisy mezi kroky ho zpomalují a nastavení roste rychleji než projekt. Gulp odpověděl proudy a většinu práce pak převzaly bundlery. Na to, co zbylo, dnes stačí obyčejné npm skripty."
 aliases = []
 reference = { title = "Grunt", url = "https://gruntjs.com/" }
 pages = ["work/apollocrawler-com.cs.md", "work/craftsmen.cs.md", "work/microcrawler-couchapp.cs.md"]

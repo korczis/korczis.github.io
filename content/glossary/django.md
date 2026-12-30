@@ -14,6 +14,8 @@ seo_title = "Django (technology)"
 term = "django"
 kind = "technology"
 definition = "The Python web framework with an ORM, migrations, an admin and templates included."
+how = "An address is matched to a view, the view asks models for data, and a template renders the answer. Models are Python classes from which Django derives the tables, the migrations between their versions and a working administration site."
+limits = "It decides a lot for you, which pays off when the application is made of records people edit. Asynchronous views exist, but the database layer still mostly runs in threads. Its queries are lazy, so the cost of a page shows only when they are counted."
 aliases = []
 reference = { title = "Django documentation", url = "https://docs.djangoproject.com/" }
 pages = ["work/pdf-renderer.md"]

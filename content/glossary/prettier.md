@@ -14,6 +14,8 @@ seo_title = "Prettier (technology)"
 term = "prettier"
 kind = "technology"
 definition = "An opinionated code formatter for JavaScript, CSS, Markdown and more: one style, no debate."
+how = "It parses the code, throws the original layout away and prints it again from the syntax tree so that lines fit a set width. The output depends only on the code and a few options, so two people get the same file."
+limits = "It changes how code looks and never what it does, so finding mistakes remains a linter's work, with overlapping rules switched off. Few options are offered on purpose. Adopting it rewrites every file once, which blurs the history of lines."
 aliases = []
 reference = { title = "Prettier documentation", url = "https://prettier.io/docs/" }
 pages = ["work/dispatcher.md", "work/znojemska-trzni-ochrana.md"]

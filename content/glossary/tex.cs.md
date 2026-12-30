@@ -14,6 +14,8 @@ seo_title = "TeX (programovací jazyk)"
 term = "tex"
 kind = "language"
 definition = "Sázecí jazyk pro dokumenty a matematiku; LaTeX je balík maker, ve kterém je napsaná většina dokumentů."
+how = "Text se skládá z krabiček spojených pružnými mezerami a řádky se lámou pro celý odstavec najednou, aby byly mezery rovnoměrné. Příkazy jsou makra, která se rozvinou na jednodušší. Odkazy se zapíší do souboru a přečtou při dalším běhu."
+limits = "Chybová hlášení ukazují na nesprávné místo. Dostat obrázek přesně tam, kam patří, je boj a balíčky se navzájem pletou. Na dopis je toho moc; podobnou kvalitu s jednodušším jazykem nabízí Typst."
 aliases = ["LaTeX"]
 reference = { title = "LaTeX project", url = "https://www.latex-project.org/about/" }
 pages = ["projects/tools.cs.md", "work/corvidae.cs.md"]

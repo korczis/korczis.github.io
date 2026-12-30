@@ -14,6 +14,8 @@ seo_title = "Prometheus (technologie)"
 term = "prometheus"
 kind = "technology"
 definition = "Monitorovací systém a databáze časových řad: stahuje metriky přes HTTP, ukládá je a vyhodnocuje dotazy a alerty v PromQL."
+how = "Každých pár vteřin se server zeptá každého programu na aktuální čísla a uloží je jako řady pojmenované štítky. Čítač jen roste a jeho rychlost se spočítá až při dotazu. Pravidla hlídají stejná data a upozornění předají části, která je sdruží a rozešle."
+limits = "Štítek s mnoha hodnotami, třeba identifikátor uživatele, vytvoří miliony řad a zaplní paměť. Mezi dvěma čteními nevidí nic, takže podle něj nelze účtovat. Dlouhá historie potřebuje další úložiště, třeba Thanos nebo Mimir."
 aliases = []
 reference = { title = "Prometheus documentation", url = "https://prometheus.io/docs/introduction/overview/" }
 pages = ["work/bcnode-extra-scripts.cs.md", "work/cluster-kubernetes.cs.md"]

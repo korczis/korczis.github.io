@@ -14,6 +14,8 @@ seo_title = "Brunch (technologie)"
 term = "brunch"
 kind = "technology"
 definition = "Rychlý front-endový build nástroj řízený konvencemi; Phoenix ho používal pro assety před esbuildem."
+how = "Sleduje složku se známým uspořádáním, každý soubor předá doplňku podle přípony a výsledky spojí do souborů, které jmenuje krátké nastavení. Za běhu překládá znovu jen to, co se změnilo."
+limits = "Vývoj se prakticky zastavil a doplňky stárnou s ním. Phoenix přešel nejdřív na webpack a pak na esbuild. Kdo ho dnes potká, udržuje starší projekt, a výměna bývá malá práce."
 aliases = []
 reference = { title = "Brunch", url = "https://brunch.io/" }
 pages = ["work/gooddata-graphql.cs.md", "work/maze.cs.md"]

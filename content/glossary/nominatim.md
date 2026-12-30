@@ -14,6 +14,8 @@ seo_title = "Nominatim (technology)"
 term = "nominatim"
 kind = "technology"
 definition = "The geocoder of OpenStreetMap: it turns addresses into coordinates and coordinates back into addresses."
+how = "The map is loaded into PostgreSQL, and for each object an address is computed from the areas around it. A query is split into words, matched to places and streets, and ranked by how well it fits and how important the place is."
+limits = "The public server allows one request a second and no bulk work. An instance for the whole planet needs about a terabyte and days of loading; one country is manageable. A typing error finds nothing, and a missing house number gives only the street."
 aliases = []
 reference = { title = "Nominatim documentation", url = "https://nominatim.org/release-docs/latest/" }
 pages = ["skills/geospatial-analysis.md", "work/cluster-kubernetes.md", "work/crisis-map.md", "work/docks.md", "work/simple-geocoder.md"]

@@ -14,6 +14,8 @@ seo_title = "Three.js (technologie)"
 term = "three-js"
 kind = "technology"
 definition = "JavaScriptová 3D knihovna nad WebGL: scény, kamery, sítě, materiály a světla v prohlížeči."
+how = "Scéna je strom objektů a každý mesh spojuje tvar s materiálem. Pro každý snímek knihovna seřadí, co kamera vidí, připraví shadery a kreslí. Mnoho kopií jednoho tvaru lze poslat grafické kartě jediným voláním."
+limits = "Paměť na kartě se sama neuvolní; tvary a textury se musí zrušit. Vydání často mění názvy. Model o desítkách megabajtů telefon zastaví a scéna potřebuje text pro ty, kdo ji nevidí."
 aliases = ["three.js"]
 reference = { title = "three.js manual", url = "https://threejs.org/manual/" }
 pages = ["work/algoglyph.cs.md", "work/ctu-cz.cs.md", "work/maze.cs.md", "work/prismatic-boxer.cs.md", "work/sonic-playground.cs.md"]

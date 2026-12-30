@@ -14,6 +14,8 @@ seo_title = "Elixir Flow (technologie)"
 term = "elixir-flow"
 kind = "technology"
 definition = "Paralelní rozdělené výpočty nad kolekcemi a proudy v Elixiru, postavené na GenStage."
+how = "Data čte několik stupňů najednou. Krok partition pak pošle položky se stejným klíčem do stejného stupně, takže se počty a skupiny spočítají bez zámků a na konci spojí. Okna dělí nekonečný proud na části."
+limits = "Jakmile se práce rozdělí, pořadí se ztratí. U malých kolekcí stojí zprávy mezi procesy víc, než ušetří, a na pomalá volání stačí Task.async_stream. Nic se neukládá, takže pád znamená začít znovu."
 aliases = []
 reference = { title = "Flow on HexDocs", url = "https://hexdocs.pm/flow/Flow.html" }
 pages = ["work/prismatic.cs.md"]

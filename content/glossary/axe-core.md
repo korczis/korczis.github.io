@@ -14,6 +14,8 @@ seo_title = "axe-core (technology)"
 term = "axe-core"
 kind = "technology"
 definition = "An accessibility testing engine that checks rendered pages against WCAG rules; this site's browser audit runs it."
+how = "The script is put into a finished page and walks its elements with a set of rules, for example that an image has a text or that colours have enough contrast. It answers with violations, passes and cases it cannot decide, each with the element and advice."
+limits = "It aims at reporting no false alarms, so it stays silent when unsure. Whether a description is true or the order makes sense it cannot tell. It sees the page only in its present state; a menu must be opened before it is checked."
 aliases = []
 reference = { title = "axe-core on GitHub", url = "https://github.com/dequelabs/axe-core" }
 pages = ["skills/compliance-mapping.md", "skills/narrative-analysis.md", "skills/policy-as-code.md", "skills/registry-intelligence.md", "skills/web-automation.md", "work/algoglyph.md", "work/crisis-map.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/oscilla.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/prismatic-boxer.md", "work/prismatic-site.md", "work/sig.md", "work/sonic-playground.md", "work/u-tygra.md", "work/waveglass.md", "work/znojemska-trzni-ochrana.md"]

@@ -14,6 +14,8 @@ seo_title = "Plug (technology)"
 term = "plug"
 kind = "technology"
 definition = "Elixir's specification of composable modules for web applications; Phoenix's request pipeline is built from plugs."
+how = "A plug is a function that takes a connection and returns it changed: a header added, a user found, an answer sent. Plugs are put in a row and the compiler joins them into one function. One of them may halt, and the rest are skipped."
+limits = "Order decides, and authorisation placed after the action protects nothing. The body can be read only once. Options are often computed during compilation, so a secret read there is baked into the build."
 aliases = []
 reference = { title = "Plug documentation", url = "https://hexdocs.pm/plug/" }
 pages = ["work/el-magico-cache.md", "work/job-processor.md", "work/rest-hello-world-benchmark.md"]

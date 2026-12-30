@@ -37,7 +37,7 @@
     {%- for r in se.repos %}{% if loop.index <= 6 %}
     <li class="min-w-0 border-s-2 border-gray-200 ps-4 dark:border-gray-700">
       {%- if r.slug %}<a class="tap-box {{ link }} inline-flex min-h-6 items-center" href="{{ get_url(path='@/work/' ~ r.slug ~ '.md', lang=lang) }}">{{ r.title }}</a>{% else %}<a class="tap-box {{ link }} inline-flex min-h-6 items-center" href="{{ r.url }}" rel="noopener">{{ r.title }}</a>{% endif %}
-      {%- if r.description %}<p class="mt-0.5 text-sm text-gray-600 dark:text-gray-400">{{ r.description }}</p>{% endif %}
+      {%- if r.description %}<p class="mt-0.5 text-sm text-gray-600 dark:text-gray-400" data-quoted>{{ r.description }}</p>{% endif %}
       <p class="mt-1 flex flex-wrap items-center gap-x-3 text-xs text-gray-600 dark:text-gray-400">
         {%- if r.skill is defined %}<a class="tap-box {{ link }} inline-flex min-h-6 items-center" href="{{ get_url(path='@/skills/' ~ r.skill ~ '.md', lang=lang) }}">{{ xr.capabilities[r.skill]["name" ~ sfx] }}</a>{% endif %}
         {%- if r.site %}<a class="tap-box {{ link }} inline-flex min-h-6 items-center" href="{{ r.site }}" rel="noopener">{{ trans(key="skill_site", lang=lang) }}<span class="sr-only">: {{ r.title }}</span></a>{% endif %}
@@ -54,7 +54,7 @@
       {%- for r in se.repos %}{% if loop.index > 6 %}
       <li class="min-w-0 border-s-2 border-gray-200 ps-4 dark:border-gray-700">
       {%- if r.slug %}<a class="tap-box {{ link }} inline-flex min-h-6 items-center" href="{{ get_url(path='@/work/' ~ r.slug ~ '.md', lang=lang) }}">{{ r.title }}</a>{% else %}<a class="tap-box {{ link }} inline-flex min-h-6 items-center" href="{{ r.url }}" rel="noopener">{{ r.title }}</a>{% endif %}
-      {%- if r.description %}<p class="mt-0.5 text-sm text-gray-600 dark:text-gray-400">{{ r.description }}</p>{% endif %}
+      {%- if r.description %}<p class="mt-0.5 text-sm text-gray-600 dark:text-gray-400" data-quoted>{{ r.description }}</p>{% endif %}
       <p class="mt-1 flex flex-wrap items-center gap-x-3 text-xs text-gray-600 dark:text-gray-400">
         {%- if r.skill is defined %}<a class="tap-box {{ link }} inline-flex min-h-6 items-center" href="{{ get_url(path='@/skills/' ~ r.skill ~ '.md', lang=lang) }}">{{ xr.capabilities[r.skill]["name" ~ sfx] }}</a>{% endif %}
         {%- if r.site %}<a class="tap-box {{ link }} inline-flex min-h-6 items-center" href="{{ r.site }}" rel="noopener">{{ trans(key="skill_site", lang=lang) }}<span class="sr-only">: {{ r.title }}</span></a>{% endif %}

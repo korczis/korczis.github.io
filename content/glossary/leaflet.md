@@ -14,6 +14,8 @@ seo_title = "Leaflet (technology)"
 term = "leaflet"
 kind = "technology"
 definition = "A small JavaScript library for interactive maps: tile layers, markers, popups and GeoJSON in the browser."
+how = "The map is a grid of square images fetched for the visible area and zoom. Markers, lines and shapes are layers drawn above the tiles in SVG or on a canvas, and each can carry a popup and react to a click."
+limits = "It brings no map data: the tiles come from a provider with its own terms and limits. Rotation, tilt and smooth vector maps belong to MapLibre. Thousands of markers need clustering, or the page slows down."
 aliases = []
 reference = { title = "Leaflet documentation", url = "https://leafletjs.com/reference.html" }
 pages = ["work/crisis-map.md", "work/openttd-prismatic-bridge.md"]

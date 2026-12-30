@@ -14,6 +14,8 @@ seo_title = "Crossbeam (technologie)"
 term = "crossbeam"
 kind = "technology"
 definition = "Nástroje pro souběžné programování v Rustu: kanály, vlákna s rozsahem, fronty bez zámků a uvolňování paměti podle epoch."
+how = "Kanály dovolují mnoho odesílatelů i příjemců a umí čekat na několik najednou. Fronty pracují s atomickými operacemi místo zámků. Paměť, kterou může jiné vlákno ještě číst, se odloží a uvolní, až když se všechna posunou."
+limits = "Vlákna s omezeným rozsahem i lepší kanály mezitím převzala standardní knihovna, takže důvod k přidání má být konkrétní. Struktura bez zámků není automaticky rychlejší. V asynchronním kódu by její čekání zablokovalo celé vlákno."
 aliases = ["crossbeam"]
 reference = { title = "Crossbeam on docs.rs", url = "https://docs.rs/crossbeam/" }
 pages = ["skills/change-monitoring.cs.md", "work/streamflow.cs.md"]

@@ -14,6 +14,8 @@ seo_title = "Cheerio (technology)"
 term = "cheerio"
 kind = "technology"
 definition = "A fast HTML parser for Node.js with a jQuery-like API, used to extract data from fetched pages."
+how = "HTML is parsed into a tree that is only data, and functions known from jQuery select, read and change it. No browser is started, so thousands of pages can be processed quickly. The changed tree can be written back as HTML."
+limits = "Scripts in the page do not run, so content they add is missing; look first whether the page loads it from an address you can ask. A selector that finds nothing gives an empty result, not an error."
 aliases = []
 reference = { title = "Cheerio", url = "https://cheerio.js.org/" }
 pages = ["skills/data-integration.md", "skills/web-automation.md", "work/microcrawler-crawler-sreality-cz.md", "work/microcrawler-crawler-xkcd-com.md", "work/microcrawler-crawler-yelp-com.md", "work/microcrawler-js.md", "work/microcrawler-ng.md"]

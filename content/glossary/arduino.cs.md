@@ -14,6 +14,8 @@ seo_title = "Arduino (programovací jazyk)"
 term = "arduino"
 kind = "language"
 definition = "Dialekt C++ a knihovny mikrokontrolérové platformy Arduino, psané jako takzvané sketche."
+how = "Program má dvě funkce: setup proběhne jednou po zapnutí, loop se opakuje stále dokola. Nástroj doplní chybějící deklarace, přeloží kód pro zvolenou desku a pošle ho přes USB malému zavaděči. Piny se čtou a nastavují podle čísla."
+limits = "Funkce delay zastaví všechno, takže program se dvěma činnostmi musí místo toho sledovat čas. Klasická deska má dva kilobajty pracovní paměti. Jednoduché funkce jsou pomalejší než přímý přístup k registrům a základní desky nemají ladění."
 aliases = []
 reference = { title = "Arduino Language Reference", url = "https://docs.arduino.cc/language-reference/" }
 pages = ["work/icave.cs.md"]

@@ -14,6 +14,8 @@ seo_title = "Claude Code (technology)"
 term = "claude-code"
 kind = "technology"
 definition = "Anthropic's agentic coding tool: it reads a repository, edits files and runs commands from the terminal or the IDE."
+how = "The model is given a goal, the instructions kept in the repository and tools for reading, searching, editing and running commands. It goes step by step and sees the result of each. Settings say which actions need consent, and hooks run a check before or after a step."
+limits = "It can misjudge a task and describe unfinished work as done, so tests and a reader decide. In a long session older details are summarised and may be lost; what must last belongs in a file. Commands act on the real machine."
 aliases = []
 reference = { title = "Claude Code documentation", url = "https://docs.anthropic.com/en/docs/claude-code/overview" }
 pages = ["skills/media-forensics.md", "skills/narrative-analysis.md", "skills/orchestration.md", "work/osint-case-ratcliffe-moscow-2026.md"]

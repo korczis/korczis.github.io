@@ -14,6 +14,8 @@ seo_title = "Jason (technologie)"
 term = "jason"
 kind = "technology"
 definition = "Parser a generátor JSON, který používá většina projektů v Elixiru včetně Phoenixu."
+how = "Dekódování přečte text jednou a staví mapy s textovými klíči. Kódování jde přes protokol, takže každá struktura říká, která pole smějí ven. Kód je psaný v Elixiru s ohledem na to, jak virtuální stroj pracuje s binárními daty, a nativní část nepotřebuje."
+limits = "Převod klíčů z cizích dat na atomy může zaplnit tabulku, která se nikdy nevyprazdňuje. Struktura bez protokolu vyvolá chybu, a to je pojistka. Od Erlangu 27 má platforma vlastní modul pro JSON."
 aliases = []
 reference = { title = "Jason documentation", url = "https://hexdocs.pm/jason/" }
 pages = ["skills/media-forensics.cs.md", "work/distance-calculator.cs.md", "work/job-processor.cs.md", "work/kuzu-ex.cs.md", "work/llm.cs.md"]

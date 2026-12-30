@@ -14,6 +14,8 @@ seo_title = "SwiftUI (technology)"
 term = "swiftui"
 kind = "technology"
 definition = "Apple's declarative user-interface framework in Swift: the view is a function of state, and the framework redraws what changed."
+how = "A view is a small value that describes the screen for the current state. When a watched state changes, the body is computed again, compared with the last one, and only the differences are drawn. Modifiers wrap a view in another view, so their order matters."
+limits = "New features need a new system version, so supporting older phones means doing without them. State kept in the wrong place redraws too much or is lost. Some controls still have to be borrowed from UIKit."
 aliases = []
 reference = { title = "SwiftUI documentation", url = "https://developer.apple.com/documentation/swiftui" }
 pages = ["work/happ.md", "work/minervaeye.md"]

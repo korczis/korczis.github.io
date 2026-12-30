@@ -14,6 +14,8 @@ seo_title = "ApacheConf (programming language)"
 term = "apacheconf"
 kind = "language"
 definition = "The configuration language of the Apache HTTP Server: virtual hosts, rewrite rules and access control."
+how = "Directives apply to the whole server or to a block: a host name, a folder, an address pattern. The server merges the blocks that match a request in a fixed order. A file called .htaccess adds rules for its folder and is read on every request."
+limits = "Which of several blocks wins is hard to see from the file. Rewrite rules loop easily. Reading .htaccess costs time on each request, so rules belong in the main configuration when one may edit it."
 aliases = ["Apache"]
 reference = { title = "Apache HTTP Server documentation", url = "https://httpd.apache.org/docs/current/" }
 pages = ["projects/web.md", "work/pavian-eu.md"]

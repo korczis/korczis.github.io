@@ -14,6 +14,8 @@ seo_title = "GitLab Pages (technology)"
 term = "gitlab-pages"
 kind = "technology"
 definition = "GitLab's hosting for static websites, built and deployed by a CI pipeline from a repository."
+how = "A job in the pipeline puts the finished site into a folder and marks it as pages; GitLab then publishes it. Any generator that runs in a container will do. Access can be limited to members of the project."
+limits = "Only static files are served. The address of a project inside groups is long, unless a domain of one's own is attached. Builds use the minutes of the account, and a failed pipeline leaves the old version online without a word to visitors."
 aliases = ["gitlab-pages"]
 reference = { title = "GitLab Pages documentation", url = "https://docs.gitlab.com/user/project/pages/" }
 pages = ["work/korczis-gitlab-io.md", "work/u-tygra.md"]

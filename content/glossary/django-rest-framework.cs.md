@@ -14,6 +14,8 @@ seo_title = "Django REST Framework (technologie)"
 term = "django-rest-framework"
 kind = "technology"
 definition = "Sada nástrojů nad Djangem pro webová API: serializéry, viewsety, autentizace a procházitelné API."
+how = "Serializer převede model na JSON a zkontroluje, co se vrací zpět. Viewset sdruží obvyklé operace a router jim přidělí adresy. Přihlášení, oprávnění a omezení četnosti jsou třídy připojené k pohledu, které proběhnou před jeho kódem."
+limits = "Krátký zápis schovává dotazy: vnořený serializer se umí ptát databáze pro každý řádek zvlášť, pokud pohled vazby nenačte předem. Žije uvnitř Djanga, takže malá služba bez databáze je jednodušší v lehčím frameworku."
 aliases = []
 reference = { title = "Django REST framework", url = "https://www.django-rest-framework.org/" }
 pages = ["work/pdf-renderer.cs.md"]

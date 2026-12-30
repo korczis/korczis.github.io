@@ -14,6 +14,8 @@ seo_title = "Dev Containers (technology)"
 term = "dev-containers"
 kind = "technology"
 definition = "A specification for a development environment in a container, described by devcontainer.json and opened by editors and CI."
+how = "A file names an image or a Dockerfile, the added features, the editor's extensions and commands to run after creation. The editor starts the container, mounts the project into it and works inside, so compilers and libraries are the same for everyone."
+limits = "On macOS and Windows a mounted folder is slow for thousands of small files. Without pinned versions each person builds a slightly different environment. Graphics cards, phones and USB devices are hard to reach from inside."
 aliases = []
 reference = { title = "Development Containers", url = "https://containers.dev/" }
 pages = ["work/prismatic-blog.md"]

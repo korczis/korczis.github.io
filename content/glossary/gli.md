@@ -14,6 +14,8 @@ seo_title = "GLI (technology)"
 term = "gli"
 kind = "technology"
 definition = "A Ruby library for building git-like command-line applications with commands, flags and help."
+how = "The program describes its commands, switches and flags in blocks, each with a sentence of help. Before a command the library reads the arguments and a settings file, then runs the block, and turns an exception into a message and an exit code."
+limits = "The user needs Ruby in the right version, which is the harder part of handing such a tool on. A program with a single command is simpler with OptionParser from the standard library. For new tools a single binary in Go or Rust is easier to install."
 aliases = []
 reference = { title = "GLI on GitHub", url = "https://github.com/davetron5000/gli" }
 pages = ["work/apollon.md", "work/cluster.md", "work/csv2psql.md", "work/esri.md", "work/grache.md"]

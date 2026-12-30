@@ -14,10 +14,12 @@ seo_title = "Rhai (technologie)"
 term = "rhai"
 kind = "technology"
 definition = "Malý skriptovací jazyk vkládaný do programů v Rustu, ve výchozím stavu v sandboxu; dovoluje dodat logiku daty nebo uživatelem bez nové kompilace."
+how = "Hostitelský program vytvoří engine, zaregistruje funkce a typy, které smí skript použít, a text spustí. Čísla, texty, pole a mapy vypadají jako v JavaScriptu, funkce se píší slovem fn. Meze počtu kroků, hloubky a velikosti zastaví skript, který se utrhne."
+limits = "Prochází syntaktický strom a je mnohem pomalejší než Rust, takže patří k rozhodnutím, ne do vnitřních smyček. Typové chyby se ukážou, až když řádek proběhne. Meze jsou vypnuté, dokud je hostitel nenastaví."
 aliases = []
 reference = { title = "The Rhai Book", url = "https://rhai.rs/book/" }
-pages = ["blog/a-proof-with-a-hole-is-a-goal.cs.md", "blog/a-receptionist-that-cites-and-waits.cs.md", "blog/unknown-is-not-silence.cs.md", "projects/ai.cs.md", "projects/security.cs.md", "work/algoglyph.cs.md", "work/grand-finale.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/sig.cs.md", "work/waveglass.cs.md", "work/weapon.cs.md"]
-related = ["rust", "javascript", "repository", "webassembly", "html", "alpine-js", "commit", "flowbite-pro"]
+pages = ["academy/_index.cs.md", "academy/a-floor-you-can-prove.cs.md", "blog/a-proof-with-a-hole-is-a-goal.cs.md", "blog/a-receptionist-that-cites-and-waits.cs.md", "blog/unknown-is-not-silence.cs.md", "projects/ai.cs.md", "projects/security.cs.md", "quality.cs.md", "work/algoglyph.cs.md", "work/grand-finale.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/sig.cs.md", "work/waveglass.cs.md"]
+related = ["rust", "webassembly", "javascript", "repository", "apache-echarts", "commit", "github-actions", "html"]
 og_title = "Rhai: slovník"
 og_image = "og/cs-glossary-rhai.png"
 keywords = ["Rhai", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -40,12 +42,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Rhai je součástí 7 mých veřejných repozitářů, od roku 2026 do 2026.
+Rhai je součástí 5 mých veřejných repozitářů, od roku 2026 do 2026.
 
-K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (3), [Inženýrství AI](@/projects/ai.cs.md) (2) a [Bezpečnost a OSINT](@/projects/security.cs.md) (2).
+K čemu to sloužilo: [Inženýrství AI](@/projects/ai.cs.md) (2), [Věda a vizualizace](@/projects/science.cs.md) (2) a [Bezpečnost a OSINT](@/projects/security.cs.md) (1).
 
-Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP; [weapon](@/work/weapon.cs.md): Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.
+Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [Grand Finale](@/work/grand-finale.cs.md): Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede; [Majordomus](@/work/prismatic-majordomus.cs.md): Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.
 
-7 z těchto projektů běží jako živé weby.
+5 z těchto projektů běží jako živé weby.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak Rhai používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje Rhai s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

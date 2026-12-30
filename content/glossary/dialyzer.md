@@ -14,6 +14,8 @@ seo_title = "Dialyzer (technology)"
 term = "dialyzer"
 kind = "technology"
 definition = "The static analysis tool of Erlang/OTP that finds type errors and dead code through success typing."
+how = "From the compiled code it infers what each function can accept and return, and reports only calls that can never succeed. It therefore needs no annotations, though declared types sharpen it. A table of known types of the libraries is computed once and stored."
+limits = "Silence is no proof: what might fail but could succeed is not reported. Messages are hard to read, and one mistake produces many. The first run takes minutes. The compiler of Elixir is gradually learning to do part of this itself."
 aliases = []
 reference = { title = "Erlang/OTP: Dialyzer", url = "https://www.erlang.org/doc/apps/dialyzer/dialyzer.html" }
 pages = ["work/job-processor.md"]

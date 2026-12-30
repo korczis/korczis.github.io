@@ -14,6 +14,8 @@ seo_title = "Tesla (technologie)"
 term = "tesla"
 kind = "technology"
 definition = "HTTP klient pro Elixir složený z middleware, s vyměnitelnými adaptéry."
+how = "Klient je seznam middlewarů, kterými projde každý požadavek: základní adresa, hlavičky, JSON, opakování, záznam. Samotné odeslání udělá adaptér na konci a v testu se nahradí mockem, aniž by se zbytek měnil."
+limits = "Výchozím adaptérem je klient zabudovaný v Erlangu a jeho staré výchozí ověřování certifikátů je důvod zvolit jiný. Pořadí middlewarů mění výsledek. Na jedno jednoduché volání stačí Req s menší přípravou."
 aliases = []
 reference = { title = "Tesla documentation", url = "https://hexdocs.pm/tesla/" }
 pages = ["work/distance-calculator.cs.md", "work/kuzu-ex.cs.md", "work/simple-geocoder.cs.md"]

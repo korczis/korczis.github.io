@@ -14,6 +14,8 @@ seo_title = "Koa (technology)"
 term = "koa"
 kind = "technology"
 definition = "A minimal Node.js web framework from the Express team, built on async middleware."
+how = "Every middleware is an async function that receives a context and a next function. Code before the call to next runs on the way in, code after it on the way out, so timing or error handling fits into one place around everything else."
+limits = "The core has no router and no body parser; each is a separate package to choose and keep updated. Forgetting to await next silently breaks the order. Its ecosystem is smaller than that of Express."
 aliases = []
 reference = { title = "Koa", url = "https://koajs.com/" }
 pages = ["work/brepta.md"]

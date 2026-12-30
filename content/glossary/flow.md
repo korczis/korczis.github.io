@@ -14,6 +14,8 @@ seo_title = "Flow (technology)"
 term = "flow"
 kind = "technology"
 definition = "A static type checker for JavaScript from Meta: type annotations checked before the code runs and stripped at build time."
+how = "Files marked with a comment are checked by a server that keeps the types of the project in memory and looks again only at what an edit affects. It follows how a value changes through conditions. A build step removes the annotations."
+limits = "Outside Meta nearly everyone chose TypeScript, so types for libraries and help are scarce. New versions often break existing code. It checks before the run and leaves nothing behind that would guard data coming from outside."
 aliases = []
 reference = { title = "Flow documentation", url = "https://flow.org/en/docs/" }
 pages = ["skills/chain-of-custody.md", "work/bcnode-old.md"]

@@ -14,6 +14,8 @@ seo_title = "scikit-learn (technologie)"
 term = "scikit-learn"
 kind = "technology"
 definition = "Knihovna Pythonu pro klasické strojové učení: klasifikace, regrese, shlukování a vyhodnocení modelů."
+how = "Každý model má stejné dvě metody: fit se učí z dat a predict odpovídá pro nová. Kroky, které data připravují, mají stejný tvar, takže je pipeline spojí s modelem do jednoho objektu a křížová validace celek zopakuje na různých rozděleních."
+limits = "Příprava dat před rozdělením prozradí odpověď testu a skóre pak lže; pipeline je tu od toho, aby tomu zabránila. Většina modelů nevyužije grafickou kartu a na hluboké sítě určená není. Uložený model je vázaný na verzi, která ho uložila."
 aliases = []
 reference = { title = "scikit-learn user guide", url = "https://scikit-learn.org/stable/user_guide.html" }
 pages = ["work/docker-datasciencetoolbox.cs.md"]

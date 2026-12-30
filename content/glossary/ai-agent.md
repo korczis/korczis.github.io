@@ -14,6 +14,8 @@ seo_title = "AI agent (concept)"
 term = "ai-agent"
 kind = "concept"
 definition = "A program that uses a language model to plan and act (edit code, run commands) toward a goal; Majordomus makes such agents prove their work."
+how = "The model gets a goal and a list of tools, chooses one step, sees what came back and decides on the next. The program around it runs the tools, limits what they may touch and stops when the goal is met or the budget is spent."
+limits = "Small errors add up over many steps, and the agent may report success that did not happen, so the result needs a check it cannot influence. Text it reads can contain instructions from strangers. Actions that cannot be undone belong to a person."
 aliases = []
 reference = { title = "Anthropic: building effective agents", url = "https://www.anthropic.com/research/building-effective-agents" }
 pages = ["_index.md", "about.md", "blog/a-receptionist-that-cites-and-waits.md", "blog/agents-that-leave-records.md", "blog/when-silence-means-consent.md", "cases/_index.md", "cases/real-estate.md", "hire-machines.md", "hire.md", "interfaces.md", "pf.md", "projects/_index.md", "projects/ai.md", "services/_index.md", "services/ai-engineering-governance.md", "services/decision-support-ai.md", "skills/_index.md", "skills/ai-transformation.md", "skills/llm-agents.md", "work/cognitive-reasoning.md", "work/edna.md", "work/llm.md", "work/prismatic-majordomus.md", "work/sig.md", "work/znojemska-trzni-ochrana.md"]

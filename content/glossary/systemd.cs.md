@@ -14,6 +14,8 @@ seo_title = "systemd (technologie)"
 term = "systemd"
 kind = "technology"
 definition = "Init systém a správce služeb většiny linuxových distribucí: jednotky, závislosti, časovače, logování (journald)."
+how = "Každá spravovaná věc je jednotka popsaná krátkým souborem: co spustit, po čem a co dělat při selhání. Každá služba běží ve vlastní řídicí skupině, takže se její potomci najdou a omezí společně. Výstup uchovává žurnál."
+limits = "Pořadí a závislost jsou dvě různá nastavení a vynechání jednoho způsobí start, který selže jen občas. Existuje jen na Linuxu. Kontejnery se bez něj obvykle obejdou, protože jediný proces uvnitř hlídá jejich běhové prostředí."
 aliases = []
 reference = { title = "systemd", url = "https://systemd.io/" }
 pages = ["work/microcrawler.cs.md", "work/waveglass.cs.md", "work/zlown.cs.md"]

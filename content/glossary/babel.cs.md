@@ -14,6 +14,8 @@ seo_title = "Babel (technologie)"
 term = "babel"
 kind = "technology"
 definition = "Kompilátor JavaScriptu, který přepisuje moderní syntaxi do kódu, kterému rozumějí starší prohlížeče a běhová prostředí."
+how = "Zdroj se rozebere na strom, doplňky přepíší jeho části a strom se vypíše jako kód. Preset vybere doplňky potřebné pro uvedené prohlížeče. Funkce, které starým prohlížečům chybějí, nejsou syntaxe a musí je dodat polyfilly."
+limits = "Typy odstraní bez kontroly. Míření na prohlížeče, které nikdo nepoužívá, kód zvětší a zpomalí. Dnešní prohlížeče umí téměř celý jazyk a zbytek udělají mnohem rychleji esbuild nebo SWC."
 aliases = []
 reference = { title = "Babel documentation", url = "https://babeljs.io/docs/" }
 pages = ["skills/chain-of-custody.cs.md", "skills/web-automation.cs.md", "work/babel-plugin-transform-graphql.cs.md", "work/bcnode-old.cs.md", "work/gooddata-proxy.cs.md", "work/microcrawler-browser.cs.md", "work/microcrawler-js.cs.md", "work/microcrawler-ng.cs.md", "work/peg-parser.cs.md"]

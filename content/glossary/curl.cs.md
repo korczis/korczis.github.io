@@ -14,6 +14,8 @@ seo_title = "curl (technologie)"
 term = "curl"
 kind = "technology"
 definition = "Nástroj příkazové řádky a knihovna (libcurl) pro přenos dat přes URL: HTTP, FTP a desítky dalších protokolů."
+how = "O protokolu rozhoduje adresa a volby mění požadavek: metodu, hlavičky, data. Nástroj je tenký obal nad knihovnou, která žije i v telefonech, autech a televizích. Podrobný režim vypíše každý odeslaný i přijatý řádek."
+limits = "Odpověď se stavem 404 je pro něj úspěch, pokud se nezadá volba fail, a skripty se tak tiše rozbíjejí. Heslo na příkazové řádce vidí i ostatní na stroji. Poslat stažený skript rovnou do shellu znamená spustit, co nikdo nečetl."
 aliases = ["libcurl"]
 reference = { title = "curl documentation", url = "https://curl.se/docs/" }
 pages = ["work/ctu-cz.cs.md", "work/grache-test.cs.md"]

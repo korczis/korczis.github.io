@@ -14,6 +14,8 @@ seo_title = "Mirror (koncept)"
 term = "mirror"
 kind = "concept"
 definition = "Repozitář, který kopíruje kód jiného projektu; tady se repozitář počítá za původní, jen když vlastník napsal aspoň polovinu jeho commitů."
+how = "Plánovaná úloha nebo háček kopíruje všechny větve a značky z jednoho místa na druhé, takže tutéž historii lze číst při výpadku prvního nebo na jiném serveru. Commity si nechávají jména, a proto se obě místa snadno porovnají."
+limits = "Kopíruje i chyby a mazání, takže sám o sobě není záloha. Úkoly a revize obvykle zůstanou na původním místě. Práci uloženou přímo do zrcadla přepíše další kopie."
 aliases = []
 reference = { title = "Git: mirroring a repository", url = "https://docs.github.com/en/repositories/creating-and-managing-repositories/duplicating-a-repository" }
 pages = ["_index.cs.md", "repositories/_index.cs.md", "work/_index.cs.md"]

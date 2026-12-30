@@ -14,6 +14,8 @@ seo_title = "Pydantic (technologie)"
 term = "pydantic"
 kind = "technology"
 definition = "Validace dat v Pythonu z typových anotací: modely, které vstup parsují, kontrolují a serializují."
+how = "Model je třída, jejíž anotovaná pole popisují očekávaná data. Při vytvoření instance se každá hodnota zkontroluje a převede. Chyba vypíše všechna špatná pole, ne jen první. Od verze 2 běží validace v jádru napsaném v Rustu."
+limits = "Ve výchozím nastavení převádí, kde to jde, takže text 12 projde jako číslo; přísný režim to vypne. Patří na okraje programu, kudy data přicházejí. Na obyčejné záznamy uvnitř stačí lehčí standardní dataclasses."
 aliases = []
 reference = { title = "Pydantic documentation", url = "https://docs.pydantic.dev/latest/" }
 pages = ["_index.cs.md"]

@@ -14,6 +14,8 @@ seo_title = "PNG (technology)"
 term = "png"
 kind = "technology"
 definition = "Portable Network Graphics: a lossless raster image format made of chunks, with DEFLATE compression and an alpha channel."
+how = "Each row of pixels is first replaced by differences from its neighbours, chosen among five filters, because differences compress better. The result is packed without loss. Every chunk has a checksum, and programs skip kinds of chunks they do not know."
+limits = "Photographs come out several times larger than in lossy formats. Drawings with few colours shrink a lot when saved with a palette. A screenshot may carry hidden text blocks, and cropping in some programs once left the removed part inside."
 aliases = []
 reference = { title = "W3C: PNG specification", url = "https://www.w3.org/TR/png/" }
 pages = ["pf.md", "work/big-png.md", "work/social-icons.md"]

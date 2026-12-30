@@ -14,6 +14,8 @@ seo_title = "Amazon Web Services"
 term = "aws"
 kind = "technology"
 definition = "Amazon's cloud platform: compute (EC2, Lambda), storage (S3), DNS (Route 53) and hundreds of managed services behind one API."
+how = "Each service is an interface over HTTPS, and every call is signed and checked against policies that say who may do what with which thing. Regions are separate, and each has several independent data centres. Payment follows use, by the second or the gigabyte."
+limits = "A forgotten resource goes on costing, and moving data out is paid for. Policies are hard to write tightly, and most leaks come from a wrong setting rather than a break-in. The more special services one uses, the harder it is to leave."
 aliases = ["Amazon Web Services", "AWS EC2", "AWS Route 53", "AWS Lambda", "AWS CLI", "Amazon S3"]
 reference = { title = "AWS documentation", url = "https://docs.aws.amazon.com/" }
 pages = ["work/apollon.md", "work/aws-lambda-docker.md", "work/cluster.md", "work/grache.md", "work/magicbiz.md"]

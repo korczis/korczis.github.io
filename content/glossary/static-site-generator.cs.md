@@ -14,6 +14,8 @@ seo_title = "Generátor statických webů (koncept)"
 term = "static-site-generator"
 kind = "concept"
 definition = "Program, který z obsahu a šablon vyrobí hotové soubory ještě před návštěvou, takže web nepotřebuje serverový kód."
+how = "Všechny stránky se vykreslí jednou, před zveřejněním, z textu, dat a šablon. Výsledkem je složka, kterou doručí každý souborový server. Protože sestavení vidí celý web, umí zkontrolovat odkazy a spočítat přehledy napříč stránkami."
+limits = "Oprava se objeví až po dalším sestavení. Hledání, formuláře a cokoli osobního potřebuje skript v prohlížeči nebo vnější službu. U desítek tisíc stránek se pomalou částí stane samo sestavení."
 aliases = []
 reference = { title = "Static site generator (Wikipedia)", url = "https://en.wikipedia.org/wiki/Static_site_generator" }
 pages = ["_index.cs.md", "blog/a-count-that-agrees-with-its-word.cs.md", "blog/daily-bilingual-blog.cs.md", "blog/one-paragraph-on-sixty-pages.cs.md", "blog/the-build-nobody-tested.cs.md", "blog/the-checker-that-read-another-source.cs.md", "blog/the-pages-nobody-could-reach.cs.md", "projects/web.cs.md", "work/annasabatova-cz.cs.md", "work/apollocrawler-github-io.cs.md", "work/craftsmen.cs.md", "work/korczis-com.cs.md", "work/korczis-github-com.cs.md", "work/korczis-github-io.cs.md", "work/korczis-gitlab-io.cs.md", "work/microscratch-react.cs.md", "work/microscratch.cs.md", "work/nestravenkam.cs.md", "work/nette-benchmark.cs.md", "work/pavian-eu.cs.md", "work/the-scratch.cs.md", "work/tosh.cs.md", "work/u-tygra.cs.md", "work/web-spa.cs.md"]

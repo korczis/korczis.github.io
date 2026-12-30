@@ -14,6 +14,8 @@ seo_title = "R (programming language)"
 term = "r"
 kind = "language"
 definition = "A language and environment for statistics and data analysis, with plotting and a large library of statistical methods."
+how = "Its basic value is a vector, so a function applies to a whole column at once. Data frames hold tables, a formula describes a model by naming its variables, and packages from one curated archive add methods, often written by their authors."
+limits = "Data is held in memory and copied more often than one expects. The language grew over decades, and there are several ways to do everything. A method is easy to run and just as easy to misuse; it will not say that its assumptions fail."
 aliases = []
 reference = { title = "The R Project", url = "https://www.r-project.org/about.html" }
 pages = ["projects/data.md", "work/apollo-box.md", "work/datascience.md", "work/zeman-ucet.md"]

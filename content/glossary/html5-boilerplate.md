@@ -14,6 +14,8 @@ seo_title = "HTML5 Boilerplate (technology)"
 term = "html5-boilerplate"
 kind = "technology"
 definition = "A front-end starter template: a tested baseline of HTML, CSS defaults and server configuration for a new site."
+how = "It is a folder to copy: a page with well chosen tags in its head, a base style that evens out browsers, a style for print and configuration for servers with compression, caching and security headers. The comments explain each decision."
+limits = "It holds no components or design, and it does not update a project already started. Part of it answered troubles of browsers now gone. Today it serves more as a list to compare with than as a start."
 aliases = []
 reference = { title = "HTML5 Boilerplate", url = "https://html5boilerplate.com/" }
 pages = ["work/annasabatova-cz.md", "work/nestravenkam.md"]

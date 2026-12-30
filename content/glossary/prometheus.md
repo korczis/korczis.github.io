@@ -14,6 +14,8 @@ seo_title = "Prometheus (technology)"
 term = "prometheus"
 kind = "technology"
 definition = "A monitoring system and time-series database: it scrapes metrics over HTTP, stores them and evaluates queries and alerts in PromQL."
+how = "Every few seconds the server asks each program for its current numbers and stores them as series named by labels. A counter only grows, and its speed is computed when asking. Rules watch the same data and hand alerts to a separate part that groups and sends them."
+limits = "A label with many values, such as a user's identifier, makes millions of series and fills the memory. Between two readings it sees nothing, so it is no basis for billing. Long history needs another store, such as Thanos or Mimir."
 aliases = []
 reference = { title = "Prometheus documentation", url = "https://prometheus.io/docs/introduction/overview/" }
 pages = ["work/bcnode-extra-scripts.md", "work/cluster-kubernetes.md"]

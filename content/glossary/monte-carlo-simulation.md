@@ -14,6 +14,8 @@ seo_title = "Monte Carlo simulation (concept)"
 term = "monte-carlo-simulation"
 kind = "concept"
 definition = "Estimating an uncertain outcome by sampling its inputs many times and reading the distribution of the results."
+how = "Each uncertain input gets a distribution instead of one number. The model is computed thousands of times with values drawn from them, and the results form a distribution of their own, from which a median and a chance of loss can be read. A fixed seed makes it repeatable."
+limits = "The error falls with the square root of the number of runs: ten times more precision costs a hundred times more work. Inputs that move together must be drawn together. A wrong assumption is not averaged away, it only looks exact."
 aliases = ["Monte Carlo"]
 reference = { title = "Wikipedia: Monte Carlo method", url = "https://en.wikipedia.org/wiki/Monte_Carlo_method" }
 pages = ["blog/perfect-recall-on-five-punches.md", "blog/the-maze-that-filtered-itself-slow.md", "services/m-and-a.md"]

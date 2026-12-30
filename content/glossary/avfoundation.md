@@ -14,6 +14,8 @@ seo_title = "AVFoundation (technology)"
 term = "avfoundation"
 kind = "technology"
 definition = "Apple's framework for time-based media: camera capture, audio and video playback, recording and editing."
+how = "A capture session connects inputs, such as a camera, to outputs, such as a file or a stream of frames. A player follows an item along its timeline, and a composition joins pieces of several recordings without rewriting them."
+limits = "Work happens on background queues, and touching the interface from there is a common crash. The user must grant access to the camera and microphone, with a reason the app states. It handles formats Apple supports; for the rest people reach for FFmpeg."
 aliases = []
 reference = { title = "AVFoundation documentation", url = "https://developer.apple.com/documentation/avfoundation" }
 pages = ["work/minervaeye.md", "work/readingphonenumbersinrealtime.md"]

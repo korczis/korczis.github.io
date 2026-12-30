@@ -14,6 +14,8 @@ seo_title = "Git (technologie)"
 term = "git"
 kind = "technology"
 definition = "Distribuovaný systém správy verzí: každý klon drží celou historii commitů, větví a tagů."
+how = "Soubory, složky i commity jsou objekty uložené pod otiskem obsahu a větev je soubor s jedním takovým otiskem. Slučování porovná dvě verze s jejich společným předkem. Co se omylem odstraní, obvykle zůstává týdny v místním záznamu."
+limits = "Velké binární soubory ho zatěžují a práva jen k části repozitáře nezná. Přepsání sdílené historie rozbije práci ostatních. Sloučení bez konfliktu znamená jen to, že se změnily různé řádky; výsledek může být přesto rozbitý."
 aliases = ["Git submodules"]
 reference = { title = "Git documentation", url = "https://git-scm.com/doc" }
 pages = ["blog/ask-git-before-the-api.cs.md", "blog/the-build-nobody-tested.cs.md", "blog/the-lock-that-forgot-who-was-alive.cs.md", "work/datasciencecoursera.cs.md", "work/generator-the-scratch.cs.md", "work/prismatic-majordomus.cs.md", "work/skull.cs.md", "work/zdeny-docker.cs.md"]

@@ -14,6 +14,8 @@ seo_title = "Static site generator (concept)"
 term = "static-site-generator"
 kind = "concept"
 definition = "A program that turns content and templates into plain files before anyone visits, so the site needs no server code."
+how = "All pages are rendered once, before publishing, from text, data and templates. The result is a folder that any file server or content network can deliver. Because the build sees the whole site, it can check links and compute lists across pages."
+limits = "A correction appears only after the next build. Search, forms and anything personal need a script in the browser or an outside service. With tens of thousands of pages the build itself becomes the slow part."
 aliases = []
 reference = { title = "Static site generator (Wikipedia)", url = "https://en.wikipedia.org/wiki/Static_site_generator" }
 pages = ["_index.md", "blog/a-count-that-agrees-with-its-word.md", "blog/daily-bilingual-blog.md", "blog/one-paragraph-on-sixty-pages.md", "blog/the-build-nobody-tested.md", "blog/the-checker-that-read-another-source.md", "blog/the-pages-nobody-could-reach.md", "projects/web.md", "work/annasabatova-cz.md", "work/apollocrawler-github-io.md", "work/craftsmen.md", "work/korczis-com.md", "work/korczis-github-com.md", "work/korczis-github-io.md", "work/korczis-gitlab-io.md", "work/microscratch-react.md", "work/microscratch.md", "work/nestravenkam.md", "work/nette-benchmark.md", "work/pavian-eu.md", "work/the-scratch.md", "work/tosh.md", "work/u-tygra.md", "work/web-spa.md"]

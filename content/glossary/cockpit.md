@@ -14,6 +14,8 @@ seo_title = "Cockpit (technology)"
 term = "cockpit"
 kind = "technology"
 definition = "A web console for Linux servers: services, logs, storage, networking and containers administered from the browser."
+how = "The page talks through a small web service to a bridge process that runs under the signed-in user and calls the same interfaces as the command line, systemd above all. It keeps no state of its own, so changes made in a terminal show up at once."
+limits = "It manages one machine at a time and records nothing that could be repeated elsewhere; that is the work of Ansible. Its port should not face the internet without protection. History of metrics needs an extra package."
 aliases = []
 reference = { title = "Cockpit project", url = "https://cockpit-project.org/" }
 pages = ["skills/ai-transformation.md", "work/server-archlinux.md", "work/server-atomic.md"]

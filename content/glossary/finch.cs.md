@@ -14,6 +14,8 @@ seo_title = "Finch (technologie)"
 term = "finch"
 kind = "technology"
 definition = "Rychlý HTTP klient pro Elixir s poolem spojení, postavený na Mint a NimblePool."
+how = "Pro každou kombinaci protokolu, serveru a portu drží vlastní zásobu spojení, spuštěnou pod supervizorem aplikace. Proces, který posílá požadavek, si spojení vezme a čte sám, takže se data nekopírují přes prostředníka."
+limits = "Záměrně je nízko: neopakuje požadavky, nedekóduje a nesleduje přesměrování. Většina aplikací ho používá přes Req, který to přidá. Velikost zásoby chce rozmyslet, když jeden pomalý server může držet všechna spojení."
 aliases = []
 reference = { title = "Finch on HexDocs", url = "https://hexdocs.pm/finch/Finch.html" }
 pages = ["work/prismatic.cs.md"]

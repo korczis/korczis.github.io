@@ -14,10 +14,12 @@ seo_title = "Open Graph (concept)"
 term = "open-graph"
 kind = "concept"
 definition = "Meta tags that tell social networks how to preview a link: title, description and image."
+how = "A service that receives a link downloads the page, reads the meta tags in its head and builds a card from the title, the description and the image. It does not run scripts, so the tags must be in the HTML the server sends. The picture is usually 1200 by 630 pixels."
+limits = "Cards are cached, so a corrected image can show the old one for days. Each network crops and trims differently, and some ignore the tags altogether. The image address must be complete, not relative."
 aliases = []
 reference = { title = "ogp.me", url = "https://ogp.me/" }
-pages = ["_index.md", "blog/daily-bilingual-blog.md", "hire-machines.md", "pf.md", "quality.md"]
-related = ["json-ld", "ai-agent", "front-matter", "majordomus", "apache-echarts", "commit", "i18n", "repository"]
+pages = ["_index.md", "academy/picture-from-text.md", "blog/daily-bilingual-blog.md", "hire-machines.md", "pf.md", "quality.md"]
+related = ["json-ld", "ai-agent", "front-matter", "majordomus", "apache-echarts", "commit", "i18n", "markdown"]
 og_title = "Open Graph: glossary"
 og_image = "og/glossary-open-graph.png"
 keywords = ["Open Graph", "Concept", "Glossary", "Tomas Korcak"]

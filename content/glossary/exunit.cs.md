@@ -14,6 +14,8 @@ seo_title = "ExUnit (technologie)"
 term = "exunit"
 kind = "technology"
 definition = "Vestavěný testovací framework Elixiru: testovací případy, aserce, asynchronní testy a doctesty."
+how = "Každý test běží ve vlastním procesu, takže co spustí, to se po něm uklidí. Makro assert vidí celý výraz a při neshodě vypíše obě strany. Moduly označené jako async běží souběžně a doctesty spouštějí příklady přímo z dokumentace."
+limits = "Souběh je bezpečný jen pro testy, které nesdílejí nic globálního, třeba pojmenovaný proces nebo nastavení aplikace. Mocky záměrně nemá; místo nich se předává chování zvenku. Generované vstupy dodává samostatná knihovna StreamData."
 aliases = []
 reference = { title = "ExUnit on HexDocs", url = "https://hexdocs.pm/ex_unit/ExUnit.html" }
 pages = ["work/skull-elixir.cs.md"]

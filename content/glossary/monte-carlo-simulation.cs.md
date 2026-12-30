@@ -14,6 +14,8 @@ seo_title = "Monte Carlo simulation (koncept)"
 term = "monte-carlo-simulation"
 kind = "concept"
 definition = "Odhad nejistého výsledku opakovaným vzorkováním vstupů a čtením rozdělení výsledků."
+how = "Každý nejistý vstup dostane místo jednoho čísla rozdělení. Model se spočítá tisíckrát s hodnotami z nich vylosovanými a výsledky tvoří vlastní rozdělení, ze kterého se čte medián i pravděpodobnost ztráty. Pevné semínko výpočet zopakuje."
+limits = "Chyba klesá s odmocninou počtu běhů: desetkrát větší přesnost stojí stokrát víc práce. Vstupy, které se hýbou společně, se musí i losovat společně. Špatný předpoklad se nezprůměruje, jen vypadá přesně."
 aliases = ["Monte Carlo"]
 reference = { title = "Wikipedia: Monte Carlo method", url = "https://en.wikipedia.org/wiki/Monte_Carlo_method" }
 pages = ["blog/perfect-recall-on-five-punches.cs.md", "blog/the-maze-that-filtered-itself-slow.cs.md", "services/m-and-a.cs.md"]

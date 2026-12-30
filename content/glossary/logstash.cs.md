@@ -14,6 +14,8 @@ seo_title = "Logstash (technologie)"
 term = "logstash"
 kind = "technology"
 definition = "Ingestní pipeline stacku Elastic: čte logy a události, parsuje je a obohacuje a posílá je do Elasticsearch nebo jinam."
+how = "Pipeline má tři části: vstupy čtou události, filtry je rozebírají a doplňují, výstupy je posílají dál. Jazyk vzorů grok udělá z řádku textu pojmenovaná pole. Fronta na disku podrží události, když příjemce neběží."
+limits = "Běží na stroji Javy a zabere stovky megabajtů, takže na serverech stojí lehčí sběrače, jako je Filebeat. Řádek, na který nesedí žádný vzor, se jen označí jako nepovedený; tu značku musí někdo hlídat. Složité vzory jsou pomalé."
 aliases = []
 reference = { title = "Logstash reference", url = "https://www.elastic.co/guide/en/logstash/current/index.html" }
 pages = ["work/server-ansible.cs.md", "work/test-elixir.cs.md"]

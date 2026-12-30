@@ -14,6 +14,8 @@ seo_title = "CSV (technologie)"
 term = "csv"
 kind = "technology"
 definition = "Hodnoty oddělené čárkou: tabulka jako prostý text, jeden záznam na řádek, běžný formát datových exportů a otevřených dat."
+how = "Každý řádek je záznam a pole odděluje čárka. Pole s čárkou, uvozovkou nebo koncem řádku se dá do uvozovek a uvozovka uvnitř se zdvojí. První řádek často jmenuje sloupce. Číst lze řádek po řádku."
+limits = "Typy ani kódování nezapisuje, takže úvodní nula zmizí a diakritika se rozbije. Český Excel čeká středník, protože čárka patří desetinným číslům. Pole začínající rovnítkem se v tabulkovém programu může spustit jako vzorec."
 aliases = ["csv"]
 reference = { title = "RFC 4180: Common Format for CSV Files", url = "https://www.rfc-editor.org/rfc/rfc4180" }
 pages = ["skills/change-monitoring.cs.md", "work/ctu-cz.cs.md", "work/distance-calculator.cs.md", "work/gooddata-lcm-tool.cs.md", "work/simple-geocoder.cs.md", "work/sli2dli.cs.md", "work/streamflow.cs.md", "work/zeman-ucet.cs.md"]

@@ -14,6 +14,8 @@ seo_title = "EEx and HEEx (programming language)"
 term = "eex"
 kind = "language"
 definition = "Elixir's embedded templates: EEx puts Elixir in text, HEEx in HTML that Phoenix LiveView checks and renders."
+how = "A template is compiled into an Elixir function, not read at run time. In HEEx the markup is parsed, so an unclosed tag stops compilation, values are escaped, and the static parts are separated from the changing ones, which lets LiveView send only the latter."
+limits = "Plain EEx escapes nothing and must not produce HTML from what a visitor typed. Logic inside a template is hard to test, so it belongs in a component function. A variable computed in the template defeats the tracking of changes."
 aliases = ["HTML+EEX", "EEx", "HEEx"]
 reference = { title = "Phoenix.Component and HEEx", url = "https://hexdocs.pm/phoenix_live_view/Phoenix.Component.html" }
 pages = ["work/korczis-gitlab-io.md", "work/rustler-mix.md", "work/simple-geocoder.md", "work/the-psycho.md"]

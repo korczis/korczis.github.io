@@ -14,6 +14,8 @@ seo_title = "OpenSCAD (programovací jazyk)"
 term = "openscad"
 kind = "language"
 definition = "Jazyk pro pevné 3D modely popsané kódem: tvary skládané sjednocením, rozdílem a transformacemi, připravené pro 3D tisk."
+how = "Moduly volají další moduly a výsledkem je strom tvarů s operacemi nad nimi. Náhled rychle nakreslí přibližný obraz, plné vykreslení spočítá přesné těleso a exportuje ho. Parametry nahoře udělají z jednoho souboru celou rodinu dílů."
+limits = "Proměnná nemůže změnit hodnotu, což programátory překvapí. Zaoblené hrany jsou pracné a počítají se pomalu. Na modelované tvary nebo výkresy s kótami se hodí jiné programy."
 aliases = []
 reference = { title = "OpenSCAD documentation", url = "https://openscad.org/documentation.html" }
 pages = ["projects/tools.cs.md", "work/3d-print.cs.md"]

@@ -14,6 +14,8 @@ seo_title = "pandas (technology)"
 term = "pandas"
 kind = "technology"
 definition = "The Python library for tabular data: data frames to load, clean, join, group and summarise datasets."
+how = "A data frame is a set of typed columns that share an index of row labels. Operations work on whole columns, and two tables line up by labels, not by position. Grouping splits the rows, computes for each part and puts the answers together."
+limits = "Data must fit in memory, often several times over. A loop over rows is slow and usually a sign of a missed column operation. A missing value can silently turn whole numbers into decimals. For larger data people move to Polars or DuckDB."
 aliases = []
 reference = { title = "pandas documentation", url = "https://pandas.pydata.org/docs/" }
 pages = ["work/apollo-box.md", "work/docker-datasciencetoolbox.md"]

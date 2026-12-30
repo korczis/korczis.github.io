@@ -14,6 +14,8 @@ seo_title = "Mnesia (technologie)"
 term = "mnesia"
 kind = "technology"
 definition = "Distribuovaná databáze vestavěná v Erlang/OTP: tabulky erlangových termů v paměti nebo na disku, replikované mezi uzly s transakcemi."
+how = "Tabulky žijí ve stejném virtuálním stroji jako program a drží běžné erlangové hodnoty, takže čtení nepotřebuje převod ani síť. Transakce si bere zámky na všech uzlech s kopií. Každá tabulka je na každém uzlu v paměti, na disku, nebo v obojím."
+limits = "Když se síť rozdělí, obě poloviny pokračují a jejich data se musí srovnat ručně. Tabulky uložené jen na disku jsou bez dělení omezené na dva gigabajty. Hodí se na nastavení a relace v jednom clusteru, ne na rostoucí archiv."
 aliases = []
 reference = { title = "Erlang/OTP: Mnesia user's guide", url = "https://www.erlang.org/doc/apps/mnesia/mnesia_overview.html" }
 pages = ["work/edna.cs.md"]

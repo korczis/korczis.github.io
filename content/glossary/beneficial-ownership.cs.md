@@ -14,6 +14,8 @@ seo_title = "Skutečné vlastnictví (koncept)"
 term = "beneficial-ownership"
 kind = "concept"
 definition = "Fyzická osoba, která firmu v konečném důsledku vlastní nebo ovládá, často za vrstvami dalších firem; odhalí ji rejstříky a řetězce podílů."
+how = "Podíly se sledují vzhůru, firmu po firmě. Procenta se podél každé cesty násobí a cesty, které končí u téže osoby, se sečtou. Evropská pravidla vycházejí z 25 procent, ovládat firmu ale lze i hlasy, smlouvou nebo právem jmenovat vedení."
+limits = "Rejstříky zapisují, co kdo ohlásil, a na místě vlastníka může stát nastrčená osoba nebo svěřenský fond. Přístup se liší podle země a po rozsudku Soudního dvora EU z roku 2022 se zúžil. Chybějící vlastník je zjištění k vysvětlení, ne prázdné pole."
 aliases = []
 reference = { title = "FATF: beneficial ownership", url = "https://www.fatf-gafi.org/en/topics/beneficial-ownership.html" }
 pages = ["services/_index.cs.md", "services/compliance-screening.cs.md", "services/digital-investigation.cs.md", "services/due-diligence.cs.md", "services/m-and-a.cs.md", "skills/_index.cs.md", "skills/ownership-analysis.cs.md"]

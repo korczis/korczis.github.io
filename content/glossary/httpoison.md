@@ -14,6 +14,8 @@ seo_title = "HTTPoison (technology)"
 term = "httpoison"
 kind = "technology"
 definition = "An HTTP client for Elixir built on hackney."
+how = "It wraps the Erlang client hackney in functions named after the HTTP methods, each returning an ok or an error tuple. A module can use it as a base and override how addresses, headers or bodies are processed."
+limits = "JSON is not decoded, and a response with status 500 still counts as ok, because the request itself succeeded. Connections come from a shared default pool that can run out under load. New Elixir projects mostly choose Req."
 aliases = []
 reference = { title = "HTTPoison documentation", url = "https://hexdocs.pm/httpoison/" }
 pages = ["work/gooddata-graphql.md", "work/hydra.md", "work/microcrawler-elixir.md"]

@@ -14,6 +14,8 @@ seo_title = "Homebrew (technology)"
 term = "homebrew"
 kind = "technology"
 definition = "The package manager for macOS (and Linux): formulae and casks that install command-line tools and applications."
+how = "A formula is a short Ruby file with the address, the checksum and the steps to build. Usually a finished build is downloaded instead and unpacked into a folder of its own, and links in a common folder make it available. A file can list everything a machine should have."
+limits = "It installs the newest version and an old one is hard to get, so a project should not rely on it for exact versions. An upgrade can take away a library that another program used. Foreign taps run code from people nobody has checked."
 aliases = []
 reference = { title = "Homebrew documentation", url = "https://docs.brew.sh/" }
 pages = ["work/bcnode-extra-scripts.md", "work/home.md"]

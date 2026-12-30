@@ -14,6 +14,8 @@ seo_title = "VirtualBox (technologie)"
 term = "virtualbox"
 kind = "technology"
 definition = "Open-source hypervizor Oraclu pro desktopové stroje: virtuální stroje pro vývoj a testování, často řízené Vagrantem."
+how = "Hypervizor spouští celý hostovaný systém s podporou virtualizace v procesoru a dává mu napodobené disky, síťové karty a obrazovku. Snímek uloží stav, ke kterému se lze vrátit. Všechno jde ovládat i z příkazové řádky."
+limits = "Sdílené složky a grafika jsou pomalé. Podpora Maců s čipy Applu přišla pozdě a systém pro Intel na nich neběží. Rozšiřující balíček má vlastní licenci, zdarma jen pro osobní použití."
 aliases = []
 reference = { title = "VirtualBox manual", url = "https://www.virtualbox.org/manual/" }
 pages = ["work/k8s-orbis-pictus.cs.md", "work/server-archlinux.cs.md"]

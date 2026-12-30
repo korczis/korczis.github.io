@@ -14,6 +14,8 @@ seo_title = "Graphviz (technology)"
 term = "graphviz"
 kind = "technology"
 definition = "Graph visualisation software: the DOT language describes nodes and edges, and layout engines draw them."
+how = "The text lists nodes and edges, and the chosen engine finds positions. The one called dot puts directed graphs into ranks and orders each rank to cross few lines; neato treats edges as springs. The result is written as SVG, PDF or an image."
+limits = "Fine control over a position is a struggle against the algorithm. Beyond a few hundred nodes the picture is correct and unreadable. It draws a still image; exploring a graph needs a library in the browser."
 aliases = []
 reference = { title = "Graphviz documentation", url = "https://graphviz.org/documentation/" }
 pages = ["work/dj-schnapps.md"]

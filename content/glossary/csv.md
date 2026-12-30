@@ -14,6 +14,8 @@ seo_title = "CSV (technology)"
 term = "csv"
 kind = "technology"
 definition = "Comma-separated values: a table as plain text, one record per line, the common format of data exports and open data."
+how = "Each line is a record and a comma separates its fields. A field that contains a comma, a quote or a new line is put in quotes, and a quote inside is doubled. The first line often names the columns. Rows can be read one by one."
+limits = "Neither types nor encoding are recorded, so a leading zero disappears and accents break. Czech Excel expects a semicolon, since the comma belongs to decimals. A field that begins with an equals sign can run as a formula in a spreadsheet."
 aliases = ["csv"]
 reference = { title = "RFC 4180: Common Format for CSV Files", url = "https://www.rfc-editor.org/rfc/rfc4180" }
 pages = ["skills/change-monitoring.md", "work/ctu-cz.md", "work/distance-calculator.md", "work/gooddata-lcm-tool.md", "work/simple-geocoder.md", "work/sli2dli.md", "work/streamflow.md", "work/zeman-ucet.md"]

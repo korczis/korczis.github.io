@@ -14,6 +14,8 @@ seo_title = "Next.js (technologie)"
 term = "nextjs"
 kind = "technology"
 definition = "Framework pro React, který stránky renderuje předem; statický export jsou obyčejné soubory, které obslouží jakýkoli hosting bez vlastního serveru."
+how = "Adresy určují složky. Komponenty běží ve výchozím stavu na serveru a posílají hotové HTML; ty označené pro klienta pošlou i svůj kód a ožijí v prohlížeči. Stránka se může vykreslit při sestavení, na požádání, nebo znovu po dané době."
+limits = "Několik vrstev ukládání se ovlivňuje a zastaralá data se těžko vysvětlují. Statický export se vzdá všeho, co potřebuje server. Pravidla se mezi hlavními verzemi hodně změnila, takže rada musí odpovídat verzi."
 aliases = ["NextJS"]
 reference = { title = "Next.js documentation", url = "https://nextjs.org/docs" }
 pages = ["projects/systems.cs.md", "work/homenet-public.cs.md"]

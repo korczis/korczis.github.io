@@ -14,6 +14,8 @@ seo_title = "superagent (technology)"
 term = "superagent"
 kind = "technology"
 definition = "A small HTTP client for Node.js and browsers with a chainable API for requests, headers and responses."
+how = "A call starts with the method and address, then query, headers and body are chained on, and awaiting the chain sends it. The answer is parsed by its content type. A status of 400 or above is thrown as an error. Plugins add caching or prefixes."
+limits = "Browsers and Node now both have fetch built in, so the reason to add a client is smaller. There is no time limit unless you set one. It is still met often in tests, under the library supertest."
 aliases = []
 reference = { title = "superagent documentation", url = "https://ladjs.github.io/superagent/" }
 pages = ["work/microcrawler-js.md", "work/microcrawler-ng.md"]

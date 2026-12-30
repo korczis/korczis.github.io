@@ -14,6 +14,8 @@ seo_title = "Req (technology)"
 term = "req"
 kind = "technology"
 definition = "A batteries-included HTTP client for Elixir on Finch, with retries, decoding and composable steps."
+how = "A request is a struct that passes through a list of steps before it is sent and another after the answer arrives. Decompressing, decoding JSON, following redirects and repeating a failed safe request are such steps, on by default, and a plugin adds more."
+limits = "Defaults that help in a script can surprise in a service: retries make a slow failure slower. The order of steps matters when a plugin signs the request. For full control over connections, Finch underneath is used directly."
 aliases = []
 reference = { title = "Req on HexDocs", url = "https://hexdocs.pm/req/Req.html" }
 pages = ["work/prismatic.md"]

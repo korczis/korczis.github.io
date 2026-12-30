@@ -14,6 +14,8 @@ seo_title = "Finch (technology)"
 term = "finch"
 kind = "technology"
 definition = "A fast HTTP client for Elixir with connection pools, built on Mint and NimblePool."
+how = "It keeps a separate pool of connections for every scheme, host and port, started under the application's supervisor. The process that makes a request takes a connection and does the reading itself, so data is not copied through a middleman."
+limits = "It is deliberately low level: no retries, no decoding, no redirects. Most applications use it through Req, which adds those. Pool sizes need thought when one slow host could hold every connection."
 aliases = []
 reference = { title = "Finch on HexDocs", url = "https://hexdocs.pm/finch/Finch.html" }
 pages = ["work/prismatic.md"]

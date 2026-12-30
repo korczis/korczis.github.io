@@ -14,6 +14,8 @@ seo_title = "Attack surface (concept)"
 term = "attack-surface"
 kind = "concept"
 definition = "Everything of an organisation an attacker can reach from the internet: domains, servers, services, certificates and leaked credentials."
+how = "Mapping starts from known names and follows certificates, name records and address ranges to what else belongs to the same owner. Each thing found is described: what runs there, which version, who looks after it. Repeating it shows what has appeared since."
+limits = "The forgotten server is the dangerous one, and it is missing from every list. Reading public records is one thing; probing someone's machines needs their consent. A long list of findings helps nobody until it is ranked."
 aliases = []
 reference = { title = "OWASP: attack surface analysis", url = "https://cheatsheetseries.owasp.org/cheatsheets/Attack_Surface_Analysis_Cheat_Sheet.html" }
 pages = ["blog/the-gate-that-demanded-the-leak.md", "services/_index.md", "services/attack-surface.md", "services/digital-forensics.md", "services/digital-investigation.md", "skills/_index.md", "skills/infrastructure-osint.md"]

@@ -14,6 +14,8 @@ seo_title = "VirtualBox (technology)"
 term = "virtualbox"
 kind = "technology"
 definition = "Oracle's open-source hypervisor for desktop machines: virtual machines for development and testing, often driven by Vagrant."
+how = "The hypervisor runs a whole guest system on the processor's virtualisation features and gives it imitated disks, network cards and a screen. A snapshot saves the state so that it can be returned to. Everything can be driven from the command line."
+limits = "Shared folders and graphics are slow. Support for Macs with Apple chips came late, and an Intel system does not run on them. The extension pack has a licence of its own, free only for personal use."
 aliases = []
 reference = { title = "VirtualBox manual", url = "https://www.virtualbox.org/manual/" }
 pages = ["work/k8s-orbis-pictus.md", "work/server-archlinux.md"]

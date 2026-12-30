@@ -14,6 +14,8 @@ seo_title = "React (technologie)"
 term = "react"
 kind = "technology"
 definition = "JavaScriptová knihovna pro uživatelská rozhraní skládaná z komponent, které se překreslují podle stavu."
+how = "Komponenta je funkce z dat na popis obrazovky. Když se změní její stav, proběhne znovu, nový popis se porovná se starým a na stránku se dostanou jen rozdíly. Hooky drží stav mezi běhy podle pořadí."
+limits = "Obvyklým zdrojem chyb jsou efekty: běží příliš často nebo čtou starou hodnotu. Směrování, formuláře a načítání dat jsou odjinud. Na stránce, která hlavně ukazuje text, stojí skript víc, než přinese."
 aliases = ["React.js"]
 reference = { title = "react.dev", url = "https://react.dev/learn" }
 pages = ["projects/systems.cs.md", "work/gooddata-graphql.cs.md", "work/gooddata-proxy.cs.md", "work/homenet-public.cs.md", "work/maze.cs.md", "work/microscratch-react.cs.md", "_index.cs.md"]

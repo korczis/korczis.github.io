@@ -14,6 +14,8 @@ seo_title = "PostGIS (technologie)"
 term = "postgis"
 kind = "technology"
 definition = "Prostorové rozšíření PostgreSQL: body, tvary a geografické dotazy v SQL."
+how = "Tvary se ukládají do sloupců vlastního typu spolu se souřadnicovým systémem. Index nad ohraničujícími obdélníky rychle najde kandidáty a pak rozhodne přesná geometrie. Dotaz na všechno do 500 metrů je jeden řádek SQL."
+limits = "Typ geometry počítá v rovině, takže vzdálenost ve stupních nic neznamená; typ geography měří na zeměkouli a je pomalejší. Míchání souřadnicových systémů odmítne, jen když jsou uvedené. Neplatné polygony vedou k chybám nebo špatným plochám."
 aliases = []
 reference = { title = "postgis.net", url = "https://postgis.net/" }
 pages = ["projects/data.cs.md", "services/interactive-data-products.cs.md", "skills/geospatial-analysis.cs.md", "work/crisis-map.cs.md", "work/docks.cs.md", "work/esri.cs.md"]

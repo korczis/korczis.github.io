@@ -14,6 +14,8 @@ seo_title = "C++ (programming language)"
 term = "cpp"
 kind = "language"
 definition = "C with classes, templates and abstractions that cost nothing at run time; used where speed matters."
+how = "An object acquires what it needs when it is created and releases it when it leaves scope, so memory, files and locks are cleaned up in order. Templates are filled in during compilation, one version for every type used."
+limits = "It is among the largest languages, with old and new ways side by side. A reference to something already gone still compiles. There is no single build system or package manager, and compile times are long."
 aliases = ["C++11"]
 reference = { title = "cppreference.com", url = "https://en.cppreference.com/" }
 pages = ["projects/learning.md", "projects/science.md", "projects/security.md", "projects/tools.md", "work/algorithms-ruby.md", "work/algorithms.md", "work/happ.md", "work/icave.md", "work/nosqlight.md", "work/peacemaker.md", "work/skull-cpp.md", "work/skull-emscripten.md"]

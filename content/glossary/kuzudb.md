@@ -14,6 +14,8 @@ seo_title = "KuzuDB (technology)"
 term = "kuzudb"
 kind = "technology"
 definition = "An embedded graph database with Cypher queries and columnar storage, built for analytical queries over large graphs."
+how = "The database is a library inside the program. Nodes and relations have declared types and are stored by columns, with lists of neighbours kept sorted. A query over many steps is computed on whole blocks of values and avoids building long intermediate results."
+limits = "The company behind it stopped development in October 2025 and the repository was archived, so new work should look at its forks or elsewhere. One process writes at a time. The format of the file changed between versions."
 aliases = []
 reference = { title = "Kuzu on GitHub", url = "https://github.com/kuzudb/kuzu" }
 pages = ["work/kuzu-ex.md", "work/prism.md"]

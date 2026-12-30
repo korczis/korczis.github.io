@@ -14,6 +14,8 @@ seo_title = "Boost (technologie)"
 term = "boost"
 kind = "technology"
 definition = "Recenzované knihovny pro C++ pro kontejnery, algoritmy, souběžnost a další; několik z nich se stalo součástí standardu."
+how = "Je to sbírka samostatných knihoven pod jednou licencí a každá před přijetím projde veřejnou recenzí. Většinu tvoří jen hlavičkové soubory, stačí je vložit. Odtud se do standardu C++ dostaly chytré ukazatele, práce se soubory i regulární výrazy."
+limits = "Šablony v hlavičkách zpomalují překlad a prodlužují chybová hlášení. Kde už funkci převzala standardní knihovna, je lepší volbou ona. S jednou knihovnou navíc často přijde několik dalších."
 aliases = []
 reference = { title = "Boost documentation", url = "https://www.boost.org/doc/" }
 pages = ["work/peacemaker.cs.md"]

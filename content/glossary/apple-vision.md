@@ -14,6 +14,8 @@ seo_title = "Vision, Apple's computer-vision framework"
 term = "apple-vision"
 kind = "technology"
 definition = "Apple's on-device computer-vision framework: text recognition, barcode and face detection, image analysis without a server."
+how = "A request describes the task, for example recognising text, and a handler runs one or more requests over an image. Results are observations with a place in the image and a confidence. Everything is computed on the device."
+limits = "It works only on Apple's systems, and results can change with a system update, because the models ship with it. The supported languages are fixed by Apple. It finds that a face is there; it does not say whose face it is."
 aliases = []
 reference = { title = "Vision documentation", url = "https://developer.apple.com/documentation/vision" }
 pages = ["work/minervaeye.md", "work/readingphonenumbersinrealtime.md"]

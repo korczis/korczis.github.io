@@ -14,6 +14,8 @@ seo_title = "Zola (technology)"
 term = "zola"
 kind = "technology"
 definition = "A static site generator in one Rust binary: Markdown and templates in, a whole multilingual website out."
+how = "Folders of Markdown become sections and pages, front matter picks a template, and Tera renders everything in parallel into plain files. Links inside the site are checked during the build, and data files can be read by templates directly."
+limits = "It has no plugins, so what templates cannot do must happen before or after the build. New versions sometimes change template rules, and the version should be pinned. Anything that differs per visitor needs JavaScript or a server."
 aliases = []
 reference = { title = "getzola.org", url = "https://www.getzola.org/documentation/getting-started/overview/" }
 pages = ["_index.md", "blog/daily-bilingual-blog.md", "blog/one-paragraph-on-sixty-pages.md", "blog/the-build-nobody-tested.md", "projects/ai.md", "projects/knowledge.md", "projects/security.md", "projects/web.md", "services/interactive-data-products.md", "stack.md", "work/astronomists.md", "work/catharsis-as-a-service.md", "work/grand-finale.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/korczis-gitlab-io.md", "work/prismatic-blog.md", "work/prismatic-majordomus.md", "work/prismatic-site.md", "work/sonic-playground.md", "work/u-tygra.md", "work/vomaste-cz.md", "work/znojemska-trzni-ochrana.md"]

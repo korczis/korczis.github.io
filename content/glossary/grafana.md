@@ -14,6 +14,8 @@ seo_title = "Grafana (technology)"
 term = "grafana"
 kind = "technology"
 definition = "An observability dashboard over metrics, logs and traces from many data sources."
+how = "It stores no measurements itself: each panel sends a query to a source such as Prometheus or PostgreSQL and draws the answer. Variables turn one dashboard into many. Alert rules evaluate the same queries on a schedule and send a message when a limit is crossed."
+limits = "A dashboard is only as true as its query, and an average can hide exactly the moment that matters. Panels made by clicking drift unless they are kept as files. A wall of charts without a question answers nothing."
 aliases = []
 reference = { title = "Grafana documentation", url = "https://grafana.com/docs/grafana/latest/" }
 pages = ["work/bcnode-extra-scripts.md", "work/cluster-kubernetes.md", "work/server-ansible.md"]

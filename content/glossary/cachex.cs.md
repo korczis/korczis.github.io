@@ -14,6 +14,8 @@ seo_title = "Cachex (technologie)"
 term = "cachex"
 kind = "technology"
 definition = "Knihovna pro cache v paměti pro Elixir nad ETS, s expirací, limity, hooky a transakcemi."
+how = "Záznamy žijí v tabulce ETS, takže čtení je pohled do paměti bez dotazu na jakýkoli proces. Každý záznam může mít dobu platnosti, limit odstraňuje nejstarší a načtení s funkcí spočítá chybějící hodnotu jednou pro všechny, kdo na ni čekají."
+limits = "Paměť mezi uzly se nesdílí, pokud se nezapne distribuce, a restart ji vyprázdní. Přečtená hodnota může být z principu zastaralá. Když stačí několik pevných záznamů, obejde se obyčejná tabulka ETS bez knihovny."
 aliases = []
 reference = { title = "Cachex on HexDocs", url = "https://hexdocs.pm/cachex/" }
 pages = ["work/gooddata-graphql.cs.md", "work/simple-geocoder.cs.md"]

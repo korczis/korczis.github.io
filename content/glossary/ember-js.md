@@ -14,6 +14,8 @@ seo_title = "Ember.js (technology)"
 term = "ember-js"
 kind = "technology"
 definition = "A JavaScript framework for ambitious single-page applications, with conventions for routing, data and templates."
+how = "The address chooses a route, the route loads data and a template shows it. Names decide how things connect, so a project looks the same everywhere. Tracked fields tell the renderer what to redraw, and a command line tool builds, tests and upgrades."
+limits = "One must learn its ways before anything works. The community is small today, and hiring for it is harder. Its strength is an application maintained for ten years, not a small widget in a page."
 aliases = ["Ember", "Ember Data"]
 reference = { title = "Ember.js Guides", url = "https://guides.emberjs.com/" }
 pages = ["skills/change-monitoring.md", "work/apollocrawler-com.md", "work/craftsmen.md", "work/lethe-it.md", "work/microcrawler-couchapp.md", "work/microscratch.md"]

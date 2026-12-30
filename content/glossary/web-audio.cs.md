@@ -14,6 +14,8 @@ seo_title = "Web Audio (technologie)"
 term = "web-audio"
 kind = "technology"
 definition = "Rozhraní prohlížeče pro generování, zpracování a analýzu zvuku v reálném čase."
+how = "Zdroje, filtry a zesílení jsou uzly spojené do grafu, který končí v reproduktoru. Zvuk se počítá ve vlastním vlákně po blocích 128 vzorků. Změny se plánují podle zvukových hodin, takže rytmus nezávisí na stránce."
+limits = "Prohlížeče ho drží potichu, dokud návštěvník neklikne. Zpoždění mezi akcí a zvukem se liší podle zařízení a u bezdrátových sluchátek bývá dlouhé. Náhlý skok hlasitosti lupne, takže se hodnoty musí měnit plynule."
 aliases = ["Web Audio API"]
 reference = { title = "MDN Web Docs: Web Audio API", url = "https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API" }
 pages = ["blog/a-grammar-from-music-to-picture.cs.md", "blog/the-sound-that-survives-a-page.cs.md", "blog/wait-for-the-thing-not-the-time.cs.md", "projects/science.cs.md", "services/interactive-data-products.cs.md", "work/oscilla.cs.md", "work/prismatic-boxer.cs.md", "work/sonic-playground.cs.md", "work/waveglass.cs.md"]

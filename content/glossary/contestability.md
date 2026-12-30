@@ -14,6 +14,8 @@ seo_title = "Contestability (concept)"
 term = "contestability"
 kind = "concept"
 definition = "The property of a decision that can be questioned: its evidence, assumptions, uncertainty and the person accountable are on record."
+how = "The decision is recorded with the evidence it used, what was assumed, how sure it is and who answers for it. Someone affected can then point at one of these and say why it is wrong, and the same steps can be run again with the correction."
+limits = "An explanation alone is not enough: without a person who may change the outcome, there is nothing to contest. A record kept only when it is convenient hides the doubtful cases. Under the GDPR, people can ask for a human to review a solely automated decision that affects them seriously."
 aliases = []
 reference = { title = "OECD AI principles: accountability", url = "https://oecd.ai/en/dashboards/ai-principles/P9" }
 pages = ["blog/when-silence-means-consent.md", "services/_index.md", "services/ai-engineering-governance.md", "services/compliance-screening.md", "services/decision-support-ai.md", "services/m-and-a.md", "skills/_index.md", "skills/contestable-decisions.md"]

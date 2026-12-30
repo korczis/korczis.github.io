@@ -14,6 +14,8 @@ seo_title = "Nokogiri (technology)"
 term = "nokogiri"
 kind = "technology"
 definition = "Ruby's HTML and XML parser on libxml2: CSS and XPath queries over a document tree, the base of most Ruby scrapers."
+how = "The document is parsed into a tree by a C library and Ruby objects point into it. A CSS selector is translated to XPath, so both kinds of query end the same way. Broken HTML is repaired while reading, and a streaming reader handles files too large for a tree."
+limits = "It sees only what the server sent; content added by scripts needs a browser. XML with namespaces returns nothing until the query names them. As a native library it has to be updated when a flaw is found in the parser beneath it."
 aliases = []
 reference = { title = "Nokogiri", url = "https://nokogiri.org/" }
 pages = ["work/esri.md", "work/zeman-ucet.md"]

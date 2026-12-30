@@ -14,6 +14,8 @@ seo_title = "SQLite (technologie)"
 term = "sqlite"
 kind = "technology"
 definition = "Vestavěná SQL databáze v jediném souboru, bez serveru: nejrozšířenější databázový engine."
+how = "Knihovna běží uvnitř programu a pracuje přímo se souborem. Transakce se nejdřív zapíše do žurnálu, takže po pádu zůstane buď starý, nebo nový stav. V režimu WAL čtenáři pokračují, zatímco jeden zapisuje."
+limits = "Zapisuje vždy jen jeden. Soubor nesmí ležet na síťovém disku, kde zámky nejsou spolehlivé. Typy jsou volné, pokud se tabulka neoznačí jako strict, a cizí klíče se nehlídají, dokud se to nezapne."
 aliases = []
 reference = { title = "SQLite documentation", url = "https://www.sqlite.org/docs.html" }
 pages = ["work/apollo-crawler.cs.md", "work/gooddata-rails-app.cs.md", "work/korczis-gitlab-io.cs.md"]

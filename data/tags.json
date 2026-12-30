@@ -1,0 +1,10862 @@
+{
+ "en": {
+  "AI engineering": {
+   "pages": 10,
+   "projects": 6,
+   "posts": 3,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/ai.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Rust",
+     "pages": 4
+    },
+    {
+     "name": "JavaScript",
+     "pages": 3
+    },
+    {
+     "name": "Majordomus",
+     "pages": 3
+    },
+    {
+     "name": "SIG",
+     "pages": 2
+    },
+    {
+     "name": "CSS",
+     "pages": 1
+    },
+    {
+     "name": "Elixir",
+     "pages": 1
+    },
+    {
+     "name": "HTML",
+     "pages": 1
+    },
+    {
+     "name": "Shell",
+     "pages": 1
+    },
+    {
+     "name": "TypeScript",
+     "pages": 1
+    },
+    {
+     "name": "llm",
+     "pages": 1
+    },
+    {
+     "name": "znojemska-trzni-ochrana",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "ai-agent",
+    "repository",
+    "commit",
+    "open-source",
+    "mcp",
+    "rust",
+    "javascript",
+    "rhai"
+   ]
+  },
+  "AI transformation": {
+   "pages": 7,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 7,
+   "newest": null,
+   "with": [
+    {
+     "name": "Skills",
+     "pages": 6
+    },
+    {
+     "name": "Case studies",
+     "pages": 1
+    },
+    {
+     "name": "Data and intelligence",
+     "pages": 1
+    },
+    {
+     "name": "Due diligence and M&A",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "skill",
+    "alpine-js",
+    "flowbite-pro",
+    "github-actions",
+    "html",
+    "javascript",
+    "tailwind-css",
+    "ai-agent"
+   ]
+  },
+  "ApacheConf": {
+   "pages": 1,
+   "projects": 1,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/pavian-eu.md",
+    "day": "2015-08-31"
+   },
+   "with": [
+    {
+     "name": "CSS",
+     "pages": 1
+    },
+    {
+     "name": "HTML",
+     "pages": 1
+    },
+    {
+     "name": "Web",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "apacheconf",
+    "bootstrap",
+    "bower",
+    "commit",
+    "css",
+    "html",
+    "javascript",
+    "jquery"
+   ]
+  },
+  "Arduino": {
+   "pages": 1,
+   "projects": 1,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/icave.md",
+    "day": "2015-02-22"
+   },
+   "with": [
+    {
+     "name": "Tools",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "arduino",
+    "c",
+    "commit",
+    "cpp",
+    "open-source",
+    "repository"
+   ]
+  },
+  "Audit trail": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": null,
+   "with": [
+    {
+     "name": "LLM agents",
+     "pages": 1
+    },
+    {
+     "name": "Policy as code",
+     "pages": 1
+    },
+    {
+     "name": "Services",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "audit-trail",
+    "ai-agent",
+    "claude-api",
+    "contestability",
+    "github-actions",
+    "majordomus",
+    "mcp",
+    "orchestration"
+   ]
+  },
+  "Blog": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 1,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "blog/daily-bilingual-blog.md",
+    "day": "2026-12-03"
+   },
+   "with": [
+    {
+     "name": "Majordomus",
+     "pages": 1
+    },
+    {
+     "name": "Zola",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "blog",
+    "front-matter",
+    "i18n",
+    "json-ld",
+    "majordomus",
+    "markdown",
+    "mermaid",
+    "open-graph"
+   ]
+  },
+  "CMake": {
+   "pages": 1,
+   "projects": 1,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/skull-cpp.md",
+    "day": "2015-07-24"
+   },
+   "with": [
+    {
+     "name": "Learning and experiments",
+     "pages": 1
+    },
+    {
+     "name": "Makefile",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "cmake",
+    "commit",
+    "cpp",
+    "makefile",
+    "open-source",
+    "repository",
+    "travis-ci"
+   ]
+  },
+  "CSS": {
+   "pages": 26,
+   "projects": 25,
+   "posts": 1,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/homenet-public.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "JavaScript",
+     "pages": 21
+    },
+    {
+     "name": "Web",
+     "pages": 10
+    },
+    {
+     "name": "Elixir",
+     "pages": 9
+    },
+    {
+     "name": "HTML",
+     "pages": 8
+    },
+    {
+     "name": "Data and GIS",
+     "pages": 6
+    },
+    {
+     "name": "Tools",
+     "pages": 5
+    },
+    {
+     "name": "Shell",
+     "pages": 4
+    },
+    {
+     "name": "AI engineering",
+     "pages": 1
+    },
+    {
+     "name": "ApacheConf",
+     "pages": 1
+    },
+    {
+     "name": "Libraries",
+     "pages": 1
+    },
+    {
+     "name": "Media and art",
+     "pages": 1
+    },
+    {
+     "name": "Ruby",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "css",
+    "commit",
+    "open-source",
+    "repository",
+    "javascript",
+    "html",
+    "shell",
+    "elixir"
+   ]
+  },
+  "Case studies": {
+   "pages": 2,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 2,
+   "newest": null,
+   "with": [
+    {
+     "name": "Data and intelligence",
+     "pages": 2
+    },
+    {
+     "name": "Due diligence and M&A",
+     "pages": 2
+    },
+    {
+     "name": "AI transformation",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "audit-trail",
+    "case-study",
+    "decision-support-system",
+    "due-diligence",
+    "mergers-and-acquisitions",
+    "osint",
+    "record-linkage",
+    "ai-agent"
+   ]
+  },
+  "Catharsis as a Service": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/media.md",
+    "day": "2026-12-21"
+   },
+   "with": [
+    {
+     "name": "Majordomus reel",
+     "pages": 1
+    },
+    {
+     "name": "Media and art",
+     "pages": 1
+    },
+    {
+     "name": "Sonic Playground",
+     "pages": 1
+    },
+    {
+     "name": "openttd-prismatic-bridge",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "data-visualisation",
+    "dockerfile",
+    "elixir",
+    "html",
+    "javascript",
+    "python",
+    "repository"
+   ]
+  },
+  "Chain of custody": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": null,
+   "with": [
+    {
+     "name": "Infrastructure OSINT",
+     "pages": 1
+    },
+    {
+     "name": "Services",
+     "pages": 1
+    },
+    {
+     "name": "Web and media forensics",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "chain-of-custody",
+    "attack-surface",
+    "audit-trail",
+    "digital-forensics",
+    "elixir",
+    "lean",
+    "postgresql",
+    "reputation-risk"
+   ]
+  },
+  "Concept": {
+   "pages": 47,
+   "projects": 0,
+   "posts": 0,
+   "terms": 47,
+   "others": 0,
+   "newest": null,
+   "with": [
+    {
+     "name": "Glossary",
+     "pages": 47
+    }
+   ],
+   "builds_on": [
+    "ai-agent",
+    "attack-surface",
+    "audit-trail",
+    "beneficial-ownership",
+    "blog",
+    "case-study",
+    "chain-of-custody",
+    "change-detection"
+   ]
+  },
+  "Contestable decisions": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": null,
+   "with": [
+    {
+     "name": "Decision support",
+     "pages": 1
+    },
+    {
+     "name": "LLM agents",
+     "pages": 1
+    },
+    {
+     "name": "Services",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "ai-agent",
+    "audit-trail",
+    "claude-api",
+    "contestability",
+    "decision-support-system",
+    "elixir",
+    "information-extraction",
+    "mcp"
+   ]
+  },
+  "Continuous monitoring": {
+   "pages": 3,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 3,
+   "newest": null,
+   "with": [
+    {
+     "name": "Services",
+     "pages": 3
+    },
+    {
+     "name": "Infrastructure OSINT",
+     "pages": 1
+    },
+    {
+     "name": "Insolvency monitoring",
+     "pages": 1
+    },
+    {
+     "name": "Narrative and reputation analysis",
+     "pages": 1
+    },
+    {
+     "name": "Registry intelligence",
+     "pages": 1
+    },
+    {
+     "name": "Regulatory compliance mapping",
+     "pages": 1
+    },
+    {
+     "name": "Source reliability",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "change-detection",
+    "elixir",
+    "phoenix",
+    "service",
+    "broadway",
+    "postgresql",
+    "risk-assessment",
+    "attack-surface"
+   ]
+  },
+  "Crisis map": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/data.md",
+    "day": "2026-12-16"
+   },
+   "with": [
+    {
+     "name": "Data Atlas",
+     "pages": 1
+    },
+    {
+     "name": "Data and GIS",
+     "pages": 1
+    },
+    {
+     "name": "apollo-crawler-extension",
+     "pages": 1
+    },
+    {
+     "name": "kuzu-ex",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "elixir",
+    "gis",
+    "html",
+    "javascript",
+    "mcp",
+    "postgis",
+    "python",
+    "r"
+   ]
+  },
+  "Data Atlas": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/data.md",
+    "day": "2026-12-16"
+   },
+   "with": [
+    {
+     "name": "Crisis map",
+     "pages": 1
+    },
+    {
+     "name": "Data and GIS",
+     "pages": 1
+    },
+    {
+     "name": "apollo-crawler-extension",
+     "pages": 1
+    },
+    {
+     "name": "kuzu-ex",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "elixir",
+    "gis",
+    "html",
+    "javascript",
+    "mcp",
+    "postgis",
+    "python",
+    "r"
+   ]
+  },
+  "Data and GIS": {
+   "pages": 50,
+   "projects": 49,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/data.md",
+    "day": "2026-12-16"
+   },
+   "with": [
+    {
+     "name": "JavaScript",
+     "pages": 24
+    },
+    {
+     "name": "Shell",
+     "pages": 9
+    },
+    {
+     "name": "HTML",
+     "pages": 8
+    },
+    {
+     "name": "Ruby",
+     "pages": 8
+    },
+    {
+     "name": "CSS",
+     "pages": 6
+    },
+    {
+     "name": "Elixir",
+     "pages": 6
+    },
+    {
+     "name": "Rust",
+     "pages": 3
+    },
+    {
+     "name": "Makefile",
+     "pages": 2
+    },
+    {
+     "name": "Python",
+     "pages": 2
+    },
+    {
+     "name": "Crisis map",
+     "pages": 1
+    },
+    {
+     "name": "Data Atlas",
+     "pages": 1
+    },
+    {
+     "name": "Dockerfile",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "gis",
+    "repository",
+    "commit",
+    "open-source",
+    "javascript",
+    "nodejs",
+    "shell",
+    "html"
+   ]
+  },
+  "Data and intelligence": {
+   "pages": 18,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 18,
+   "newest": null,
+   "with": [
+    {
+     "name": "Skills",
+     "pages": 16
+    },
+    {
+     "name": "Case studies",
+     "pages": 2
+    },
+    {
+     "name": "Due diligence and M&A",
+     "pages": 2
+    },
+    {
+     "name": "AI transformation",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "skill",
+    "javascript",
+    "html",
+    "alpine-js",
+    "flowbite-pro",
+    "github-actions",
+    "dockerfile",
+    "github-pages"
+   ]
+  },
+  "Data integration": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": null,
+   "with": [
+    {
+     "name": "Geospatial analysis",
+     "pages": 1
+    },
+    {
+     "name": "Interactive visualisation",
+     "pages": 1
+    },
+    {
+     "name": "Services",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "data-integration",
+    "apache-echarts",
+    "d3",
+    "data-visualisation",
+    "decision-support-system",
+    "gis",
+    "knowledge-graph",
+    "p5-js"
+   ]
+  },
+  "Decision support": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": null,
+   "with": [
+    {
+     "name": "Contestable decisions",
+     "pages": 1
+    },
+    {
+     "name": "LLM agents",
+     "pages": 1
+    },
+    {
+     "name": "Services",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "ai-agent",
+    "audit-trail",
+    "claude-api",
+    "contestability",
+    "decision-support-system",
+    "elixir",
+    "information-extraction",
+    "mcp"
+   ]
+  },
+  "Dockerfile": {
+   "pages": 7,
+   "projects": 7,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/prismatic-blog.md",
+    "day": "2025-03-14"
+   },
+   "with": [
+    {
+     "name": "Shell",
+     "pages": 5
+    },
+    {
+     "name": "Systems and infrastructure",
+     "pages": 4
+    },
+    {
+     "name": "Data and GIS",
+     "pages": 1
+    },
+    {
+     "name": "JavaScript",
+     "pages": 1
+    },
+    {
+     "name": "Makefile",
+     "pages": 1
+    },
+    {
+     "name": "Media and art",
+     "pages": 1
+    },
+    {
+     "name": "PHP",
+     "pages": 1
+    },
+    {
+     "name": "Python",
+     "pages": 1
+    },
+    {
+     "name": "Tools",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "dockerfile",
+    "commit",
+    "open-source",
+    "repository",
+    "shell",
+    "python",
+    "rabbitmq",
+    "couchbase"
+   ]
+  },
+  "Due diligence": {
+   "pages": 2,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 2,
+   "newest": null,
+   "with": [
+    {
+     "name": "Services",
+     "pages": 2
+    },
+    {
+     "name": "Entity resolution",
+     "pages": 1
+    },
+    {
+     "name": "Financial statement analysis",
+     "pages": 1
+    },
+    {
+     "name": "M&A screening",
+     "pages": 1
+    },
+    {
+     "name": "Registry intelligence",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "due-diligence",
+    "beneficial-ownership",
+    "decision-support-system",
+    "elixir",
+    "financial-statement-analysis",
+    "phoenix",
+    "postgresql",
+    "risk-assessment"
+   ]
+  },
+  "Due diligence and M&A": {
+   "pages": 12,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 12,
+   "newest": null,
+   "with": [
+    {
+     "name": "Skills",
+     "pages": 10
+    },
+    {
+     "name": "Case studies",
+     "pages": 2
+    },
+    {
+     "name": "Data and intelligence",
+     "pages": 2
+    },
+    {
+     "name": "AI transformation",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "skill",
+    "javascript",
+    "alpine-js",
+    "html",
+    "flowbite-pro",
+    "claude-api",
+    "dockerfile",
+    "github-actions"
+   ]
+  },
+  "Elixir": {
+   "pages": 33,
+   "projects": 33,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/crisis-map.md",
+    "day": "2026-12-16"
+   },
+   "with": [
+    {
+     "name": "JavaScript",
+     "pages": 17
+    },
+    {
+     "name": "Tools",
+     "pages": 12
+    },
+    {
+     "name": "CSS",
+     "pages": 9
+    },
+    {
+     "name": "Data and GIS",
+     "pages": 6
+    },
+    {
+     "name": "Rust",
+     "pages": 6
+    },
+    {
+     "name": "Shell",
+     "pages": 5
+    },
+    {
+     "name": "Elm",
+     "pages": 4
+    },
+    {
+     "name": "HTML",
+     "pages": 4
+    },
+    {
+     "name": "Web",
+     "pages": 4
+    },
+    {
+     "name": "Learning and experiments",
+     "pages": 3
+    },
+    {
+     "name": "Python",
+     "pages": 3
+    },
+    {
+     "name": "HTML+EEX",
+     "pages": 2
+    }
+   ],
+   "builds_on": [
+    "elixir",
+    "commit",
+    "open-source",
+    "repository",
+    "phoenix",
+    "javascript",
+    "html",
+    "css"
+   ]
+  },
+  "Elm": {
+   "pages": 4,
+   "projects": 4,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/the-scratch.md",
+    "day": "2018-03-10"
+   },
+   "with": [
+    {
+     "name": "Elixir",
+     "pages": 4
+    },
+    {
+     "name": "JavaScript",
+     "pages": 4
+    },
+    {
+     "name": "Tools",
+     "pages": 2
+    },
+    {
+     "name": "Web",
+     "pages": 2
+    }
+   ],
+   "builds_on": [
+    "elm",
+    "commit",
+    "elixir",
+    "html",
+    "javascript",
+    "open-source",
+    "phoenix",
+    "repository"
+   ]
+  },
+  "Entity resolution": {
+   "pages": 3,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 3,
+   "newest": null,
+   "with": [
+    {
+     "name": "Services",
+     "pages": 3
+    },
+    {
+     "name": "Registry intelligence",
+     "pages": 2
+    },
+    {
+     "name": "Due diligence",
+     "pages": 1
+    },
+    {
+     "name": "OSINT investigation",
+     "pages": 1
+    },
+    {
+     "name": "Ownership and link analysis",
+     "pages": 1
+    },
+    {
+     "name": "Sanctions and PEP screening",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "record-linkage",
+    "beneficial-ownership",
+    "elixir",
+    "postgresql",
+    "service",
+    "meilisearch",
+    "playwright",
+    "public-registry"
+   ]
+  },
+  "Erlang": {
+   "pages": 2,
+   "projects": 2,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/rustler-mix.md",
+    "day": "2016-10-18"
+   },
+   "with": [
+    {
+     "name": "Elixir",
+     "pages": 1
+    },
+    {
+     "name": "Learning and experiments",
+     "pages": 1
+    },
+    {
+     "name": "Rust",
+     "pages": 1
+    },
+    {
+     "name": "Tools",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "erlang",
+    "commit",
+    "open-source",
+    "repository",
+    "eex",
+    "elixir",
+    "makefile",
+    "rust"
+   ]
+  },
+  "Essay": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 1,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "blog/why-would-your-time-be-worth-more.md",
+    "day": "2026-12-23"
+   },
+   "with": [
+    {
+     "name": "Meetings",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "blog",
+    "source-criticism"
+   ]
+  },
+  "Financial statement analysis": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": null,
+   "with": [
+    {
+     "name": "Due diligence",
+     "pages": 1
+    },
+    {
+     "name": "M&A screening",
+     "pages": 1
+    },
+    {
+     "name": "Services",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "financial-statement-analysis",
+    "beneficial-ownership",
+    "contestability",
+    "decision-support-system",
+    "due-diligence",
+    "elixir",
+    "market-intelligence",
+    "mergers-and-acquisitions"
+   ]
+  },
+  "Geospatial analysis": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": null,
+   "with": [
+    {
+     "name": "Data integration",
+     "pages": 1
+    },
+    {
+     "name": "Interactive visualisation",
+     "pages": 1
+    },
+    {
+     "name": "Services",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "apache-echarts",
+    "d3",
+    "data-integration",
+    "data-visualisation",
+    "decision-support-system",
+    "gis",
+    "knowledge-graph",
+    "p5-js"
+   ]
+  },
+  "Glossary": {
+   "pages": 288,
+   "projects": 0,
+   "posts": 0,
+   "terms": 288,
+   "others": 0,
+   "newest": null,
+   "with": [
+    {
+     "name": "Technology",
+     "pages": 198
+    },
+    {
+     "name": "Concept",
+     "pages": 47
+    },
+    {
+     "name": "Programming language",
+     "pages": 43
+    }
+   ],
+   "builds_on": [
+    "absinthe",
+    "ai-agent",
+    "alpine-js",
+    "ansible",
+    "apache-echarts",
+    "apacheconf",
+    "apple-vision",
+    "arch-linux"
+   ]
+  },
+  "Grand Finale": {
+   "pages": 2,
+   "projects": 0,
+   "posts": 1,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/security.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Prismatic site",
+     "pages": 1
+    },
+    {
+     "name": "Rust",
+     "pages": 1
+    },
+    {
+     "name": "Security and OSINT",
+     "pages": 1
+    },
+    {
+     "name": "Systems and infrastructure",
+     "pages": 1
+    },
+    {
+     "name": "masscan surfaces",
+     "pages": 1
+    },
+    {
+     "name": "osint-case-ratcliffe-moscow-2026",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "audit-trail",
+    "rhai",
+    "risk-assessment",
+    "rust",
+    "webassembly",
+    "alpine-js",
+    "apache-echarts",
+    "blog"
+   ]
+  },
+  "GraphQL": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 1,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "blog/every-flag-of-masscan-typed.md",
+    "day": "2026-12-18"
+   },
+   "with": [
+    {
+     "name": "MCP",
+     "pages": 1
+    },
+    {
+     "name": "OpenAPI",
+     "pages": 1
+    },
+    {
+     "name": "Rust",
+     "pages": 1
+    },
+    {
+     "name": "Security and OSINT",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "graphql",
+    "blog",
+    "fork",
+    "mcp",
+    "openapi",
+    "rust",
+    "webmcp"
+   ]
+  },
+  "HTML": {
+   "pages": 34,
+   "projects": 34,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/grand-finale.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "JavaScript",
+     "pages": 27
+    },
+    {
+     "name": "CSS",
+     "pages": 8
+    },
+    {
+     "name": "Data and GIS",
+     "pages": 8
+    },
+    {
+     "name": "Python",
+     "pages": 7
+    },
+    {
+     "name": "Web",
+     "pages": 7
+    },
+    {
+     "name": "Shell",
+     "pages": 5
+    },
+    {
+     "name": "Tools",
+     "pages": 5
+    },
+    {
+     "name": "Elixir",
+     "pages": 4
+    },
+    {
+     "name": "Media and art",
+     "pages": 4
+    },
+    {
+     "name": "Science and visualisation",
+     "pages": 4
+    },
+    {
+     "name": "Ruby",
+     "pages": 3
+    },
+    {
+     "name": "Rust",
+     "pages": 3
+    }
+   ],
+   "builds_on": [
+    "html",
+    "commit",
+    "open-source",
+    "repository",
+    "javascript",
+    "css",
+    "shell",
+    "github-pages"
+   ]
+  },
+  "HTML+EEX": {
+   "pages": 2,
+   "projects": 2,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/the-psycho.md",
+    "day": "2026-02-04"
+   },
+   "with": [
+    {
+     "name": "Elixir",
+     "pages": 2
+    },
+    {
+     "name": "Tools",
+     "pages": 2
+    },
+    {
+     "name": "JavaScript",
+     "pages": 1
+    },
+    {
+     "name": "Shell",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "eex",
+    "commit",
+    "elixir",
+    "open-source",
+    "repository",
+    "cachex",
+    "css",
+    "csv"
+   ]
+  },
+  "Haskell": {
+   "pages": 2,
+   "projects": 2,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/haskell-world.md",
+    "day": "2016-04-09"
+   },
+   "with": [
+    {
+     "name": "Learning and experiments",
+     "pages": 1
+    },
+    {
+     "name": "Science and visualisation",
+     "pages": 1
+    },
+    {
+     "name": "Shell",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "haskell",
+    "commit",
+    "open-source",
+    "repository",
+    "data-visualisation",
+    "opengl",
+    "shell",
+    "travis-ci"
+   ]
+  },
+  "Infrastructure OSINT": {
+   "pages": 2,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 2,
+   "newest": null,
+   "with": [
+    {
+     "name": "Services",
+     "pages": 2
+    },
+    {
+     "name": "Chain of custody",
+     "pages": 1
+    },
+    {
+     "name": "Continuous monitoring",
+     "pages": 1
+    },
+    {
+     "name": "Regulatory compliance mapping",
+     "pages": 1
+    },
+    {
+     "name": "Web and media forensics",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "attack-surface",
+    "elixir",
+    "postgresql",
+    "service",
+    "audit-trail",
+    "chain-of-custody",
+    "change-detection",
+    "digital-forensics"
+   ]
+  },
+  "Insolvency monitoring": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": null,
+   "with": [
+    {
+     "name": "Continuous monitoring",
+     "pages": 1
+    },
+    {
+     "name": "Registry intelligence",
+     "pages": 1
+    },
+    {
+     "name": "Services",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "broadway",
+    "change-detection",
+    "elixir",
+    "insolvency",
+    "orchestration",
+    "phoenix",
+    "postgresql",
+    "public-registry"
+   ]
+  },
+  "Interactive visualisation": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": null,
+   "with": [
+    {
+     "name": "Data integration",
+     "pages": 1
+    },
+    {
+     "name": "Geospatial analysis",
+     "pages": 1
+    },
+    {
+     "name": "Services",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "apache-echarts",
+    "d3",
+    "data-integration",
+    "data-visualisation",
+    "decision-support-system",
+    "gis",
+    "knowledge-graph",
+    "p5-js"
+   ]
+  },
+  "Java": {
+   "pages": 1,
+   "projects": 1,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/skull-java.md",
+    "day": "2014-08-03"
+   },
+   "with": [
+    {
+     "name": "Learning and experiments",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "java",
+    "commit",
+    "open-source",
+    "repository",
+    "travis-ci"
+   ]
+  },
+  "JavaScript": {
+   "pages": 87,
+   "projects": 79,
+   "posts": 8,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "blog/the-property-nobody-waited-for.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "HTML",
+     "pages": 27
+    },
+    {
+     "name": "Data and GIS",
+     "pages": 24
+    },
+    {
+     "name": "CSS",
+     "pages": 21
+    },
+    {
+     "name": "Elixir",
+     "pages": 17
+    },
+    {
+     "name": "Tools",
+     "pages": 15
+    },
+    {
+     "name": "Web",
+     "pages": 15
+    },
+    {
+     "name": "Rust",
+     "pages": 10
+    },
+    {
+     "name": "Shell",
+     "pages": 10
+    },
+    {
+     "name": "Python",
+     "pages": 8
+    },
+    {
+     "name": "Media and art",
+     "pages": 7
+    },
+    {
+     "name": "Science and visualisation",
+     "pages": 7
+    },
+    {
+     "name": "TypeScript",
+     "pages": 6
+    }
+   ],
+   "builds_on": [
+    "javascript",
+    "commit",
+    "open-source",
+    "repository",
+    "html",
+    "css",
+    "nodejs",
+    "shell"
+   ]
+  },
+  "Just": {
+   "pages": 1,
+   "projects": 1,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/comtesse.md",
+    "day": "2025-08-28"
+   },
+   "with": [
+    {
+     "name": "Rust",
+     "pages": 1
+    },
+    {
+     "name": "Shell",
+     "pages": 1
+    },
+    {
+     "name": "Tools",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "just",
+    "commit",
+    "json-schema",
+    "llm",
+    "meilisearch",
+    "mermaid",
+    "open-source",
+    "repository"
+   ]
+  },
+  "Knowledge": {
+   "pages": 8,
+   "projects": 6,
+   "posts": 1,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/knowledge.md",
+    "day": "2026-12-15"
+   },
+   "with": [
+    {
+     "name": "Python",
+     "pages": 3
+    },
+    {
+     "name": "JavaScript",
+     "pages": 2
+    },
+    {
+     "name": "Swift",
+     "pages": 2
+    },
+    {
+     "name": "Elixir",
+     "pages": 1
+    },
+    {
+     "name": "Kompendium",
+     "pages": 1
+    },
+    {
+     "name": "MinervaEye",
+     "pages": 1
+    },
+    {
+     "name": "Prismatic Pocket",
+     "pages": 1
+    },
+    {
+     "name": "ReadingPhoneNumbersInRealTime",
+     "pages": 1
+    },
+    {
+     "name": "Shell",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "repository",
+    "commit",
+    "open-source",
+    "apache-echarts",
+    "flowbite-pro",
+    "markdown",
+    "python",
+    "shell"
+   ]
+  },
+  "Kompendium": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/knowledge.md",
+    "day": "2026-12-15"
+   },
+   "with": [
+    {
+     "name": "Knowledge",
+     "pages": 1
+    },
+    {
+     "name": "MinervaEye",
+     "pages": 1
+    },
+    {
+     "name": "Prismatic Pocket",
+     "pages": 1
+    },
+    {
+     "name": "ReadingPhoneNumbersInRealTime",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "alpine-js",
+    "apache-echarts",
+    "c",
+    "cytoscape-js",
+    "elixir",
+    "flipper-zero",
+    "flowbite-pro",
+    "python"
+   ]
+  },
+  "LLM agents": {
+   "pages": 2,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 2,
+   "newest": null,
+   "with": [
+    {
+     "name": "Services",
+     "pages": 2
+    },
+    {
+     "name": "Audit trail",
+     "pages": 1
+    },
+    {
+     "name": "Contestable decisions",
+     "pages": 1
+    },
+    {
+     "name": "Decision support",
+     "pages": 1
+    },
+    {
+     "name": "Policy as code",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "ai-agent",
+    "audit-trail",
+    "claude-api",
+    "contestability",
+    "mcp",
+    "orchestration",
+    "service",
+    "decision-support-system"
+   ]
+  },
+  "Latte": {
+   "pages": 1,
+   "projects": 1,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/nette-benchmark.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "JavaScript",
+     "pages": 1
+    },
+    {
+     "name": "PHP",
+     "pages": 1
+    },
+    {
+     "name": "Web",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "latte",
+    "commit",
+    "dockerfile",
+    "github-pages",
+    "javascript",
+    "nette",
+    "open-source",
+    "php"
+   ]
+  },
+  "Learning and experiments": {
+   "pages": 23,
+   "projects": 21,
+   "posts": 1,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "blog/the-locomotive-without-power.md",
+    "day": "2026-11-21"
+   },
+   "with": [
+    {
+     "name": "Ruby",
+     "pages": 4
+    },
+    {
+     "name": "Shell",
+     "pages": 4
+    },
+    {
+     "name": "Elixir",
+     "pages": 3
+    },
+    {
+     "name": "JavaScript",
+     "pages": 3
+    },
+    {
+     "name": "Makefile",
+     "pages": 2
+    },
+    {
+     "name": "Rust",
+     "pages": 2
+    },
+    {
+     "name": "CMake",
+     "pages": 1
+    },
+    {
+     "name": "Erlang",
+     "pages": 1
+    },
+    {
+     "name": "HTML",
+     "pages": 1
+    },
+    {
+     "name": "Haskell",
+     "pages": 1
+    },
+    {
+     "name": "Java",
+     "pages": 1
+    },
+    {
+     "name": "Objective-C",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "open-source",
+    "repository",
+    "commit",
+    "travis-ci",
+    "shell",
+    "elixir",
+    "javascript",
+    "makefile"
+   ]
+  },
+  "Libraries": {
+   "pages": 7,
+   "projects": 6,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/libraries.md",
+    "day": "2025-12-20"
+   },
+   "with": [
+    {
+     "name": "JavaScript",
+     "pages": 3
+    },
+    {
+     "name": "Elixir",
+     "pages": 2
+    },
+    {
+     "name": "Rust",
+     "pages": 2
+    },
+    {
+     "name": "CSS",
+     "pages": 1
+    },
+    {
+     "name": "HTML",
+     "pages": 1
+    },
+    {
+     "name": "easy-plugin-plugins",
+     "pages": 1
+    },
+    {
+     "name": "gauc.ex",
+     "pages": 1
+    },
+    {
+     "name": "hydra",
+     "pages": 1
+    },
+    {
+     "name": "peg-parser",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "open-source",
+    "repository",
+    "commit",
+    "javascript",
+    "elixir",
+    "rust",
+    "babel",
+    "eslint"
+   ]
+  },
+  "M&A screening": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": null,
+   "with": [
+    {
+     "name": "Due diligence",
+     "pages": 1
+    },
+    {
+     "name": "Financial statement analysis",
+     "pages": 1
+    },
+    {
+     "name": "Services",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "beneficial-ownership",
+    "contestability",
+    "decision-support-system",
+    "due-diligence",
+    "elixir",
+    "financial-statement-analysis",
+    "market-intelligence",
+    "mergers-and-acquisitions"
+   ]
+  },
+  "MCP": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 1,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "blog/every-flag-of-masscan-typed.md",
+    "day": "2026-12-18"
+   },
+   "with": [
+    {
+     "name": "GraphQL",
+     "pages": 1
+    },
+    {
+     "name": "OpenAPI",
+     "pages": 1
+    },
+    {
+     "name": "Rust",
+     "pages": 1
+    },
+    {
+     "name": "Security and OSINT",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "mcp",
+    "blog",
+    "fork",
+    "graphql",
+    "openapi",
+    "rust",
+    "webmcp"
+   ]
+  },
+  "Majordomus": {
+   "pages": 5,
+   "projects": 0,
+   "posts": 4,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/ai.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "AI engineering",
+     "pages": 3
+    },
+    {
+     "name": "Blog",
+     "pages": 1
+    },
+    {
+     "name": "Rust",
+     "pages": 1
+    },
+    {
+     "name": "SIG",
+     "pages": 1
+    },
+    {
+     "name": "Testing",
+     "pages": 1
+    },
+    {
+     "name": "Zola",
+     "pages": 1
+    },
+    {
+     "name": "llm",
+     "pages": 1
+    },
+    {
+     "name": "znojemska-trzni-ochrana",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "majordomus",
+    "blog",
+    "ai-agent",
+    "mcp",
+    "orchestration",
+    "rust",
+    "static-site-generator",
+    "zola"
+   ]
+  },
+  "Majordomus reel": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/media.md",
+    "day": "2026-12-21"
+   },
+   "with": [
+    {
+     "name": "Catharsis as a Service",
+     "pages": 1
+    },
+    {
+     "name": "Media and art",
+     "pages": 1
+    },
+    {
+     "name": "Sonic Playground",
+     "pages": 1
+    },
+    {
+     "name": "openttd-prismatic-bridge",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "data-visualisation",
+    "dockerfile",
+    "elixir",
+    "html",
+    "javascript",
+    "python",
+    "repository"
+   ]
+  },
+  "Makefile": {
+   "pages": 9,
+   "projects": 9,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/pdf-renderer.md",
+    "day": "2024-03-25"
+   },
+   "with": [
+    {
+     "name": "Tools",
+     "pages": 5
+    },
+    {
+     "name": "Rust",
+     "pages": 4
+    },
+    {
+     "name": "Shell",
+     "pages": 3
+    },
+    {
+     "name": "Data and GIS",
+     "pages": 2
+    },
+    {
+     "name": "Elixir",
+     "pages": 2
+    },
+    {
+     "name": "Learning and experiments",
+     "pages": 2
+    },
+    {
+     "name": "CMake",
+     "pages": 1
+    },
+    {
+     "name": "Dockerfile",
+     "pages": 1
+    },
+    {
+     "name": "Python",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "makefile",
+    "commit",
+    "open-source",
+    "repository",
+    "rust",
+    "clap",
+    "dockerfile",
+    "shell"
+   ]
+  },
+  "Media and art": {
+   "pages": 11,
+   "projects": 8,
+   "posts": 2,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/media.md",
+    "day": "2026-12-21"
+   },
+   "with": [
+    {
+     "name": "JavaScript",
+     "pages": 7
+    },
+    {
+     "name": "HTML",
+     "pages": 4
+    },
+    {
+     "name": "Python",
+     "pages": 3
+    },
+    {
+     "name": "CSS",
+     "pages": 1
+    },
+    {
+     "name": "Catharsis as a Service",
+     "pages": 1
+    },
+    {
+     "name": "Dockerfile",
+     "pages": 1
+    },
+    {
+     "name": "Elixir",
+     "pages": 1
+    },
+    {
+     "name": "Majordomus reel",
+     "pages": 1
+    },
+    {
+     "name": "Shell",
+     "pages": 1
+    },
+    {
+     "name": "Sonic Playground",
+     "pages": 1
+    },
+    {
+     "name": "Squirrel",
+     "pages": 1
+    },
+    {
+     "name": "Testing",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "data-visualisation",
+    "javascript",
+    "repository",
+    "commit",
+    "open-source",
+    "html",
+    "python",
+    "shell"
+   ]
+  },
+  "Meetings": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 1,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "blog/why-would-your-time-be-worth-more.md",
+    "day": "2026-12-23"
+   },
+   "with": [
+    {
+     "name": "Essay",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "blog",
+    "source-criticism"
+   ]
+  },
+  "MinervaEye": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/knowledge.md",
+    "day": "2026-12-15"
+   },
+   "with": [
+    {
+     "name": "Knowledge",
+     "pages": 1
+    },
+    {
+     "name": "Kompendium",
+     "pages": 1
+    },
+    {
+     "name": "Prismatic Pocket",
+     "pages": 1
+    },
+    {
+     "name": "ReadingPhoneNumbersInRealTime",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "alpine-js",
+    "apache-echarts",
+    "c",
+    "cytoscape-js",
+    "elixir",
+    "flipper-zero",
+    "flowbite-pro",
+    "python"
+   ]
+  },
+  "Narrative and reputation analysis": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": null,
+   "with": [
+    {
+     "name": "Continuous monitoring",
+     "pages": 1
+    },
+    {
+     "name": "Services",
+     "pages": 1
+    },
+    {
+     "name": "Source reliability",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "broadway",
+    "change-detection",
+    "claude-api",
+    "decision-support-system",
+    "elixir",
+    "ollama",
+    "osint",
+    "phoenix"
+   ]
+  },
+  "Nette benchmark": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/web.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "U Tygra",
+     "pages": 1
+    },
+    {
+     "name": "Web",
+     "pages": 1
+    },
+    {
+     "name": "korczis.github.io",
+     "pages": 1
+    },
+    {
+     "name": "korczis.gitlab.io",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "alpine-js",
+    "apacheconf",
+    "css",
+    "dockerfile",
+    "elixir",
+    "firebase",
+    "flowbite-pro",
+    "html"
+   ]
+  },
+  "OSINT investigation": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": null,
+   "with": [
+    {
+     "name": "Entity resolution",
+     "pages": 1
+    },
+    {
+     "name": "Registry intelligence",
+     "pages": 1
+    },
+    {
+     "name": "Services",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "attack-surface",
+    "beneficial-ownership",
+    "broadway",
+    "change-detection",
+    "cytoscape-js",
+    "digital-forensics",
+    "elixir",
+    "knowledge-graph"
+   ]
+  },
+  "Objective-C": {
+   "pages": 1,
+   "projects": 1,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/happ.md",
+    "day": "2021-06-03"
+   },
+   "with": [
+    {
+     "name": "Learning and experiments",
+     "pages": 1
+    },
+    {
+     "name": "Swift",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "objective-c",
+    "c",
+    "cmake",
+    "commit",
+    "cpp",
+    "dockerfile",
+    "elasticsearch",
+    "elixir"
+   ]
+  },
+  "OpenAPI": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 1,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "blog/every-flag-of-masscan-typed.md",
+    "day": "2026-12-18"
+   },
+   "with": [
+    {
+     "name": "GraphQL",
+     "pages": 1
+    },
+    {
+     "name": "MCP",
+     "pages": 1
+    },
+    {
+     "name": "Rust",
+     "pages": 1
+    },
+    {
+     "name": "Security and OSINT",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "openapi",
+    "blog",
+    "fork",
+    "graphql",
+    "mcp",
+    "rust",
+    "webmcp"
+   ]
+  },
+  "OpenSCAD": {
+   "pages": 1,
+   "projects": 1,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/3d-print.md",
+    "day": "2021-03-04"
+   },
+   "with": [
+    {
+     "name": "Tools",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "openscad",
+    "commit",
+    "open-source",
+    "repository"
+   ]
+  },
+  "Oscilla": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/science.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Prismatic BoxER",
+     "pages": 1
+    },
+    {
+     "name": "Science and visualisation",
+     "pages": 1
+    },
+    {
+     "name": "algoglyph",
+     "pages": 1
+    },
+    {
+     "name": "waveglass",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "alpine-js",
+    "apache-echarts",
+    "cpp",
+    "data-visualisation",
+    "elixir",
+    "flowbite-pro",
+    "haskell",
+    "javascript"
+   ]
+  },
+  "Ownership and link analysis": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": null,
+   "with": [
+    {
+     "name": "Entity resolution",
+     "pages": 1
+    },
+    {
+     "name": "Sanctions and PEP screening",
+     "pages": 1
+    },
+    {
+     "name": "Services",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "beneficial-ownership",
+    "contestability",
+    "elixir",
+    "openapi",
+    "postgresql",
+    "record-linkage",
+    "regulatory-compliance",
+    "risk-assessment"
+   ]
+  },
+  "PHP": {
+   "pages": 2,
+   "projects": 2,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/nette-benchmark.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Dockerfile",
+     "pages": 1
+    },
+    {
+     "name": "JavaScript",
+     "pages": 1
+    },
+    {
+     "name": "Latte",
+     "pages": 1
+    },
+    {
+     "name": "Shell",
+     "pages": 1
+    },
+    {
+     "name": "Systems and infrastructure",
+     "pages": 1
+    },
+    {
+     "name": "Web",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "php",
+    "commit",
+    "dockerfile",
+    "open-source",
+    "repository",
+    "shell",
+    "couchbase",
+    "elasticsearch"
+   ]
+  },
+  "Policy as code": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": null,
+   "with": [
+    {
+     "name": "Audit trail",
+     "pages": 1
+    },
+    {
+     "name": "LLM agents",
+     "pages": 1
+    },
+    {
+     "name": "Services",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "policy-as-code",
+    "ai-agent",
+    "audit-trail",
+    "claude-api",
+    "contestability",
+    "github-actions",
+    "majordomus",
+    "mcp"
+   ]
+  },
+  "Prismatic BoxER": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/science.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Oscilla",
+     "pages": 1
+    },
+    {
+     "name": "Science and visualisation",
+     "pages": 1
+    },
+    {
+     "name": "algoglyph",
+     "pages": 1
+    },
+    {
+     "name": "waveglass",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "alpine-js",
+    "apache-echarts",
+    "cpp",
+    "data-visualisation",
+    "elixir",
+    "flowbite-pro",
+    "haskell",
+    "javascript"
+   ]
+  },
+  "Prismatic Pocket": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/knowledge.md",
+    "day": "2026-12-15"
+   },
+   "with": [
+    {
+     "name": "Knowledge",
+     "pages": 1
+    },
+    {
+     "name": "Kompendium",
+     "pages": 1
+    },
+    {
+     "name": "MinervaEye",
+     "pages": 1
+    },
+    {
+     "name": "ReadingPhoneNumbersInRealTime",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "alpine-js",
+    "apache-echarts",
+    "c",
+    "cytoscape-js",
+    "elixir",
+    "flipper-zero",
+    "flowbite-pro",
+    "python"
+   ]
+  },
+  "Prismatic site": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/security.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Grand Finale",
+     "pages": 1
+    },
+    {
+     "name": "Security and OSINT",
+     "pages": 1
+    },
+    {
+     "name": "masscan surfaces",
+     "pages": 1
+    },
+    {
+     "name": "osint-case-ratcliffe-moscow-2026",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "alpine-js",
+    "apache-echarts",
+    "audit-trail",
+    "c",
+    "cpp",
+    "data-integration",
+    "decision-support-system",
+    "due-diligence"
+   ]
+  },
+  "Programming language": {
+   "pages": 43,
+   "projects": 0,
+   "posts": 0,
+   "terms": 43,
+   "others": 0,
+   "newest": null,
+   "with": [
+    {
+     "name": "Glossary",
+     "pages": 43
+    }
+   ],
+   "builds_on": [
+    "apacheconf",
+    "arduino",
+    "c",
+    "cmake",
+    "coffeescript",
+    "cpp",
+    "csharp",
+    "css"
+   ]
+  },
+  "Python": {
+   "pages": 15,
+   "projects": 13,
+   "posts": 2,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/waveglass.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "JavaScript",
+     "pages": 8
+    },
+    {
+     "name": "HTML",
+     "pages": 7
+    },
+    {
+     "name": "Tools",
+     "pages": 4
+    },
+    {
+     "name": "Elixir",
+     "pages": 3
+    },
+    {
+     "name": "Knowledge",
+     "pages": 3
+    },
+    {
+     "name": "Media and art",
+     "pages": 3
+    },
+    {
+     "name": "Data and GIS",
+     "pages": 2
+    },
+    {
+     "name": "Science and visualisation",
+     "pages": 2
+    },
+    {
+     "name": "Dockerfile",
+     "pages": 1
+    },
+    {
+     "name": "Makefile",
+     "pages": 1
+    },
+    {
+     "name": "Security and OSINT",
+     "pages": 1
+    },
+    {
+     "name": "Squirrel",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "python",
+    "commit",
+    "open-source",
+    "repository",
+    "html",
+    "javascript",
+    "tailwind-css",
+    "shell"
+   ]
+  },
+  "R": {
+   "pages": 2,
+   "projects": 2,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/zeman-ucet.md",
+    "day": "2017-10-07"
+   },
+   "with": [
+    {
+     "name": "Data and GIS",
+     "pages": 1
+    },
+    {
+     "name": "Ruby",
+     "pages": 1
+    },
+    {
+     "name": "Shell",
+     "pages": 1
+    },
+    {
+     "name": "Tools",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "commit",
+    "open-source",
+    "r",
+    "repository",
+    "csv",
+    "gis",
+    "json",
+    "nokogiri"
+   ]
+  },
+  "ReadingPhoneNumbersInRealTime": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/knowledge.md",
+    "day": "2026-12-15"
+   },
+   "with": [
+    {
+     "name": "Knowledge",
+     "pages": 1
+    },
+    {
+     "name": "Kompendium",
+     "pages": 1
+    },
+    {
+     "name": "MinervaEye",
+     "pages": 1
+    },
+    {
+     "name": "Prismatic Pocket",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "alpine-js",
+    "apache-echarts",
+    "c",
+    "cytoscape-js",
+    "elixir",
+    "flipper-zero",
+    "flowbite-pro",
+    "python"
+   ]
+  },
+  "Registry intelligence": {
+   "pages": 3,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 3,
+   "newest": null,
+   "with": [
+    {
+     "name": "Services",
+     "pages": 3
+    },
+    {
+     "name": "Entity resolution",
+     "pages": 2
+    },
+    {
+     "name": "Continuous monitoring",
+     "pages": 1
+    },
+    {
+     "name": "Due diligence",
+     "pages": 1
+    },
+    {
+     "name": "Insolvency monitoring",
+     "pages": 1
+    },
+    {
+     "name": "OSINT investigation",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "elixir",
+    "postgresql",
+    "public-registry",
+    "record-linkage",
+    "service",
+    "beneficial-ownership",
+    "broadway",
+    "change-detection"
+   ]
+  },
+  "Regulatory compliance mapping": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": null,
+   "with": [
+    {
+     "name": "Continuous monitoring",
+     "pages": 1
+    },
+    {
+     "name": "Infrastructure OSINT",
+     "pages": 1
+    },
+    {
+     "name": "Services",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "attack-surface",
+    "change-detection",
+    "elixir",
+    "phoenix",
+    "postgresql",
+    "regulatory-compliance",
+    "risk-assessment",
+    "service"
+   ]
+  },
+  "Ruby": {
+   "pages": 23,
+   "projects": 23,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/csv2psql.md",
+    "day": "2026-12-18"
+   },
+   "with": [
+    {
+     "name": "Data and GIS",
+     "pages": 8
+    },
+    {
+     "name": "Shell",
+     "pages": 7
+    },
+    {
+     "name": "Tools",
+     "pages": 7
+    },
+    {
+     "name": "Learning and experiments",
+     "pages": 4
+    },
+    {
+     "name": "HTML",
+     "pages": 3
+    },
+    {
+     "name": "JavaScript",
+     "pages": 2
+    },
+    {
+     "name": "Systems and infrastructure",
+     "pages": 2
+    },
+    {
+     "name": "CSS",
+     "pages": 1
+    },
+    {
+     "name": "R",
+     "pages": 1
+    },
+    {
+     "name": "Science and visualisation",
+     "pages": 1
+    },
+    {
+     "name": "Security and OSINT",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "ruby",
+    "commit",
+    "open-source",
+    "repository",
+    "gis",
+    "shell",
+    "travis-ci",
+    "gli"
+   ]
+  },
+  "Rust": {
+   "pages": 33,
+   "projects": 25,
+   "posts": 8,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/algoglyph.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "JavaScript",
+     "pages": 10
+    },
+    {
+     "name": "Science and visualisation",
+     "pages": 8
+    },
+    {
+     "name": "Tools",
+     "pages": 8
+    },
+    {
+     "name": "Elixir",
+     "pages": 6
+    },
+    {
+     "name": "AI engineering",
+     "pages": 4
+    },
+    {
+     "name": "Makefile",
+     "pages": 4
+    },
+    {
+     "name": "Security and OSINT",
+     "pages": 4
+    },
+    {
+     "name": "TypeScript",
+     "pages": 4
+    },
+    {
+     "name": "Data and GIS",
+     "pages": 3
+    },
+    {
+     "name": "HTML",
+     "pages": 3
+    },
+    {
+     "name": "Shell",
+     "pages": 3
+    },
+    {
+     "name": "Learning and experiments",
+     "pages": 2
+    }
+   ],
+   "builds_on": [
+    "rust",
+    "commit",
+    "open-source",
+    "repository",
+    "javascript",
+    "blog",
+    "html",
+    "webassembly"
+   ]
+  },
+  "SCSS": {
+   "pages": 1,
+   "projects": 1,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/korczis-gitlab-io.md",
+    "day": "2025-08-22"
+   },
+   "with": [
+    {
+     "name": "CSS",
+     "pages": 1
+    },
+    {
+     "name": "Elixir",
+     "pages": 1
+    },
+    {
+     "name": "Web",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "scss",
+    "commit",
+    "css",
+    "eex",
+    "elixir",
+    "fly-io",
+    "gitlab-ci",
+    "gitlab-pages"
+   ]
+  },
+  "SIG": {
+   "pages": 2,
+   "projects": 0,
+   "posts": 1,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/ai.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "AI engineering",
+     "pages": 2
+    },
+    {
+     "name": "Majordomus",
+     "pages": 1
+    },
+    {
+     "name": "Rust",
+     "pages": 1
+    },
+    {
+     "name": "llm",
+     "pages": 1
+    },
+    {
+     "name": "znojemska-trzni-ochrana",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "ai-agent",
+    "rhai",
+    "rust",
+    "blog",
+    "elixir",
+    "javascript",
+    "mcp",
+    "repository"
+   ]
+  },
+  "Sanctions and PEP screening": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": null,
+   "with": [
+    {
+     "name": "Entity resolution",
+     "pages": 1
+    },
+    {
+     "name": "Ownership and link analysis",
+     "pages": 1
+    },
+    {
+     "name": "Services",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "beneficial-ownership",
+    "contestability",
+    "elixir",
+    "openapi",
+    "postgresql",
+    "record-linkage",
+    "regulatory-compliance",
+    "risk-assessment"
+   ]
+  },
+  "Science and visualisation": {
+   "pages": 23,
+   "projects": 14,
+   "posts": 8,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/science.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Rust",
+     "pages": 8
+    },
+    {
+     "name": "JavaScript",
+     "pages": 7
+    },
+    {
+     "name": "TypeScript",
+     "pages": 6
+    },
+    {
+     "name": "HTML",
+     "pages": 4
+    },
+    {
+     "name": "Elixir",
+     "pages": 2
+    },
+    {
+     "name": "Python",
+     "pages": 2
+    },
+    {
+     "name": "Shell",
+     "pages": 2
+    },
+    {
+     "name": "Testing",
+     "pages": 2
+    },
+    {
+     "name": "CSS",
+     "pages": 1
+    },
+    {
+     "name": "Haskell",
+     "pages": 1
+    },
+    {
+     "name": "Oscilla",
+     "pages": 1
+    },
+    {
+     "name": "Prismatic BoxER",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "data-visualisation",
+    "repository",
+    "commit",
+    "open-source",
+    "rust",
+    "javascript",
+    "blog",
+    "webassembly"
+   ]
+  },
+  "Security and OSINT": {
+   "pages": 12,
+   "projects": 8,
+   "posts": 3,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/security.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "JavaScript",
+     "pages": 5
+    },
+    {
+     "name": "Rust",
+     "pages": 4
+    },
+    {
+     "name": "HTML",
+     "pages": 3
+    },
+    {
+     "name": "Shell",
+     "pages": 2
+    },
+    {
+     "name": "Testing",
+     "pages": 2
+    },
+    {
+     "name": "Elixir",
+     "pages": 1
+    },
+    {
+     "name": "Grand Finale",
+     "pages": 1
+    },
+    {
+     "name": "GraphQL",
+     "pages": 1
+    },
+    {
+     "name": "MCP",
+     "pages": 1
+    },
+    {
+     "name": "OpenAPI",
+     "pages": 1
+    },
+    {
+     "name": "Prismatic site",
+     "pages": 1
+    },
+    {
+     "name": "Python",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "decision-support-system",
+    "risk-assessment",
+    "audit-trail",
+    "data-integration",
+    "due-diligence",
+    "information-extraction",
+    "insolvency",
+    "knowledge-graph"
+   ]
+  },
+  "Services": {
+   "pages": 11,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 11,
+   "newest": null,
+   "with": [
+    {
+     "name": "Continuous monitoring",
+     "pages": 3
+    },
+    {
+     "name": "Entity resolution",
+     "pages": 3
+    },
+    {
+     "name": "Registry intelligence",
+     "pages": 3
+    },
+    {
+     "name": "Due diligence",
+     "pages": 2
+    },
+    {
+     "name": "Infrastructure OSINT",
+     "pages": 2
+    },
+    {
+     "name": "LLM agents",
+     "pages": 2
+    },
+    {
+     "name": "Audit trail",
+     "pages": 1
+    },
+    {
+     "name": "Chain of custody",
+     "pages": 1
+    },
+    {
+     "name": "Contestable decisions",
+     "pages": 1
+    },
+    {
+     "name": "Data integration",
+     "pages": 1
+    },
+    {
+     "name": "Decision support",
+     "pages": 1
+    },
+    {
+     "name": "Financial statement analysis",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "service",
+    "elixir",
+    "postgresql",
+    "phoenix",
+    "decision-support-system",
+    "risk-assessment",
+    "beneficial-ownership",
+    "change-detection"
+   ]
+  },
+  "Shell": {
+   "pages": 43,
+   "projects": 41,
+   "posts": 2,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/korczis-github-io.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Systems and infrastructure",
+     "pages": 12
+    },
+    {
+     "name": "JavaScript",
+     "pages": 10
+    },
+    {
+     "name": "Data and GIS",
+     "pages": 9
+    },
+    {
+     "name": "Tools",
+     "pages": 9
+    },
+    {
+     "name": "Ruby",
+     "pages": 7
+    },
+    {
+     "name": "Dockerfile",
+     "pages": 5
+    },
+    {
+     "name": "Elixir",
+     "pages": 5
+    },
+    {
+     "name": "HTML",
+     "pages": 5
+    },
+    {
+     "name": "CSS",
+     "pages": 4
+    },
+    {
+     "name": "Learning and experiments",
+     "pages": 4
+    },
+    {
+     "name": "Makefile",
+     "pages": 3
+    },
+    {
+     "name": "Rust",
+     "pages": 3
+    }
+   ],
+   "builds_on": [
+    "shell",
+    "commit",
+    "open-source",
+    "repository",
+    "dockerfile",
+    "javascript",
+    "nodejs",
+    "css"
+   ]
+  },
+  "Skills": {
+   "pages": 32,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 32,
+   "newest": null,
+   "with": [
+    {
+     "name": "Data and intelligence",
+     "pages": 16
+    },
+    {
+     "name": "Due diligence and M&A",
+     "pages": 10
+    },
+    {
+     "name": "AI transformation",
+     "pages": 6
+    }
+   ],
+   "builds_on": [
+    "skill",
+    "javascript",
+    "alpine-js",
+    "html",
+    "flowbite-pro",
+    "github-actions",
+    "dockerfile",
+    "claude-api"
+   ]
+  },
+  "Smarty": {
+   "pages": 1,
+   "projects": 1,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/cluster-kubernetes.md",
+    "day": "2018-01-30"
+   },
+   "with": [
+    {
+     "name": "Shell",
+     "pages": 1
+    },
+    {
+     "name": "Systems and infrastructure",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "smarty",
+    "commit",
+    "couchbase",
+    "elasticsearch",
+    "etcd",
+    "fluentd",
+    "grafana",
+    "helm"
+   ]
+  },
+  "Sonic Playground": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/media.md",
+    "day": "2026-12-21"
+   },
+   "with": [
+    {
+     "name": "Catharsis as a Service",
+     "pages": 1
+    },
+    {
+     "name": "Majordomus reel",
+     "pages": 1
+    },
+    {
+     "name": "Media and art",
+     "pages": 1
+    },
+    {
+     "name": "openttd-prismatic-bridge",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "data-visualisation",
+    "dockerfile",
+    "elixir",
+    "html",
+    "javascript",
+    "python",
+    "repository"
+   ]
+  },
+  "Source reliability": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": null,
+   "with": [
+    {
+     "name": "Continuous monitoring",
+     "pages": 1
+    },
+    {
+     "name": "Narrative and reputation analysis",
+     "pages": 1
+    },
+    {
+     "name": "Services",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "broadway",
+    "change-detection",
+    "claude-api",
+    "decision-support-system",
+    "elixir",
+    "ollama",
+    "osint",
+    "phoenix"
+   ]
+  },
+  "Squirrel": {
+   "pages": 1,
+   "projects": 1,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/openttd-prismatic-bridge.md",
+    "day": "2026-11-19"
+   },
+   "with": [
+    {
+     "name": "HTML",
+     "pages": 1
+    },
+    {
+     "name": "Media and art",
+     "pages": 1
+    },
+    {
+     "name": "Python",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "squirrel",
+    "commit",
+    "data-visualisation",
+    "fastapi",
+    "flowbite-pro",
+    "html",
+    "httpx",
+    "javascript"
+   ]
+  },
+  "Swift": {
+   "pages": 4,
+   "projects": 4,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/readingphonenumbersinrealtime.md",
+    "day": "2021-08-12"
+   },
+   "with": [
+    {
+     "name": "Knowledge",
+     "pages": 2
+    },
+    {
+     "name": "Learning and experiments",
+     "pages": 1
+    },
+    {
+     "name": "Objective-C",
+     "pages": 1
+    },
+    {
+     "name": "Shell",
+     "pages": 1
+    },
+    {
+     "name": "Tools",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "swift",
+    "commit",
+    "open-source",
+    "repository",
+    "uikit",
+    "xcode",
+    "apple-vision",
+    "avfoundation"
+   ]
+  },
+  "Systems and infrastructure": {
+   "pages": 23,
+   "projects": 18,
+   "posts": 4,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/systems.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Shell",
+     "pages": 12
+    },
+    {
+     "name": "Dockerfile",
+     "pages": 4
+    },
+    {
+     "name": "JavaScript",
+     "pages": 2
+    },
+    {
+     "name": "Ruby",
+     "pages": 2
+    },
+    {
+     "name": "Rust",
+     "pages": 2
+    },
+    {
+     "name": "CSS",
+     "pages": 1
+    },
+    {
+     "name": "Grand Finale",
+     "pages": 1
+    },
+    {
+     "name": "PHP",
+     "pages": 1
+    },
+    {
+     "name": "Smarty",
+     "pages": 1
+    },
+    {
+     "name": "Testing",
+     "pages": 1
+    },
+    {
+     "name": "TypeScript",
+     "pages": 1
+    },
+    {
+     "name": "docks",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "repository",
+    "commit",
+    "open-source",
+    "shell",
+    "dockerfile",
+    "ansible",
+    "python",
+    "blog"
+   ]
+  },
+  "TeX": {
+   "pages": 1,
+   "projects": 1,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/corvidae.md",
+    "day": "2025-05-12"
+   },
+   "with": [
+    {
+     "name": "Elixir",
+     "pages": 1
+    },
+    {
+     "name": "Shell",
+     "pages": 1
+    },
+    {
+     "name": "Tools",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "tex",
+    "commit",
+    "elixir",
+    "geojson",
+    "markdown",
+    "open-source",
+    "phoenix",
+    "repository"
+   ]
+  },
+  "Technology": {
+   "pages": 198,
+   "projects": 0,
+   "posts": 0,
+   "terms": 198,
+   "others": 0,
+   "newest": null,
+   "with": [
+    {
+     "name": "Glossary",
+     "pages": 198
+    }
+   ],
+   "builds_on": [
+    "absinthe",
+    "alpine-js",
+    "ansible",
+    "apache-echarts",
+    "apple-vision",
+    "arch-linux",
+    "avfoundation",
+    "aws"
+   ]
+  },
+  "Test-Elixir": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/learning.md",
+    "day": "2021-06-03"
+   },
+   "with": [
+    {
+     "name": "Learning and experiments",
+     "pages": 1
+    },
+    {
+     "name": "happ",
+     "pages": 1
+    },
+    {
+     "name": "rustler-test",
+     "pages": 1
+    },
+    {
+     "name": "skull-elixir",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "c",
+    "cmake",
+    "cpp",
+    "csharp",
+    "elixir",
+    "erlang",
+    "haskell",
+    "java"
+   ]
+  },
+  "Testing": {
+   "pages": 14,
+   "projects": 0,
+   "posts": 14,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "blog/the-property-nobody-waited-for.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "JavaScript",
+     "pages": 5
+    },
+    {
+     "name": "Web",
+     "pages": 4
+    },
+    {
+     "name": "Science and visualisation",
+     "pages": 2
+    },
+    {
+     "name": "Security and OSINT",
+     "pages": 2
+    },
+    {
+     "name": "Learning and experiments",
+     "pages": 1
+    },
+    {
+     "name": "Majordomus",
+     "pages": 1
+    },
+    {
+     "name": "Media and art",
+     "pages": 1
+    },
+    {
+     "name": "Python",
+     "pages": 1
+    },
+    {
+     "name": "Shell",
+     "pages": 1
+    },
+    {
+     "name": "Systems and infrastructure",
+     "pages": 1
+    },
+    {
+     "name": "Tools",
+     "pages": 1
+    },
+    {
+     "name": "TypeScript",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "blog",
+    "javascript",
+    "github-actions",
+    "static-site-generator",
+    "decision-support-system",
+    "flipper-zero",
+    "json",
+    "majordomus"
+   ]
+  },
+  "Tools": {
+   "pages": 64,
+   "projects": 61,
+   "posts": 2,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/tools.md",
+    "day": "2026-12-23"
+   },
+   "with": [
+    {
+     "name": "JavaScript",
+     "pages": 15
+    },
+    {
+     "name": "Elixir",
+     "pages": 12
+    },
+    {
+     "name": "Shell",
+     "pages": 9
+    },
+    {
+     "name": "Rust",
+     "pages": 8
+    },
+    {
+     "name": "Ruby",
+     "pages": 7
+    },
+    {
+     "name": "CSS",
+     "pages": 5
+    },
+    {
+     "name": "HTML",
+     "pages": 5
+    },
+    {
+     "name": "Makefile",
+     "pages": 5
+    },
+    {
+     "name": "Python",
+     "pages": 4
+    },
+    {
+     "name": "TypeScript",
+     "pages": 3
+    },
+    {
+     "name": "Elm",
+     "pages": 2
+    },
+    {
+     "name": "HTML+EEX",
+     "pages": 2
+    }
+   ],
+   "builds_on": [
+    "open-source",
+    "repository",
+    "commit",
+    "javascript",
+    "elixir",
+    "shell",
+    "rust",
+    "css"
+   ]
+  },
+  "TypeScript": {
+   "pages": 12,
+   "projects": 8,
+   "posts": 4,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/algoglyph.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "JavaScript",
+     "pages": 6
+    },
+    {
+     "name": "Science and visualisation",
+     "pages": 6
+    },
+    {
+     "name": "Rust",
+     "pages": 4
+    },
+    {
+     "name": "Tools",
+     "pages": 3
+    },
+    {
+     "name": "HTML",
+     "pages": 2
+    },
+    {
+     "name": "AI engineering",
+     "pages": 1
+    },
+    {
+     "name": "CSS",
+     "pages": 1
+    },
+    {
+     "name": "Python",
+     "pages": 1
+    },
+    {
+     "name": "Systems and infrastructure",
+     "pages": 1
+    },
+    {
+     "name": "Testing",
+     "pages": 1
+    },
+    {
+     "name": "Web",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "typescript",
+    "commit",
+    "open-source",
+    "repository",
+    "javascript",
+    "flowbite-pro",
+    "github-actions",
+    "github-pages"
+   ]
+  },
+  "U Tygra": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/web.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Nette benchmark",
+     "pages": 1
+    },
+    {
+     "name": "Web",
+     "pages": 1
+    },
+    {
+     "name": "korczis.github.io",
+     "pages": 1
+    },
+    {
+     "name": "korczis.gitlab.io",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "alpine-js",
+    "apacheconf",
+    "css",
+    "dockerfile",
+    "elixir",
+    "firebase",
+    "flowbite-pro",
+    "html"
+   ]
+  },
+  "Web": {
+   "pages": 22,
+   "projects": 16,
+   "posts": 5,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "blog/the-property-nobody-waited-for.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "JavaScript",
+     "pages": 15
+    },
+    {
+     "name": "CSS",
+     "pages": 10
+    },
+    {
+     "name": "HTML",
+     "pages": 7
+    },
+    {
+     "name": "Elixir",
+     "pages": 4
+    },
+    {
+     "name": "Testing",
+     "pages": 4
+    },
+    {
+     "name": "Elm",
+     "pages": 2
+    },
+    {
+     "name": "Shell",
+     "pages": 2
+    },
+    {
+     "name": "ApacheConf",
+     "pages": 1
+    },
+    {
+     "name": "Latte",
+     "pages": 1
+    },
+    {
+     "name": "Nette benchmark",
+     "pages": 1
+    },
+    {
+     "name": "PHP",
+     "pages": 1
+    },
+    {
+     "name": "SCSS",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "static-site-generator",
+    "repository",
+    "commit",
+    "javascript",
+    "open-source",
+    "css",
+    "html",
+    "blog"
+   ]
+  },
+  "Web and media forensics": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": null,
+   "with": [
+    {
+     "name": "Chain of custody",
+     "pages": 1
+    },
+    {
+     "name": "Infrastructure OSINT",
+     "pages": 1
+    },
+    {
+     "name": "Services",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "attack-surface",
+    "audit-trail",
+    "chain-of-custody",
+    "digital-forensics",
+    "elixir",
+    "lean",
+    "postgresql",
+    "reputation-risk"
+   ]
+  },
+  "XSLT": {
+   "pages": 1,
+   "projects": 1,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/solr-core-minimal.md",
+    "day": "2014-02-05"
+   },
+   "with": [
+    {
+     "name": "CSS",
+     "pages": 1
+    },
+    {
+     "name": "Data and GIS",
+     "pages": 1
+    },
+    {
+     "name": "JavaScript",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "xslt",
+    "commit",
+    "css",
+    "gis",
+    "javascript",
+    "open-source",
+    "repository",
+    "solr"
+   ]
+  },
+  "Yacc": {
+   "pages": 1,
+   "projects": 1,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/bcnode-old.md",
+    "day": "2018-04-12"
+   },
+   "with": [
+    {
+     "name": "JavaScript",
+     "pages": 1
+    },
+    {
+     "name": "Rust",
+     "pages": 1
+    },
+    {
+     "name": "Tools",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "babel",
+    "commit",
+    "dockerfile",
+    "flow",
+    "grpc",
+    "javascript",
+    "jest",
+    "libp2p"
+   ]
+  },
+  "Zola": {
+   "pages": 2,
+   "projects": 0,
+   "posts": 2,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "blog/daily-bilingual-blog.md",
+    "day": "2026-12-03"
+   },
+   "with": [
+    {
+     "name": "Blog",
+     "pages": 1
+    },
+    {
+     "name": "Majordomus",
+     "pages": 1
+    },
+    {
+     "name": "Testing",
+     "pages": 1
+    },
+    {
+     "name": "Web",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "zola",
+    "blog",
+    "static-site-generator",
+    "front-matter",
+    "git",
+    "github-actions",
+    "i18n",
+    "json-ld"
+   ]
+  },
+  "algoglyph": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/science.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Oscilla",
+     "pages": 1
+    },
+    {
+     "name": "Prismatic BoxER",
+     "pages": 1
+    },
+    {
+     "name": "Science and visualisation",
+     "pages": 1
+    },
+    {
+     "name": "waveglass",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "alpine-js",
+    "apache-echarts",
+    "cpp",
+    "data-visualisation",
+    "elixir",
+    "flowbite-pro",
+    "haskell",
+    "javascript"
+   ]
+  },
+  "apollo-crawler-extension": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/data.md",
+    "day": "2026-12-16"
+   },
+   "with": [
+    {
+     "name": "Crisis map",
+     "pages": 1
+    },
+    {
+     "name": "Data Atlas",
+     "pages": 1
+    },
+    {
+     "name": "Data and GIS",
+     "pages": 1
+    },
+    {
+     "name": "kuzu-ex",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "elixir",
+    "gis",
+    "html",
+    "javascript",
+    "mcp",
+    "postgis",
+    "python",
+    "r"
+   ]
+  },
+  "astronomists": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/tools.md",
+    "day": "2026-12-23"
+   },
+   "with": [
+    {
+     "name": "Tools",
+     "pages": 1
+    },
+    {
+     "name": "csv2psql",
+     "pages": 1
+    },
+    {
+     "name": "json2csv",
+     "pages": 1
+    },
+    {
+     "name": "kanec",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "cpp",
+    "csharp",
+    "elixir",
+    "javascript",
+    "just",
+    "open-source",
+    "openscad",
+    "postgresql"
+   ]
+  },
+  "csv2psql": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/tools.md",
+    "day": "2026-12-23"
+   },
+   "with": [
+    {
+     "name": "Tools",
+     "pages": 1
+    },
+    {
+     "name": "astronomists",
+     "pages": 1
+    },
+    {
+     "name": "json2csv",
+     "pages": 1
+    },
+    {
+     "name": "kanec",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "cpp",
+    "csharp",
+    "elixir",
+    "javascript",
+    "just",
+    "open-source",
+    "openscad",
+    "postgresql"
+   ]
+  },
+  "docks": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/systems.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Systems and infrastructure",
+     "pages": 1
+    },
+    {
+     "name": "gh-exec-3000",
+     "pages": 1
+    },
+    {
+     "name": "homenet",
+     "pages": 1
+    },
+    {
+     "name": "server-archlinux",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "apache-echarts",
+    "dockerfile",
+    "javascript",
+    "mcp",
+    "nextjs",
+    "react",
+    "repository",
+    "ruby"
+   ]
+  },
+  "easy-plugin-plugins": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/libraries.md",
+    "day": "2025-12-20"
+   },
+   "with": [
+    {
+     "name": "Libraries",
+     "pages": 1
+    },
+    {
+     "name": "gauc.ex",
+     "pages": 1
+    },
+    {
+     "name": "hydra",
+     "pages": 1
+    },
+    {
+     "name": "peg-parser",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "elixir",
+    "javascript",
+    "open-source",
+    "repository",
+    "rust"
+   ]
+  },
+  "gauc.ex": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/libraries.md",
+    "day": "2025-12-20"
+   },
+   "with": [
+    {
+     "name": "Libraries",
+     "pages": 1
+    },
+    {
+     "name": "easy-plugin-plugins",
+     "pages": 1
+    },
+    {
+     "name": "hydra",
+     "pages": 1
+    },
+    {
+     "name": "peg-parser",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "elixir",
+    "javascript",
+    "open-source",
+    "repository",
+    "rust"
+   ]
+  },
+  "gh-exec-3000": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/systems.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Systems and infrastructure",
+     "pages": 1
+    },
+    {
+     "name": "docks",
+     "pages": 1
+    },
+    {
+     "name": "homenet",
+     "pages": 1
+    },
+    {
+     "name": "server-archlinux",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "apache-echarts",
+    "dockerfile",
+    "javascript",
+    "mcp",
+    "nextjs",
+    "react",
+    "repository",
+    "ruby"
+   ]
+  },
+  "happ": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/learning.md",
+    "day": "2021-06-03"
+   },
+   "with": [
+    {
+     "name": "Learning and experiments",
+     "pages": 1
+    },
+    {
+     "name": "Test-Elixir",
+     "pages": 1
+    },
+    {
+     "name": "rustler-test",
+     "pages": 1
+    },
+    {
+     "name": "skull-elixir",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "c",
+    "cmake",
+    "cpp",
+    "csharp",
+    "elixir",
+    "erlang",
+    "haskell",
+    "java"
+   ]
+  },
+  "homenet": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/systems.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Systems and infrastructure",
+     "pages": 1
+    },
+    {
+     "name": "docks",
+     "pages": 1
+    },
+    {
+     "name": "gh-exec-3000",
+     "pages": 1
+    },
+    {
+     "name": "server-archlinux",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "apache-echarts",
+    "dockerfile",
+    "javascript",
+    "mcp",
+    "nextjs",
+    "react",
+    "repository",
+    "ruby"
+   ]
+  },
+  "hydra": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/libraries.md",
+    "day": "2025-12-20"
+   },
+   "with": [
+    {
+     "name": "Libraries",
+     "pages": 1
+    },
+    {
+     "name": "easy-plugin-plugins",
+     "pages": 1
+    },
+    {
+     "name": "gauc.ex",
+     "pages": 1
+    },
+    {
+     "name": "peg-parser",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "elixir",
+    "javascript",
+    "open-source",
+    "repository",
+    "rust"
+   ]
+  },
+  "json2csv": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/tools.md",
+    "day": "2026-12-23"
+   },
+   "with": [
+    {
+     "name": "Tools",
+     "pages": 1
+    },
+    {
+     "name": "astronomists",
+     "pages": 1
+    },
+    {
+     "name": "csv2psql",
+     "pages": 1
+    },
+    {
+     "name": "kanec",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "cpp",
+    "csharp",
+    "elixir",
+    "javascript",
+    "just",
+    "open-source",
+    "openscad",
+    "postgresql"
+   ]
+  },
+  "kanec": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/tools.md",
+    "day": "2026-12-23"
+   },
+   "with": [
+    {
+     "name": "Tools",
+     "pages": 1
+    },
+    {
+     "name": "astronomists",
+     "pages": 1
+    },
+    {
+     "name": "csv2psql",
+     "pages": 1
+    },
+    {
+     "name": "json2csv",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "cpp",
+    "csharp",
+    "elixir",
+    "javascript",
+    "just",
+    "open-source",
+    "openscad",
+    "postgresql"
+   ]
+  },
+  "korczis.github.io": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/web.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Nette benchmark",
+     "pages": 1
+    },
+    {
+     "name": "U Tygra",
+     "pages": 1
+    },
+    {
+     "name": "Web",
+     "pages": 1
+    },
+    {
+     "name": "korczis.gitlab.io",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "alpine-js",
+    "apacheconf",
+    "css",
+    "dockerfile",
+    "elixir",
+    "firebase",
+    "flowbite-pro",
+    "html"
+   ]
+  },
+  "korczis.gitlab.io": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/web.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Nette benchmark",
+     "pages": 1
+    },
+    {
+     "name": "U Tygra",
+     "pages": 1
+    },
+    {
+     "name": "Web",
+     "pages": 1
+    },
+    {
+     "name": "korczis.github.io",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "alpine-js",
+    "apacheconf",
+    "css",
+    "dockerfile",
+    "elixir",
+    "firebase",
+    "flowbite-pro",
+    "html"
+   ]
+  },
+  "kuzu-ex": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/data.md",
+    "day": "2026-12-16"
+   },
+   "with": [
+    {
+     "name": "Crisis map",
+     "pages": 1
+    },
+    {
+     "name": "Data Atlas",
+     "pages": 1
+    },
+    {
+     "name": "Data and GIS",
+     "pages": 1
+    },
+    {
+     "name": "apollo-crawler-extension",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "elixir",
+    "gis",
+    "html",
+    "javascript",
+    "mcp",
+    "postgis",
+    "python",
+    "r"
+   ]
+  },
+  "llm": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/ai.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "AI engineering",
+     "pages": 1
+    },
+    {
+     "name": "Majordomus",
+     "pages": 1
+    },
+    {
+     "name": "SIG",
+     "pages": 1
+    },
+    {
+     "name": "znojemska-trzni-ochrana",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "ai-agent",
+    "elixir",
+    "javascript",
+    "mcp",
+    "repository",
+    "rhai",
+    "rust",
+    "webassembly"
+   ]
+  },
+  "masscan surfaces": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/security.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Grand Finale",
+     "pages": 1
+    },
+    {
+     "name": "Prismatic site",
+     "pages": 1
+    },
+    {
+     "name": "Security and OSINT",
+     "pages": 1
+    },
+    {
+     "name": "osint-case-ratcliffe-moscow-2026",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "alpine-js",
+    "apache-echarts",
+    "audit-trail",
+    "c",
+    "cpp",
+    "data-integration",
+    "decision-support-system",
+    "due-diligence"
+   ]
+  },
+  "openttd-prismatic-bridge": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/media.md",
+    "day": "2026-12-21"
+   },
+   "with": [
+    {
+     "name": "Catharsis as a Service",
+     "pages": 1
+    },
+    {
+     "name": "Majordomus reel",
+     "pages": 1
+    },
+    {
+     "name": "Media and art",
+     "pages": 1
+    },
+    {
+     "name": "Sonic Playground",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "data-visualisation",
+    "dockerfile",
+    "elixir",
+    "html",
+    "javascript",
+    "python",
+    "repository"
+   ]
+  },
+  "osint-case-ratcliffe-moscow-2026": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/security.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Grand Finale",
+     "pages": 1
+    },
+    {
+     "name": "Prismatic site",
+     "pages": 1
+    },
+    {
+     "name": "Security and OSINT",
+     "pages": 1
+    },
+    {
+     "name": "masscan surfaces",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "alpine-js",
+    "apache-echarts",
+    "audit-trail",
+    "c",
+    "cpp",
+    "data-integration",
+    "decision-support-system",
+    "due-diligence"
+   ]
+  },
+  "peg-parser": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/libraries.md",
+    "day": "2025-12-20"
+   },
+   "with": [
+    {
+     "name": "Libraries",
+     "pages": 1
+    },
+    {
+     "name": "easy-plugin-plugins",
+     "pages": 1
+    },
+    {
+     "name": "gauc.ex",
+     "pages": 1
+    },
+    {
+     "name": "hydra",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "elixir",
+    "javascript",
+    "open-source",
+    "repository",
+    "rust"
+   ]
+  },
+  "rustler-test": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/learning.md",
+    "day": "2021-06-03"
+   },
+   "with": [
+    {
+     "name": "Learning and experiments",
+     "pages": 1
+    },
+    {
+     "name": "Test-Elixir",
+     "pages": 1
+    },
+    {
+     "name": "happ",
+     "pages": 1
+    },
+    {
+     "name": "skull-elixir",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "c",
+    "cmake",
+    "cpp",
+    "csharp",
+    "elixir",
+    "erlang",
+    "haskell",
+    "java"
+   ]
+  },
+  "server-archlinux": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/systems.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Systems and infrastructure",
+     "pages": 1
+    },
+    {
+     "name": "docks",
+     "pages": 1
+    },
+    {
+     "name": "gh-exec-3000",
+     "pages": 1
+    },
+    {
+     "name": "homenet",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "apache-echarts",
+    "dockerfile",
+    "javascript",
+    "mcp",
+    "nextjs",
+    "react",
+    "repository",
+    "ruby"
+   ]
+  },
+  "skull-elixir": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/learning.md",
+    "day": "2021-06-03"
+   },
+   "with": [
+    {
+     "name": "Learning and experiments",
+     "pages": 1
+    },
+    {
+     "name": "Test-Elixir",
+     "pages": 1
+    },
+    {
+     "name": "happ",
+     "pages": 1
+    },
+    {
+     "name": "rustler-test",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "c",
+    "cmake",
+    "cpp",
+    "csharp",
+    "elixir",
+    "erlang",
+    "haskell",
+    "java"
+   ]
+  },
+  "waveglass": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/science.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Oscilla",
+     "pages": 1
+    },
+    {
+     "name": "Prismatic BoxER",
+     "pages": 1
+    },
+    {
+     "name": "Science and visualisation",
+     "pages": 1
+    },
+    {
+     "name": "algoglyph",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "alpine-js",
+    "apache-echarts",
+    "cpp",
+    "data-visualisation",
+    "elixir",
+    "flowbite-pro",
+    "haskell",
+    "javascript"
+   ]
+  },
+  "znojemska-trzni-ochrana": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/ai.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "AI engineering",
+     "pages": 1
+    },
+    {
+     "name": "Majordomus",
+     "pages": 1
+    },
+    {
+     "name": "SIG",
+     "pages": 1
+    },
+    {
+     "name": "llm",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "ai-agent",
+    "elixir",
+    "javascript",
+    "mcp",
+    "repository",
+    "rhai",
+    "rust",
+    "webassembly"
+   ]
+  }
+ },
+ "cs": {
+  "Agenti s LLM": {
+   "pages": 2,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 2,
+   "newest": null,
+   "with": [
+    {
+     "name": "Služby",
+     "pages": 2
+    },
+    {
+     "name": "Auditní stopa",
+     "pages": 1
+    },
+    {
+     "name": "Napadnutelná rozhodnutí",
+     "pages": 1
+    },
+    {
+     "name": "Podpora rozhodování",
+     "pages": 1
+    },
+    {
+     "name": "Pravidla jako kód",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "ai-agent",
+    "audit-trail",
+    "claude-api",
+    "contestability",
+    "mcp",
+    "orchestration",
+    "service",
+    "decision-support-system"
+   ]
+  },
+  "Analýza narativů a reputace": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": null,
+   "with": [
+    {
+     "name": "Průběžný monitoring",
+     "pages": 1
+    },
+    {
+     "name": "Služby",
+     "pages": 1
+    },
+    {
+     "name": "Spolehlivost zdrojů",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "broadway",
+    "change-detection",
+    "claude-api",
+    "decision-support-system",
+    "elixir",
+    "ollama",
+    "osint",
+    "phoenix"
+   ]
+  },
+  "Analýza vlastnictví a vazeb": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": null,
+   "with": [
+    {
+     "name": "Sankční a PEP prověrky",
+     "pages": 1
+    },
+    {
+     "name": "Služby",
+     "pages": 1
+    },
+    {
+     "name": "Ztotožnění subjektů",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "beneficial-ownership",
+    "contestability",
+    "elixir",
+    "openapi",
+    "postgresql",
+    "record-linkage",
+    "regulatory-compliance",
+    "risk-assessment"
+   ]
+  },
+  "Analýza účetních závěrek": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": null,
+   "with": [
+    {
+     "name": "Due diligence",
+     "pages": 1
+    },
+    {
+     "name": "Prověrka M&A",
+     "pages": 1
+    },
+    {
+     "name": "Služby",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "beneficial-ownership",
+    "contestability",
+    "decision-support-system",
+    "due-diligence",
+    "elixir",
+    "financial-statement-analysis",
+    "market-intelligence",
+    "mergers-and-acquisitions"
+   ]
+  },
+  "ApacheConf": {
+   "pages": 1,
+   "projects": 1,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/pavian-eu.cs.md",
+    "day": "2015-08-31"
+   },
+   "with": [
+    {
+     "name": "CSS",
+     "pages": 1
+    },
+    {
+     "name": "HTML",
+     "pages": 1
+    },
+    {
+     "name": "Web",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "apacheconf",
+    "bootstrap",
+    "bower",
+    "commit",
+    "css",
+    "html",
+    "javascript",
+    "jquery"
+   ]
+  },
+  "Arduino": {
+   "pages": 1,
+   "projects": 1,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/icave.cs.md",
+    "day": "2015-02-22"
+   },
+   "with": [
+    {
+     "name": "Nástroje",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "arduino",
+    "c",
+    "commit",
+    "cpp",
+    "open-source",
+    "repository"
+   ]
+  },
+  "Auditní stopa": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": null,
+   "with": [
+    {
+     "name": "Agenti s LLM",
+     "pages": 1
+    },
+    {
+     "name": "Pravidla jako kód",
+     "pages": 1
+    },
+    {
+     "name": "Služby",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "audit-trail",
+    "ai-agent",
+    "claude-api",
+    "contestability",
+    "github-actions",
+    "majordomus",
+    "mcp",
+    "orchestration"
+   ]
+  },
+  "Bezpečnost a OSINT": {
+   "pages": 12,
+   "projects": 8,
+   "posts": 3,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/security.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "JavaScript",
+     "pages": 5
+    },
+    {
+     "name": "Rust",
+     "pages": 4
+    },
+    {
+     "name": "HTML",
+     "pages": 3
+    },
+    {
+     "name": "Shell",
+     "pages": 2
+    },
+    {
+     "name": "Testování",
+     "pages": 2
+    },
+    {
+     "name": "Elixir",
+     "pages": 1
+    },
+    {
+     "name": "Grand Finale",
+     "pages": 1
+    },
+    {
+     "name": "GraphQL",
+     "pages": 1
+    },
+    {
+     "name": "MCP",
+     "pages": 1
+    },
+    {
+     "name": "OpenAPI",
+     "pages": 1
+    },
+    {
+     "name": "Prismatic site",
+     "pages": 1
+    },
+    {
+     "name": "Python",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "decision-support-system",
+    "risk-assessment",
+    "audit-trail",
+    "data-integration",
+    "due-diligence",
+    "information-extraction",
+    "insolvency",
+    "knowledge-graph"
+   ]
+  },
+  "Blog": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 1,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "blog/daily-bilingual-blog.cs.md",
+    "day": "2026-12-03"
+   },
+   "with": [
+    {
+     "name": "Majordomus",
+     "pages": 1
+    },
+    {
+     "name": "Zola",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "blog",
+    "front-matter",
+    "i18n",
+    "json-ld",
+    "majordomus",
+    "markdown",
+    "mermaid",
+    "open-graph"
+   ]
+  },
+  "CMake": {
+   "pages": 1,
+   "projects": 1,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/skull-cpp.cs.md",
+    "day": "2015-07-24"
+   },
+   "with": [
+    {
+     "name": "Makefile",
+     "pages": 1
+    },
+    {
+     "name": "Učení a experimenty",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "cmake",
+    "commit",
+    "cpp",
+    "makefile",
+    "open-source",
+    "repository",
+    "travis-ci"
+   ]
+  },
+  "CSS": {
+   "pages": 26,
+   "projects": 25,
+   "posts": 1,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/homenet-public.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "JavaScript",
+     "pages": 21
+    },
+    {
+     "name": "Web",
+     "pages": 10
+    },
+    {
+     "name": "Elixir",
+     "pages": 9
+    },
+    {
+     "name": "HTML",
+     "pages": 8
+    },
+    {
+     "name": "Data a GIS",
+     "pages": 6
+    },
+    {
+     "name": "Nástroje",
+     "pages": 5
+    },
+    {
+     "name": "Shell",
+     "pages": 4
+    },
+    {
+     "name": "ApacheConf",
+     "pages": 1
+    },
+    {
+     "name": "Inženýrství AI",
+     "pages": 1
+    },
+    {
+     "name": "Knihovny",
+     "pages": 1
+    },
+    {
+     "name": "Média a umění",
+     "pages": 1
+    },
+    {
+     "name": "Ruby",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "css",
+    "commit",
+    "open-source",
+    "repository",
+    "javascript",
+    "html",
+    "shell",
+    "elixir"
+   ]
+  },
+  "Catharsis as a Service": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/media.cs.md",
+    "day": "2026-12-21"
+   },
+   "with": [
+    {
+     "name": "Majordomus reel",
+     "pages": 1
+    },
+    {
+     "name": "Média a umění",
+     "pages": 1
+    },
+    {
+     "name": "Sonic Playground",
+     "pages": 1
+    },
+    {
+     "name": "openttd-prismatic-bridge",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "data-visualisation",
+    "dockerfile",
+    "elixir",
+    "html",
+    "javascript",
+    "python",
+    "repository"
+   ]
+  },
+  "Crisis map": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/data.cs.md",
+    "day": "2026-12-16"
+   },
+   "with": [
+    {
+     "name": "Data Atlas",
+     "pages": 1
+    },
+    {
+     "name": "Data a GIS",
+     "pages": 1
+    },
+    {
+     "name": "apollo-crawler-extension",
+     "pages": 1
+    },
+    {
+     "name": "kuzu-ex",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "elixir",
+    "gis",
+    "html",
+    "javascript",
+    "mcp",
+    "postgis",
+    "python",
+    "r"
+   ]
+  },
+  "Data Atlas": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/data.cs.md",
+    "day": "2026-12-16"
+   },
+   "with": [
+    {
+     "name": "Crisis map",
+     "pages": 1
+    },
+    {
+     "name": "Data a GIS",
+     "pages": 1
+    },
+    {
+     "name": "apollo-crawler-extension",
+     "pages": 1
+    },
+    {
+     "name": "kuzu-ex",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "elixir",
+    "gis",
+    "html",
+    "javascript",
+    "mcp",
+    "postgis",
+    "python",
+    "r"
+   ]
+  },
+  "Data a GIS": {
+   "pages": 50,
+   "projects": 49,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/data.cs.md",
+    "day": "2026-12-16"
+   },
+   "with": [
+    {
+     "name": "JavaScript",
+     "pages": 24
+    },
+    {
+     "name": "Shell",
+     "pages": 9
+    },
+    {
+     "name": "HTML",
+     "pages": 8
+    },
+    {
+     "name": "Ruby",
+     "pages": 8
+    },
+    {
+     "name": "CSS",
+     "pages": 6
+    },
+    {
+     "name": "Elixir",
+     "pages": 6
+    },
+    {
+     "name": "Rust",
+     "pages": 3
+    },
+    {
+     "name": "Makefile",
+     "pages": 2
+    },
+    {
+     "name": "Python",
+     "pages": 2
+    },
+    {
+     "name": "Crisis map",
+     "pages": 1
+    },
+    {
+     "name": "Data Atlas",
+     "pages": 1
+    },
+    {
+     "name": "Dockerfile",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "gis",
+    "repository",
+    "commit",
+    "open-source",
+    "javascript",
+    "nodejs",
+    "shell",
+    "html"
+   ]
+  },
+  "Data a zpravodajství": {
+   "pages": 18,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 18,
+   "newest": null,
+   "with": [
+    {
+     "name": "Dovednosti",
+     "pages": 16
+    },
+    {
+     "name": "Due diligence a M&A",
+     "pages": 2
+    },
+    {
+     "name": "Případové studie",
+     "pages": 2
+    },
+    {
+     "name": "Transformace s AI",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "skill",
+    "javascript",
+    "html",
+    "alpine-js",
+    "flowbite-pro",
+    "github-actions",
+    "dockerfile",
+    "github-pages"
+   ]
+  },
+  "Dockerfile": {
+   "pages": 7,
+   "projects": 7,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/prismatic-blog.cs.md",
+    "day": "2025-03-14"
+   },
+   "with": [
+    {
+     "name": "Shell",
+     "pages": 5
+    },
+    {
+     "name": "Systémy a infrastruktura",
+     "pages": 4
+    },
+    {
+     "name": "Data a GIS",
+     "pages": 1
+    },
+    {
+     "name": "JavaScript",
+     "pages": 1
+    },
+    {
+     "name": "Makefile",
+     "pages": 1
+    },
+    {
+     "name": "Média a umění",
+     "pages": 1
+    },
+    {
+     "name": "Nástroje",
+     "pages": 1
+    },
+    {
+     "name": "PHP",
+     "pages": 1
+    },
+    {
+     "name": "Python",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "dockerfile",
+    "commit",
+    "open-source",
+    "repository",
+    "shell",
+    "python",
+    "rabbitmq",
+    "couchbase"
+   ]
+  },
+  "Dovednosti": {
+   "pages": 32,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 32,
+   "newest": null,
+   "with": [
+    {
+     "name": "Data a zpravodajství",
+     "pages": 16
+    },
+    {
+     "name": "Due diligence a M&A",
+     "pages": 10
+    },
+    {
+     "name": "Transformace s AI",
+     "pages": 6
+    }
+   ],
+   "builds_on": [
+    "skill",
+    "javascript",
+    "alpine-js",
+    "html",
+    "flowbite-pro",
+    "github-actions",
+    "dockerfile",
+    "claude-api"
+   ]
+  },
+  "Due diligence": {
+   "pages": 2,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 2,
+   "newest": null,
+   "with": [
+    {
+     "name": "Služby",
+     "pages": 2
+    },
+    {
+     "name": "Analýza účetních závěrek",
+     "pages": 1
+    },
+    {
+     "name": "Prověrka M&A",
+     "pages": 1
+    },
+    {
+     "name": "Rejstříkové zpravodajství",
+     "pages": 1
+    },
+    {
+     "name": "Ztotožnění subjektů",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "due-diligence",
+    "beneficial-ownership",
+    "decision-support-system",
+    "elixir",
+    "financial-statement-analysis",
+    "phoenix",
+    "postgresql",
+    "risk-assessment"
+   ]
+  },
+  "Due diligence a M&A": {
+   "pages": 12,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 12,
+   "newest": null,
+   "with": [
+    {
+     "name": "Dovednosti",
+     "pages": 10
+    },
+    {
+     "name": "Data a zpravodajství",
+     "pages": 2
+    },
+    {
+     "name": "Případové studie",
+     "pages": 2
+    },
+    {
+     "name": "Transformace s AI",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "skill",
+    "javascript",
+    "alpine-js",
+    "html",
+    "flowbite-pro",
+    "claude-api",
+    "dockerfile",
+    "github-actions"
+   ]
+  },
+  "Elixir": {
+   "pages": 33,
+   "projects": 33,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/crisis-map.cs.md",
+    "day": "2026-12-16"
+   },
+   "with": [
+    {
+     "name": "JavaScript",
+     "pages": 17
+    },
+    {
+     "name": "Nástroje",
+     "pages": 12
+    },
+    {
+     "name": "CSS",
+     "pages": 9
+    },
+    {
+     "name": "Data a GIS",
+     "pages": 6
+    },
+    {
+     "name": "Rust",
+     "pages": 6
+    },
+    {
+     "name": "Shell",
+     "pages": 5
+    },
+    {
+     "name": "Elm",
+     "pages": 4
+    },
+    {
+     "name": "HTML",
+     "pages": 4
+    },
+    {
+     "name": "Web",
+     "pages": 4
+    },
+    {
+     "name": "Python",
+     "pages": 3
+    },
+    {
+     "name": "Učení a experimenty",
+     "pages": 3
+    },
+    {
+     "name": "HTML+EEX",
+     "pages": 2
+    }
+   ],
+   "builds_on": [
+    "elixir",
+    "commit",
+    "open-source",
+    "repository",
+    "phoenix",
+    "javascript",
+    "html",
+    "css"
+   ]
+  },
+  "Elm": {
+   "pages": 4,
+   "projects": 4,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/the-scratch.cs.md",
+    "day": "2018-03-10"
+   },
+   "with": [
+    {
+     "name": "Elixir",
+     "pages": 4
+    },
+    {
+     "name": "JavaScript",
+     "pages": 4
+    },
+    {
+     "name": "Nástroje",
+     "pages": 2
+    },
+    {
+     "name": "Web",
+     "pages": 2
+    }
+   ],
+   "builds_on": [
+    "elm",
+    "commit",
+    "elixir",
+    "html",
+    "javascript",
+    "open-source",
+    "phoenix",
+    "repository"
+   ]
+  },
+  "Erlang": {
+   "pages": 2,
+   "projects": 2,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/rustler-mix.cs.md",
+    "day": "2016-10-18"
+   },
+   "with": [
+    {
+     "name": "Elixir",
+     "pages": 1
+    },
+    {
+     "name": "Nástroje",
+     "pages": 1
+    },
+    {
+     "name": "Rust",
+     "pages": 1
+    },
+    {
+     "name": "Učení a experimenty",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "erlang",
+    "commit",
+    "open-source",
+    "repository",
+    "eex",
+    "elixir",
+    "makefile",
+    "rust"
+   ]
+  },
+  "Esej": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 1,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "blog/why-would-your-time-be-worth-more.cs.md",
+    "day": "2026-12-23"
+   },
+   "with": [
+    {
+     "name": "Schůzky",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "blog",
+    "source-criticism"
+   ]
+  },
+  "Forenzní analýza webu a médií": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": null,
+   "with": [
+    {
+     "name": "Infrastrukturní OSINT",
+     "pages": 1
+    },
+    {
+     "name": "Služby",
+     "pages": 1
+    },
+    {
+     "name": "Řetězec úschovy důkazů",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "attack-surface",
+    "audit-trail",
+    "chain-of-custody",
+    "digital-forensics",
+    "elixir",
+    "lean",
+    "postgresql",
+    "reputation-risk"
+   ]
+  },
+  "Geoprostorová analýza": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": null,
+   "with": [
+    {
+     "name": "Integrace dat",
+     "pages": 1
+    },
+    {
+     "name": "Interaktivní vizualizace",
+     "pages": 1
+    },
+    {
+     "name": "Služby",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "apache-echarts",
+    "d3",
+    "data-integration",
+    "data-visualisation",
+    "decision-support-system",
+    "gis",
+    "knowledge-graph",
+    "p5-js"
+   ]
+  },
+  "Grand Finale": {
+   "pages": 2,
+   "projects": 0,
+   "posts": 1,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/security.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Bezpečnost a OSINT",
+     "pages": 1
+    },
+    {
+     "name": "Prismatic site",
+     "pages": 1
+    },
+    {
+     "name": "Rust",
+     "pages": 1
+    },
+    {
+     "name": "Systémy a infrastruktura",
+     "pages": 1
+    },
+    {
+     "name": "masscan surfaces",
+     "pages": 1
+    },
+    {
+     "name": "osint-case-ratcliffe-moscow-2026",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "audit-trail",
+    "rhai",
+    "risk-assessment",
+    "rust",
+    "webassembly",
+    "alpine-js",
+    "apache-echarts",
+    "blog"
+   ]
+  },
+  "GraphQL": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 1,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "blog/every-flag-of-masscan-typed.cs.md",
+    "day": "2026-12-18"
+   },
+   "with": [
+    {
+     "name": "Bezpečnost a OSINT",
+     "pages": 1
+    },
+    {
+     "name": "MCP",
+     "pages": 1
+    },
+    {
+     "name": "OpenAPI",
+     "pages": 1
+    },
+    {
+     "name": "Rust",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "graphql",
+    "blog",
+    "fork",
+    "mcp",
+    "openapi",
+    "rust",
+    "webmcp"
+   ]
+  },
+  "HTML": {
+   "pages": 34,
+   "projects": 34,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/grand-finale.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "JavaScript",
+     "pages": 27
+    },
+    {
+     "name": "CSS",
+     "pages": 8
+    },
+    {
+     "name": "Data a GIS",
+     "pages": 8
+    },
+    {
+     "name": "Python",
+     "pages": 7
+    },
+    {
+     "name": "Web",
+     "pages": 7
+    },
+    {
+     "name": "Nástroje",
+     "pages": 5
+    },
+    {
+     "name": "Shell",
+     "pages": 5
+    },
+    {
+     "name": "Elixir",
+     "pages": 4
+    },
+    {
+     "name": "Média a umění",
+     "pages": 4
+    },
+    {
+     "name": "Věda a vizualizace",
+     "pages": 4
+    },
+    {
+     "name": "Bezpečnost a OSINT",
+     "pages": 3
+    },
+    {
+     "name": "Ruby",
+     "pages": 3
+    }
+   ],
+   "builds_on": [
+    "html",
+    "commit",
+    "open-source",
+    "repository",
+    "javascript",
+    "css",
+    "shell",
+    "github-pages"
+   ]
+  },
+  "HTML+EEX": {
+   "pages": 2,
+   "projects": 2,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/the-psycho.cs.md",
+    "day": "2026-02-04"
+   },
+   "with": [
+    {
+     "name": "Elixir",
+     "pages": 2
+    },
+    {
+     "name": "Nástroje",
+     "pages": 2
+    },
+    {
+     "name": "JavaScript",
+     "pages": 1
+    },
+    {
+     "name": "Shell",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "eex",
+    "commit",
+    "elixir",
+    "open-source",
+    "repository",
+    "cachex",
+    "css",
+    "csv"
+   ]
+  },
+  "Haskell": {
+   "pages": 2,
+   "projects": 2,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/haskell-world.cs.md",
+    "day": "2016-04-09"
+   },
+   "with": [
+    {
+     "name": "Shell",
+     "pages": 1
+    },
+    {
+     "name": "Učení a experimenty",
+     "pages": 1
+    },
+    {
+     "name": "Věda a vizualizace",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "haskell",
+    "commit",
+    "open-source",
+    "repository",
+    "data-visualisation",
+    "opengl",
+    "shell",
+    "travis-ci"
+   ]
+  },
+  "Infrastrukturní OSINT": {
+   "pages": 2,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 2,
+   "newest": null,
+   "with": [
+    {
+     "name": "Služby",
+     "pages": 2
+    },
+    {
+     "name": "Forenzní analýza webu a médií",
+     "pages": 1
+    },
+    {
+     "name": "Mapování regulatorní shody",
+     "pages": 1
+    },
+    {
+     "name": "Průběžný monitoring",
+     "pages": 1
+    },
+    {
+     "name": "Řetězec úschovy důkazů",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "attack-surface",
+    "elixir",
+    "postgresql",
+    "service",
+    "audit-trail",
+    "chain-of-custody",
+    "change-detection",
+    "digital-forensics"
+   ]
+  },
+  "Integrace dat": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": null,
+   "with": [
+    {
+     "name": "Geoprostorová analýza",
+     "pages": 1
+    },
+    {
+     "name": "Interaktivní vizualizace",
+     "pages": 1
+    },
+    {
+     "name": "Služby",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "data-integration",
+    "apache-echarts",
+    "d3",
+    "data-visualisation",
+    "decision-support-system",
+    "gis",
+    "knowledge-graph",
+    "p5-js"
+   ]
+  },
+  "Interaktivní vizualizace": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": null,
+   "with": [
+    {
+     "name": "Geoprostorová analýza",
+     "pages": 1
+    },
+    {
+     "name": "Integrace dat",
+     "pages": 1
+    },
+    {
+     "name": "Služby",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "apache-echarts",
+    "d3",
+    "data-integration",
+    "data-visualisation",
+    "decision-support-system",
+    "gis",
+    "knowledge-graph",
+    "p5-js"
+   ]
+  },
+  "Inženýrství AI": {
+   "pages": 10,
+   "projects": 6,
+   "posts": 3,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/ai.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Rust",
+     "pages": 4
+    },
+    {
+     "name": "JavaScript",
+     "pages": 3
+    },
+    {
+     "name": "Majordomus",
+     "pages": 3
+    },
+    {
+     "name": "SIG",
+     "pages": 2
+    },
+    {
+     "name": "CSS",
+     "pages": 1
+    },
+    {
+     "name": "Elixir",
+     "pages": 1
+    },
+    {
+     "name": "HTML",
+     "pages": 1
+    },
+    {
+     "name": "Shell",
+     "pages": 1
+    },
+    {
+     "name": "TypeScript",
+     "pages": 1
+    },
+    {
+     "name": "llm",
+     "pages": 1
+    },
+    {
+     "name": "znojemska-trzni-ochrana",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "ai-agent",
+    "repository",
+    "commit",
+    "open-source",
+    "mcp",
+    "rust",
+    "javascript",
+    "rhai"
+   ]
+  },
+  "Java": {
+   "pages": 1,
+   "projects": 1,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/skull-java.cs.md",
+    "day": "2014-08-03"
+   },
+   "with": [
+    {
+     "name": "Učení a experimenty",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "java",
+    "commit",
+    "open-source",
+    "repository",
+    "travis-ci"
+   ]
+  },
+  "JavaScript": {
+   "pages": 87,
+   "projects": 79,
+   "posts": 8,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "blog/the-property-nobody-waited-for.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "HTML",
+     "pages": 27
+    },
+    {
+     "name": "Data a GIS",
+     "pages": 24
+    },
+    {
+     "name": "CSS",
+     "pages": 21
+    },
+    {
+     "name": "Elixir",
+     "pages": 17
+    },
+    {
+     "name": "Nástroje",
+     "pages": 15
+    },
+    {
+     "name": "Web",
+     "pages": 15
+    },
+    {
+     "name": "Rust",
+     "pages": 10
+    },
+    {
+     "name": "Shell",
+     "pages": 10
+    },
+    {
+     "name": "Python",
+     "pages": 8
+    },
+    {
+     "name": "Média a umění",
+     "pages": 7
+    },
+    {
+     "name": "Věda a vizualizace",
+     "pages": 7
+    },
+    {
+     "name": "TypeScript",
+     "pages": 6
+    }
+   ],
+   "builds_on": [
+    "javascript",
+    "commit",
+    "open-source",
+    "repository",
+    "html",
+    "css",
+    "nodejs",
+    "shell"
+   ]
+  },
+  "Just": {
+   "pages": 1,
+   "projects": 1,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/comtesse.cs.md",
+    "day": "2025-08-28"
+   },
+   "with": [
+    {
+     "name": "Nástroje",
+     "pages": 1
+    },
+    {
+     "name": "Rust",
+     "pages": 1
+    },
+    {
+     "name": "Shell",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "just",
+    "commit",
+    "json-schema",
+    "llm",
+    "meilisearch",
+    "mermaid",
+    "open-source",
+    "repository"
+   ]
+  },
+  "Knihovny": {
+   "pages": 7,
+   "projects": 6,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/libraries.cs.md",
+    "day": "2025-12-20"
+   },
+   "with": [
+    {
+     "name": "JavaScript",
+     "pages": 3
+    },
+    {
+     "name": "Elixir",
+     "pages": 2
+    },
+    {
+     "name": "Rust",
+     "pages": 2
+    },
+    {
+     "name": "CSS",
+     "pages": 1
+    },
+    {
+     "name": "HTML",
+     "pages": 1
+    },
+    {
+     "name": "easy-plugin-plugins",
+     "pages": 1
+    },
+    {
+     "name": "gauc.ex",
+     "pages": 1
+    },
+    {
+     "name": "hydra",
+     "pages": 1
+    },
+    {
+     "name": "peg-parser",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "open-source",
+    "repository",
+    "commit",
+    "javascript",
+    "elixir",
+    "rust",
+    "babel",
+    "eslint"
+   ]
+  },
+  "Kompendium": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/knowledge.cs.md",
+    "day": "2026-12-15"
+   },
+   "with": [
+    {
+     "name": "MinervaEye",
+     "pages": 1
+    },
+    {
+     "name": "Prismatic Pocket",
+     "pages": 1
+    },
+    {
+     "name": "ReadingPhoneNumbersInRealTime",
+     "pages": 1
+    },
+    {
+     "name": "Znalosti",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "alpine-js",
+    "apache-echarts",
+    "c",
+    "cytoscape-js",
+    "elixir",
+    "flipper-zero",
+    "flowbite-pro",
+    "python"
+   ]
+  },
+  "Koncept": {
+   "pages": 47,
+   "projects": 0,
+   "posts": 0,
+   "terms": 47,
+   "others": 0,
+   "newest": null,
+   "with": [
+    {
+     "name": "Slovník",
+     "pages": 47
+    }
+   ],
+   "builds_on": [
+    "ai-agent",
+    "attack-surface",
+    "audit-trail",
+    "beneficial-ownership",
+    "blog",
+    "case-study",
+    "chain-of-custody",
+    "change-detection"
+   ]
+  },
+  "Latte": {
+   "pages": 1,
+   "projects": 1,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/nette-benchmark.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "JavaScript",
+     "pages": 1
+    },
+    {
+     "name": "PHP",
+     "pages": 1
+    },
+    {
+     "name": "Web",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "latte",
+    "commit",
+    "dockerfile",
+    "github-pages",
+    "javascript",
+    "nette",
+    "open-source",
+    "php"
+   ]
+  },
+  "MCP": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 1,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "blog/every-flag-of-masscan-typed.cs.md",
+    "day": "2026-12-18"
+   },
+   "with": [
+    {
+     "name": "Bezpečnost a OSINT",
+     "pages": 1
+    },
+    {
+     "name": "GraphQL",
+     "pages": 1
+    },
+    {
+     "name": "OpenAPI",
+     "pages": 1
+    },
+    {
+     "name": "Rust",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "mcp",
+    "blog",
+    "fork",
+    "graphql",
+    "openapi",
+    "rust",
+    "webmcp"
+   ]
+  },
+  "Majordomus": {
+   "pages": 5,
+   "projects": 0,
+   "posts": 4,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/ai.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Inženýrství AI",
+     "pages": 3
+    },
+    {
+     "name": "Blog",
+     "pages": 1
+    },
+    {
+     "name": "Rust",
+     "pages": 1
+    },
+    {
+     "name": "SIG",
+     "pages": 1
+    },
+    {
+     "name": "Testování",
+     "pages": 1
+    },
+    {
+     "name": "Zola",
+     "pages": 1
+    },
+    {
+     "name": "llm",
+     "pages": 1
+    },
+    {
+     "name": "znojemska-trzni-ochrana",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "majordomus",
+    "blog",
+    "ai-agent",
+    "mcp",
+    "orchestration",
+    "rust",
+    "static-site-generator",
+    "zola"
+   ]
+  },
+  "Majordomus reel": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/media.cs.md",
+    "day": "2026-12-21"
+   },
+   "with": [
+    {
+     "name": "Catharsis as a Service",
+     "pages": 1
+    },
+    {
+     "name": "Média a umění",
+     "pages": 1
+    },
+    {
+     "name": "Sonic Playground",
+     "pages": 1
+    },
+    {
+     "name": "openttd-prismatic-bridge",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "data-visualisation",
+    "dockerfile",
+    "elixir",
+    "html",
+    "javascript",
+    "python",
+    "repository"
+   ]
+  },
+  "Makefile": {
+   "pages": 9,
+   "projects": 9,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/pdf-renderer.cs.md",
+    "day": "2024-03-25"
+   },
+   "with": [
+    {
+     "name": "Nástroje",
+     "pages": 5
+    },
+    {
+     "name": "Rust",
+     "pages": 4
+    },
+    {
+     "name": "Shell",
+     "pages": 3
+    },
+    {
+     "name": "Data a GIS",
+     "pages": 2
+    },
+    {
+     "name": "Elixir",
+     "pages": 2
+    },
+    {
+     "name": "Učení a experimenty",
+     "pages": 2
+    },
+    {
+     "name": "CMake",
+     "pages": 1
+    },
+    {
+     "name": "Dockerfile",
+     "pages": 1
+    },
+    {
+     "name": "Python",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "makefile",
+    "commit",
+    "open-source",
+    "repository",
+    "rust",
+    "clap",
+    "dockerfile",
+    "shell"
+   ]
+  },
+  "Mapování regulatorní shody": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": null,
+   "with": [
+    {
+     "name": "Infrastrukturní OSINT",
+     "pages": 1
+    },
+    {
+     "name": "Průběžný monitoring",
+     "pages": 1
+    },
+    {
+     "name": "Služby",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "attack-surface",
+    "change-detection",
+    "elixir",
+    "phoenix",
+    "postgresql",
+    "regulatory-compliance",
+    "risk-assessment",
+    "service"
+   ]
+  },
+  "MinervaEye": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/knowledge.cs.md",
+    "day": "2026-12-15"
+   },
+   "with": [
+    {
+     "name": "Kompendium",
+     "pages": 1
+    },
+    {
+     "name": "Prismatic Pocket",
+     "pages": 1
+    },
+    {
+     "name": "ReadingPhoneNumbersInRealTime",
+     "pages": 1
+    },
+    {
+     "name": "Znalosti",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "alpine-js",
+    "apache-echarts",
+    "c",
+    "cytoscape-js",
+    "elixir",
+    "flipper-zero",
+    "flowbite-pro",
+    "python"
+   ]
+  },
+  "Média a umění": {
+   "pages": 11,
+   "projects": 8,
+   "posts": 2,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/media.cs.md",
+    "day": "2026-12-21"
+   },
+   "with": [
+    {
+     "name": "JavaScript",
+     "pages": 7
+    },
+    {
+     "name": "HTML",
+     "pages": 4
+    },
+    {
+     "name": "Python",
+     "pages": 3
+    },
+    {
+     "name": "CSS",
+     "pages": 1
+    },
+    {
+     "name": "Catharsis as a Service",
+     "pages": 1
+    },
+    {
+     "name": "Dockerfile",
+     "pages": 1
+    },
+    {
+     "name": "Elixir",
+     "pages": 1
+    },
+    {
+     "name": "Majordomus reel",
+     "pages": 1
+    },
+    {
+     "name": "Shell",
+     "pages": 1
+    },
+    {
+     "name": "Sonic Playground",
+     "pages": 1
+    },
+    {
+     "name": "Squirrel",
+     "pages": 1
+    },
+    {
+     "name": "Testování",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "data-visualisation",
+    "javascript",
+    "repository",
+    "commit",
+    "open-source",
+    "html",
+    "python",
+    "shell"
+   ]
+  },
+  "Napadnutelná rozhodnutí": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": null,
+   "with": [
+    {
+     "name": "Agenti s LLM",
+     "pages": 1
+    },
+    {
+     "name": "Podpora rozhodování",
+     "pages": 1
+    },
+    {
+     "name": "Služby",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "ai-agent",
+    "audit-trail",
+    "claude-api",
+    "contestability",
+    "decision-support-system",
+    "elixir",
+    "information-extraction",
+    "mcp"
+   ]
+  },
+  "Nette benchmark": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/web.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "U Tygra",
+     "pages": 1
+    },
+    {
+     "name": "Web",
+     "pages": 1
+    },
+    {
+     "name": "korczis.github.io",
+     "pages": 1
+    },
+    {
+     "name": "korczis.gitlab.io",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "alpine-js",
+    "apacheconf",
+    "css",
+    "dockerfile",
+    "elixir",
+    "firebase",
+    "flowbite-pro",
+    "html"
+   ]
+  },
+  "Nástroje": {
+   "pages": 64,
+   "projects": 61,
+   "posts": 2,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/tools.cs.md",
+    "day": "2026-12-23"
+   },
+   "with": [
+    {
+     "name": "JavaScript",
+     "pages": 15
+    },
+    {
+     "name": "Elixir",
+     "pages": 12
+    },
+    {
+     "name": "Shell",
+     "pages": 9
+    },
+    {
+     "name": "Rust",
+     "pages": 8
+    },
+    {
+     "name": "Ruby",
+     "pages": 7
+    },
+    {
+     "name": "CSS",
+     "pages": 5
+    },
+    {
+     "name": "HTML",
+     "pages": 5
+    },
+    {
+     "name": "Makefile",
+     "pages": 5
+    },
+    {
+     "name": "Python",
+     "pages": 4
+    },
+    {
+     "name": "TypeScript",
+     "pages": 3
+    },
+    {
+     "name": "Elm",
+     "pages": 2
+    },
+    {
+     "name": "HTML+EEX",
+     "pages": 2
+    }
+   ],
+   "builds_on": [
+    "open-source",
+    "repository",
+    "commit",
+    "javascript",
+    "elixir",
+    "shell",
+    "rust",
+    "css"
+   ]
+  },
+  "OSINT šetření": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": null,
+   "with": [
+    {
+     "name": "Rejstříkové zpravodajství",
+     "pages": 1
+    },
+    {
+     "name": "Služby",
+     "pages": 1
+    },
+    {
+     "name": "Ztotožnění subjektů",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "attack-surface",
+    "beneficial-ownership",
+    "broadway",
+    "change-detection",
+    "cytoscape-js",
+    "digital-forensics",
+    "elixir",
+    "knowledge-graph"
+   ]
+  },
+  "Objective-C": {
+   "pages": 1,
+   "projects": 1,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/happ.cs.md",
+    "day": "2021-06-03"
+   },
+   "with": [
+    {
+     "name": "Swift",
+     "pages": 1
+    },
+    {
+     "name": "Učení a experimenty",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "objective-c",
+    "c",
+    "cmake",
+    "commit",
+    "cpp",
+    "dockerfile",
+    "elasticsearch",
+    "elixir"
+   ]
+  },
+  "OpenAPI": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 1,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "blog/every-flag-of-masscan-typed.cs.md",
+    "day": "2026-12-18"
+   },
+   "with": [
+    {
+     "name": "Bezpečnost a OSINT",
+     "pages": 1
+    },
+    {
+     "name": "GraphQL",
+     "pages": 1
+    },
+    {
+     "name": "MCP",
+     "pages": 1
+    },
+    {
+     "name": "Rust",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "openapi",
+    "blog",
+    "fork",
+    "graphql",
+    "mcp",
+    "rust",
+    "webmcp"
+   ]
+  },
+  "OpenSCAD": {
+   "pages": 1,
+   "projects": 1,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/3d-print.cs.md",
+    "day": "2021-03-04"
+   },
+   "with": [
+    {
+     "name": "Nástroje",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "openscad",
+    "commit",
+    "open-source",
+    "repository"
+   ]
+  },
+  "Oscilla": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/science.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Prismatic BoxER",
+     "pages": 1
+    },
+    {
+     "name": "Věda a vizualizace",
+     "pages": 1
+    },
+    {
+     "name": "algoglyph",
+     "pages": 1
+    },
+    {
+     "name": "waveglass",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "alpine-js",
+    "apache-echarts",
+    "cpp",
+    "data-visualisation",
+    "elixir",
+    "flowbite-pro",
+    "haskell",
+    "javascript"
+   ]
+  },
+  "PHP": {
+   "pages": 2,
+   "projects": 2,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/nette-benchmark.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Dockerfile",
+     "pages": 1
+    },
+    {
+     "name": "JavaScript",
+     "pages": 1
+    },
+    {
+     "name": "Latte",
+     "pages": 1
+    },
+    {
+     "name": "Shell",
+     "pages": 1
+    },
+    {
+     "name": "Systémy a infrastruktura",
+     "pages": 1
+    },
+    {
+     "name": "Web",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "php",
+    "commit",
+    "dockerfile",
+    "open-source",
+    "repository",
+    "shell",
+    "couchbase",
+    "elasticsearch"
+   ]
+  },
+  "Podpora rozhodování": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": null,
+   "with": [
+    {
+     "name": "Agenti s LLM",
+     "pages": 1
+    },
+    {
+     "name": "Napadnutelná rozhodnutí",
+     "pages": 1
+    },
+    {
+     "name": "Služby",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "ai-agent",
+    "audit-trail",
+    "claude-api",
+    "contestability",
+    "decision-support-system",
+    "elixir",
+    "information-extraction",
+    "mcp"
+   ]
+  },
+  "Pravidla jako kód": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": null,
+   "with": [
+    {
+     "name": "Agenti s LLM",
+     "pages": 1
+    },
+    {
+     "name": "Auditní stopa",
+     "pages": 1
+    },
+    {
+     "name": "Služby",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "policy-as-code",
+    "ai-agent",
+    "audit-trail",
+    "claude-api",
+    "contestability",
+    "github-actions",
+    "majordomus",
+    "mcp"
+   ]
+  },
+  "Prismatic BoxER": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/science.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Oscilla",
+     "pages": 1
+    },
+    {
+     "name": "Věda a vizualizace",
+     "pages": 1
+    },
+    {
+     "name": "algoglyph",
+     "pages": 1
+    },
+    {
+     "name": "waveglass",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "alpine-js",
+    "apache-echarts",
+    "cpp",
+    "data-visualisation",
+    "elixir",
+    "flowbite-pro",
+    "haskell",
+    "javascript"
+   ]
+  },
+  "Prismatic Pocket": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/knowledge.cs.md",
+    "day": "2026-12-15"
+   },
+   "with": [
+    {
+     "name": "Kompendium",
+     "pages": 1
+    },
+    {
+     "name": "MinervaEye",
+     "pages": 1
+    },
+    {
+     "name": "ReadingPhoneNumbersInRealTime",
+     "pages": 1
+    },
+    {
+     "name": "Znalosti",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "alpine-js",
+    "apache-echarts",
+    "c",
+    "cytoscape-js",
+    "elixir",
+    "flipper-zero",
+    "flowbite-pro",
+    "python"
+   ]
+  },
+  "Prismatic site": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/security.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Bezpečnost a OSINT",
+     "pages": 1
+    },
+    {
+     "name": "Grand Finale",
+     "pages": 1
+    },
+    {
+     "name": "masscan surfaces",
+     "pages": 1
+    },
+    {
+     "name": "osint-case-ratcliffe-moscow-2026",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "alpine-js",
+    "apache-echarts",
+    "audit-trail",
+    "c",
+    "cpp",
+    "data-integration",
+    "decision-support-system",
+    "due-diligence"
+   ]
+  },
+  "Programovací jazyk": {
+   "pages": 43,
+   "projects": 0,
+   "posts": 0,
+   "terms": 43,
+   "others": 0,
+   "newest": null,
+   "with": [
+    {
+     "name": "Slovník",
+     "pages": 43
+    }
+   ],
+   "builds_on": [
+    "apacheconf",
+    "arduino",
+    "c",
+    "cmake",
+    "coffeescript",
+    "cpp",
+    "csharp",
+    "css"
+   ]
+  },
+  "Prověrka M&A": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": null,
+   "with": [
+    {
+     "name": "Analýza účetních závěrek",
+     "pages": 1
+    },
+    {
+     "name": "Due diligence",
+     "pages": 1
+    },
+    {
+     "name": "Služby",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "beneficial-ownership",
+    "contestability",
+    "decision-support-system",
+    "due-diligence",
+    "elixir",
+    "financial-statement-analysis",
+    "market-intelligence",
+    "mergers-and-acquisitions"
+   ]
+  },
+  "Průběžný monitoring": {
+   "pages": 3,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 3,
+   "newest": null,
+   "with": [
+    {
+     "name": "Služby",
+     "pages": 3
+    },
+    {
+     "name": "Analýza narativů a reputace",
+     "pages": 1
+    },
+    {
+     "name": "Infrastrukturní OSINT",
+     "pages": 1
+    },
+    {
+     "name": "Mapování regulatorní shody",
+     "pages": 1
+    },
+    {
+     "name": "Rejstříkové zpravodajství",
+     "pages": 1
+    },
+    {
+     "name": "Sledování insolvencí",
+     "pages": 1
+    },
+    {
+     "name": "Spolehlivost zdrojů",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "change-detection",
+    "elixir",
+    "phoenix",
+    "service",
+    "broadway",
+    "postgresql",
+    "risk-assessment",
+    "attack-surface"
+   ]
+  },
+  "Python": {
+   "pages": 15,
+   "projects": 13,
+   "posts": 2,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/waveglass.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "JavaScript",
+     "pages": 8
+    },
+    {
+     "name": "HTML",
+     "pages": 7
+    },
+    {
+     "name": "Nástroje",
+     "pages": 4
+    },
+    {
+     "name": "Elixir",
+     "pages": 3
+    },
+    {
+     "name": "Média a umění",
+     "pages": 3
+    },
+    {
+     "name": "Znalosti",
+     "pages": 3
+    },
+    {
+     "name": "Data a GIS",
+     "pages": 2
+    },
+    {
+     "name": "Věda a vizualizace",
+     "pages": 2
+    },
+    {
+     "name": "Bezpečnost a OSINT",
+     "pages": 1
+    },
+    {
+     "name": "Dockerfile",
+     "pages": 1
+    },
+    {
+     "name": "Makefile",
+     "pages": 1
+    },
+    {
+     "name": "Squirrel",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "python",
+    "commit",
+    "open-source",
+    "repository",
+    "html",
+    "javascript",
+    "tailwind-css",
+    "shell"
+   ]
+  },
+  "Případové studie": {
+   "pages": 2,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 2,
+   "newest": null,
+   "with": [
+    {
+     "name": "Data a zpravodajství",
+     "pages": 2
+    },
+    {
+     "name": "Due diligence a M&A",
+     "pages": 2
+    },
+    {
+     "name": "Transformace s AI",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "audit-trail",
+    "case-study",
+    "decision-support-system",
+    "due-diligence",
+    "mergers-and-acquisitions",
+    "osint",
+    "record-linkage",
+    "ai-agent"
+   ]
+  },
+  "R": {
+   "pages": 2,
+   "projects": 2,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/zeman-ucet.cs.md",
+    "day": "2017-10-07"
+   },
+   "with": [
+    {
+     "name": "Data a GIS",
+     "pages": 1
+    },
+    {
+     "name": "Nástroje",
+     "pages": 1
+    },
+    {
+     "name": "Ruby",
+     "pages": 1
+    },
+    {
+     "name": "Shell",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "commit",
+    "open-source",
+    "r",
+    "repository",
+    "csv",
+    "gis",
+    "json",
+    "nokogiri"
+   ]
+  },
+  "ReadingPhoneNumbersInRealTime": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/knowledge.cs.md",
+    "day": "2026-12-15"
+   },
+   "with": [
+    {
+     "name": "Kompendium",
+     "pages": 1
+    },
+    {
+     "name": "MinervaEye",
+     "pages": 1
+    },
+    {
+     "name": "Prismatic Pocket",
+     "pages": 1
+    },
+    {
+     "name": "Znalosti",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "alpine-js",
+    "apache-echarts",
+    "c",
+    "cytoscape-js",
+    "elixir",
+    "flipper-zero",
+    "flowbite-pro",
+    "python"
+   ]
+  },
+  "Rejstříkové zpravodajství": {
+   "pages": 3,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 3,
+   "newest": null,
+   "with": [
+    {
+     "name": "Služby",
+     "pages": 3
+    },
+    {
+     "name": "Ztotožnění subjektů",
+     "pages": 2
+    },
+    {
+     "name": "Due diligence",
+     "pages": 1
+    },
+    {
+     "name": "OSINT šetření",
+     "pages": 1
+    },
+    {
+     "name": "Průběžný monitoring",
+     "pages": 1
+    },
+    {
+     "name": "Sledování insolvencí",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "elixir",
+    "postgresql",
+    "public-registry",
+    "record-linkage",
+    "service",
+    "beneficial-ownership",
+    "broadway",
+    "change-detection"
+   ]
+  },
+  "Ruby": {
+   "pages": 23,
+   "projects": 23,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/csv2psql.cs.md",
+    "day": "2026-12-18"
+   },
+   "with": [
+    {
+     "name": "Data a GIS",
+     "pages": 8
+    },
+    {
+     "name": "Nástroje",
+     "pages": 7
+    },
+    {
+     "name": "Shell",
+     "pages": 7
+    },
+    {
+     "name": "Učení a experimenty",
+     "pages": 4
+    },
+    {
+     "name": "HTML",
+     "pages": 3
+    },
+    {
+     "name": "JavaScript",
+     "pages": 2
+    },
+    {
+     "name": "Systémy a infrastruktura",
+     "pages": 2
+    },
+    {
+     "name": "Bezpečnost a OSINT",
+     "pages": 1
+    },
+    {
+     "name": "CSS",
+     "pages": 1
+    },
+    {
+     "name": "R",
+     "pages": 1
+    },
+    {
+     "name": "Věda a vizualizace",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "ruby",
+    "commit",
+    "open-source",
+    "repository",
+    "gis",
+    "shell",
+    "travis-ci",
+    "gli"
+   ]
+  },
+  "Rust": {
+   "pages": 33,
+   "projects": 25,
+   "posts": 8,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/algoglyph.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "JavaScript",
+     "pages": 10
+    },
+    {
+     "name": "Nástroje",
+     "pages": 8
+    },
+    {
+     "name": "Věda a vizualizace",
+     "pages": 8
+    },
+    {
+     "name": "Elixir",
+     "pages": 6
+    },
+    {
+     "name": "Bezpečnost a OSINT",
+     "pages": 4
+    },
+    {
+     "name": "Inženýrství AI",
+     "pages": 4
+    },
+    {
+     "name": "Makefile",
+     "pages": 4
+    },
+    {
+     "name": "TypeScript",
+     "pages": 4
+    },
+    {
+     "name": "Data a GIS",
+     "pages": 3
+    },
+    {
+     "name": "HTML",
+     "pages": 3
+    },
+    {
+     "name": "Shell",
+     "pages": 3
+    },
+    {
+     "name": "Knihovny",
+     "pages": 2
+    }
+   ],
+   "builds_on": [
+    "rust",
+    "commit",
+    "open-source",
+    "repository",
+    "javascript",
+    "blog",
+    "html",
+    "webassembly"
+   ]
+  },
+  "SCSS": {
+   "pages": 1,
+   "projects": 1,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/korczis-gitlab-io.cs.md",
+    "day": "2025-08-22"
+   },
+   "with": [
+    {
+     "name": "CSS",
+     "pages": 1
+    },
+    {
+     "name": "Elixir",
+     "pages": 1
+    },
+    {
+     "name": "Web",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "scss",
+    "commit",
+    "css",
+    "eex",
+    "elixir",
+    "fly-io",
+    "gitlab-ci",
+    "gitlab-pages"
+   ]
+  },
+  "SIG": {
+   "pages": 2,
+   "projects": 0,
+   "posts": 1,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/ai.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Inženýrství AI",
+     "pages": 2
+    },
+    {
+     "name": "Majordomus",
+     "pages": 1
+    },
+    {
+     "name": "Rust",
+     "pages": 1
+    },
+    {
+     "name": "llm",
+     "pages": 1
+    },
+    {
+     "name": "znojemska-trzni-ochrana",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "ai-agent",
+    "rhai",
+    "rust",
+    "blog",
+    "elixir",
+    "javascript",
+    "mcp",
+    "repository"
+   ]
+  },
+  "Sankční a PEP prověrky": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": null,
+   "with": [
+    {
+     "name": "Analýza vlastnictví a vazeb",
+     "pages": 1
+    },
+    {
+     "name": "Služby",
+     "pages": 1
+    },
+    {
+     "name": "Ztotožnění subjektů",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "beneficial-ownership",
+    "contestability",
+    "elixir",
+    "openapi",
+    "postgresql",
+    "record-linkage",
+    "regulatory-compliance",
+    "risk-assessment"
+   ]
+  },
+  "Schůzky": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 1,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "blog/why-would-your-time-be-worth-more.cs.md",
+    "day": "2026-12-23"
+   },
+   "with": [
+    {
+     "name": "Esej",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "blog",
+    "source-criticism"
+   ]
+  },
+  "Shell": {
+   "pages": 43,
+   "projects": 41,
+   "posts": 2,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/korczis-github-io.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Systémy a infrastruktura",
+     "pages": 12
+    },
+    {
+     "name": "JavaScript",
+     "pages": 10
+    },
+    {
+     "name": "Data a GIS",
+     "pages": 9
+    },
+    {
+     "name": "Nástroje",
+     "pages": 9
+    },
+    {
+     "name": "Ruby",
+     "pages": 7
+    },
+    {
+     "name": "Dockerfile",
+     "pages": 5
+    },
+    {
+     "name": "Elixir",
+     "pages": 5
+    },
+    {
+     "name": "HTML",
+     "pages": 5
+    },
+    {
+     "name": "CSS",
+     "pages": 4
+    },
+    {
+     "name": "Učení a experimenty",
+     "pages": 4
+    },
+    {
+     "name": "Makefile",
+     "pages": 3
+    },
+    {
+     "name": "Rust",
+     "pages": 3
+    }
+   ],
+   "builds_on": [
+    "shell",
+    "commit",
+    "open-source",
+    "repository",
+    "dockerfile",
+    "javascript",
+    "nodejs",
+    "css"
+   ]
+  },
+  "Sledování insolvencí": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": null,
+   "with": [
+    {
+     "name": "Průběžný monitoring",
+     "pages": 1
+    },
+    {
+     "name": "Rejstříkové zpravodajství",
+     "pages": 1
+    },
+    {
+     "name": "Služby",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "broadway",
+    "change-detection",
+    "elixir",
+    "insolvency",
+    "orchestration",
+    "phoenix",
+    "postgresql",
+    "public-registry"
+   ]
+  },
+  "Slovník": {
+   "pages": 288,
+   "projects": 0,
+   "posts": 0,
+   "terms": 288,
+   "others": 0,
+   "newest": null,
+   "with": [
+    {
+     "name": "Technologie",
+     "pages": 198
+    },
+    {
+     "name": "Koncept",
+     "pages": 47
+    },
+    {
+     "name": "Programovací jazyk",
+     "pages": 43
+    }
+   ],
+   "builds_on": [
+    "absinthe",
+    "ai-agent",
+    "alpine-js",
+    "ansible",
+    "apache-echarts",
+    "apacheconf",
+    "apple-vision",
+    "arch-linux"
+   ]
+  },
+  "Služby": {
+   "pages": 11,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 11,
+   "newest": null,
+   "with": [
+    {
+     "name": "Průběžný monitoring",
+     "pages": 3
+    },
+    {
+     "name": "Rejstříkové zpravodajství",
+     "pages": 3
+    },
+    {
+     "name": "Ztotožnění subjektů",
+     "pages": 3
+    },
+    {
+     "name": "Agenti s LLM",
+     "pages": 2
+    },
+    {
+     "name": "Due diligence",
+     "pages": 2
+    },
+    {
+     "name": "Infrastrukturní OSINT",
+     "pages": 2
+    },
+    {
+     "name": "Analýza narativů a reputace",
+     "pages": 1
+    },
+    {
+     "name": "Analýza vlastnictví a vazeb",
+     "pages": 1
+    },
+    {
+     "name": "Analýza účetních závěrek",
+     "pages": 1
+    },
+    {
+     "name": "Auditní stopa",
+     "pages": 1
+    },
+    {
+     "name": "Forenzní analýza webu a médií",
+     "pages": 1
+    },
+    {
+     "name": "Geoprostorová analýza",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "service",
+    "elixir",
+    "postgresql",
+    "phoenix",
+    "decision-support-system",
+    "risk-assessment",
+    "beneficial-ownership",
+    "change-detection"
+   ]
+  },
+  "Smarty": {
+   "pages": 1,
+   "projects": 1,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/cluster-kubernetes.cs.md",
+    "day": "2018-01-30"
+   },
+   "with": [
+    {
+     "name": "Shell",
+     "pages": 1
+    },
+    {
+     "name": "Systémy a infrastruktura",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "smarty",
+    "commit",
+    "couchbase",
+    "elasticsearch",
+    "etcd",
+    "fluentd",
+    "grafana",
+    "helm"
+   ]
+  },
+  "Sonic Playground": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/media.cs.md",
+    "day": "2026-12-21"
+   },
+   "with": [
+    {
+     "name": "Catharsis as a Service",
+     "pages": 1
+    },
+    {
+     "name": "Majordomus reel",
+     "pages": 1
+    },
+    {
+     "name": "Média a umění",
+     "pages": 1
+    },
+    {
+     "name": "openttd-prismatic-bridge",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "data-visualisation",
+    "dockerfile",
+    "elixir",
+    "html",
+    "javascript",
+    "python",
+    "repository"
+   ]
+  },
+  "Spolehlivost zdrojů": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": null,
+   "with": [
+    {
+     "name": "Analýza narativů a reputace",
+     "pages": 1
+    },
+    {
+     "name": "Průběžný monitoring",
+     "pages": 1
+    },
+    {
+     "name": "Služby",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "broadway",
+    "change-detection",
+    "claude-api",
+    "decision-support-system",
+    "elixir",
+    "ollama",
+    "osint",
+    "phoenix"
+   ]
+  },
+  "Squirrel": {
+   "pages": 1,
+   "projects": 1,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/openttd-prismatic-bridge.cs.md",
+    "day": "2026-11-19"
+   },
+   "with": [
+    {
+     "name": "HTML",
+     "pages": 1
+    },
+    {
+     "name": "Média a umění",
+     "pages": 1
+    },
+    {
+     "name": "Python",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "squirrel",
+    "commit",
+    "data-visualisation",
+    "fastapi",
+    "flowbite-pro",
+    "html",
+    "httpx",
+    "javascript"
+   ]
+  },
+  "Swift": {
+   "pages": 4,
+   "projects": 4,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/readingphonenumbersinrealtime.cs.md",
+    "day": "2021-08-12"
+   },
+   "with": [
+    {
+     "name": "Znalosti",
+     "pages": 2
+    },
+    {
+     "name": "Nástroje",
+     "pages": 1
+    },
+    {
+     "name": "Objective-C",
+     "pages": 1
+    },
+    {
+     "name": "Shell",
+     "pages": 1
+    },
+    {
+     "name": "Učení a experimenty",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "swift",
+    "commit",
+    "open-source",
+    "repository",
+    "uikit",
+    "xcode",
+    "apple-vision",
+    "avfoundation"
+   ]
+  },
+  "Systémy a infrastruktura": {
+   "pages": 23,
+   "projects": 18,
+   "posts": 4,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/systems.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Shell",
+     "pages": 12
+    },
+    {
+     "name": "Dockerfile",
+     "pages": 4
+    },
+    {
+     "name": "JavaScript",
+     "pages": 2
+    },
+    {
+     "name": "Ruby",
+     "pages": 2
+    },
+    {
+     "name": "Rust",
+     "pages": 2
+    },
+    {
+     "name": "CSS",
+     "pages": 1
+    },
+    {
+     "name": "Grand Finale",
+     "pages": 1
+    },
+    {
+     "name": "PHP",
+     "pages": 1
+    },
+    {
+     "name": "Smarty",
+     "pages": 1
+    },
+    {
+     "name": "Testování",
+     "pages": 1
+    },
+    {
+     "name": "TypeScript",
+     "pages": 1
+    },
+    {
+     "name": "docks",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "repository",
+    "commit",
+    "open-source",
+    "shell",
+    "dockerfile",
+    "ansible",
+    "python",
+    "blog"
+   ]
+  },
+  "TeX": {
+   "pages": 1,
+   "projects": 1,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/corvidae.cs.md",
+    "day": "2025-05-12"
+   },
+   "with": [
+    {
+     "name": "Elixir",
+     "pages": 1
+    },
+    {
+     "name": "Nástroje",
+     "pages": 1
+    },
+    {
+     "name": "Shell",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "tex",
+    "commit",
+    "elixir",
+    "geojson",
+    "markdown",
+    "open-source",
+    "phoenix",
+    "repository"
+   ]
+  },
+  "Technologie": {
+   "pages": 198,
+   "projects": 0,
+   "posts": 0,
+   "terms": 198,
+   "others": 0,
+   "newest": null,
+   "with": [
+    {
+     "name": "Slovník",
+     "pages": 198
+    }
+   ],
+   "builds_on": [
+    "absinthe",
+    "alpine-js",
+    "ansible",
+    "apache-echarts",
+    "apple-vision",
+    "arch-linux",
+    "avfoundation",
+    "aws"
+   ]
+  },
+  "Test-Elixir": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/learning.cs.md",
+    "day": "2021-06-03"
+   },
+   "with": [
+    {
+     "name": "Učení a experimenty",
+     "pages": 1
+    },
+    {
+     "name": "happ",
+     "pages": 1
+    },
+    {
+     "name": "rustler-test",
+     "pages": 1
+    },
+    {
+     "name": "skull-elixir",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "c",
+    "cmake",
+    "cpp",
+    "csharp",
+    "elixir",
+    "erlang",
+    "haskell",
+    "java"
+   ]
+  },
+  "Testování": {
+   "pages": 14,
+   "projects": 0,
+   "posts": 14,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "blog/the-property-nobody-waited-for.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "JavaScript",
+     "pages": 5
+    },
+    {
+     "name": "Web",
+     "pages": 4
+    },
+    {
+     "name": "Bezpečnost a OSINT",
+     "pages": 2
+    },
+    {
+     "name": "Věda a vizualizace",
+     "pages": 2
+    },
+    {
+     "name": "Majordomus",
+     "pages": 1
+    },
+    {
+     "name": "Média a umění",
+     "pages": 1
+    },
+    {
+     "name": "Nástroje",
+     "pages": 1
+    },
+    {
+     "name": "Python",
+     "pages": 1
+    },
+    {
+     "name": "Shell",
+     "pages": 1
+    },
+    {
+     "name": "Systémy a infrastruktura",
+     "pages": 1
+    },
+    {
+     "name": "TypeScript",
+     "pages": 1
+    },
+    {
+     "name": "Učení a experimenty",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "blog",
+    "javascript",
+    "github-actions",
+    "static-site-generator",
+    "decision-support-system",
+    "flipper-zero",
+    "json",
+    "majordomus"
+   ]
+  },
+  "Transformace s AI": {
+   "pages": 7,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 7,
+   "newest": null,
+   "with": [
+    {
+     "name": "Dovednosti",
+     "pages": 6
+    },
+    {
+     "name": "Data a zpravodajství",
+     "pages": 1
+    },
+    {
+     "name": "Due diligence a M&A",
+     "pages": 1
+    },
+    {
+     "name": "Případové studie",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "skill",
+    "alpine-js",
+    "flowbite-pro",
+    "github-actions",
+    "html",
+    "javascript",
+    "tailwind-css",
+    "ai-agent"
+   ]
+  },
+  "TypeScript": {
+   "pages": 12,
+   "projects": 8,
+   "posts": 4,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/algoglyph.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "JavaScript",
+     "pages": 6
+    },
+    {
+     "name": "Věda a vizualizace",
+     "pages": 6
+    },
+    {
+     "name": "Rust",
+     "pages": 4
+    },
+    {
+     "name": "Nástroje",
+     "pages": 3
+    },
+    {
+     "name": "HTML",
+     "pages": 2
+    },
+    {
+     "name": "CSS",
+     "pages": 1
+    },
+    {
+     "name": "Inženýrství AI",
+     "pages": 1
+    },
+    {
+     "name": "Python",
+     "pages": 1
+    },
+    {
+     "name": "Systémy a infrastruktura",
+     "pages": 1
+    },
+    {
+     "name": "Testování",
+     "pages": 1
+    },
+    {
+     "name": "Web",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "typescript",
+    "commit",
+    "open-source",
+    "repository",
+    "javascript",
+    "flowbite-pro",
+    "github-actions",
+    "github-pages"
+   ]
+  },
+  "U Tygra": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/web.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Nette benchmark",
+     "pages": 1
+    },
+    {
+     "name": "Web",
+     "pages": 1
+    },
+    {
+     "name": "korczis.github.io",
+     "pages": 1
+    },
+    {
+     "name": "korczis.gitlab.io",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "alpine-js",
+    "apacheconf",
+    "css",
+    "dockerfile",
+    "elixir",
+    "firebase",
+    "flowbite-pro",
+    "html"
+   ]
+  },
+  "Učení a experimenty": {
+   "pages": 23,
+   "projects": 21,
+   "posts": 1,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "blog/the-locomotive-without-power.cs.md",
+    "day": "2026-11-21"
+   },
+   "with": [
+    {
+     "name": "Ruby",
+     "pages": 4
+    },
+    {
+     "name": "Shell",
+     "pages": 4
+    },
+    {
+     "name": "Elixir",
+     "pages": 3
+    },
+    {
+     "name": "JavaScript",
+     "pages": 3
+    },
+    {
+     "name": "Makefile",
+     "pages": 2
+    },
+    {
+     "name": "Rust",
+     "pages": 2
+    },
+    {
+     "name": "CMake",
+     "pages": 1
+    },
+    {
+     "name": "Erlang",
+     "pages": 1
+    },
+    {
+     "name": "HTML",
+     "pages": 1
+    },
+    {
+     "name": "Haskell",
+     "pages": 1
+    },
+    {
+     "name": "Java",
+     "pages": 1
+    },
+    {
+     "name": "Objective-C",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "open-source",
+    "repository",
+    "commit",
+    "travis-ci",
+    "shell",
+    "elixir",
+    "javascript",
+    "makefile"
+   ]
+  },
+  "Věda a vizualizace": {
+   "pages": 23,
+   "projects": 14,
+   "posts": 8,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/science.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Rust",
+     "pages": 8
+    },
+    {
+     "name": "JavaScript",
+     "pages": 7
+    },
+    {
+     "name": "TypeScript",
+     "pages": 6
+    },
+    {
+     "name": "HTML",
+     "pages": 4
+    },
+    {
+     "name": "Elixir",
+     "pages": 2
+    },
+    {
+     "name": "Python",
+     "pages": 2
+    },
+    {
+     "name": "Shell",
+     "pages": 2
+    },
+    {
+     "name": "Testování",
+     "pages": 2
+    },
+    {
+     "name": "CSS",
+     "pages": 1
+    },
+    {
+     "name": "Haskell",
+     "pages": 1
+    },
+    {
+     "name": "Oscilla",
+     "pages": 1
+    },
+    {
+     "name": "Prismatic BoxER",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "data-visualisation",
+    "repository",
+    "commit",
+    "open-source",
+    "rust",
+    "javascript",
+    "blog",
+    "webassembly"
+   ]
+  },
+  "Web": {
+   "pages": 22,
+   "projects": 16,
+   "posts": 5,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "blog/the-property-nobody-waited-for.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "JavaScript",
+     "pages": 15
+    },
+    {
+     "name": "CSS",
+     "pages": 10
+    },
+    {
+     "name": "HTML",
+     "pages": 7
+    },
+    {
+     "name": "Elixir",
+     "pages": 4
+    },
+    {
+     "name": "Testování",
+     "pages": 4
+    },
+    {
+     "name": "Elm",
+     "pages": 2
+    },
+    {
+     "name": "Shell",
+     "pages": 2
+    },
+    {
+     "name": "ApacheConf",
+     "pages": 1
+    },
+    {
+     "name": "Latte",
+     "pages": 1
+    },
+    {
+     "name": "Nette benchmark",
+     "pages": 1
+    },
+    {
+     "name": "PHP",
+     "pages": 1
+    },
+    {
+     "name": "SCSS",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "static-site-generator",
+    "repository",
+    "commit",
+    "javascript",
+    "open-source",
+    "css",
+    "html",
+    "blog"
+   ]
+  },
+  "XSLT": {
+   "pages": 1,
+   "projects": 1,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/solr-core-minimal.cs.md",
+    "day": "2014-02-05"
+   },
+   "with": [
+    {
+     "name": "CSS",
+     "pages": 1
+    },
+    {
+     "name": "Data a GIS",
+     "pages": 1
+    },
+    {
+     "name": "JavaScript",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "xslt",
+    "commit",
+    "css",
+    "gis",
+    "javascript",
+    "open-source",
+    "repository",
+    "solr"
+   ]
+  },
+  "Yacc": {
+   "pages": 1,
+   "projects": 1,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/bcnode-old.cs.md",
+    "day": "2018-04-12"
+   },
+   "with": [
+    {
+     "name": "JavaScript",
+     "pages": 1
+    },
+    {
+     "name": "Nástroje",
+     "pages": 1
+    },
+    {
+     "name": "Rust",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "babel",
+    "commit",
+    "dockerfile",
+    "flow",
+    "grpc",
+    "javascript",
+    "jest",
+    "libp2p"
+   ]
+  },
+  "Znalosti": {
+   "pages": 8,
+   "projects": 6,
+   "posts": 1,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/knowledge.cs.md",
+    "day": "2026-12-15"
+   },
+   "with": [
+    {
+     "name": "Python",
+     "pages": 3
+    },
+    {
+     "name": "JavaScript",
+     "pages": 2
+    },
+    {
+     "name": "Swift",
+     "pages": 2
+    },
+    {
+     "name": "Elixir",
+     "pages": 1
+    },
+    {
+     "name": "Kompendium",
+     "pages": 1
+    },
+    {
+     "name": "MinervaEye",
+     "pages": 1
+    },
+    {
+     "name": "Prismatic Pocket",
+     "pages": 1
+    },
+    {
+     "name": "ReadingPhoneNumbersInRealTime",
+     "pages": 1
+    },
+    {
+     "name": "Shell",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "repository",
+    "commit",
+    "open-source",
+    "apache-echarts",
+    "flowbite-pro",
+    "markdown",
+    "python",
+    "shell"
+   ]
+  },
+  "Zola": {
+   "pages": 2,
+   "projects": 0,
+   "posts": 2,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "blog/daily-bilingual-blog.cs.md",
+    "day": "2026-12-03"
+   },
+   "with": [
+    {
+     "name": "Blog",
+     "pages": 1
+    },
+    {
+     "name": "Majordomus",
+     "pages": 1
+    },
+    {
+     "name": "Testování",
+     "pages": 1
+    },
+    {
+     "name": "Web",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "zola",
+    "blog",
+    "static-site-generator",
+    "front-matter",
+    "git",
+    "github-actions",
+    "i18n",
+    "json-ld"
+   ]
+  },
+  "Ztotožnění subjektů": {
+   "pages": 3,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 3,
+   "newest": null,
+   "with": [
+    {
+     "name": "Služby",
+     "pages": 3
+    },
+    {
+     "name": "Rejstříkové zpravodajství",
+     "pages": 2
+    },
+    {
+     "name": "Analýza vlastnictví a vazeb",
+     "pages": 1
+    },
+    {
+     "name": "Due diligence",
+     "pages": 1
+    },
+    {
+     "name": "OSINT šetření",
+     "pages": 1
+    },
+    {
+     "name": "Sankční a PEP prověrky",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "record-linkage",
+    "beneficial-ownership",
+    "elixir",
+    "postgresql",
+    "service",
+    "meilisearch",
+    "playwright",
+    "public-registry"
+   ]
+  },
+  "algoglyph": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/science.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Oscilla",
+     "pages": 1
+    },
+    {
+     "name": "Prismatic BoxER",
+     "pages": 1
+    },
+    {
+     "name": "Věda a vizualizace",
+     "pages": 1
+    },
+    {
+     "name": "waveglass",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "alpine-js",
+    "apache-echarts",
+    "cpp",
+    "data-visualisation",
+    "elixir",
+    "flowbite-pro",
+    "haskell",
+    "javascript"
+   ]
+  },
+  "apollo-crawler-extension": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/data.cs.md",
+    "day": "2026-12-16"
+   },
+   "with": [
+    {
+     "name": "Crisis map",
+     "pages": 1
+    },
+    {
+     "name": "Data Atlas",
+     "pages": 1
+    },
+    {
+     "name": "Data a GIS",
+     "pages": 1
+    },
+    {
+     "name": "kuzu-ex",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "elixir",
+    "gis",
+    "html",
+    "javascript",
+    "mcp",
+    "postgis",
+    "python",
+    "r"
+   ]
+  },
+  "astronomists": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/tools.cs.md",
+    "day": "2026-12-23"
+   },
+   "with": [
+    {
+     "name": "Nástroje",
+     "pages": 1
+    },
+    {
+     "name": "csv2psql",
+     "pages": 1
+    },
+    {
+     "name": "json2csv",
+     "pages": 1
+    },
+    {
+     "name": "kanec",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "cpp",
+    "csharp",
+    "elixir",
+    "javascript",
+    "just",
+    "open-source",
+    "openscad",
+    "postgresql"
+   ]
+  },
+  "csv2psql": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/tools.cs.md",
+    "day": "2026-12-23"
+   },
+   "with": [
+    {
+     "name": "Nástroje",
+     "pages": 1
+    },
+    {
+     "name": "astronomists",
+     "pages": 1
+    },
+    {
+     "name": "json2csv",
+     "pages": 1
+    },
+    {
+     "name": "kanec",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "cpp",
+    "csharp",
+    "elixir",
+    "javascript",
+    "just",
+    "open-source",
+    "openscad",
+    "postgresql"
+   ]
+  },
+  "docks": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/systems.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Systémy a infrastruktura",
+     "pages": 1
+    },
+    {
+     "name": "gh-exec-3000",
+     "pages": 1
+    },
+    {
+     "name": "homenet",
+     "pages": 1
+    },
+    {
+     "name": "server-archlinux",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "apache-echarts",
+    "dockerfile",
+    "javascript",
+    "mcp",
+    "nextjs",
+    "react",
+    "repository",
+    "ruby"
+   ]
+  },
+  "easy-plugin-plugins": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/libraries.cs.md",
+    "day": "2025-12-20"
+   },
+   "with": [
+    {
+     "name": "Knihovny",
+     "pages": 1
+    },
+    {
+     "name": "gauc.ex",
+     "pages": 1
+    },
+    {
+     "name": "hydra",
+     "pages": 1
+    },
+    {
+     "name": "peg-parser",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "elixir",
+    "javascript",
+    "open-source",
+    "repository",
+    "rust"
+   ]
+  },
+  "gauc.ex": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/libraries.cs.md",
+    "day": "2025-12-20"
+   },
+   "with": [
+    {
+     "name": "Knihovny",
+     "pages": 1
+    },
+    {
+     "name": "easy-plugin-plugins",
+     "pages": 1
+    },
+    {
+     "name": "hydra",
+     "pages": 1
+    },
+    {
+     "name": "peg-parser",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "elixir",
+    "javascript",
+    "open-source",
+    "repository",
+    "rust"
+   ]
+  },
+  "gh-exec-3000": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/systems.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Systémy a infrastruktura",
+     "pages": 1
+    },
+    {
+     "name": "docks",
+     "pages": 1
+    },
+    {
+     "name": "homenet",
+     "pages": 1
+    },
+    {
+     "name": "server-archlinux",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "apache-echarts",
+    "dockerfile",
+    "javascript",
+    "mcp",
+    "nextjs",
+    "react",
+    "repository",
+    "ruby"
+   ]
+  },
+  "happ": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/learning.cs.md",
+    "day": "2021-06-03"
+   },
+   "with": [
+    {
+     "name": "Test-Elixir",
+     "pages": 1
+    },
+    {
+     "name": "Učení a experimenty",
+     "pages": 1
+    },
+    {
+     "name": "rustler-test",
+     "pages": 1
+    },
+    {
+     "name": "skull-elixir",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "c",
+    "cmake",
+    "cpp",
+    "csharp",
+    "elixir",
+    "erlang",
+    "haskell",
+    "java"
+   ]
+  },
+  "homenet": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/systems.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Systémy a infrastruktura",
+     "pages": 1
+    },
+    {
+     "name": "docks",
+     "pages": 1
+    },
+    {
+     "name": "gh-exec-3000",
+     "pages": 1
+    },
+    {
+     "name": "server-archlinux",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "apache-echarts",
+    "dockerfile",
+    "javascript",
+    "mcp",
+    "nextjs",
+    "react",
+    "repository",
+    "ruby"
+   ]
+  },
+  "hydra": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/libraries.cs.md",
+    "day": "2025-12-20"
+   },
+   "with": [
+    {
+     "name": "Knihovny",
+     "pages": 1
+    },
+    {
+     "name": "easy-plugin-plugins",
+     "pages": 1
+    },
+    {
+     "name": "gauc.ex",
+     "pages": 1
+    },
+    {
+     "name": "peg-parser",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "elixir",
+    "javascript",
+    "open-source",
+    "repository",
+    "rust"
+   ]
+  },
+  "json2csv": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/tools.cs.md",
+    "day": "2026-12-23"
+   },
+   "with": [
+    {
+     "name": "Nástroje",
+     "pages": 1
+    },
+    {
+     "name": "astronomists",
+     "pages": 1
+    },
+    {
+     "name": "csv2psql",
+     "pages": 1
+    },
+    {
+     "name": "kanec",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "cpp",
+    "csharp",
+    "elixir",
+    "javascript",
+    "just",
+    "open-source",
+    "openscad",
+    "postgresql"
+   ]
+  },
+  "kanec": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/tools.cs.md",
+    "day": "2026-12-23"
+   },
+   "with": [
+    {
+     "name": "Nástroje",
+     "pages": 1
+    },
+    {
+     "name": "astronomists",
+     "pages": 1
+    },
+    {
+     "name": "csv2psql",
+     "pages": 1
+    },
+    {
+     "name": "json2csv",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "cpp",
+    "csharp",
+    "elixir",
+    "javascript",
+    "just",
+    "open-source",
+    "openscad",
+    "postgresql"
+   ]
+  },
+  "korczis.github.io": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/web.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Nette benchmark",
+     "pages": 1
+    },
+    {
+     "name": "U Tygra",
+     "pages": 1
+    },
+    {
+     "name": "Web",
+     "pages": 1
+    },
+    {
+     "name": "korczis.gitlab.io",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "alpine-js",
+    "apacheconf",
+    "css",
+    "dockerfile",
+    "elixir",
+    "firebase",
+    "flowbite-pro",
+    "html"
+   ]
+  },
+  "korczis.gitlab.io": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/web.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Nette benchmark",
+     "pages": 1
+    },
+    {
+     "name": "U Tygra",
+     "pages": 1
+    },
+    {
+     "name": "Web",
+     "pages": 1
+    },
+    {
+     "name": "korczis.github.io",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "alpine-js",
+    "apacheconf",
+    "css",
+    "dockerfile",
+    "elixir",
+    "firebase",
+    "flowbite-pro",
+    "html"
+   ]
+  },
+  "kuzu-ex": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/data.cs.md",
+    "day": "2026-12-16"
+   },
+   "with": [
+    {
+     "name": "Crisis map",
+     "pages": 1
+    },
+    {
+     "name": "Data Atlas",
+     "pages": 1
+    },
+    {
+     "name": "Data a GIS",
+     "pages": 1
+    },
+    {
+     "name": "apollo-crawler-extension",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "elixir",
+    "gis",
+    "html",
+    "javascript",
+    "mcp",
+    "postgis",
+    "python",
+    "r"
+   ]
+  },
+  "llm": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/ai.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Inženýrství AI",
+     "pages": 1
+    },
+    {
+     "name": "Majordomus",
+     "pages": 1
+    },
+    {
+     "name": "SIG",
+     "pages": 1
+    },
+    {
+     "name": "znojemska-trzni-ochrana",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "ai-agent",
+    "elixir",
+    "javascript",
+    "mcp",
+    "repository",
+    "rhai",
+    "rust",
+    "webassembly"
+   ]
+  },
+  "masscan surfaces": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/security.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Bezpečnost a OSINT",
+     "pages": 1
+    },
+    {
+     "name": "Grand Finale",
+     "pages": 1
+    },
+    {
+     "name": "Prismatic site",
+     "pages": 1
+    },
+    {
+     "name": "osint-case-ratcliffe-moscow-2026",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "alpine-js",
+    "apache-echarts",
+    "audit-trail",
+    "c",
+    "cpp",
+    "data-integration",
+    "decision-support-system",
+    "due-diligence"
+   ]
+  },
+  "openttd-prismatic-bridge": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/media.cs.md",
+    "day": "2026-12-21"
+   },
+   "with": [
+    {
+     "name": "Catharsis as a Service",
+     "pages": 1
+    },
+    {
+     "name": "Majordomus reel",
+     "pages": 1
+    },
+    {
+     "name": "Média a umění",
+     "pages": 1
+    },
+    {
+     "name": "Sonic Playground",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "data-visualisation",
+    "dockerfile",
+    "elixir",
+    "html",
+    "javascript",
+    "python",
+    "repository"
+   ]
+  },
+  "osint-case-ratcliffe-moscow-2026": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/security.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Bezpečnost a OSINT",
+     "pages": 1
+    },
+    {
+     "name": "Grand Finale",
+     "pages": 1
+    },
+    {
+     "name": "Prismatic site",
+     "pages": 1
+    },
+    {
+     "name": "masscan surfaces",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "alpine-js",
+    "apache-echarts",
+    "audit-trail",
+    "c",
+    "cpp",
+    "data-integration",
+    "decision-support-system",
+    "due-diligence"
+   ]
+  },
+  "peg-parser": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/libraries.cs.md",
+    "day": "2025-12-20"
+   },
+   "with": [
+    {
+     "name": "Knihovny",
+     "pages": 1
+    },
+    {
+     "name": "easy-plugin-plugins",
+     "pages": 1
+    },
+    {
+     "name": "gauc.ex",
+     "pages": 1
+    },
+    {
+     "name": "hydra",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "elixir",
+    "javascript",
+    "open-source",
+    "repository",
+    "rust"
+   ]
+  },
+  "rustler-test": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/learning.cs.md",
+    "day": "2021-06-03"
+   },
+   "with": [
+    {
+     "name": "Test-Elixir",
+     "pages": 1
+    },
+    {
+     "name": "Učení a experimenty",
+     "pages": 1
+    },
+    {
+     "name": "happ",
+     "pages": 1
+    },
+    {
+     "name": "skull-elixir",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "c",
+    "cmake",
+    "cpp",
+    "csharp",
+    "elixir",
+    "erlang",
+    "haskell",
+    "java"
+   ]
+  },
+  "server-archlinux": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/systems.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Systémy a infrastruktura",
+     "pages": 1
+    },
+    {
+     "name": "docks",
+     "pages": 1
+    },
+    {
+     "name": "gh-exec-3000",
+     "pages": 1
+    },
+    {
+     "name": "homenet",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "apache-echarts",
+    "dockerfile",
+    "javascript",
+    "mcp",
+    "nextjs",
+    "react",
+    "repository",
+    "ruby"
+   ]
+  },
+  "skull-elixir": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/learning.cs.md",
+    "day": "2021-06-03"
+   },
+   "with": [
+    {
+     "name": "Test-Elixir",
+     "pages": 1
+    },
+    {
+     "name": "Učení a experimenty",
+     "pages": 1
+    },
+    {
+     "name": "happ",
+     "pages": 1
+    },
+    {
+     "name": "rustler-test",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "c",
+    "cmake",
+    "cpp",
+    "csharp",
+    "elixir",
+    "erlang",
+    "haskell",
+    "java"
+   ]
+  },
+  "waveglass": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/science.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Oscilla",
+     "pages": 1
+    },
+    {
+     "name": "Prismatic BoxER",
+     "pages": 1
+    },
+    {
+     "name": "Věda a vizualizace",
+     "pages": 1
+    },
+    {
+     "name": "algoglyph",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "alpine-js",
+    "apache-echarts",
+    "cpp",
+    "data-visualisation",
+    "elixir",
+    "flowbite-pro",
+    "haskell",
+    "javascript"
+   ]
+  },
+  "znojemska-trzni-ochrana": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/ai.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "Inženýrství AI",
+     "pages": 1
+    },
+    {
+     "name": "Majordomus",
+     "pages": 1
+    },
+    {
+     "name": "SIG",
+     "pages": 1
+    },
+    {
+     "name": "llm",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "ai-agent",
+    "elixir",
+    "javascript",
+    "mcp",
+    "repository",
+    "rhai",
+    "rust",
+    "webassembly"
+   ]
+  },
+  "Řetězec úschovy důkazů": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": null,
+   "with": [
+    {
+     "name": "Forenzní analýza webu a médií",
+     "pages": 1
+    },
+    {
+     "name": "Infrastrukturní OSINT",
+     "pages": 1
+    },
+    {
+     "name": "Služby",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "attack-surface",
+    "audit-trail",
+    "chain-of-custody",
+    "digital-forensics",
+    "elixir",
+    "lean",
+    "postgresql",
+    "reputation-risk"
+   ]
+  }
+ }
+}

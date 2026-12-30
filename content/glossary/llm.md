@@ -14,6 +14,8 @@ seo_title = "Large language models"
 term = "llm"
 kind = "technology"
 definition = "Large language models: neural networks trained on text that generate, summarise, classify and extract from natural language, used through prompts and tools."
+how = "Text is cut into tokens, and the network computes how likely each is to come next, weighing all the text before it. One is chosen, added, and the step repeats. After learning from a great amount of text, the model is adjusted by people's ratings to follow instructions."
+limits = "It produces what is likely, not what is true, and does not reliably know when it is guessing. It knows nothing after its training unless given it. The same question can get different answers, so quality is measured on many examples, not one."
 aliases = ["LLM prompting", "large language model"]
 reference = { title = "Anthropic: Claude documentation", url = "https://docs.anthropic.com/" }
 pages = ["hire-machines.md", "skills/media-forensics.md", "work/comtesse.md", "work/edna.md", "work/past.md"]

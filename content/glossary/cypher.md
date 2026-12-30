@@ -14,6 +14,8 @@ seo_title = "Cypher (programming language)"
 term = "cypher"
 kind = "language"
 definition = "A declarative query language for property graphs: patterns of nodes and relationships drawn as ASCII art."
+how = "The query draws what it looks for: nodes in round brackets, relations as arrows with a type and a direction. The database finds every place where the drawing fits. A star with numbers follows a relation over several steps, and results can be counted by groups."
+limits = "Two patterns without a common node multiply each other, and the query never ends. A path without an upper bound does the same. Databases support different parts of the language; the standard GQL of 2024 is meant to unite them."
 aliases = []
 reference = { title = "openCypher", url = "https://opencypher.org/" }
 pages = ["work/kuzu-ex.md"]

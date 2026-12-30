@@ -14,6 +14,8 @@ seo_title = "OpenAI API (technology)"
 term = "openai-api"
 kind = "technology"
 definition = "OpenAI's API to its language and embedding models, used for text generation, extraction and search."
+how = "A program sends the conversation and its settings over HTTP and receives the model's answer whole or streamed piece by piece. The answer can be bound to a JSON schema, or name a function the program should call and report back on. Embeddings turn a text into a vector for search by meaning."
+limits = "The model keeps no memory of its own and can state something false with confidence, so an answer that matters needs a source and a check. Models are retired on a schedule. Whatever is sent leaves your machine, which confidential material may not be allowed to do."
 aliases = []
 reference = { title = "OpenAI API documentation", url = "https://platform.openai.com/docs/overview" }
 pages = ["_index.md"]

@@ -14,6 +14,8 @@ seo_title = "Bootstrap (technology)"
 term = "bootstrap"
 kind = "technology"
 definition = "A CSS framework of a responsive grid and ready-made components for building web pages quickly."
+how = "The page is divided into rows of twelve columns, and class names say how many each part takes at which width. Components such as cards and menus are classes over plain HTML, and a small script opens and closes them. Colours and spacing are variables."
+limits = "Sites that change nothing look alike. Overriding its styles leads to a contest of selectors, while the unused part is still sent. A design of one's own is reached more easily with utility classes or modern CSS."
 aliases = []
 reference = { title = "Bootstrap documentation", url = "https://getbootstrap.com/docs/" }
 pages = ["skills/change-monitoring.md", "work/craftsmen.md", "work/korczis-com.md", "work/lethe-it.md", "work/microcrawler-couchapp.md", "work/microscratch.md", "work/pavian-eu.md", "work/web-spa.md"]

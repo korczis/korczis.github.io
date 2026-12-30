@@ -14,6 +14,8 @@ seo_title = "Objective-C (programming language)"
 term = "objective-c"
 kind = "language"
 definition = "C with Smalltalk-style messages and objects; the language of Apple's platforms before Swift."
+how = "A call is a message looked up by name while the program runs, so an object can answer, forward or ignore it, and methods can be added to existing classes. The compiler inserts the counting of references that frees memory. All of C works inside it."
+limits = "A message to nothing does nothing, which hides mistakes. The dynamic parts are out of the compiler's sight. New code is written in Swift; this language remains for old applications and for joining C++ with the interface."
 aliases = []
 reference = { title = "Programming with Objective-C (Apple)", url = "https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/Introduction/Introduction.html" }
 pages = ["work/happ.md"]

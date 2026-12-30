@@ -14,6 +14,8 @@ seo_title = "gRPC (technologie)"
 term = "grpc"
 kind = "technology"
 definition = "Framework pro vzdálené volání procedur přes HTTP/2 s kontrakty v Protocol Buffers, streamováním a generovanými klienty v mnoha jazycích."
+how = "Soubor popíše služby, jejich metody a zprávy a generátor napíše klienta i kostru serveru. Volání sdílejí jedno spojení HTTP/2 a mohou proudit oběma směry. Lhůta putuje s voláním ze služby do služby."
+limits = "Prohlížeč ho přímo neumí a potřebuje proxy. Protože spojení zůstává otevřené, běžné rozkládání zátěže pošle všechno jednomu serveru. U veřejného rozhraní se obyčejné HTTP s JSON ostatním zkouší snáz."
 aliases = []
 reference = { title = "gRPC documentation", url = "https://grpc.io/docs/" }
 pages = ["skills/chain-of-custody.cs.md", "work/astudo.cs.md", "work/bcnode-old.cs.md"]
