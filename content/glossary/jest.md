@@ -18,10 +18,10 @@ how = "Test files run in parallel worker processes, each with a module registry 
 limits = "Native ES modules still need an experimental switch, and TypeScript needs a transformer. Large snapshots get approved without being read, and then they test nothing. Projects built with Vite usually pick Vitest, which shares its interface."
 aliases = []
 reference = { title = "Jest documentation", url = "https://jestjs.io/docs/getting-started" }
-pages = ["skills/chain-of-custody.md", "work/bcnode-old.md", "work/peg-parser.md"]
-related = ["babel", "javascript", "commit", "dockerfile", "flow", "grpc", "libp2p", "nodejs"]
+pages = ["work/bcnode-old.md", "work/peg-parser.md"]
+related = ["babel", "commit", "javascript", "open-source", "repository", "webpack", "dockerfile", "eslint"]
 og_title = "Jest: what it is, and its use in 2 projects"
-og_description = "A JavaScript test framework with assertions, mocks and snapshot tests in one package. Appears beside Babel, JavaScript and Commit."
+og_description = "A JavaScript test framework with assertions, mocks and snapshot tests in one package. Appears beside Babel, Commit and JavaScript."
 og_image = "og/glossary-jest.png"
 keywords = ["Jest", "Technology", "Glossary", "Tomas Korcak"]
 

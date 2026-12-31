@@ -18,8 +18,8 @@ how = "Dokument a výběr tvoří stav, který se na místě nemění: každá �
 limits = "Je to sada dílů, takže použitelný editor je potřeba nejdřív složit, a přechod ze starší hlavní verze znamená přepsání. Zná syntaxi, ne význam: napovídání napříč projektem potřebuje jazykový server. Každý jazyk zvětší stahovaný soubor."
 aliases = []
 reference = { title = "codemirror.net", url = "https://codemirror.net/" }
-pages = ["work/algoglyph.cs.md", "work/weapon.cs.md"]
-related = ["alpine-js", "commit", "flowbite-pro", "github-actions", "github-pages", "html", "javascript", "lean"]
+pages = ["skills/chain-of-custody.cs.md", "work/algoglyph.cs.md", "work/weapon.cs.md"]
+related = ["alpine-js", "javascript", "rust", "axum", "commit", "cytoscape-js", "elk", "flowbite-pro"]
 og_title = "CodeMirror: co to je a použití v 2 projektech"
 og_description = "Editor kódu pro webové stránky, který se skládá z rozšíření: zvýrazňování, čísla řádků, hledání a klávesové zkratky se přidávají podle potřeby."
 og_image = "og/cs-glossary-codemirror.png"

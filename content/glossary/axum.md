@@ -18,8 +18,8 @@ how = "A router maps paths and methods to asynchronous functions. Each argument 
 limits = "When a function does not fit as a handler, the compiler's message is long and rarely names the cause. It brings no database layer, templates or sessions, so those are chosen separately. It runs only on Tokio."
 aliases = ["Axum"]
 reference = { title = "axum documentation", url = "https://docs.rs/axum/latest/axum/" }
-pages = ["skills/market-intelligence.md", "work/nette-benchmark.md", "work/weapon.md"]
-related = ["alpine-js", "flowbite-pro", "github-actions", "html", "javascript", "playwright", "tailwind-css", "apache-echarts"]
+pages = ["skills/chain-of-custody.md", "skills/market-intelligence.md", "work/nette-benchmark.md", "work/weapon.md"]
+related = ["alpine-js", "javascript", "dockerfile", "flowbite-pro", "github-actions", "html", "playwright", "rust"]
 og_title = "axum: what it is, and its use in 2 projects"
 og_description = "A web framework for Rust from the authors of Tokio: routes lead to plain functions, and the types of their arguments say what is read from the request."
 og_image = "og/glossary-axum.png"

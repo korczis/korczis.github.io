@@ -18,10 +18,10 @@ how = "Zápisy jdou do záznamu a do seřazené tabulky v paměti, která se po 
 limits = "Jedna hodnota se při slévání úrovní zapíše na disk mnohokrát. Nastavení jsou desítky a výchozí sedí málokomu. Ukládá bajty pod klíčem: bez dotazů, bez sítě a s jediným zapisujícím procesem."
 aliases = []
 reference = { title = "RocksDB wiki", url = "https://github.com/facebook/rocksdb/wiki" }
-pages = ["skills/chain-of-custody.cs.md", "work/bcnode-old.cs.md", "work/rocksdb-indexer.cs.md"]
-related = ["babel", "commit", "dockerfile", "flow", "grpc", "javascript", "jest", "libp2p"]
+pages = ["work/bcnode-old.cs.md", "work/rocksdb-indexer.cs.md"]
+related = ["commit", "open-source", "repository", "rust", "babel", "dockerfile", "env-logger", "flow"]
 og_title = "RocksDB: co to je a použití v 2 projektech"
-og_description = "Vestavěné úložiště klíč–hodnota nad LSM stromem, laděné pro rychlá úložiště a velkou zátěž zápisy. Objevuje se vedle: Babel, Commit a Dockerfile."
+og_description = "Vestavěné úložiště klíč–hodnota nad LSM stromem, laděné pro rychlá úložiště a velkou zátěž zápisy. Objevuje se vedle: Commit, Open source a Repozitář."
 og_image = "og/cs-glossary-rocksdb.png"
 keywords = ["RocksDB", "Technologie", "Slovník", "Tomáš Korčák"]
 

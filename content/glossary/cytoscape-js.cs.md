@@ -18,10 +18,10 @@ how = "Uzly a hrany jsou prvky s daty, stylované zápisem podobným CSS. Pozice
 limits = "Plátno čtečce obrazovky nic neříká, takže stejný obsah je potřeba i jako seznam. Tisíce prvků s popisky ho zpomalí. Vestavěná rozvržení nejsou pro vrstvené diagramy; ty spočítá ELK."
 aliases = ["Cytoscape"]
 reference = { title = "js.cytoscape.org", url = "https://js.cytoscape.org/" }
-pages = ["projects/knowledge.cs.md", "projects/security.cs.md", "services/digital-investigation.cs.md", "stack.cs.md", "work/grand-finale.cs.md", "work/homenet-public.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/majordomus-reel.cs.md", "work/masscan.cs.md", "work/prismatic-majordomus.cs.md", "work/waveglass.cs.md", "work/weapon.cs.md"]
-related = ["flowbite-pro", "apache-echarts", "repository", "alpine-js", "github-pages", "javascript", "commit", "html"]
+pages = ["projects/knowledge.cs.md", "projects/security.cs.md", "services/digital-investigation.cs.md", "skills/chain-of-custody.cs.md", "stack.cs.md", "work/grand-finale.cs.md", "work/homenet-public.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/majordomus-reel.cs.md", "work/masscan.cs.md", "work/prismatic-majordomus.cs.md", "work/waveglass.cs.md", "work/weapon.cs.md"]
+related = ["flowbite-pro", "alpine-js", "apache-echarts", "javascript", "repository", "github-pages", "commit", "html"]
 og_title = "Cytoscape.js: co to je a použití v 9 projektech"
-og_description = "Knihovna pro kreslení a analýzu grafů (sítí uzlů a hran) v prohlížeči. Objevuje se vedle: Flowbite Pro, Apache ECharts a Repozitář."
+og_description = "Knihovna pro kreslení a analýzu grafů (sítí uzlů a hran) v prohlížeči. Objevuje se vedle: Flowbite Pro, Alpine.js a Apache ECharts."
 og_image = "og/cs-glossary-cytoscape-js.png"
 keywords = ["Cytoscape.js", "Technologie", "Slovník", "Tomáš Korčák"]
 

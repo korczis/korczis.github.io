@@ -18,8 +18,8 @@ how = "Soubor popíše služby, jejich metody a zprávy a generátor napíše kl
 limits = "Prohlížeč ho přímo neumí a potřebuje proxy. Protože spojení zůstává otevřené, běžné rozkládání zátěže pošle všechno jednomu serveru. U veřejného rozhraní se obyčejné HTTP s JSON ostatním zkouší snáz."
 aliases = []
 reference = { title = "gRPC documentation", url = "https://grpc.io/docs/" }
-pages = ["skills/chain-of-custody.cs.md", "work/astudo.cs.md", "work/bcnode-old.cs.md"]
-related = ["dockerfile", "javascript", "protobuf", "babel", "commit", "flow", "jest", "libp2p"]
+pages = ["work/astudo.cs.md", "work/bcnode-old.cs.md"]
+related = ["commit", "dockerfile", "javascript", "open-source", "protobuf", "repository", "rust", "babel"]
 og_title = "gRPC: co to je a použití v 2 projektech"
 og_description = "Framework pro vzdálené volání procedur přes HTTP/2 s kontrakty v Protocol Buffers, streamováním a generovanými klienty v mnoha jazycích."
 og_image = "og/cs-glossary-grpc.png"

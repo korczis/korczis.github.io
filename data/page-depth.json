@@ -175,7 +175,7 @@
       },
       "own": {
         "least": 1216,
-        "median": 1957
+        "median": 1966
       },
       "sections": {
         "least": 10,
@@ -187,7 +187,7 @@
       },
       "words": {
         "least": 1400,
-        "median": 2256
+        "median": 2255
       }
     }
   },
@@ -206,8 +206,8 @@
         "median": 19
       },
       "own": {
-        "least": 6350,
-        "median": 6451
+        "least": 6345,
+        "median": 6446
       },
       "sections": {
         "least": 32,
@@ -439,11 +439,11 @@
       },
       "sources": {
         "least": 12,
-        "median": 27
+        "median": 28
       },
       "words": {
         "least": 882,
-        "median": 1536
+        "median": 1535
       }
     }
   },

@@ -18,10 +18,10 @@ how = "Dostane velikosti, spojení a nastavení a vrátí souřadnice. Vrstvený
 limits = "Velikost každého popisku potřebuje znát předem, takže se text musí nejdřív změřit. Sestavení pro JavaScript je velké a vyplatí se ho načíst, až když se diagram blíží na obrazovku. Malá změna vstupu může posunout mnoho uzlů a zmást čtenáře, který znal starý obrázek."
 aliases = ["elkjs", "Eclipse Layout Kernel"]
 reference = { title = "Eclipse Layout Kernel", url = "https://eclipse.dev/elk/" }
-pages = ["work/grand-finale.cs.md", "work/homenet-public.cs.md", "work/tosh.cs.md", "work/waveglass.cs.md", "work/weapon.cs.md"]
-related = ["commit", "css", "javascript", "open-source", "repository", "cytoscape-js", "flowbite-pro", "github-actions"]
+pages = ["skills/chain-of-custody.cs.md", "work/grand-finale.cs.md", "work/homenet-public.cs.md", "work/tosh.cs.md", "work/waveglass.cs.md", "work/weapon.cs.md"]
+related = ["javascript", "commit", "css", "cytoscape-js", "open-source", "repository", "rust", "alpine-js"]
 og_title = "ELK: co to je a použití v 5 projektech"
-og_description = "Eclipse Layout Kernel, knihovna, která počítá, kde mají v diagramu stát uzly a hrany. Sama nic nekreslí. Objevuje se vedle: Commit, CSS a JavaScript."
+og_description = "Eclipse Layout Kernel, knihovna, která počítá, kde mají v diagramu stát uzly a hrany. Sama nic nekreslí. Objevuje se vedle: JavaScript, Commit a CSS."
 og_image = "og/cs-glossary-elk.png"
 keywords = ["ELK (rozvržení diagramů)", "ELK", "Technologie", "Slovník", "Tomáš Korčák"]
 

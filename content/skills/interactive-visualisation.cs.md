@@ -33,6 +33,6 @@ Služby, které z ní čerpají: [Interaktivní datové produkty a simulátory](
 
 Praktikovaná s: [JavaScript](@/glossary/javascript.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md), [HTML](@/glossary/html.cs.md), [Playwright](@/glossary/playwright.cs.md) a [Apache ECharts](@/glossary/apache-echarts.cs.md).
 
-Veřejná práce, jejíž vlastní slova ji dokládají: [algoglyph](https://github.com/korczis/algoglyph), [masscan](https://github.com/korczis/masscan), [nette-benchmark](https://github.com/korczis/nette-benchmark) a [korczis.github.io](https://github.com/korczis/korczis.github.io).
+Veřejná práce, jejíž vlastní slova ji dokládají: [algoglyph](https://github.com/korczis/algoglyph), [masscan](https://github.com/korczis/masscan), [korczis.github.io](https://github.com/korczis/korczis.github.io) a [nette-benchmark](https://github.com/korczis/nette-benchmark).
 
 Jak číst tuto stránku: definice pochází ze slovníku zkušeností; služby, technologie, veřejné [repozitáře](@/glossary/repository.cs.md) a případy užití jsou odvozené a každá položka vede na svou stránku.

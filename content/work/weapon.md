@@ -3,8 +3,8 @@
 title = "weapon"
 description = "A penetration testing tool in Rust whose scan command stays inside the agreed scope."
 template = "work.html"
-weight = 209
-updated = "2026-12-31T02:10:39Z"
+weight = 208
+updated = "2026-12-31T14:55:06Z"
 
 [taxonomies]
 tags = ["Security and OSINT", "JavaScript", "Rust", "HTML"]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**weapon** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (53 %), with [Rust](@/glossary/rust.md), [HTML](@/glossary/html.md) and [Lean](@/glossary/lean.md).
+**weapon** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (48.2 %), with [Rust](@/glossary/rust.md), [HTML](@/glossary/html.md) and [Lean](@/glossary/lean.md).
 
-The [repository](@/glossary/repository.md) was created on 25 December 2026; its latest [commit](@/glossary/commit.md) is from 31 December 2026. It reads “<span data-verbatim>Merge pull request \#74 from korczis/fix/what-three-readings-found</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 25 December 2026; its latest [commit](@/glossary/commit.md) is from 31 December 2026. It reads “<span data-verbatim>Merge pull request \#85 from korczis/feature/services-are-papers</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [Rhai](@/glossary/rhai.md), [Cytoscape.js](@/glossary/cytoscape-js.md), [Alpine.js](@/glossary/alpine-js.md) and [Flowbite Pro](@/glossary/flowbite-pro.md).
 

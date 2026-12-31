@@ -18,10 +18,10 @@ how = "It gets sizes, connections and options, and returns coordinates. The laye
 limits = "It needs the size of every label before it starts, so text must be measured first. The JavaScript build is large and is best loaded only when a diagram comes into view. A small change of the input can move many nodes, which confuses a reader who knew the old picture."
 aliases = ["elkjs", "Eclipse Layout Kernel"]
 reference = { title = "Eclipse Layout Kernel", url = "https://eclipse.dev/elk/" }
-pages = ["work/grand-finale.md", "work/homenet-public.md", "work/tosh.md", "work/waveglass.md", "work/weapon.md"]
-related = ["commit", "css", "javascript", "open-source", "repository", "cytoscape-js", "flowbite-pro", "github-actions"]
+pages = ["skills/chain-of-custody.md", "work/grand-finale.md", "work/homenet-public.md", "work/tosh.md", "work/waveglass.md", "work/weapon.md"]
+related = ["javascript", "commit", "css", "cytoscape-js", "open-source", "repository", "rust", "alpine-js"]
 og_title = "ELK: what it is, and its use in 5 projects"
-og_description = "The Eclipse Layout Kernel, a library that computes where the nodes and edges of a diagram stand. It draws nothing itself. Appears beside Commit and CSS."
+og_description = "The Eclipse Layout Kernel, a library that computes where the nodes and edges of a diagram stand. It draws nothing itself. Appears beside JavaScript and Commit."
 og_image = "og/glossary-elk.png"
 keywords = ["ELK (diagram layout)", "ELK", "Technology", "Glossary", "Tomas Korcak"]
 

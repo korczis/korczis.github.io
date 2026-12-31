@@ -1,6 +1,6 @@
 {
   "schema": "korczis-hub-production/v1",
-  "measured_at": "2026-12-31T07:03:23.372Z",
+  "measured_at": "2026-12-31T15:42:27.729Z",
   "max_gaps": 1,
   "totals": {
     "live": 22,
@@ -469,18 +469,18 @@
       "repo": "weapon",
       "source": "https://github.com/korczis/weapon",
       "trunk": "main",
-      "head": "c6ab01f04acd56be22d9c0bb8a19ebe58a42f673",
-      "served": "c6ab01f04acd56be22d9c0bb8a19ebe58a42f673",
+      "head": "16a8b7cb5f2e55354e07cb83d5967e667dfdaba9",
+      "served": "16a8b7cb5f2e55354e07cb83d5967e667dfdaba9",
       "deploy": {
         "state": "current",
-        "detail": "production c6ab01f0, trunk main c6ab01f0",
+        "detail": "production 16a8b7cb, trunk main 16a8b7cb",
         "failing": false
       },
       "verify": {
         "state": "verified",
-        "detail": "Verify production (1 job, run 52884250832) on the served c6ab01f0",
+        "detail": "Verify production (1 job, run 52985732643) on the served 16a8b7cb",
         "job": "Verify production",
-        "run": "https://github.com/korczis/weapon/actions/runs/52884250832",
+        "run": "https://github.com/korczis/weapon/actions/runs/52985732643",
         "failing": false
       }
     }

@@ -121,8 +121,8 @@
    "url": "https://korczis.github.io/glossary/javascript/",
    "keywords": [
     "waveglass",
-    "nette-benchmark",
-    "korczis.github.io"
+    "korczis.github.io",
+    "nette-benchmark"
    ]
   },
   {
@@ -210,8 +210,8 @@
    "name": "TypeScript",
    "url": "https://korczis.github.io/glossary/typescript/",
    "keywords": [
-    "prismatic-boxer",
     "algoglyph",
+    "prismatic-boxer",
     "dispatcher"
    ]
   },
@@ -772,6 +772,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-31T07:02:59Z"
+  "lastModified": "2026-12-31T15:42:13Z"
  }
 }

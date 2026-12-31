@@ -18,10 +18,10 @@ how = "Nodes and edges are elements with data, styled by a notation close to CSS
 limits = "A canvas means nothing to a screen reader, so the same content is needed as a list. Thousands of elements with labels slow it down. The built-in layouts are not made for layered flowcharts; ELK computes those."
 aliases = ["Cytoscape"]
 reference = { title = "js.cytoscape.org", url = "https://js.cytoscape.org/" }
-pages = ["projects/knowledge.md", "projects/security.md", "services/digital-investigation.md", "stack.md", "work/grand-finale.md", "work/homenet-public.md", "work/kompendium-epistemicke-anihilace.md", "work/majordomus-reel.md", "work/masscan.md", "work/prismatic-majordomus.md", "work/waveglass.md", "work/weapon.md"]
-related = ["flowbite-pro", "apache-echarts", "repository", "alpine-js", "github-pages", "javascript", "commit", "html"]
+pages = ["projects/knowledge.md", "projects/security.md", "services/digital-investigation.md", "skills/chain-of-custody.md", "stack.md", "work/grand-finale.md", "work/homenet-public.md", "work/kompendium-epistemicke-anihilace.md", "work/majordomus-reel.md", "work/masscan.md", "work/prismatic-majordomus.md", "work/waveglass.md", "work/weapon.md"]
+related = ["flowbite-pro", "alpine-js", "apache-echarts", "javascript", "repository", "github-pages", "commit", "html"]
 og_title = "Cytoscape.js: what it is, and its use in 9 projects"
-og_description = "A library for drawing and analysing graphs (networks of nodes and edges) in the browser. Appears beside Flowbite Pro, Apache ECharts and Repository."
+og_description = "A library for drawing and analysing graphs (networks of nodes and edges) in the browser. Appears beside Flowbite Pro, Alpine.js and Apache ECharts."
 og_image = "og/glossary-cytoscape-js.png"
 keywords = ["Cytoscape.js", "Technology", "Glossary", "Tomas Korcak"]
 

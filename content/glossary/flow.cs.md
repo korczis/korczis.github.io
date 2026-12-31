@@ -19,9 +19,9 @@ limits = "Mimo Metu skoro všichni zvolili TypeScript, takže typy pro knihovny 
 aliases = []
 reference = { title = "Flow documentation", url = "https://flow.org/en/docs/" }
 pages = ["skills/chain-of-custody.cs.md", "work/bcnode-old.cs.md"]
-related = ["babel", "dockerfile", "grpc", "javascript", "jest", "libp2p", "nodejs", "protobuf"]
+related = ["babel", "dockerfile", "javascript", "rust", "alpine-js", "axum", "chain-of-custody", "codemirror"]
 og_title = "Flow: co to je a použití v 1 projektu"
-og_description = "Statický typový checker pro JavaScript od Mety: typové anotace kontrolované před spuštěním a odstraněné při buildu. Objevuje se vedle: Babel, Dockerfile a gRPC."
+og_description = "Statický typový checker pro JavaScript od Mety: typové anotace kontrolované před spuštěním a odstraněné při buildu. Objevuje se vedle: Babel a Dockerfile."
 og_image = "og/cs-glossary-flow.png"
 keywords = ["Flow", "Technologie", "Slovník", "Tomáš Korčák"]
 

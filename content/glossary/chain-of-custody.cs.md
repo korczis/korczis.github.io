@@ -19,9 +19,9 @@ limits = "Dokládá, že se věc nezměnila, ne že byla při zajištění pravd
 aliases = []
 reference = { title = "NIST CSRC: chain of custody", url = "https://csrc.nist.gov/glossary/term/chain_of_custody" }
 pages = ["services/_index.cs.md", "services/digital-forensics.cs.md", "skills/_index.cs.md", "skills/chain-of-custody.cs.md"]
-related = ["attack-surface", "audit-trail", "digital-forensics", "javascript", "reputation-risk", "service", "skill", "source-criticism"]
+related = ["alpine-js", "attack-surface", "audit-trail", "digital-forensics", "javascript", "reputation-risk", "service", "skill"]
 og_title = "Řetězec úschovy: co to je a kde se používá"
-og_description = "Záznam o tom, kdo důkaz získal, kdy a jak, a čímkoli prošel, aby šlo doložit jeho neporušenost. Objevuje se vedle: Útočná plocha a Auditní stopa."
+og_description = "Záznam o tom, kdo důkaz získal, kdy a jak, a čímkoli prošel, aby šlo doložit jeho neporušenost. Objevuje se vedle: Alpine.js, Útočná plocha a Auditní stopa."
 og_image = "og/cs-glossary-chain-of-custody.png"
 keywords = ["Řetězec úschovy", "Chain of custody", "Koncept", "Slovník", "Tomáš Korčák"]
 

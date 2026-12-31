@@ -13,7 +13,7 @@ skill = "chain-of-custody"
 og_title = "Chain of custody: skills"
 og_image = "og/skill-chain-of-custody.png"
 schema = "skill"
-terms = ["skill", "chain-of-custody", "babel", "dockerfile", "flow", "grpc", "javascript", "jest", "libp2p", "nodejs", "protobuf", "rocksdb"]
+terms = ["skill", "chain-of-custody", "javascript", "rust", "alpine-js", "axum", "babel", "codemirror", "cytoscape-js", "dockerfile", "elk", "flow"]
 keywords = ["Chain of custody", "Digital forensics and evidence preservation", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -31,8 +31,8 @@ The concept behind it: [Chain of custody](@/glossary/chain-of-custody.md).
 
 Services that draw on it: [Digital forensics and evidence preservation](@/services/digital-forensics.md).
 
-Practised with: [Babel](@/glossary/babel.md), [Dockerfile](@/glossary/dockerfile.md), [Flow](@/glossary/flow.md), [gRPC](@/glossary/grpc.md), [JavaScript](@/glossary/javascript.md), [Jest](@/glossary/jest.md), [libp2p](@/glossary/libp2p.md) and [Node.js](@/glossary/nodejs.md).
+Practised with: [JavaScript](@/glossary/javascript.md), [Rust](@/glossary/rust.md), [Alpine.js](@/glossary/alpine-js.md), [axum](@/glossary/axum.md), [Babel](@/glossary/babel.md), [CodeMirror](@/glossary/codemirror.md), [Cytoscape.js](@/glossary/cytoscape-js.md) and [Dockerfile](@/glossary/dockerfile.md).
 
-Public work whose own words show it: [bcnode-old](https://github.com/korczis/bcnode-old).
+Public work whose own words show it: [weapon](https://github.com/korczis/weapon) and [bcnode-old](https://github.com/korczis/bcnode-old).
 
 How to read this page: the definition is the experience vocabulary's; the services, technologies, public [repositories](@/glossary/repository.md) and use cases are derived and each links to its page.

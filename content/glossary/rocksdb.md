@@ -18,10 +18,10 @@ how = "Writes go to a log and a sorted table in memory, which is saved as an imm
 limits = "One value is written to the disk many times as levels merge. There are dozens of settings, and the defaults suit few. It stores bytes under a key: no queries, no network, and one process that writes."
 aliases = []
 reference = { title = "RocksDB wiki", url = "https://github.com/facebook/rocksdb/wiki" }
-pages = ["skills/chain-of-custody.md", "work/bcnode-old.md", "work/rocksdb-indexer.md"]
-related = ["babel", "commit", "dockerfile", "flow", "grpc", "javascript", "jest", "libp2p"]
+pages = ["work/bcnode-old.md", "work/rocksdb-indexer.md"]
+related = ["commit", "open-source", "repository", "rust", "babel", "dockerfile", "env-logger", "flow"]
 og_title = "RocksDB: what it is, and its use in 2 projects"
-og_description = "An embedded key-value store on a log-structured merge tree, tuned for fast storage and heavy write loads. Appears beside Babel, Commit and Dockerfile."
+og_description = "An embedded key-value store on a log-structured merge tree, tuned for fast storage and heavy write loads. Appears beside Commit, Open source and Repository."
 og_image = "og/glossary-rocksdb.png"
 keywords = ["RocksDB", "Technology", "Glossary", "Tomas Korcak"]
 

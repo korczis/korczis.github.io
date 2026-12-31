@@ -18,10 +18,10 @@ how = "Each participant is named by a hash of its public key, not by an address.
 limits = "Getting through home routers does not always succeed and then a relay is needed. Implementations in different languages do not support the same parts. Anyone may join with many identities, so trust has to come from somewhere else."
 aliases = []
 reference = { title = "libp2p documentation", url = "https://docs.libp2p.io/" }
-pages = ["skills/chain-of-custody.md", "work/bcnode-extra-scripts.md", "work/bcnode-old.md", "work/js-libp2p-umbrella.md"]
-related = ["commit", "dockerfile", "javascript", "open-source", "repository", "babel", "flow", "grpc"]
+pages = ["work/bcnode-extra-scripts.md", "work/bcnode-old.md", "work/js-libp2p-umbrella.md"]
+related = ["commit", "open-source", "repository", "dockerfile", "javascript", "shell", "babel", "flow"]
 og_title = "libp2p: what it is, and its use in 3 projects"
-og_description = "A modular networking stack for peer-to-peer applications: transports, discovery, routing and pub-sub. Appears beside Commit, Dockerfile and JavaScript."
+og_description = "A modular networking stack for peer-to-peer applications: transports, discovery, routing and pub-sub. Appears beside Commit, Open source and Repository."
 og_image = "og/glossary-libp2p.png"
 keywords = ["libp2p", "Technology", "Glossary", "Tomas Korcak"]
 

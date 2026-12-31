@@ -33,6 +33,6 @@ Services that draw on it: [Interactive data products and simulators](@/services/
 
 Practised with: [JavaScript](@/glossary/javascript.md), [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [GitHub Pages](@/glossary/github-pages.md), [HTML](@/glossary/html.md), [Playwright](@/glossary/playwright.md) and [Apache ECharts](@/glossary/apache-echarts.md).
 
-Public work whose own words show it: [algoglyph](https://github.com/korczis/algoglyph), [masscan](https://github.com/korczis/masscan), [nette-benchmark](https://github.com/korczis/nette-benchmark) and [korczis.github.io](https://github.com/korczis/korczis.github.io).
+Public work whose own words show it: [algoglyph](https://github.com/korczis/algoglyph), [masscan](https://github.com/korczis/masscan), [korczis.github.io](https://github.com/korczis/korczis.github.io) and [nette-benchmark](https://github.com/korczis/nette-benchmark).
 
 How to read this page: the definition is the experience vocabulary's; the services, technologies, public [repositories](@/glossary/repository.md) and use cases are derived and each links to its page.

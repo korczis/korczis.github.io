@@ -18,8 +18,8 @@ how = "Router přiřazuje cestám a metodám asynchronní funkce. Každý argume
 limits = "Když funkce nevyhovuje jako handler, hláška překladače je dlouhá a příčinu málokdy pojmenuje. Databázovou vrstvu, šablony ani sezení nepřináší, takže se vybírají zvlášť. Běží jen na Tokiu."
 aliases = ["Axum"]
 reference = { title = "axum documentation", url = "https://docs.rs/axum/latest/axum/" }
-pages = ["skills/market-intelligence.cs.md", "work/nette-benchmark.cs.md", "work/weapon.cs.md"]
-related = ["alpine-js", "flowbite-pro", "github-actions", "html", "javascript", "playwright", "tailwind-css", "apache-echarts"]
+pages = ["skills/chain-of-custody.cs.md", "skills/market-intelligence.cs.md", "work/nette-benchmark.cs.md", "work/weapon.cs.md"]
+related = ["alpine-js", "javascript", "dockerfile", "flowbite-pro", "github-actions", "html", "playwright", "rust"]
 og_title = "axum: co to je a použití v 2 projektech"
 og_description = "Webový framework pro Rust od autorů Tokia: cesty vedou na obyčejné funkce a typy jejich argumentů říkají, co se má z požadavku přečíst."
 og_image = "og/cs-glossary-axum.png"
