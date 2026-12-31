@@ -3,8 +3,8 @@
 title = "weapon"
 description = "Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP."
 template = "work.html"
-weight = 208
-updated = "2026-12-30T17:06:43Z"
+weight = 209
+updated = "2026-12-30T22:16:26Z"
 
 [taxonomies]
 tags = ["Bezpečnost a OSINT", "JavaScript", "Rust", "HTML"]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**weapon** je projekt z kategorie [Bezpečnost a OSINT](@/projects/security.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (60,9 %), dále [Rust](@/glossary/rust.cs.md), [HTML](@/glossary/html.cs.md) a [Lean](@/glossary/lean.cs.md).
+**weapon** je projekt z kategorie [Bezpečnost a OSINT](@/projects/security.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (54,8 %), dále [Rust](@/glossary/rust.cs.md), [HTML](@/glossary/html.cs.md) a [Lean](@/glossary/lean.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 25. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 30. prosince 2026. Zní „<span data-verbatim>Merge pull request \#70 from korczis/fix/landing-voice</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 25. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 30. prosince 2026. Zní „<span data-verbatim>Merge pull request \#73 from korczis/feature/correlation-surfaces</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [Rhai](@/glossary/rhai.cs.md), [Cytoscape.js](@/glossary/cytoscape-js.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md) a [Flowbite Pro](@/glossary/flowbite-pro.cs.md).
 

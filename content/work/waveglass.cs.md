@@ -3,7 +3,7 @@
 title = "waveglass"
 description = "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči."
 template = "work.html"
-weight = 1
+weight = 5
 updated = "2026-12-30T16:49:25Z"
 
 [taxonomies]

@@ -1,12 +1,12 @@
 {
   "schema": "korczis-hub-production/v1",
-  "measured_at": "2026-12-30T17:57:37.594Z",
+  "measured_at": "2026-12-30T23:57:08.105Z",
   "max_gaps": 1,
   "totals": {
     "live": 22,
     "deploy": {
-      "current": 18,
-      "deploying": 4,
+      "current": 20,
+      "deploying": 2,
       "stale": 0,
       "hand": 0,
       "none": 0,
@@ -28,18 +28,18 @@
       "repo": "algoglyph",
       "source": "https://github.com/korczis/algoglyph",
       "trunk": "main",
-      "head": "5d77c0fbdfab10b8b5b168faf73197222cade38c",
-      "served": "5d77c0fbdfab10b8b5b168faf73197222cade38c",
+      "head": "c6cf9e47bedefd716997eb44f926e6bd4fa50cc8",
+      "served": "c6cf9e47bedefd716997eb44f926e6bd4fa50cc8",
       "deploy": {
         "state": "current",
-        "detail": "production 5d77c0fb (revision.txt), trunk main 5d77c0fb",
+        "detail": "production c6cf9e47 (revision.txt), trunk main c6cf9e47",
         "failing": false
       },
       "verify": {
         "state": "failed",
-        "detail": "Verify production (1 job, run 52764446058) on the served 5d77c0fb: Verify production / Verify production failure",
+        "detail": "Verify production (1 job, run 52823645289) on the served c6cf9e47: Verify production / Verify production failure",
         "job": "Verify production",
-        "run": "https://github.com/korczis/algoglyph/actions/runs/52764446058",
+        "run": "https://github.com/korczis/algoglyph/actions/runs/52823645289",
         "failing": true
       }
     },
@@ -91,11 +91,11 @@
       "repo": "grand-finale",
       "source": "https://github.com/korczis/grand-finale",
       "trunk": "main",
-      "head": "744d4ed488acc422bc4b2ca8edf98a27ff1d6606",
+      "head": "dcd674aa5a36eaff2265db0da0be5a09785accca",
       "served": "744d4ed488acc422bc4b2ca8edf98a27ff1d6606",
       "deploy": {
-        "state": "current",
-        "detail": "production 744d4ed4, trunk main 744d4ed4",
+        "state": "deploying",
+        "detail": "production 744d4ed4, trunk main dcd674aa: 37 commit(s) ahead, undeployed since 2026-12-30T22:50:36Z (1 h)",
         "failing": false
       },
       "verify": {
@@ -112,18 +112,18 @@
       "repo": "oscilla",
       "source": "https://github.com/korczis/oscilla",
       "trunk": "main",
-      "head": "16a60af0556d00bcac5dca4ed0ac4bc8372cb822",
-      "served": "16a60af0556d00bcac5dca4ed0ac4bc8372cb822",
+      "head": "6054aa1be08184bdceb8ada50661d6522762e259",
+      "served": "6054aa1be08184bdceb8ada50661d6522762e259",
       "deploy": {
         "state": "current",
-        "detail": "production 16a60af0, trunk main 16a60af0",
+        "detail": "production 6054aa1b, trunk main 6054aa1b",
         "failing": false
       },
       "verify": {
         "state": "verified",
-        "detail": "Public smoke (3 jobs, run 51814036139) on the served 16a60af0",
+        "detail": "Public smoke (3 jobs, run 52837066598) on the served 6054aa1b",
         "job": "Public smoke",
-        "run": "https://github.com/korczis/oscilla/actions/runs/51814036139",
+        "run": "https://github.com/korczis/oscilla/actions/runs/52837066598",
         "failing": false
       }
     },
@@ -134,17 +134,17 @@
       "source": "https://github.com/korczis/waveglass",
       "trunk": "main",
       "head": "b608881700f8e984469ba04127ec83ca3ca87dd0",
-      "served": "8e1e28ae40c741516a1db166d7d9376c5dfcf13f",
+      "served": "b608881700f8e984469ba04127ec83ca3ca87dd0",
       "deploy": {
-        "state": "deploying",
-        "detail": "production 8e1e28ae (revision.txt), trunk main b6088817: 29 commit(s) ahead, undeployed since 2026-12-30T16:19:09Z (1 h)",
+        "state": "current",
+        "detail": "production b6088817 (revision.txt), trunk main b6088817",
         "failing": false
       },
       "verify": {
         "state": "verified",
-        "detail": "Verify production (2 jobs, run 52751410391) on the served 8e1e28ae",
+        "detail": "Verify production (2 jobs, run 52795586983) on the served b6088817",
         "job": "Verify production",
-        "run": "https://github.com/korczis/waveglass/actions/runs/52751410391",
+        "run": "https://github.com/korczis/waveglass/actions/runs/52795586983",
         "failing": false
       }
     },
@@ -197,17 +197,17 @@
       "source": "https://github.com/korczis/sonic-playground",
       "trunk": "main",
       "head": "5ed774348b74077eae04b2ce74c0d6bbb593fe63",
-      "served": "2e2d571869a94f3af055631753f8dda20dc73ec9",
+      "served": "5ed774348b74077eae04b2ce74c0d6bbb593fe63",
       "deploy": {
-        "state": "deploying",
-        "detail": "production 2e2d5718 (revision.txt), trunk main 5ed77434: 2 commit(s) ahead, undeployed since 2026-12-30T15:52:30Z (2 h)",
+        "state": "current",
+        "detail": "production 5ed77434 (revision.txt), trunk main 5ed77434",
         "failing": false
       },
       "verify": {
         "state": "verified",
-        "detail": "Verify production (6 jobs, run 49909297326) on the served 2e2d5718",
+        "detail": "Verify production (6 jobs, run 52785261993) on the served 5ed77434",
         "job": "Verify production",
-        "run": "https://github.com/korczis/sonic-playground/actions/runs/49909297326",
+        "run": "https://github.com/korczis/sonic-playground/actions/runs/52785261993",
         "failing": false
       }
     },
@@ -406,18 +406,18 @@
       "repo": "masscan",
       "source": "https://github.com/korczis/masscan",
       "trunk": "master",
-      "head": "2e434b2b0b89e75c2f77d1dcbc3d9b0fef2264ca",
-      "served": "4a1adb7143e85199d698ac35afb2bf00eef6d0e9",
+      "head": "4cc21337774a0af8e2faae14efb31af706768774",
+      "served": "8c49695f7d90b01c728e7e2fdd773312eb1b4fef",
       "deploy": {
         "state": "deploying",
-        "detail": "production 4a1adb71 (revision.txt), trunk master 2e434b2b: 90 commit(s) ahead, undeployed since 2026-12-30T10:14:31Z (7 h)",
+        "detail": "production 8c49695f (revision.txt), trunk master 4cc21337: 19 commit(s) ahead, undeployed since 2026-12-30T23:07:25Z (0 h)",
         "failing": false
       },
       "verify": {
         "state": "verified",
-        "detail": "What a reader gets (1 job, run 52726750168) on the served 4a1adb71",
+        "detail": "What a reader gets (1 job, run 52823179346) on the served 8c49695f",
         "job": "What a reader gets",
-        "run": "https://github.com/korczis/masscan/actions/runs/52726750168",
+        "run": "https://github.com/korczis/masscan/actions/runs/52823179346",
         "failing": false
       }
     },
@@ -469,18 +469,18 @@
       "repo": "weapon",
       "source": "https://github.com/korczis/weapon",
       "trunk": "main",
-      "head": "c901726a5b9660d7546aca450a9dd8f63547303b",
-      "served": "e45aeb87dfba9e96328cb070d05946b7aca9ede7",
+      "head": "965455a6b89110adf89e15f44ea7f85c656bfe0b",
+      "served": "965455a6b89110adf89e15f44ea7f85c656bfe0b",
       "deploy": {
-        "state": "deploying",
-        "detail": "production e45aeb87, trunk main c901726a: 18 commit(s) ahead, undeployed since 2026-12-30T16:33:53Z (1 h)",
+        "state": "current",
+        "detail": "production 965455a6, trunk main 965455a6",
         "failing": false
       },
       "verify": {
         "state": "verified",
-        "detail": "Verify production (1 job, run 52746338563) on the served e45aeb87",
+        "detail": "Verify production (1 job, run 52851255530) on the served 965455a6",
         "job": "Verify production",
-        "run": "https://github.com/korczis/weapon/actions/runs/52746338563",
+        "run": "https://github.com/korczis/weapon/actions/runs/52851255530",
         "failing": false
       }
     }

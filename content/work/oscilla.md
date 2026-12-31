@@ -3,8 +3,8 @@
 title = "Oscilla"
 description = "A zero-install acoustic laboratory in the browser. Active in the last 12 months; science and visualisation."
 template = "work.html"
-weight = 11
-updated = "2026-12-25T16:23:51Z"
+weight = 3
+updated = "2026-12-30T20:48:24Z"
 
 [taxonomies]
 tags = ["Science and visualisation", "JavaScript", "HTML", "CSS"]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **Oscilla** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (97 %), with [HTML](@/glossary/html.md), [CSS](@/glossary/css.md) and [Swift](@/glossary/swift.md).
 
-The [repository](@/glossary/repository.md) was created on 1 October 2026; its latest [commit](@/glossary/commit.md) is from 25 December 2026. It reads “<span data-verbatim>feat(synth): kruh rytmu v kartě Bicí, soubory MIDI a důkazy k bicím (W021, K118; nese \#744 a \#746) (\#745)</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 1 October 2026; its latest [commit](@/glossary/commit.md) is from 30 December 2026. It reads “<span data-verbatim>chore(release): record v3.45.0 (\#750)</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [Web Audio](@/glossary/web-audio.md).
 

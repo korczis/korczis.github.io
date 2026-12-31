@@ -3,8 +3,8 @@
 title = "masscan surfaces"
 description = "The masscan port scanner, every function typed over HTTP, MCP, WebMCP and GraphQL."
 template = "work.html"
-weight = 209
-updated = "2026-12-30T10:14:31Z"
+weight = 208
+updated = "2026-12-30T23:07:25Z"
 
 [taxonomies]
 tags = ["Security and OSINT", "JavaScript", "Rust"]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **masscan surfaces** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [C](@/glossary/c.md) (58.3 %), with [JavaScript](@/glossary/javascript.md), [Rust](@/glossary/rust.md) and [Shell](@/glossary/shell.md).
 
-The [repository](@/glossary/repository.md) was created on 26 September 2014; its latest [commit](@/glossary/commit.md) is from 30 December 2026. It reads “<span data-verbatim>Merge pull request \#12 from korczis/feature/every-fact-leads</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 26 September 2014; its latest [commit](@/glossary/commit.md) is from 30 December 2026. It reads “<span data-verbatim>Merge pull request \#16 from korczis/feature/site-in-czech</span>”. That places it among the projects active in the last 12 months.
 
 It is a [fork](@/glossary/fork.md) of [robertdavidgraham/masscan](https://github.com/robertdavidgraham/masscan), whose authors wrote the project it extends. Only what this fork adds counts as work here.
 
@@ -51,7 +51,7 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/masscan) and [GitLab](https://gitlab.com/korczis/masscan).
 
-Related work in [Security and OSINT](@/projects/security.md): [weapon](@/work/weapon.md) (2026), [Grand Finale](@/work/grand-finale.md) (2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) (2026) and [Prismatic site](@/work/prismatic-site.md) (2026).
+Related work in [Security and OSINT](@/projects/security.md): [Grand Finale](@/work/grand-finale.md) (2026), [weapon](@/work/weapon.md) (2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) (2026) and [Prismatic site](@/work/prismatic-site.md) (2026).
 
 Its dossier, inferred from its files, relates it to [homenet](@/work/homenet-public.md), [korczis.github.io](@/work/korczis-github-io.md), [Majordomus](@/work/prismatic-majordomus.md) and [weapon](@/work/weapon.md).
 

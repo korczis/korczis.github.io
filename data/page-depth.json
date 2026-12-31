@@ -26,8 +26,8 @@
         "median": 15
       },
       "words": {
-        "least": 1614,
-        "median": 1668
+        "least": 1613,
+        "median": 1667
       }
     }
   },
@@ -111,7 +111,7 @@
       },
       "own": {
         "least": 200,
-        "median": 456
+        "median": 451
       },
       "sections": {
         "least": 4,
@@ -175,7 +175,7 @@
       },
       "own": {
         "least": 1216,
-        "median": 1965
+        "median": 1968
       },
       "sections": {
         "least": 10,
@@ -187,7 +187,7 @@
       },
       "words": {
         "least": 1400,
-        "median": 2254
+        "median": 2256
       }
     }
   },
@@ -206,20 +206,20 @@
         "median": 19
       },
       "own": {
-        "least": 6380,
-        "median": 6487
+        "least": 6375,
+        "median": 6476
       },
       "sections": {
         "least": 32,
         "median": 32
       },
       "sources": {
-        "least": 97,
-        "median": 97
+        "least": 93,
+        "median": 93
       },
       "words": {
-        "least": 7339,
-        "median": 7687
+        "least": 7325,
+        "median": 7669
       }
     }
   },
@@ -302,20 +302,20 @@
         "median": 1
       },
       "own": {
-        "least": 966,
-        "median": 1008
+        "least": 932,
+        "median": 976
       },
       "sections": {
         "least": 4,
         "median": 4
       },
       "sources": {
-        "least": 80,
-        "median": 80
+        "least": 78,
+        "median": 78
       },
       "words": {
-        "least": 1059,
-        "median": 1108
+        "least": 1025,
+        "median": 1076
       }
     }
   },
@@ -430,8 +430,8 @@
         "median": 1
       },
       "own": {
-        "least": 416,
-        "median": 775
+        "least": 419,
+        "median": 777
       },
       "sections": {
         "least": 15,
@@ -439,11 +439,11 @@
       },
       "sources": {
         "least": 12,
-        "median": 31
+        "median": 29
       },
       "words": {
         "least": 882,
-        "median": 1549
+        "median": 1536
       }
     }
   },

@@ -121,8 +121,8 @@
    "url": "https://korczis.github.io/cs/glossary/javascript/",
    "keywords": [
     "waveglass",
-    "sonic-playground",
-    "korczis.github.io"
+    "korczis.github.io",
+    "oscilla"
    ]
   },
   {
@@ -147,8 +147,8 @@
    "name": "Rust",
    "url": "https://korczis.github.io/cs/glossary/rust/",
    "keywords": [
-    "prismatic-majordomus",
     "grand-finale",
+    "prismatic-majordomus",
     "sig"
    ]
   },
@@ -772,6 +772,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/cs/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-30T17:57:15Z"
+  "lastModified": "2026-12-30T23:56:47Z"
  }
 }

@@ -3,8 +3,8 @@
 title = "korczis.github.io"
 description = "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them."
 template = "work.html"
-weight = 6
-updated = "2026-12-30T13:25:55Z"
+weight = 2
+updated = "2026-12-30T21:36:23Z"
 
 [taxonomies]
 tags = ["Web", "JavaScript", "HTML", "Rust"]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **korczis.github.io** is a project in [Web](@/projects/web.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (67 %), with [HTML](@/glossary/html.md), [Rust](@/glossary/rust.md) and [Shell](@/glossary/shell.md).
 
-The [repository](@/glossary/repository.md) was created on 24 December 2024; its latest [commit](@/glossary/commit.md) is from 30 December 2026. It reads “<span data-verbatim>Merge pull request \#135 from korczis/feature/social-previews</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 24 December 2024; its latest [commit](@/glossary/commit.md) is from 30 December 2026. It reads “<span data-verbatim>Merge pull request \#136 from korczis/docs/a-tag-is-never-moved</span>”. That places it among the projects active in the last 12 months.
 
 Its source is on [GitHub](https://github.com/korczis/korczis.github.io).
 

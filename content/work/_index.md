@@ -11,7 +11,7 @@ og_title = "214 projects since 2012, 55 active the last 4 years."
 og_image = "og/work.png"
 schema = "collection"
 terms = ["commit", "mirror", "fork", "repository", "open-source"]
-keywords = ["Tomas Korcak projects", "korczis", "waveglass", "sonic-playground", "u-tygra", "algoglyph", "znojemska-trzni-ochrana", "korczis.github.io", "homenet-public", "prismatic-majordomus"]
+keywords = ["Tomas Korcak projects", "korczis", "grand-finale", "korczis.github.io", "oscilla", "algoglyph", "waveglass", "sonic-playground", "u-tygra", "znojemska-trzni-ochrana"]
 
 [[extra.viz]]
 kind = "pulse"

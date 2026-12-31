@@ -33,6 +33,6 @@ Services that draw on it: [Sanctions, PEP and beneficial-ownership screening](@/
 
 Practised with: [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [GitHub Pages](@/glossary/github-pages.md), [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Apache ECharts](@/glossary/apache-echarts.md) and [axe-core](@/glossary/axe-core.md).
 
-Public work whose own words show it: [sig](https://github.com/korczis/sig), [prismatic-site](https://github.com/korczis/prismatic-site), [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus) and [waveglass](https://github.com/korczis/waveglass).
+Public work whose own words show it: [sig](https://github.com/korczis/sig), [prismatic-site](https://github.com/korczis/prismatic-site), [waveglass](https://github.com/korczis/waveglass) and [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus).
 
 How to read this page: the definition is the experience vocabulary's; the services, technologies, public [repositories](@/glossary/repository.md) and use cases are derived and each links to its page.

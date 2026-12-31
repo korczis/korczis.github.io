@@ -13,7 +13,7 @@ skill = "data-integration"
 og_title = "Data integration: skills"
 og_image = "og/skill-data-integration.png"
 schema = "skill"
-terms = ["skill", "data-integration", "javascript", "nodejs", "html", "alpine-js", "cheerio", "flowbite-pro", "github-actions", "playwright", "dockerfile", "github-pages"]
+terms = ["skill", "data-integration", "javascript", "nodejs", "cheerio", "html", "alpine-js", "dockerfile", "flowbite-pro", "github-actions", "majordomus", "playwright"]
 keywords = ["Data integration", "Interactive data products and simulators", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -31,7 +31,7 @@ The concept behind it: [Data integration](@/glossary/data-integration.md).
 
 Services that draw on it: [Interactive data products and simulators](@/services/interactive-data-products.md).
 
-Practised with: [JavaScript](@/glossary/javascript.md), [Node.js](@/glossary/nodejs.md), [HTML](@/glossary/html.md), [Alpine.js](@/glossary/alpine-js.md), [Cheerio](@/glossary/cheerio.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md) and [Playwright](@/glossary/playwright.md).
+Practised with: [JavaScript](@/glossary/javascript.md), [Node.js](@/glossary/nodejs.md), [Cheerio](@/glossary/cheerio.md), [HTML](@/glossary/html.md), [Alpine.js](@/glossary/alpine-js.md), [Dockerfile](@/glossary/dockerfile.md), [Flowbite Pro](@/glossary/flowbite-pro.md) and [GitHub Actions](@/glossary/github-actions.md).
 
 Public work whose own words show it: [grand-finale](https://github.com/korczis/grand-finale), [microcrawler-crawler-all](https://gitlab.com/korczis/microcrawler-crawler-all), [microcrawler-crawler-sreality-cz](https://gitlab.com/korczis/microcrawler-crawler-sreality-cz) and [microcrawler-crawler-xkcd-com](https://gitlab.com/korczis/microcrawler-crawler-xkcd-com).
 

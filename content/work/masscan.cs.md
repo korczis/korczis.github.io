@@ -3,8 +3,8 @@
 title = "masscan surfaces"
 description = "Fork programu masscan Roberta Grahama, který skenuje stejně jako originál."
 template = "work.html"
-weight = 209
-updated = "2026-12-30T10:14:31Z"
+weight = 208
+updated = "2026-12-30T23:07:25Z"
 
 [taxonomies]
 tags = ["Bezpečnost a OSINT", "JavaScript", "Rust"]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **masscan surfaces** je projekt z kategorie [Bezpečnost a OSINT](@/projects/security.cs.md). Jeho kód je napsaný hlavně v jazyce [C](@/glossary/c.cs.md) (58,3 %), dále [JavaScript](@/glossary/javascript.cs.md), [Rust](@/glossary/rust.cs.md) a [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 26. září 2014; poslední [commit](@/glossary/commit.cs.md) je z 30. prosince 2026. Zní „<span data-verbatim>Merge pull request \#12 from korczis/feature/every-fact-leads</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 26. září 2014; poslední [commit](@/glossary/commit.cs.md) je z 30. prosince 2026. Zní „<span data-verbatim>Merge pull request \#16 from korczis/feature/site-in-czech</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je to [fork](@/glossary/fork.cs.md) projektu [robertdavidgraham/masscan](https://github.com/robertdavidgraham/masscan); původní projekt napsali jeho autoři. Za práci se tu počítá jen to, co přidal tento fork.
 
@@ -51,7 +51,7 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/masscan) a [GitLab](https://gitlab.com/korczis/masscan).
 
-Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [weapon](@/work/weapon.cs.md) (2026), [Grand Finale](@/work/grand-finale.cs.md) (2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026) a [Prismatic site](@/work/prismatic-site.cs.md) (2026).
+Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [Grand Finale](@/work/grand-finale.cs.md) (2026), [weapon](@/work/weapon.cs.md) (2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026) a [Prismatic site](@/work/prismatic-site.cs.md) (2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [homenet](@/work/homenet-public.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md) a [weapon](@/work/weapon.cs.md).
 
