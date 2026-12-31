@@ -120,8 +120,8 @@
    "name": "JavaScript",
    "url": "https://korczis.github.io/glossary/javascript/",
    "keywords": [
-    "waveglass",
     "korczis.github.io",
+    "waveglass",
     "nette-benchmark"
    ]
   },
@@ -772,6 +772,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-31T15:42:13Z"
+  "lastModified": "2026-12-31T23:01:25Z"
  }
 }

@@ -18,10 +18,10 @@ how = "Každý účastník se jmenuje podle otisku svého veřejného klíče, n
 limits = "Průchod domácími routery se vždy nepodaří a pak je potřeba prostředník. Implementace v různých jazycích neumí stejné části. Kdokoli se může připojit s mnoha identitami, takže důvěra musí přijít odjinud."
 aliases = []
 reference = { title = "libp2p documentation", url = "https://docs.libp2p.io/" }
-pages = ["work/bcnode-extra-scripts.cs.md", "work/bcnode-old.cs.md", "work/js-libp2p-umbrella.cs.md"]
-related = ["commit", "open-source", "repository", "dockerfile", "javascript", "shell", "babel", "flow"]
+pages = ["skills/chain-of-custody.cs.md", "work/bcnode-extra-scripts.cs.md", "work/bcnode-old.cs.md", "work/js-libp2p-umbrella.cs.md"]
+related = ["commit", "dockerfile", "javascript", "open-source", "repository", "babel", "flow", "grpc"]
 og_title = "libp2p: co to je a použití v 3 projektech"
-og_description = "Modulární síťová vrstva pro aplikace peer-to-peer: transporty, vyhledávání, směrování a pub-sub. Objevuje se vedle: Commit, Open source a Repozitář."
+og_description = "Modulární síťová vrstva pro aplikace peer-to-peer: transporty, vyhledávání, směrování a pub-sub. Objevuje se vedle: Commit, Dockerfile a JavaScript."
 og_image = "og/cs-glossary-libp2p.png"
 keywords = ["libp2p", "Technologie", "Slovník", "Tomáš Korčák"]
 

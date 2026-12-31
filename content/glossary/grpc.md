@@ -18,10 +18,10 @@ how = "A file describes services, their methods and messages, and a generator wr
 limits = "A browser cannot speak it directly and needs a proxy. Since the connection stays open, an ordinary load balancer sends everything to one server. For a public interface, plain HTTP with JSON is easier for others to try."
 aliases = []
 reference = { title = "gRPC documentation", url = "https://grpc.io/docs/" }
-pages = ["work/astudo.md", "work/bcnode-old.md"]
-related = ["commit", "dockerfile", "javascript", "open-source", "protobuf", "repository", "rust", "babel"]
+pages = ["skills/chain-of-custody.md", "work/astudo.md", "work/bcnode-old.md"]
+related = ["dockerfile", "javascript", "protobuf", "babel", "commit", "flow", "jest", "libp2p"]
 og_title = "gRPC: what it is, and its use in 2 projects"
-og_description = "A remote procedure call framework over HTTP/2 with Protocol Buffers contracts, streaming and generated clients in many languages. Appears beside Commit."
+og_description = "A remote procedure call framework over HTTP/2 with Protocol Buffers contracts, streaming and generated clients in many languages. Appears beside Dockerfile."
 og_image = "og/glossary-grpc.png"
 keywords = ["gRPC", "Technology", "Glossary", "Tomas Korcak"]
 

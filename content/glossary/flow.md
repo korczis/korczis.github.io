@@ -19,7 +19,7 @@ limits = "Outside Meta nearly everyone chose TypeScript, so types for libraries 
 aliases = []
 reference = { title = "Flow documentation", url = "https://flow.org/en/docs/" }
 pages = ["skills/chain-of-custody.md", "work/bcnode-old.md"]
-related = ["babel", "dockerfile", "javascript", "rust", "alpine-js", "axum", "chain-of-custody", "codemirror"]
+related = ["babel", "dockerfile", "grpc", "javascript", "jest", "libp2p", "nodejs", "protobuf"]
 og_title = "Flow: what it is, and its use in 1 project"
 og_description = "A static type checker for JavaScript from Meta: type annotations checked before the code runs and stripped at build time. Appears beside Babel and Dockerfile."
 og_image = "og/glossary-flow.png"

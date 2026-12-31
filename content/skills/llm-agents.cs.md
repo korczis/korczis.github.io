@@ -33,7 +33,7 @@ Služby, které z ní čerpají: [Podpora rozhodování a AI agenti pro analytik
 
 Praktikovaná s: [Alpine.js](@/glossary/alpine-js.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [JavaScript](@/glossary/javascript.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md), [Playwright](@/glossary/playwright.cs.md), [HTML](@/glossary/html.cs.md) a [Tailwind CSS](@/glossary/tailwind-css.cs.md).
 
-Veřejná práce, jejíž vlastní slova ji dokládají: [masscan](https://github.com/korczis/masscan), [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus), [osint-case-ratcliffe-moscow-2026](https://github.com/korczis/osint-case-ratcliffe-moscow-2026) a [llm](https://gitlab.com/korczis/llm).
+Veřejná práce, jejíž vlastní slova ji dokládají: [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus), [masscan](https://github.com/korczis/masscan), [osint-case-ratcliffe-moscow-2026](https://github.com/korczis/osint-case-ratcliffe-moscow-2026) a [llm](https://gitlab.com/korczis/llm).
 
 Byla použita v klientské práci v odvětví: Developer nemovitostí; případy užití níže uvádějí princip a záměr, bez jmen a čísel.
 

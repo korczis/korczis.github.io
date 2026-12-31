@@ -1,13 +1,13 @@
 {
  "schema": "korczis-hub-index/v1",
- "generated_at": "2026-12-31T15:42:13Z",
+ "generated_at": "2026-12-31T23:01:25Z",
  "rule": "original = the owner wrote at least half of the listed commits; a fork is listed only when the catalogue names its upstream, judged by the commits it adds; other forks and mirrors are counted, not listed",
  "counts": {
-  "github": 461,
+  "github": 462,
   "gitlab": 416,
-  "merged": 511,
+  "merged": 512,
   "own": 214,
-  "forks": 251,
+  "forks": 252,
   "mirrors": 37,
   "empty": 3,
   "unmeasured": 0,
@@ -18,7 +18,7 @@
  "dropped": [],
  "supervision": {
   "marker": ".ai/manifest.yaml",
-  "measured_at": "2026-12-31T15:42:13Z",
+  "measured_at": "2026-12-31T23:01:25Z",
   "kept": 0
  },
  "all_repos": [
@@ -60,7 +60,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-31T10:01:19Z",
+   "pushed_at": "2026-12-31T22:46:19Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -1687,7 +1687,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-31T07:10:06Z",
+   "pushed_at": "2026-12-31T22:30:00Z",
    "archived": false,
    "share": 0.86,
    "hosts": {
@@ -2577,9 +2577,9 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-31T15:17:11Z",
+   "pushed_at": "2026-12-31T22:16:25Z",
    "archived": false,
-   "share": 0.99,
+   "share": 0.98,
    "hosts": {
     "github": "https://github.com/korczis/prismatic-majordomus"
    },
@@ -3581,7 +3581,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-13T20:59:22Z",
-   "pushed_at": "2026-12-31T15:10:10Z",
+   "pushed_at": "2026-12-31T22:27:49Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -3595,7 +3595,7 @@
   {
    "name": "weaponized",
    "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Its scan command stays inside the agreed scope.",
-   "language": "JavaScript",
+   "language": "Rust",
    "topics": [
     "ceh",
     "ethical-hacking",
@@ -3608,7 +3608,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-25T14:14:42Z",
-   "pushed_at": "2026-12-31T15:29:54Z",
+   "pushed_at": "2026-12-31T22:53:20Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -4574,9 +4574,9 @@
   }
  ],
  "by_category": {
-  "ai": 6,
   "science": 14,
   "web": 16,
+  "ai": 6,
   "security": 9,
   "media": 8,
   "systems": 18,
@@ -4587,12 +4587,6 @@
   "learning": 21
  },
  "categories": {
-  "ai": {
-   "repos": 6,
-   "sites": 3,
-   "top_language": "Rust",
-   "since": "2025"
-  },
   "science": {
    "repos": 14,
    "sites": 5,
@@ -4605,10 +4599,16 @@
    "top_language": "JavaScript",
    "since": "2014"
   },
+  "ai": {
+   "repos": 6,
+   "sites": 3,
+   "top_language": "Rust",
+   "since": "2025"
+  },
   "security": {
    "repos": 9,
    "sites": 5,
-   "top_language": "JavaScript",
+   "top_language": "Rust",
    "since": "2014"
   },
   "media": {
@@ -4657,7 +4657,7 @@
  "languages": [
   {
    "name": "JavaScript",
-   "repos": 51
+   "repos": 50
   },
   {
    "name": "Elixir",
@@ -4669,7 +4669,7 @@
   },
   {
    "name": "Rust",
-   "repos": 13
+   "repos": 14
   },
   {
    "name": "Shell",
@@ -4851,9 +4851,9 @@
    "Dockerfile": 1
   },
   "2026": {
-   "Rust": 3,
-   "JavaScript": 10,
    "TypeScript": 2,
+   "JavaScript": 9,
+   "Rust": 4,
    "Python": 3,
    "HTML": 2,
    "Elixir": 3,
@@ -4864,15 +4864,15 @@
   "languages": [
    {
     "name": "JavaScript",
-    "repos": 51,
+    "repos": 50,
     "evidence": [
-     {
-      "name": "waveglass",
-      "url": "https://github.com/korczis/waveglass"
-     },
      {
       "name": "korczis.github.io",
       "url": "https://github.com/korczis/korczis.github.io"
+     },
+     {
+      "name": "waveglass",
+      "url": "https://github.com/korczis/waveglass"
      },
      {
       "name": "nette-benchmark",
@@ -4918,7 +4918,7 @@
    },
    {
     "name": "Rust",
-    "repos": 13,
+    "repos": 14,
     "evidence": [
      {
       "name": "prismatic-majordomus",
@@ -5609,17 +5609,11 @@
  "recent": {
   "size": 100,
   "from": "2018-04-12T23:39:44Z",
-  "to": "2026-12-31T15:17:11Z",
+  "to": "2026-12-31T22:46:19Z",
   "mix": {
-   "ai": {
-    "Rust": 2,
-    "JavaScript": 1,
-    "Elixir": 1,
-    "Unspecified": 2
-   },
    "science": {
-    "JavaScript": 3,
     "TypeScript": 2,
+    "JavaScript": 3,
     "Elixir": 1
    },
    "web": {
@@ -5627,6 +5621,12 @@
     "CSS": 3,
     "HTML": 2,
     "Elixir": 1
+   },
+   "ai": {
+    "Rust": 2,
+    "JavaScript": 1,
+    "Elixir": 1,
+    "Unspecified": 2
    },
    "security": {
     "Rust": 1,
@@ -5678,71 +5678,6 @@
  },
  "repos": [
   {
-   "name": "prismatic-majordomus",
-   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-   "language": "Rust",
-   "topics": [
-    "agentic-ai",
-    "ai",
-    "ai-agents",
-    "ai-governance",
-    "claude-code",
-    "cli",
-    "codex",
-    "continuous-integration",
-    "developer-tools",
-    "devops",
-    "gemini",
-    "llm",
-    "llmops",
-    "mcp",
-    "mermaid",
-    "model-context-protocol",
-    "multi-agent",
-    "policy-as-code",
-    "rust"
-   ],
-   "stars": 1,
-   "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-31T15:17:11Z",
-   "archived": false,
-   "share": 0.99,
-   "hosts": {
-    "github": "https://github.com/korczis/prismatic-majordomus"
-   },
-   "site": "https://majordomus.dev",
-   "supervised": true,
-   "category": "ai",
-   "curated": true
-  },
-  {
-   "name": "waveglass",
-   "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-   "language": "JavaScript",
-   "topics": [
-    "echarts",
-    "fm-radio",
-    "hackrf",
-    "mcp",
-    "sdr",
-    "soapysdr",
-    "software-defined-radio",
-    "webaudio"
-   ],
-   "stars": 0,
-   "created_at": "2026-12-13T20:59:22Z",
-   "pushed_at": "2026-12-31T15:10:10Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/waveglass"
-   },
-   "site": "https://korczis.github.io/waveglass/",
-   "supervised": true,
-   "category": "science",
-   "curated": true
-  },
-  {
    "name": "algoglyph",
    "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
    "language": "TypeScript",
@@ -5762,7 +5697,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-31T10:01:19Z",
+   "pushed_at": "2026-12-31T22:46:19Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -5795,7 +5730,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-31T07:10:06Z",
+   "pushed_at": "2026-12-31T22:30:00Z",
    "archived": false,
    "share": 0.86,
    "hosts": {
@@ -5805,6 +5740,71 @@
    "supervised": true,
    "category": "web",
    "curated": false
+  },
+  {
+   "name": "waveglass",
+   "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+   "language": "JavaScript",
+   "topics": [
+    "echarts",
+    "fm-radio",
+    "hackrf",
+    "mcp",
+    "sdr",
+    "soapysdr",
+    "software-defined-radio",
+    "webaudio"
+   ],
+   "stars": 0,
+   "created_at": "2026-12-13T20:59:22Z",
+   "pushed_at": "2026-12-31T22:27:49Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/waveglass"
+   },
+   "site": "https://korczis.github.io/waveglass/",
+   "supervised": true,
+   "category": "science",
+   "curated": true
+  },
+  {
+   "name": "prismatic-majordomus",
+   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+   "language": "Rust",
+   "topics": [
+    "agentic-ai",
+    "ai",
+    "ai-agents",
+    "ai-governance",
+    "claude-code",
+    "cli",
+    "codex",
+    "continuous-integration",
+    "developer-tools",
+    "devops",
+    "gemini",
+    "llm",
+    "llmops",
+    "mcp",
+    "mermaid",
+    "model-context-protocol",
+    "multi-agent",
+    "policy-as-code",
+    "rust"
+   ],
+   "stars": 1,
+   "created_at": "2026-09-03T20:24:57Z",
+   "pushed_at": "2026-12-31T22:16:25Z",
+   "archived": false,
+   "share": 0.98,
+   "hosts": {
+    "github": "https://github.com/korczis/prismatic-majordomus"
+   },
+   "site": "https://majordomus.dev",
+   "supervised": true,
+   "category": "ai",
+   "curated": true
   },
   {
    "name": "nette-benchmark",
@@ -9689,7 +9689,7 @@
   {
    "name": "weaponized",
    "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Its scan command stays inside the agreed scope.",
-   "language": "JavaScript",
+   "language": "Rust",
    "topics": [
     "ceh",
     "ethical-hacking",
@@ -9702,7 +9702,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-25T14:14:42Z",
-   "pushed_at": "2026-12-31T15:29:54Z",
+   "pushed_at": "2026-12-31T22:53:20Z",
    "archived": false,
    "share": 1,
    "hosts": {

@@ -4,20 +4,20 @@ title = "weapon"
 description = "Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP."
 template = "work.html"
 weight = 208
-updated = "2026-12-31T14:55:06Z"
+updated = "2026-12-31T22:49:40Z"
 
 [taxonomies]
-tags = ["Bezpečnost a OSINT", "JavaScript", "Rust", "HTML"]
+tags = ["Bezpečnost a OSINT", "Rust", "JavaScript", "HTML"]
 
 [extra]
 repo = "weaponized"
-seo_title = "weapon: Bezpečnost a OSINT, JavaScript, 2026 · Tomáš Korčák"
+seo_title = "weapon: Bezpečnost a OSINT, Rust, 2026 · Tomáš Korčák"
 og_title = "weapon: Nástroj pro penetrační testy v Rustu"
 og_description = "Nástroj pro penetrační testy v Rustu, jehož příkaz scan drží dohodnutý rozsah. Živý web. Zdrojový kód: GitHub. Pod dohledem Majordomu."
 og_image = "og/cs-work-weaponized.png"
 schema = "project"
-keywords = ["weapon", "weaponized", "Bezpečnost a OSINT", "JavaScript", "Rust", "HTML", "ceh", "ethical-hacking", "mcp", "openapi", "purple-team", "rhai", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["javascript", "rust", "html", "lean", "shell", "css", "rhai", "cytoscape-js", "alpine-js", "flowbite-pro", "mcp", "openapi", "axum", "webassembly", "zola", "tailwind-css", "codemirror", "elk", "playwright", "github-actions", "github-pages", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
+keywords = ["weapon", "weaponized", "Bezpečnost a OSINT", "Rust", "JavaScript", "HTML", "ceh", "ethical-hacking", "mcp", "openapi", "purple-team", "rhai", "2026", "GitHub", "Tomáš Korčák", "korczis"]
+terms = ["rust", "javascript", "html", "lean", "shell", "css", "rhai", "cytoscape-js", "alpine-js", "flowbite-pro", "mcp", "openapi", "axum", "webassembly", "zola", "tailwind-css", "codemirror", "elk", "playwright", "github-actions", "github-pages", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "masscan", "prismatic-majordomus", "waveglass"]
 
 [[extra.viz]]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**weapon** je projekt z kategorie [Bezpečnost a OSINT](@/projects/security.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (48,2 %), dále [Rust](@/glossary/rust.cs.md), [HTML](@/glossary/html.cs.md) a [Lean](@/glossary/lean.cs.md).
+**weapon** je projekt z kategorie [Bezpečnost a OSINT](@/projects/security.cs.md). Jeho kód je napsaný hlavně v jazyce [Rust](@/glossary/rust.cs.md) (54,4 %), dále [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md) a [Lean](@/glossary/lean.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 25. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 31. prosince 2026. Zní „<span data-verbatim>Merge pull request \#85 from korczis/feature/services-are-papers</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 25. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 31. prosince 2026. Zní „<span data-verbatim>Merge pull request \#98 from korczis/fix/ci-installs-just</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [Rhai](@/glossary/rhai.cs.md), [Cytoscape.js](@/glossary/cytoscape-js.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md) a [Flowbite Pro](@/glossary/flowbite-pro.cs.md).
 

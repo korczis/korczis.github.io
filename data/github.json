@@ -1,6 +1,6 @@
 {
   "schema": "korczis-hub-github/v1",
-  "generated_at": "2026-12-31T15:36:05Z",
+  "generated_at": "2026-12-31T22:55:35Z",
   "profile": {
     "login": "korczis",
     "name": "Tomas Korcak",
@@ -12,7 +12,7 @@
     "public_repos": 209
   },
   "contributions": {
-    "total": 45178,
+    "total": 45329,
     "from": "2025-12-28",
     "to": "2026-12-31",
     "days": [
@@ -1338,7 +1338,7 @@
       ],
       [
         "2026-11-23",
-        86
+        88
       ],
       [
         "2026-11-24",
@@ -1390,7 +1390,7 @@
       ],
       [
         "2026-12-06",
-        139
+        140
       ],
       [
         "2026-12-07",
@@ -1418,7 +1418,7 @@
       ],
       [
         "2026-12-13",
-        276
+        290
       ],
       [
         "2026-12-14",
@@ -1426,19 +1426,19 @@
       ],
       [
         "2026-12-15",
-        371
+        372
       ],
       [
         "2026-12-16",
-        331
+        334
       ],
       [
         "2026-12-17",
-        125
+        130
       ],
       [
         "2026-12-18",
-        957
+        958
       ],
       [
         "2026-12-19",
@@ -1446,19 +1446,19 @@
       ],
       [
         "2026-12-20",
-        84
+        87
       ],
       [
         "2026-12-21",
-        94
+        98
       ],
       [
         "2026-12-22",
-        167
+        169
       ],
       [
         "2026-12-23",
-        103
+        104
       ],
       [
         "2026-12-24",
@@ -1470,7 +1470,7 @@
       ],
       [
         "2026-12-26",
-        725
+        731
       ],
       [
         "2026-12-27",
@@ -1486,11 +1486,11 @@
       ],
       [
         "2026-12-30",
-        679
+        704
       ],
       [
         "2026-12-31",
-        135
+        218
       ]
     ]
   },
@@ -1498,7 +1498,7 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "repos": 45
+      "repos": 44
     },
     {
       "name": "Ruby",
@@ -1518,7 +1518,7 @@
     {
       "name": "Rust",
       "color": "#dea584",
-      "repos": 14
+      "repos": 15
     },
     {
       "name": "C",
@@ -1558,7 +1558,7 @@
       "language": "TypeScript",
       "license": "MIT",
       "created_at": "2026-11-11T18:09:38Z",
-      "pushed_at": "2026-12-31T10:01:19Z",
+      "pushed_at": "2026-12-31T22:46:19Z",
       "activity": "active",
       "archived": false,
       "fork": false,
@@ -1573,7 +1573,7 @@
       "language": "Rust",
       "license": "MIT",
       "created_at": "2026-09-03T20:24:57Z",
-      "pushed_at": "2026-12-31T15:17:11Z",
+      "pushed_at": "2026-12-31T22:16:25Z",
       "activity": "active",
       "archived": false,
       "fork": false,
@@ -1633,7 +1633,7 @@
       "language": "JavaScript",
       "license": "MIT",
       "created_at": "2026-12-13T20:59:22Z",
-      "pushed_at": "2026-12-31T15:10:10Z",
+      "pushed_at": "2026-12-31T22:27:49Z",
       "activity": "active",
       "archived": false,
       "fork": false,
@@ -1901,10 +1901,10 @@
     "weaponized": {
       "stars": 0,
       "forks": 0,
-      "language": "JavaScript",
+      "language": "Rust",
       "license": "MIT",
       "created_at": "2026-12-25T14:14:42Z",
-      "pushed_at": "2026-12-31T15:29:54Z",
+      "pushed_at": "2026-12-31T22:53:20Z",
       "activity": "active",
       "archived": false,
       "fork": false,
@@ -1946,7 +1946,7 @@
     "tag": "v1.5.1",
     "published_at": "2026-12-22T03:49:40Z",
     "notes_url": "https://github.com/korczis/prismatic-majordomus/releases/tag/v1.5.1",
-    "commit": "48fefdb71a8e1160724cb4c1c029b8e96c079bb6",
-    "commit_time": "2026-12-31T00:35:03+01:00"
+    "commit": "2560fc060516d07ab29a545dc32f2dbf33a9f2e0",
+    "commit_time": "2026-12-31T18:31:12+01:00"
   }
 }

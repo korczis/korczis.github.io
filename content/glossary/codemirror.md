@@ -18,8 +18,8 @@ how = "The document and the selection form a state that never changes in place: 
 limits = "It is a set of parts, so a useful editor has to be assembled first, and an upgrade from an older major version means a rewrite. It knows syntax, not meaning: completion across a project needs a language server. Each language adds to the download."
 aliases = []
 reference = { title = "codemirror.net", url = "https://codemirror.net/" }
-pages = ["skills/chain-of-custody.md", "work/algoglyph.md", "work/weaponized.md"]
-related = ["alpine-js", "javascript", "rust", "axum", "commit", "cytoscape-js", "elk", "flowbite-pro"]
+pages = ["work/algoglyph.md", "work/weaponized.md"]
+related = ["alpine-js", "commit", "flowbite-pro", "github-actions", "github-pages", "html", "javascript", "lean"]
 og_title = "CodeMirror: what it is, and its use in 2 projects"
 og_description = "A code editor for web pages, put together from extensions: highlighting, line numbers, search and key bindings are added as needed. Appears beside Alpine.js."
 og_image = "og/glossary-codemirror.png"

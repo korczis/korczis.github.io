@@ -965,7 +965,7 @@
       "kind": "language",
       "counts": {
         "repos": 90,
-        "primary": 51,
+        "primary": 50,
         "sites": 27,
         "work": 90,
         "engagements": 2
@@ -1122,7 +1122,7 @@
           "created": "2024-12-24",
           "pushed": "2026-12-31",
           "primary": true,
-          "share": 67,
+          "share": 67.4,
           "via": [
             "primary",
             "code"
@@ -1336,7 +1336,7 @@
           "created": "2026-12-13",
           "pushed": "2026-12-31",
           "primary": true,
-          "share": 59.1,
+          "share": 59.5,
           "via": [
             "primary",
             "code",
@@ -1385,16 +1385,15 @@
           "summary_cs": "Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.",
           "created": "2026-12-25",
           "pushed": "2026-12-31",
-          "primary": true,
-          "share": 48.2,
+          "primary": false,
+          "share": 41.1,
           "via": [
-            "primary",
             "code"
           ],
           "supervised": true,
           "uses": [
-            "JavaScript",
             "Rust",
+            "JavaScript",
             "HTML",
             "Lean",
             "Rhai",
@@ -7224,7 +7223,7 @@
       "kind": "language",
       "counts": {
         "repos": 42,
-        "primary": 13,
+        "primary": 14,
         "sites": 12,
         "work": 42,
         "engagements": 0
@@ -7386,7 +7385,7 @@
           "created": "2024-12-24",
           "pushed": "2026-12-31",
           "primary": false,
-          "share": 4.8,
+          "share": 4.7,
           "via": [
             "code"
           ],
@@ -7609,7 +7608,7 @@
           "created": "2026-12-13",
           "pushed": "2026-12-31",
           "primary": false,
-          "share": 25.1,
+          "share": 24.9,
           "via": [
             "code",
             "stack",
@@ -7657,9 +7656,10 @@
           "summary_cs": "Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.",
           "created": "2026-12-25",
           "pushed": "2026-12-31",
-          "primary": false,
-          "share": 46.9,
+          "primary": true,
+          "share": 54.4,
           "via": [
+            "primary",
             "code",
             "stack",
             "topic",
@@ -7667,8 +7667,8 @@
           ],
           "supervised": true,
           "uses": [
-            "JavaScript",
             "Rust",
+            "JavaScript",
             "HTML",
             "Lean",
             "Rhai",
@@ -11204,7 +11204,7 @@
           "created": "2024-12-24",
           "pushed": "2026-12-31",
           "primary": false,
-          "share": 25.7,
+          "share": 25.5,
           "via": [
             "code"
           ],
@@ -11381,14 +11381,14 @@
           "created": "2026-12-25",
           "pushed": "2026-12-31",
           "primary": false,
-          "share": 2.1,
+          "share": 1.9,
           "via": [
             "code"
           ],
           "supervised": true,
           "uses": [
-            "JavaScript",
             "Rust",
+            "JavaScript",
             "HTML",
             "Lean",
             "Rhai",
@@ -16591,8 +16591,8 @@
           ],
           "supervised": true,
           "uses": [
-            "JavaScript",
             "Rust",
+            "JavaScript",
             "HTML",
             "Lean",
             "Rhai",
@@ -17668,8 +17668,8 @@
           ],
           "supervised": true,
           "uses": [
-            "JavaScript",
             "Rust",
+            "JavaScript",
             "HTML",
             "Lean",
             "Rhai",
@@ -18908,8 +18908,8 @@
           ],
           "supervised": true,
           "uses": [
-            "JavaScript",
             "Rust",
+            "JavaScript",
             "HTML",
             "Lean",
             "Rhai",
@@ -19693,8 +19693,8 @@
           ],
           "supervised": true,
           "uses": [
-            "JavaScript",
             "Rust",
+            "JavaScript",
             "HTML",
             "Lean",
             "Rhai",
@@ -21370,8 +21370,8 @@
           ],
           "supervised": true,
           "uses": [
-            "JavaScript",
             "Rust",
+            "JavaScript",
             "HTML",
             "Lean",
             "Rhai",
@@ -22347,8 +22347,8 @@
           ],
           "supervised": true,
           "uses": [
-            "JavaScript",
             "Rust",
+            "JavaScript",
             "HTML",
             "Lean",
             "Rhai",
@@ -22899,8 +22899,8 @@
           ],
           "supervised": true,
           "uses": [
-            "JavaScript",
             "Rust",
+            "JavaScript",
             "HTML",
             "Lean",
             "Rhai",
@@ -24858,8 +24858,8 @@
           ],
           "supervised": true,
           "uses": [
-            "JavaScript",
             "Rust",
+            "JavaScript",
             "HTML",
             "Lean",
             "Rhai",
@@ -26029,7 +26029,7 @@
           "created": "2026-12-13",
           "pushed": "2026-12-31",
           "primary": false,
-          "share": 5.9,
+          "share": 5.8,
           "via": [
             "code",
             "files"
@@ -26085,8 +26085,8 @@
           ],
           "supervised": true,
           "uses": [
-            "JavaScript",
             "Rust",
+            "JavaScript",
             "HTML",
             "Lean",
             "Rhai",
@@ -28678,8 +28678,8 @@
           ],
           "supervised": true,
           "uses": [
-            "JavaScript",
             "Rust",
+            "JavaScript",
             "HTML",
             "Lean",
             "Rhai",
@@ -29947,8 +29947,8 @@
           ],
           "supervised": true,
           "uses": [
-            "JavaScript",
             "Rust",
+            "JavaScript",
             "HTML",
             "Lean",
             "Rhai",
@@ -32021,7 +32021,7 @@
           "created": "2026-12-13",
           "pushed": "2026-12-31",
           "primary": false,
-          "share": 7.1,
+          "share": 7,
           "via": [
             "code",
             "files"
@@ -32076,8 +32076,8 @@
           ],
           "supervised": true,
           "uses": [
-            "JavaScript",
             "Rust",
+            "JavaScript",
             "HTML",
             "Lean",
             "Rhai",
@@ -51141,8 +51141,8 @@
           ],
           "supervised": true,
           "uses": [
-            "JavaScript",
             "Rust",
+            "JavaScript",
             "HTML",
             "Lean",
             "Rhai",
@@ -54657,8 +54657,8 @@
           ],
           "supervised": true,
           "uses": [
-            "JavaScript",
             "Rust",
+            "JavaScript",
             "HTML",
             "Lean",
             "Rhai",
@@ -54841,8 +54841,8 @@
           ],
           "supervised": true,
           "uses": [
-            "JavaScript",
             "Rust",
+            "JavaScript",
             "HTML",
             "Lean",
             "Rhai",
@@ -55065,8 +55065,8 @@
           ],
           "supervised": true,
           "uses": [
-            "JavaScript",
             "Rust",
+            "JavaScript",
             "HTML",
             "Lean",
             "Rhai",

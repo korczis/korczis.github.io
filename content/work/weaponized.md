@@ -4,20 +4,20 @@ title = "weapon"
 description = "A penetration testing tool in Rust whose scan command stays inside the agreed scope."
 template = "work.html"
 weight = 208
-updated = "2026-12-31T14:55:06Z"
+updated = "2026-12-31T22:49:40Z"
 
 [taxonomies]
-tags = ["Security and OSINT", "JavaScript", "Rust", "HTML"]
+tags = ["Security and OSINT", "Rust", "JavaScript", "HTML"]
 
 [extra]
 repo = "weaponized"
-seo_title = "weapon: Security and OSINT in JavaScript, 2026 · Tomas Korcak"
-og_title = "weapon: Security and OSINT in JavaScript"
+seo_title = "weapon: Security and OSINT in Rust, 2026 · Tomas Korcak"
+og_title = "weapon: Security and OSINT in Rust"
 og_description = "A penetration testing tool in Rust whose scan command stays inside the agreed scope. Live site. Source on GitHub. Supervised by Majordomus."
 og_image = "og/work-weaponized.png"
 schema = "project"
-keywords = ["weapon", "weaponized", "Security and OSINT", "JavaScript", "Rust", "HTML", "ceh", "ethical-hacking", "mcp", "openapi", "purple-team", "rhai", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["javascript", "rust", "html", "lean", "shell", "css", "rhai", "cytoscape-js", "alpine-js", "flowbite-pro", "mcp", "openapi", "axum", "webassembly", "zola", "tailwind-css", "codemirror", "elk", "playwright", "github-actions", "github-pages", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
+keywords = ["weapon", "weaponized", "Security and OSINT", "Rust", "JavaScript", "HTML", "ceh", "ethical-hacking", "mcp", "openapi", "purple-team", "rhai", "2026", "GitHub", "Tomas Korcak", "korczis"]
+terms = ["rust", "javascript", "html", "lean", "shell", "css", "rhai", "cytoscape-js", "alpine-js", "flowbite-pro", "mcp", "openapi", "axum", "webassembly", "zola", "tailwind-css", "codemirror", "elk", "playwright", "github-actions", "github-pages", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "masscan", "prismatic-majordomus", "waveglass"]
 
 [[extra.viz]]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**weapon** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (48.2 %), with [Rust](@/glossary/rust.md), [HTML](@/glossary/html.md) and [Lean](@/glossary/lean.md).
+**weapon** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [Rust](@/glossary/rust.md) (54.4 %), with [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md) and [Lean](@/glossary/lean.md).
 
-The [repository](@/glossary/repository.md) was created on 25 December 2026; its latest [commit](@/glossary/commit.md) is from 31 December 2026. It reads “<span data-verbatim>Merge pull request \#85 from korczis/feature/services-are-papers</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 25 December 2026; its latest [commit](@/glossary/commit.md) is from 31 December 2026. It reads “<span data-verbatim>Merge pull request \#98 from korczis/fix/ci-installs-just</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [Rhai](@/glossary/rhai.md), [Cytoscape.js](@/glossary/cytoscape-js.md), [Alpine.js](@/glossary/alpine-js.md) and [Flowbite Pro](@/glossary/flowbite-pro.md).
 

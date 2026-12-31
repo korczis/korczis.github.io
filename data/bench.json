@@ -1,83 +1,83 @@
 {
   "schema": "korczis-hub-bench/v1",
-  "measured_at": "2026-12-31T15:43:42.661Z",
+  "measured_at": "2026-12-31T23:02:37.976Z",
   "benches": [
     {
       "id": "post_figure",
       "budget": 2,
       "code": "scripts/lib/post-art.mjs",
-      "ms": 0.274,
-      "share": 14
+      "ms": 0.185,
+      "share": 9
     },
     {
       "id": "post_cover",
       "budget": 2,
       "code": "scripts/lib/post-art.mjs",
-      "ms": 0.325,
-      "share": 16
+      "ms": 0.26,
+      "share": 13
     },
     {
       "id": "post_card",
       "budget": 2,
       "code": "scripts/lib/post-art.mjs",
-      "ms": 0.365,
-      "share": 18
+      "ms": 0.271,
+      "share": 14
     },
     {
       "id": "feed",
       "budget": 5,
       "code": "scripts/lib/posts.mjs",
-      "ms": 0.158,
-      "share": 3
+      "ms": 0.103,
+      "share": 2
     },
     {
       "id": "property",
       "budget": 50,
       "code": "scripts/lib/demos.mjs",
-      "ms": 9.18,
-      "share": 18
+      "ms": 7.62,
+      "share": 15
     },
     {
       "id": "ratchet",
       "budget": 50,
       "code": "scripts/lib/demos.mjs",
-      "ms": 26.2,
-      "share": 52
+      "ms": 20.3,
+      "share": 41
     },
     {
       "id": "tags",
       "budget": 100,
       "code": "scripts/lib/tags.mjs",
-      "ms": 26.2,
-      "share": 26
+      "ms": 20,
+      "share": 20
     },
     {
       "id": "depth_page",
       "budget": 20,
       "code": "crates/page-depth/src/lib.rs",
-      "ms": 5.6,
-      "share": 28
+      "ms": 4.6,
+      "share": 23
     },
     {
       "id": "project_order",
       "budget": 20,
       "code": "crates/project-order/src/lib.rs",
-      "ms": 0.621,
-      "share": 3
+      "ms": 0.469,
+      "share": 2
     },
     {
       "id": "social_card",
       "budget": 100,
       "code": "crates/social-card/src/lib.rs",
-      "ms": 31.8,
-      "share": 32
+      "ms": 26.6,
+      "share": 27
     },
     {
       "id": "release_version",
       "budget": 20,
       "code": "crates/release-version/src/lib.rs",
-      "ms": 0.564,
-      "share": 3
+      "ms": 0.43,
+      "share": 2
     }
   ]
 }

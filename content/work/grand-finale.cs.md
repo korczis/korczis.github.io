@@ -3,7 +3,7 @@
 title = "Grand Finale"
 description = "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci."
 template = "work.html"
-weight = 5
+weight = 6
 updated = "2026-12-31T01:04:50Z"
 
 [taxonomies]

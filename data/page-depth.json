@@ -175,19 +175,19 @@
       },
       "own": {
         "least": 1216,
-        "median": 1966
+        "median": 1964
       },
       "sections": {
         "least": 10,
         "median": 11
       },
       "sources": {
-        "least": 13,
+        "least": 14,
         "median": 24
       },
       "words": {
         "least": 1400,
-        "median": 2255
+        "median": 2253
       }
     }
   },
@@ -206,8 +206,8 @@
         "median": 19
       },
       "own": {
-        "least": 6345,
-        "median": 6446
+        "least": 6421,
+        "median": 6525
       },
       "sections": {
         "least": 32,
@@ -218,8 +218,8 @@
         "median": 92
       },
       "words": {
-        "least": 7300,
-        "median": 7648
+        "least": 7364,
+        "median": 7709
       }
     }
   },
@@ -302,20 +302,20 @@
         "median": 1
       },
       "own": {
-        "least": 903,
-        "median": 949
+        "least": 937,
+        "median": 981
       },
       "sections": {
         "least": 4,
         "median": 4
       },
       "sources": {
-        "least": 76,
-        "median": 76
+        "least": 79,
+        "median": 79
       },
       "words": {
-        "least": 994,
-        "median": 1047
+        "least": 1028,
+        "median": 1079
       }
     }
   },
@@ -335,7 +335,7 @@
       },
       "own": {
         "least": 99,
-        "median": 194
+        "median": 202
       },
       "sections": {
         "least": 4,
@@ -406,8 +406,8 @@
         "median": 4
       },
       "sources": {
-        "least": 354,
-        "median": 354
+        "least": 355,
+        "median": 355
       },
       "words": {
         "least": 3961,
@@ -439,11 +439,11 @@
       },
       "sources": {
         "least": 12,
-        "median": 28
+        "median": 27
       },
       "words": {
         "least": 882,
-        "median": 1535
+        "median": 1536
       }
     }
   },
@@ -527,7 +527,7 @@
       },
       "own": {
         "least": 26,
-        "median": 65
+        "median": 66
       },
       "sections": {
         "least": 4,

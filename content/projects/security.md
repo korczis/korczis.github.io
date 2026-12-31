@@ -4,7 +4,7 @@ title = "Security and OSINT"
 description = "Open-source intelligence, radio and network security research: cases, proofs of concept and the tooling around them."
 template = "category.html"
 weight = 6
-updated = "2026-12-31T15:29:54Z"
+updated = "2026-12-31T22:53:20Z"
 
 [taxonomies]
 tags = ["Security and OSINT", "Grand Finale", "Prismatic site", "masscan surfaces", "weapon"]
@@ -14,7 +14,7 @@ category = "security"
 og_title = "Security and OSINT: 9 repositories."
 og_image = "og/category-security.png"
 schema = "collection"
-terms = ["osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "javascript", "rust", "c", "cpp", "html", "ruby", "rhai", "webassembly", "zola", "nodejs", "apache-echarts", "alpine-js", "flowbite-pro", "mcp", "graphql", "openapi", "cytoscape-js", "repository"]
+terms = ["osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "rust", "c", "cpp", "html", "javascript", "ruby", "rhai", "webassembly", "zola", "nodejs", "apache-echarts", "alpine-js", "flowbite-pro", "mcp", "graphql", "openapi", "cytoscape-js", "repository"]
 keywords = ["Security and OSINT", "Grand Finale", "Prismatic site", "masscan surfaces", "weapon", "magic", "zlown", "peacemaker", "ratnet", "osint-case-ratcliffe-moscow-2026", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -28,7 +28,7 @@ tone = "night"
 +++
 Open-source intelligence, radio and network security research: cases, proofs of concept and the tooling around them.
 
-The category holds 9 original repositories, written most often in [JavaScript](@/glossary/javascript.md), [Rust](@/glossary/rust.md), [C](@/glossary/c.md), [C++](@/glossary/cpp.md) and [HTML](@/glossary/html.md). Featured: **Grand Finale**, **Prismatic site**, **masscan surfaces** and **weapon**.
+The category holds 9 original repositories, written most often in [Rust](@/glossary/rust.md), [C](@/glossary/c.md), [C++](@/glossary/cpp.md), [HTML](@/glossary/html.md) and [JavaScript](@/glossary/javascript.md). Featured: **Grand Finale**, **Prismatic site**, **masscan surfaces** and **weapon**.
 
 Key concept: [OSINT](@/glossary/osint.md), [Due diligence](@/glossary/due-diligence.md), [Mergers and acquisitions](@/glossary/mergers-and-acquisitions.md), [Virtual data room](@/glossary/virtual-data-room.md), [Risk assessment](@/glossary/risk-assessment.md), [Market intelligence](@/glossary/market-intelligence.md), [Decision support system](@/glossary/decision-support-system.md), [Insolvency](@/glossary/insolvency.md), [Entity resolution](@/glossary/record-linkage.md), [Knowledge graph](@/glossary/knowledge-graph.md), [Data integration](@/glossary/data-integration.md), [Audit trail](@/glossary/audit-trail.md), [Information extraction](@/glossary/information-extraction.md) and [Orchestration](@/glossary/orchestration.md).
 

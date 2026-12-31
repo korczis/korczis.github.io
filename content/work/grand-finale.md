@@ -3,7 +3,7 @@
 title = "Grand Finale"
 description = "Actions you authorize in advance, run after loss of contact, simulated end to end."
 template = "work.html"
-weight = 5
+weight = 6
 updated = "2026-12-31T01:04:50Z"
 
 [taxonomies]

@@ -3,7 +3,7 @@
 title = "Nette benchmark"
 description = "What rendering a page on every request costs, measured instead of argued."
 template = "work.html"
-weight = 3
+weight = 4
 updated = "2026-12-31T02:15:45Z"
 
 [taxonomies]

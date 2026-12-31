@@ -18,10 +18,10 @@ how = "Each field has a number, and only the number, a type and the value are wr
 limits = "A person cannot read the bytes, and without the schema their meaning is a guess. A number once used must never be given to another field. A missing number and a zero look alike unless the field is marked optional."
 aliases = ["protobuf"]
 reference = { title = "Protocol Buffers documentation", url = "https://protobuf.dev/" }
-pages = ["blog/waiting-for-the-right-newline.md", "work/astudo.md", "work/bcnode-old.md", "work/the-scratch.md"]
-related = ["commit", "javascript", "open-source", "repository", "rust", "dockerfile", "elixir", "grpc"]
+pages = ["blog/waiting-for-the-right-newline.md", "skills/chain-of-custody.md", "work/astudo.md", "work/bcnode-old.md", "work/the-scratch.md"]
+related = ["javascript", "commit", "dockerfile", "grpc", "open-source", "repository", "rust", "babel"]
 og_title = "Protocol Buffers: what it is, and its use in 3 projects"
-og_description = "Google's language-neutral binary serialisation format, with schemas in .proto files compiled to code. Appears beside Commit, JavaScript and Open source."
+og_description = "Google's language-neutral binary serialisation format, with schemas in .proto files compiled to code. Appears beside JavaScript, Commit and Dockerfile."
 og_image = "og/glossary-protobuf.png"
 keywords = ["Protocol Buffers", "Technology", "Glossary", "Tomas Korcak"]
 

@@ -13,7 +13,7 @@ skill = "chain-of-custody"
 og_title = "Řetězec úschovy důkazů: dovednosti"
 og_image = "og/cs-skill-chain-of-custody.png"
 schema = "skill"
-terms = ["skill", "chain-of-custody", "javascript", "rust", "alpine-js", "axum", "babel", "codemirror", "cytoscape-js", "dockerfile", "elk", "flow"]
+terms = ["skill", "chain-of-custody", "babel", "dockerfile", "flow", "grpc", "javascript", "jest", "libp2p", "nodejs", "protobuf", "rocksdb"]
 keywords = ["Řetězec úschovy důkazů", "Digitální forenzní analýza a zajištění důkazů", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -31,8 +31,8 @@ Pojem, na kterém stojí: [Řetězec úschovy](@/glossary/chain-of-custody.cs.md
 
 Služby, které z ní čerpají: [Digitální forenzní analýza a zajištění důkazů](@/services/digital-forensics.cs.md).
 
-Praktikovaná s: [JavaScript](@/glossary/javascript.cs.md), [Rust](@/glossary/rust.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [axum](@/glossary/axum.cs.md), [Babel](@/glossary/babel.cs.md), [CodeMirror](@/glossary/codemirror.cs.md), [Cytoscape.js](@/glossary/cytoscape-js.cs.md) a [Dockerfile](@/glossary/dockerfile.cs.md).
+Praktikovaná s: [Babel](@/glossary/babel.cs.md), [Dockerfile](@/glossary/dockerfile.cs.md), [Flow](@/glossary/flow.cs.md), [gRPC](@/glossary/grpc.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Jest](@/glossary/jest.cs.md), [libp2p](@/glossary/libp2p.cs.md) a [Node.js](@/glossary/nodejs.cs.md).
 
-Veřejná práce, jejíž vlastní slova ji dokládají: [weaponized](https://github.com/korczis/weaponized) a [bcnode-old](https://github.com/korczis/bcnode-old).
+Veřejná práce, jejíž vlastní slova ji dokládají: [bcnode-old](https://github.com/korczis/bcnode-old).
 
 Jak číst tuto stránku: definice pochází ze slovníku zkušeností; služby, technologie, veřejné [repozitáře](@/glossary/repository.cs.md) a případy užití jsou odvozené a každá položka vede na svou stránku.
