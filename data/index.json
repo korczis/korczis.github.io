@@ -3593,7 +3593,7 @@
    "curated": true
   },
   {
-   "name": "weapon",
+   "name": "weaponized",
    "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Its scan command stays inside the agreed scope.",
    "language": "JavaScript",
    "topics": [
@@ -3612,9 +3612,9 @@
    "archived": false,
    "share": 1,
    "hosts": {
-    "github": "https://github.com/korczis/weapon"
+    "github": "https://github.com/korczis/weaponized"
    },
-   "site": "https://korczis.github.io/weapon/",
+   "site": "https://weaponized.dev/",
    "supervised": true,
    "category": "security",
    "curated": true
@@ -5260,7 +5260,7 @@
      },
      {
       "name": "weapon",
-      "repo": "weapon"
+      "repo": "weaponized"
      }
     ]
    },
@@ -5290,7 +5290,7 @@
      },
      {
       "name": "weapon",
-      "repo": "weapon"
+      "repo": "weaponized"
      }
     ]
    },
@@ -5412,7 +5412,7 @@
      },
      {
       "name": "weapon",
-      "repo": "weapon"
+      "repo": "weaponized"
      }
     ]
    },
@@ -5426,7 +5426,7 @@
      },
      {
       "name": "weapon",
-      "repo": "weapon"
+      "repo": "weaponized"
      }
     ]
    },
@@ -9687,7 +9687,7 @@
    "curated": false
   },
   {
-   "name": "weapon",
+   "name": "weaponized",
    "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Its scan command stays inside the agreed scope.",
    "language": "JavaScript",
    "topics": [
@@ -9706,9 +9706,9 @@
    "archived": false,
    "share": 1,
    "hosts": {
-    "github": "https://github.com/korczis/weapon"
+    "github": "https://github.com/korczis/weaponized"
    },
-   "site": "https://korczis.github.io/weapon/",
+   "site": "https://weaponized.dev/",
    "supervised": true,
    "category": "security",
    "curated": true

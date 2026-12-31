@@ -18,7 +18,7 @@ how = "The page is turned into text with positions, then a pattern, a trained mo
 limits = "A language model fills a gap with something plausible, so an empty field must be an allowed answer. Quality is measured on documents set aside, per field, not by impression. Totals and check digits catch errors no model admits."
 aliases = []
 reference = { title = "Information extraction (Wikipedia)", url = "https://en.wikipedia.org/wiki/Information_extraction" }
-pages = ["cases/_index.md", "cases/real-estate.md", "projects/security.md", "services/_index.md", "services/decision-support-ai.md", "skills/_index.md", "skills/document-extraction.md", "work/grand-finale.md", "work/magic.md", "work/masscan.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/weapon.md", "work/zlown.md"]
+pages = ["cases/_index.md", "cases/real-estate.md", "projects/security.md", "services/_index.md", "services/decision-support-ai.md", "skills/_index.md", "skills/document-extraction.md", "work/grand-finale.md", "work/magic.md", "work/masscan.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/weaponized.md", "work/zlown.md"]
 related = ["audit-trail", "decision-support-system", "orchestration", "data-integration", "due-diligence", "insolvency", "knowledge-graph", "market-intelligence"]
 og_title = "Information extraction: what it is and where it is used"
 og_description = "Turning documents (scans, PDFs, free text) into structured fields such as names, dates and amounts, with OCR and language or vision models."

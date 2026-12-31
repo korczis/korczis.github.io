@@ -18,7 +18,7 @@ how = "Router přiřazuje cestám a metodám asynchronní funkce. Každý argume
 limits = "Když funkce nevyhovuje jako handler, hláška překladače je dlouhá a příčinu málokdy pojmenuje. Databázovou vrstvu, šablony ani sezení nepřináší, takže se vybírají zvlášť. Běží jen na Tokiu."
 aliases = ["Axum"]
 reference = { title = "axum documentation", url = "https://docs.rs/axum/latest/axum/" }
-pages = ["skills/chain-of-custody.cs.md", "skills/market-intelligence.cs.md", "work/nette-benchmark.cs.md", "work/weapon.cs.md"]
+pages = ["skills/chain-of-custody.cs.md", "skills/market-intelligence.cs.md", "work/nette-benchmark.cs.md", "work/weaponized.cs.md"]
 related = ["alpine-js", "javascript", "dockerfile", "flowbite-pro", "github-actions", "html", "playwright", "rust"]
 og_title = "axum: co to je a použití v 2 projektech"
 og_description = "Webový framework pro Rust od autorů Tokia: cesty vedou na obyčejné funkce a typy jejich argumentů říkají, co se má z požadavku přečíst."
@@ -47,7 +47,7 @@ axum je součástí 2 mých veřejných repozitářů, od roku 2026 do 2026.
 
 K čemu to sloužilo: [Bezpečnost a OSINT](@/projects/security.cs.md) (1) a [Web](@/projects/web.cs.md) (1).
 
-Naposledy: [Nette benchmark](@/work/nette-benchmark.cs.md): Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, akademií interaktivních lekcí, surovými daty a opravou vlastního prvního výsledku; [weapon](@/work/weapon.cs.md): Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.
+Naposledy: [Nette benchmark](@/work/nette-benchmark.cs.md): Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, akademií interaktivních lekcí, surovými daty a opravou vlastního prvního výsledku; [weapon](@/work/weaponized.cs.md): Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.
 
 2 z těchto projektů běží jako živé weby.
 

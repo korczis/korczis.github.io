@@ -49,7 +49,7 @@ Běží jako živý web: <https://ifever.dev/en/>.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/grand-finale).
 
-Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [weapon](@/work/weapon.cs.md) (2026), [masscan surfaces](@/work/masscan.cs.md) (2014–2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026) a [Prismatic site](@/work/prismatic-site.cs.md) (2026).
+Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [weapon](@/work/weaponized.cs.md) (2026), [masscan surfaces](@/work/masscan.cs.md) (2014–2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026) a [Prismatic site](@/work/prismatic-site.cs.md) (2026).
 
 Jeho zdrojový kód dokládá, na čem staví: [algoglyph](@/work/algoglyph.cs.md) (knihovna).
 

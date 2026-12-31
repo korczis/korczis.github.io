@@ -465,9 +465,9 @@
     },
     {
       "name": "weapon",
-      "url": "https://korczis.github.io/weapon/",
-      "repo": "weapon",
-      "source": "https://github.com/korczis/weapon",
+      "url": "https://weaponized.dev/",
+      "repo": "weaponized",
+      "source": "https://github.com/korczis/weaponized",
       "trunk": "main",
       "head": "16a8b7cb5f2e55354e07cb83d5967e667dfdaba9",
       "served": "16a8b7cb5f2e55354e07cb83d5967e667dfdaba9",
@@ -480,7 +480,7 @@
         "state": "verified",
         "detail": "Verify production (1 job, run 52985732643) on the served 16a8b7cb",
         "job": "Verify production",
-        "run": "https://github.com/korczis/weapon/actions/runs/52985732643",
+        "run": "https://github.com/korczis/weaponized/actions/runs/52985732643",
         "failing": false
       }
     }

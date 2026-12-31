@@ -60,7 +60,7 @@ test('a last project before others in a list by date is refused', (t) => {
   const root = copy(t);
   for (const f of ['data/recent.json', 'data/index.json']) {
     const data = JSON.parse(readFileSync(join(root, f), 'utf8'));
-    data.repos.unshift(data.repos.pop(), ...data.repos.splice(data.repos.findIndex((r) => r.name === 'weapon'), 1));
+    data.repos.unshift(data.repos.pop(), ...data.repos.splice(data.repos.findIndex((r) => r.name === 'weaponized'), 1));
     writeFileSync(join(root, f), JSON.stringify(data));
     assert.match(run(root, '--check').stderr, new RegExp(`${f}: a project that stands last is listed before others`));
   }
@@ -70,12 +70,12 @@ test('the policy names only projects the index lists, and one that cannot be rea
   const root = copy(t);
   const policy = join(root, 'data/project-order.rhai');
   const text = readFileSync(policy, 'utf8');
-  writeFileSync(policy, text.replace('"weapon":', '"nowhere":'));
+  writeFileSync(policy, text.replace('"weaponized":', '"nowhere":'));
   assert.match(run(root, '--check').stderr, /last names nowhere/);
   writeFileSync(policy, 'fn (');
   assert.throws(() => core(root), /project-order: policy/);
 });
 
 test('--explain prints the points and why a project stands last', () => {
-  assert.match(run(REPO, '--explain').stdout, /weapon {2}\(last: /);
+  assert.match(run(REPO, '--explain').stdout, /weaponized {2}\(last: /);
 });

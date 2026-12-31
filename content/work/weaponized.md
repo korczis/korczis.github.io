@@ -10,13 +10,13 @@ updated = "2026-12-31T14:55:06Z"
 tags = ["Security and OSINT", "JavaScript", "Rust", "HTML"]
 
 [extra]
-repo = "weapon"
+repo = "weaponized"
 seo_title = "weapon: Security and OSINT in JavaScript, 2026 · Tomas Korcak"
 og_title = "weapon: Security and OSINT in JavaScript"
 og_description = "A penetration testing tool in Rust whose scan command stays inside the agreed scope. Live site. Source on GitHub. Supervised by Majordomus."
-og_image = "og/work-weapon.png"
+og_image = "og/work-weaponized.png"
 schema = "project"
-keywords = ["weapon", "Security and OSINT", "JavaScript", "Rust", "HTML", "ceh", "ethical-hacking", "mcp", "openapi", "purple-team", "rhai", "2026", "GitHub", "Tomas Korcak", "korczis"]
+keywords = ["weapon", "weaponized", "Security and OSINT", "JavaScript", "Rust", "HTML", "ceh", "ethical-hacking", "mcp", "openapi", "purple-team", "rhai", "2026", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["javascript", "rust", "html", "lean", "shell", "css", "rhai", "cytoscape-js", "alpine-js", "flowbite-pro", "mcp", "openapi", "axum", "webassembly", "zola", "tailwind-css", "codemirror", "elk", "playwright", "github-actions", "github-pages", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "masscan", "prismatic-majordomus", "waveglass"]
 
@@ -45,9 +45,9 @@ The [repository](@/glossary/repository.md) was created on 25 December 2026; its 
 
 It is built with [Rhai](@/glossary/rhai.md), [Cytoscape.js](@/glossary/cytoscape-js.md), [Alpine.js](@/glossary/alpine-js.md) and [Flowbite Pro](@/glossary/flowbite-pro.md).
 
-It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/weapon/>.
+It runs as a live site: <https://weaponized.dev/>.
 
-Its source is on [GitHub](https://github.com/korczis/weapon).
+Its source is on [GitHub](https://github.com/korczis/weaponized).
 
 Related work in [Security and OSINT](@/projects/security.md): [Grand Finale](@/work/grand-finale.md) (2026), [masscan surfaces](@/work/masscan.md) (2014–2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) (2026) and [Prismatic site](@/work/prismatic-site.md) (2026).
 

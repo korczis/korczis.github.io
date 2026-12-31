@@ -33,6 +33,6 @@ Služby, které z ní čerpají: [Digitální forenzní analýza a zajištění 
 
 Praktikovaná s: [JavaScript](@/glossary/javascript.cs.md), [Rust](@/glossary/rust.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [axum](@/glossary/axum.cs.md), [Babel](@/glossary/babel.cs.md), [CodeMirror](@/glossary/codemirror.cs.md), [Cytoscape.js](@/glossary/cytoscape-js.cs.md) a [Dockerfile](@/glossary/dockerfile.cs.md).
 
-Veřejná práce, jejíž vlastní slova ji dokládají: [weapon](https://github.com/korczis/weapon) a [bcnode-old](https://github.com/korczis/bcnode-old).
+Veřejná práce, jejíž vlastní slova ji dokládají: [weaponized](https://github.com/korczis/weaponized) a [bcnode-old](https://github.com/korczis/bcnode-old).
 
 Jak číst tuto stránku: definice pochází ze slovníku zkušeností; služby, technologie, veřejné [repozitáře](@/glossary/repository.cs.md) a případy užití jsou odvozené a každá položka vede na svou stránku.

@@ -21998,7 +21998,7 @@
    "supervised": false
   },
   {
-   "name": "weapon",
+   "name": "weaponized",
    "period": 12,
    "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Its scan command stays inside the agreed scope.",
    "category": "security",
@@ -22011,152 +22011,152 @@
     {
      "at": "2026-12-31T14:55:06Z",
      "message": "Merge pull request #85 from korczis/feature/services-are-papers",
-     "url": "https://github.com/korczis/weapon/commit/16a8b7cb5f2e55354e07cb83d5967e667dfdaba9"
+     "url": "https://github.com/korczis/weaponized/commit/16a8b7cb5f2e55354e07cb83d5967e667dfdaba9"
     },
     {
      "at": "2026-12-31T14:31:51Z",
      "message": "fix(bench): the benchmark of a library names all three of its functions",
-     "url": "https://github.com/korczis/weapon/commit/01f4c7ee6b9305a880fb02385bab9d8e5011cf76"
+     "url": "https://github.com/korczis/weaponized/commit/01f4c7ee6b9305a880fb02385bab9d8e5011cf76"
     },
     {
      "at": "2026-12-31T14:07:31Z",
      "message": "Merge pull request #82 from korczis/feature/passive-lookups",
-     "url": "https://github.com/korczis/weapon/commit/b3a71cfe54e7de40cda5a07066efbecf20df6441"
+     "url": "https://github.com/korczis/weaponized/commit/b3a71cfe54e7de40cda5a07066efbecf20df6441"
     },
     {
      "at": "2026-12-31T14:07:03Z",
      "message": "fix(site): every line of the papers' loader is run, and one benchmark runs alone",
-     "url": "https://github.com/korczis/weapon/commit/2148017ef4963258669d731db04682cba105e87f"
+     "url": "https://github.com/korczis/weaponized/commit/2148017ef4963258669d731db04682cba105e87f"
     },
     {
      "at": "2026-12-31T13:34:42Z",
      "message": "Merge branch 'feature/passive-lookups' into feature/services-are-papers",
-     "url": "https://github.com/korczis/weapon/commit/c1ebdd7f9f0145b9447ad6f507114e068890b05c"
+     "url": "https://github.com/korczis/weaponized/commit/c1ebdd7f9f0145b9447ad6f507114e068890b05c"
     },
     {
      "at": "2026-12-31T13:16:19Z",
      "message": "test(flow): every line of a lookup ran, and a page's text is compared without its spaces",
-     "url": "https://github.com/korczis/weapon/commit/990528009081d7554a43d37572661e3e317a9a23"
+     "url": "https://github.com/korczis/weaponized/commit/990528009081d7554a43d37572661e3e317a9a23"
     },
     {
      "at": "2026-12-31T13:11:02Z",
      "message": "feat(site): every service is a paper, and a gate holds each article to it (#83)",
-     "url": "https://github.com/korczis/weapon/commit/b2baf29f7103f738dd2b747b267d902580e8ddb4"
+     "url": "https://github.com/korczis/weaponized/commit/b2baf29f7103f738dd2b747b267d902580e8ddb4"
     },
     {
      "at": "2026-12-31T12:20:33Z",
      "message": "Merge main into feature/passive-lookups",
-     "url": "https://github.com/korczis/weapon/commit/7c56df7d105c1977c44e9b43a1f422170b40d0f1"
+     "url": "https://github.com/korczis/weaponized/commit/7c56df7d105c1977c44e9b43a1f422170b40d0f1"
     },
     {
      "at": "2026-12-31T12:19:27Z",
      "message": "Merge pull request #81 from korczis/feature/nothing-behind",
-     "url": "https://github.com/korczis/weapon/commit/81746bcb676e89f2cc99630d496aacab5ab4d58c"
+     "url": "https://github.com/korczis/weaponized/commit/81746bcb676e89f2cc99630d496aacab5ab4d58c"
     },
     {
      "at": "2026-12-31T12:01:41Z",
      "message": "test(core): the two paths of one folder are looked up, not chosen",
-     "url": "https://github.com/korczis/weapon/commit/ef2b5dbfae0e22f617dcaebf05e8379c2d9ace2d"
+     "url": "https://github.com/korczis/weaponized/commit/ef2b5dbfae0e22f617dcaebf05e8379c2d9ace2d"
     },
     {
      "at": "2026-12-31T12:01:40Z",
      "message": "fix(arsenal): every line of lookup is tested, and the recorded console knows it",
-     "url": "https://github.com/korczis/weapon/commit/4a2f8fd1f371eeb471f0489f408ccbebc309529d"
+     "url": "https://github.com/korczis/weaponized/commit/4a2f8fd1f371eeb471f0489f408ccbebc309529d"
     },
     {
      "at": "2026-12-31T11:47:43Z",
      "message": "test(core): one folder under two paths is judged on every system",
-     "url": "https://github.com/korczis/weapon/commit/522cfa060b3dbfc83a4d9b78fe00b87f7d52c9ba"
+     "url": "https://github.com/korczis/weaponized/commit/522cfa060b3dbfc83a4d9b78fe00b87f7d52c9ba"
     },
     {
      "at": "2026-12-31T11:45:59Z",
      "message": "fix(api): a refused key asks for the mode as the sealed log does",
-     "url": "https://github.com/korczis/weapon/commit/ad2f21e6c3fb734be35f3c31e092798130623374"
+     "url": "https://github.com/korczis/weaponized/commit/ad2f21e6c3fb734be35f3c31e092798130623374"
     },
     {
      "at": "2026-12-31T11:45:34Z",
      "message": "Merge remote-tracking branch 'origin/main' into feature/nothing-behind",
-     "url": "https://github.com/korczis/weapon/commit/32043b55311464993e04fa154f1e5f38109e9ac9"
+     "url": "https://github.com/korczis/weaponized/commit/32043b55311464993e04fa154f1e5f38109e9ac9"
     },
     {
      "at": "2026-12-31T11:41:18Z",
      "message": "Merge pull request #80 from korczis/fix/unknown-keys-are-refused",
-     "url": "https://github.com/korczis/weapon/commit/587c7755e0dc450291398ac6e5b116b0b6743e33"
+     "url": "https://github.com/korczis/weaponized/commit/587c7755e0dc450291398ac6e5b116b0b6743e33"
     },
     {
      "at": "2026-12-31T11:41:01Z",
      "message": "Merge remote-tracking branch 'origin/feature/nothing-behind' into feature/passive-lookups",
-     "url": "https://github.com/korczis/weapon/commit/0d9b189c0fe0f85a3c3bf2708462908c0c524a1a"
+     "url": "https://github.com/korczis/weaponized/commit/0d9b189c0fe0f85a3c3bf2708462908c0c524a1a"
     },
     {
      "at": "2026-12-31T11:37:49Z",
      "message": "merge: the sealed log of #81, and the last four documents in Czech (#59, #72)",
-     "url": "https://github.com/korczis/weapon/commit/79d6a83d94d5cc92874350ed64816c475beb8507"
+     "url": "https://github.com/korczis/weaponized/commit/79d6a83d94d5cc92874350ed64816c475beb8507"
     },
     {
      "at": "2026-12-31T11:15:57Z",
      "message": "fix(gates): a block of code inside a list is a block for the translations gate",
-     "url": "https://github.com/korczis/weapon/commit/71838e95742d12135079e0461f05293c3957c4ed"
+     "url": "https://github.com/korczis/weaponized/commit/71838e95742d12135079e0461f05293c3957c4ed"
     },
     {
      "at": "2026-12-31T11:12:12Z",
      "message": "Merge remote-tracking branch 'origin/main' into feature/nothing-behind",
-     "url": "https://github.com/korczis/weapon/commit/3e6170235beb56eb5d7c9de90dda003ab97a0407"
+     "url": "https://github.com/korczis/weaponized/commit/3e6170235beb56eb5d7c9de90dda003ab97a0407"
     },
     {
      "at": "2026-12-31T11:11:38Z",
      "message": "fix(flow): one end is written when a stop and the guard are at a flow at once",
-     "url": "https://github.com/korczis/weapon/commit/7a6742924a08d18585a0c546e8a18db09129e260"
+     "url": "https://github.com/korczis/weaponized/commit/7a6742924a08d18585a0c546e8a18db09129e260"
     },
     {
      "at": "2026-12-31T11:10:41Z",
      "message": "Merge pull request #79 from korczis/feature/libraries-topic",
-     "url": "https://github.com/korczis/weapon/commit/0fb2f5cea6532fa60a2e136d71f08912d0cdf6cb"
+     "url": "https://github.com/korczis/weaponized/commit/0fb2f5cea6532fa60a2e136d71f08912d0cdf6cb"
     },
     {
      "at": "2026-12-31T11:08:01Z",
      "message": "Merge branch 'fix/unknown-keys-are-refused' into feature/passive-lookups",
-     "url": "https://github.com/korczis/weapon/commit/f38d72b760a418e6f56fa865482227c313687618"
+     "url": "https://github.com/korczis/weaponized/commit/f38d72b760a418e6f56fa865482227c313687618"
     },
     {
      "at": "2026-12-31T11:03:44Z",
      "message": "docs: no page says any more that the log keeps no ends and has no seal",
-     "url": "https://github.com/korczis/weapon/commit/9eb86fa77cf49871b2d5d58c05322cdb14d053f4"
+     "url": "https://github.com/korczis/weaponized/commit/9eb86fa77cf49871b2d5d58c05322cdb14d053f4"
     },
     {
      "at": "2026-12-31T10:58:11Z",
      "message": "fix(arsenal): what the second security reading of lookup found",
-     "url": "https://github.com/korczis/weapon/commit/617e923620432fd969b6aa20d9afb44b25fa79b3"
+     "url": "https://github.com/korczis/weaponized/commit/617e923620432fd969b6aa20d9afb44b25fa79b3"
     },
     {
      "at": "2026-12-31T10:51:14Z",
      "message": "Merge branch 'feature/libraries-topic' into fix/unknown-keys-are-refused",
-     "url": "https://github.com/korczis/weapon/commit/9875473f8e33700ebd6ff4ecdb7e134a161374eb"
+     "url": "https://github.com/korczis/weaponized/commit/9875473f8e33700ebd6ff4ecdb7e134a161374eb"
     },
     {
      "at": "2026-12-31T10:49:37Z",
      "message": "fix(docs): the Czech table of the settings has keep_jobs_days",
-     "url": "https://github.com/korczis/weapon/commit/9d97db14efcb1e915e7f3387114e2e4241ac5684"
+     "url": "https://github.com/korczis/weaponized/commit/9d97db14efcb1e915e7f3387114e2e4241ac5684"
     },
     {
      "at": "2026-12-31T10:43:33Z",
      "message": "docs: the Czech documents tell of ends, the chain and joined programs too (#72)",
-     "url": "https://github.com/korczis/weapon/commit/3443565d53b455be2fc1238c45b713cc1b7b1067"
+     "url": "https://github.com/korczis/weaponized/commit/3443565d53b455be2fc1238c45b713cc1b7b1067"
     },
     {
      "at": "2026-12-31T10:42:22Z",
      "message": "Merge remote-tracking branch 'origin/main' into feature/nothing-behind",
-     "url": "https://github.com/korczis/weapon/commit/f41f9313188f6097f2f499ae0da1ef8fe8de066f"
+     "url": "https://github.com/korczis/weaponized/commit/f41f9313188f6097f2f499ae0da1ef8fe8de066f"
     },
     {
      "at": "2026-12-31T10:41:49Z",
      "message": "test(console): the edit that takes the question away is typed",
-     "url": "https://github.com/korczis/weapon/commit/ad2c80cada779a25769ae78de3320698245a23c1"
+     "url": "https://github.com/korczis/weaponized/commit/ad2c80cada779a25769ae78de3320698245a23c1"
     },
     {
      "at": "2026-12-31T10:36:41Z",
      "message": "Merge remote-tracking branch 'origin/main' into feature/passive-lookups",
-     "url": "https://github.com/korczis/weapon/commit/b4f4bd6cf8e28e640cacc4b7b82da53b8b9c1a98"
+     "url": "https://github.com/korczis/weaponized/commit/b4f4bd6cf8e28e640cacc4b7b82da53b8b9c1a98"
     }
    ],
    "languages": [
@@ -22199,9 +22199,9 @@
     "security-tools"
    ],
    "hosts": {
-    "github": "https://github.com/korczis/weapon"
+    "github": "https://github.com/korczis/weaponized"
    },
-   "site": "https://korczis.github.io/weapon/",
+   "site": "https://weaponized.dev/",
    "curated": true,
    "stars": 0,
    "supervised": true

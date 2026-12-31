@@ -18,7 +18,7 @@ how = "Soud rozhodne, zda je dlužník v úpadku, ustanoví insolvenčního spr�
 limits = "Návrh ještě není úpadek: podat ho může každý a některé soud odmítne. Rejstřík mluví až od podání, potíže se ale ukážou dřív, v opožděných závěrkách a exekucích. Záznamy se po čase mažou, takže prázdná odpověď popisuje dnešek."
 aliases = []
 reference = { title = "Insolvency (Wikipedia)", url = "https://en.wikipedia.org/wiki/Insolvency" }
-pages = ["cases/_index.cs.md", "cases/real-estate.cs.md", "projects/security.cs.md", "services/_index.cs.md", "services/continuous-monitoring.cs.md", "skills/_index.cs.md", "skills/insolvency-monitoring.cs.md", "work/grand-finale.cs.md", "work/magic.cs.md", "work/masscan.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/peacemaker.cs.md", "work/prismatic-site.cs.md", "work/ratnet.cs.md", "work/weapon.cs.md", "work/zlown.cs.md"]
+pages = ["cases/_index.cs.md", "cases/real-estate.cs.md", "projects/security.cs.md", "services/_index.cs.md", "services/continuous-monitoring.cs.md", "skills/_index.cs.md", "skills/insolvency-monitoring.cs.md", "work/grand-finale.cs.md", "work/magic.cs.md", "work/masscan.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/peacemaker.cs.md", "work/prismatic-site.cs.md", "work/ratnet.cs.md", "work/weaponized.cs.md", "work/zlown.cs.md"]
 related = ["orchestration", "record-linkage", "risk-assessment", "audit-trail", "data-integration", "decision-support-system", "due-diligence", "information-extraction"]
 og_title = "Insolvence: co to je a kde se používá"
 og_description = "Stav dlužníka, který nedokáže splácet své dluhy; insolvenční řízení a přihlášky věřitelů v nich se zapisují do veřejných rejstříků."

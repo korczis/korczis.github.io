@@ -18,7 +18,7 @@ og_image = "og/cs-work-masscan.png"
 schema = "project"
 keywords = ["masscan surfaces", "masscan", "Bezpečnost a OSINT", "JavaScript", "Rust", "ai-agents", "claude-code", "graphql", "mcp", "mcp-server", "2014–2026", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["c", "javascript", "rust", "css", "shell", "html", "mcp", "graphql", "openapi", "webmcp", "nodejs", "flowbite-pro", "alpine-js", "cytoscape-js", "apache-echarts", "p5-js", "playwright", "github-actions", "github-pages", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
-related_work = ["homenet-public", "korczis.github.io", "prismatic-majordomus", "weapon"]
+related_work = ["homenet-public", "korczis.github.io", "prismatic-majordomus", "weaponized"]
 
 [[extra.viz]]
 id = "architecture"
@@ -51,10 +51,10 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/masscan) a [GitLab](https://gitlab.com/korczis/masscan).
 
-Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [Grand Finale](@/work/grand-finale.cs.md) (2026), [weapon](@/work/weapon.cs.md) (2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026) a [Prismatic site](@/work/prismatic-site.cs.md) (2026).
+Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [Grand Finale](@/work/grand-finale.cs.md) (2026), [weapon](@/work/weaponized.cs.md) (2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026) a [Prismatic site](@/work/prismatic-site.cs.md) (2026).
 
-Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [homenet](@/work/homenet-public.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md) a [weapon](@/work/weapon.cs.md).
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [homenet](@/work/homenet-public.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md) a [weapon](@/work/weaponized.cs.md).
 
-Za související ho označují dossiery projektů [homenet](@/work/homenet-public.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md) a [weapon](@/work/weapon.cs.md).
+Za související ho označují dossiery projektů [homenet](@/work/homenet-public.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md) a [weapon](@/work/weaponized.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

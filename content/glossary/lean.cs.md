@@ -18,7 +18,7 @@ how = "Tvrzení je typ a důkaz hodnota tohoto typu, takže ověřit důkaz znam
 limits = "Dokáže to, co bylo vysloveno, a špatně vyslovená věta je dokázaná stejně pevně. Důkaz se týká modelu; že mu běžící program odpovídá, je jiné tvrzení, které podpírají testy. Důkazy trvají mnohem déle než kód, o kterém mluví."
 aliases = ["Lean 4"]
 reference = { title = "Lean documentation", url = "https://lean-lang.org/documentation/" }
-pages = ["academy/_index.cs.md", "academy/a-floor-you-can-prove.cs.md", "blog/a-proof-with-a-hole-is-a-goal.cs.md", "quality.cs.md", "services/digital-forensics.cs.md", "work/algoglyph.cs.md", "work/grand-finale.cs.md", "work/korczis-github-io.cs.md", "work/nette-benchmark.cs.md", "work/waveglass.cs.md", "work/weapon.cs.md"]
+pages = ["academy/_index.cs.md", "academy/a-floor-you-can-prove.cs.md", "blog/a-proof-with-a-hole-is-a-goal.cs.md", "quality.cs.md", "services/digital-forensics.cs.md", "work/algoglyph.cs.md", "work/grand-finale.cs.md", "work/korczis-github-io.cs.md", "work/nette-benchmark.cs.md", "work/waveglass.cs.md", "work/weaponized.cs.md"]
 related = ["rust", "github-actions", "rhai", "commit", "javascript", "repository", "alpine-js", "apache-echarts"]
 og_title = "Lean: co to je a použití v 5 projektech"
 og_description = "Funkcionální jazyk a asistent důkazů: programy i matematické důkazy jejich správnosti, ověřené strojem. Objevuje se vedle: Rust, GitHub Actions a Rhai."

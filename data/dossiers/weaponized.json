@@ -1,8 +1,8 @@
 {
   "schema": "korczis-hub-dossier/v1",
-  "repo": "weapon",
+  "repo": "weaponized",
   "sources": {
-    "github": "https://github.com/korczis/weapon",
+    "github": "https://github.com/korczis/weaponized",
     "gitlab": null,
     "commit": "261bc19a813415ee0b072343f0cfc6f9401c642b",
     "read_at": "2026-12-30",

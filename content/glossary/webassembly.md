@@ -18,7 +18,7 @@ how = "A module is a set of typed functions over a simple stack and one block of
 limits = "It does not touch the page itself; each exchange goes through JavaScript, and text must be copied. For small tasks a script is just as fast. A program with a bug in memory still has it inside, only the damage stays within the module."
 aliases = ["Wasm"]
 reference = { title = "MDN: WebAssembly", url = "https://developer.mozilla.org/en-US/docs/WebAssembly" }
-pages = ["academy/_index.md", "academy/a-floor-you-can-prove.md", "blog/guess-first-then-run-both.md", "blog/one-wrong-bit-makes-two.md", "blog/read-the-punch-before-the-filter.md", "blog/unknown-is-not-silence.md", "projects/ai.md", "projects/science.md", "projects/security.md", "work/algoglyph.md", "work/grand-finale.md", "work/kompendium-epistemicke-anihilace.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md", "work/waveglass.md", "work/weapon.md"]
+pages = ["academy/_index.md", "academy/a-floor-you-can-prove.md", "blog/guess-first-then-run-both.md", "blog/one-wrong-bit-makes-two.md", "blog/read-the-punch-before-the-filter.md", "blog/unknown-is-not-silence.md", "projects/ai.md", "projects/science.md", "projects/security.md", "work/algoglyph.md", "work/grand-finale.md", "work/kompendium-epistemicke-anihilace.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md", "work/waveglass.md", "work/weaponized.md"]
 related = ["rust", "javascript", "rhai", "repository", "alpine-js", "flowbite-pro", "apache-echarts", "html"]
 og_title = "WebAssembly: what it is, and its use in 8 projects"
 og_description = "A portable binary instruction format that runs compiled code from C, C++, Rust and others in the browser at near-native speed. Appears beside Rust."
