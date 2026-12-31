@@ -18,7 +18,7 @@ og_image = "og/work-waveglass.png"
 schema = "project"
 keywords = ["waveglass", "Science and visualisation", "JavaScript", "Rust", "Lean", "echarts", "fm-radio", "hackrf", "mcp", "sdr", "soapysdr", "2026", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["javascript", "rust", "lean", "rhai", "html", "css", "python", "webassembly", "apache-echarts", "flowbite-pro", "software-defined-radio", "web-audio", "web-workers", "mcp", "webmcp", "openapi", "cytoscape-js", "elk", "tailwind-css", "alpine-js", "zola", "playwright", "axe-core", "systemd", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
-related_work = ["algoglyph", "oscilla", "prismatic-majordomus", "weapon"]
+related_work = ["algoglyph", "oscilla", "prismatic-majordomus", "weaponized"]
 
 [[extra.viz]]
 id = "architecture"
@@ -53,8 +53,8 @@ Related work in [Science and visualisation](@/projects/science.md): [Prismatic B
 
 Its source proves that it builds on [algoglyph](@/work/algoglyph.md) (library).
 
-Its dossier, inferred from its files, relates it to [algoglyph](@/work/algoglyph.md), [Oscilla](@/work/oscilla.md), [Majordomus](@/work/prismatic-majordomus.md) and [weapon](@/work/weapon.md).
+Its dossier, inferred from its files, relates it to [algoglyph](@/work/algoglyph.md), [Oscilla](@/work/oscilla.md), [Majordomus](@/work/prismatic-majordomus.md) and [weapon](@/work/weaponized.md).
 
-The dossiers of [algoglyph](@/work/algoglyph.md), [Oscilla](@/work/oscilla.md), [Majordomus](@/work/prismatic-majordomus.md) and [weapon](@/work/weapon.md) name it as related.
+The dossiers of [algoglyph](@/work/algoglyph.md), [Oscilla](@/work/oscilla.md), [Majordomus](@/work/prismatic-majordomus.md) and [weapon](@/work/weaponized.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

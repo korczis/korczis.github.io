@@ -1898,7 +1898,7 @@
       "live": true,
       "supervised": true
     },
-    "weapon": {
+    "weaponized": {
       "stars": 0,
       "forks": 0,
       "language": "JavaScript",
@@ -1915,7 +1915,7 @@
     }
   },
   "timeline": [
-    "weapon",
+    "weaponized",
     "nette-benchmark",
     "grand-finale",
     "waveglass",

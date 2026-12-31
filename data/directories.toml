@@ -91,7 +91,8 @@ BASE_URL=https://korczis.github.io/ SITE_DIR=public npm run test:e2e   # product
 ```
 
 The routes come from the build (`scripts/routes.mjs`): every page of `sitemap.xml`, every built
-page the sitemap leaves out (a tag of one project, `noindex`) and the not-found page under every
+page the sitemap leaves out (a tag of one project, `noindex`), every address that moved to another home
+(`data/moved.toml`, `scripts/build-moved.mjs`) and the not-found page under every
 language's prefix. A new page has its test the moment it is built; no list is kept by hand.
 
 ## What each test requires

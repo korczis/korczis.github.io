@@ -18,7 +18,7 @@ how = "A router maps paths and methods to asynchronous functions. Each argument 
 limits = "When a function does not fit as a handler, the compiler's message is long and rarely names the cause. It brings no database layer, templates or sessions, so those are chosen separately. It runs only on Tokio."
 aliases = ["Axum"]
 reference = { title = "axum documentation", url = "https://docs.rs/axum/latest/axum/" }
-pages = ["skills/chain-of-custody.md", "skills/market-intelligence.md", "work/nette-benchmark.md", "work/weapon.md"]
+pages = ["skills/chain-of-custody.md", "skills/market-intelligence.md", "work/nette-benchmark.md", "work/weaponized.md"]
 related = ["alpine-js", "javascript", "dockerfile", "flowbite-pro", "github-actions", "html", "playwright", "rust"]
 og_title = "axum: what it is, and its use in 2 projects"
 og_description = "A web framework for Rust from the authors of Tokio: routes lead to plain functions, and the types of their arguments say what is read from the request."
@@ -47,7 +47,7 @@ axum is part of 2 of my public repositories, from 2026 to 2026.
 
 What it was for: [Security and OSINT](@/projects/security.md) (1) and [Web](@/projects/web.md) (1).
 
-Most recently: [Nette benchmark](@/work/nette-benchmark.md): A subset of this hub reimplemented in the Nette framework and measured against bare PHP, Rust, Elixir, a response cache and static files, on several machines with intervals. With a paper, an academy of interactive lessons, the raw data and the correction of its own first result; [weapon](@/work/weapon.md): Drives masscan, a software radio and your own scripts from one place, over a command line, an HTTP API with Swagger UI, and MCP tools. Its scan command starts only inside the scope agreed with the client and written in a file; scripts you run through it are not checked against that scope. The site has written-up use cases and the services offered.
+Most recently: [Nette benchmark](@/work/nette-benchmark.md): A subset of this hub reimplemented in the Nette framework and measured against bare PHP, Rust, Elixir, a response cache and static files, on several machines with intervals. With a paper, an academy of interactive lessons, the raw data and the correction of its own first result; [weapon](@/work/weaponized.md): Drives masscan, a software radio and your own scripts from one place, over a command line, an HTTP API with Swagger UI, and MCP tools. Its scan command starts only inside the scope agreed with the client and written in a file; scripts you run through it are not checked against that scope. The site has written-up use cases and the services offered.
 
 2 of these projects run as live sites.
 

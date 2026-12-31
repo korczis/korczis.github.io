@@ -17,6 +17,7 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `build-i18n.mjs` | Writes the site's translations from i18n/strings.toml (one table per key, one value per language) into zola.toml, between generated markers |
 | `build-interfaces.mjs` | The site's machine interfaces, derived |
 | `build-llms.mjs` | Derives static/llms.txt and static/llms-full.txt (https://llmstxt.org) from zola.toml, the front matter of the top-level pages, data/projects.toml and data/index.json, so a language model reading the site gets the same catalogue a person sees, in plain Markdown |
+| `build-moved.mjs` | Leaves a page at every address that moved to another home (data/moved.toml), written into the built site after Zola |
 | `build-og.mjs` | The picture, words and facts a shared link of every page shows (rule project.seo-derived), in every format of data/social.toml |
 | `build-order.mjs` | Puts the projects in their order (rule project.projects-ordered) |
 | `build-pf.mjs` | Derives the New Year card, /pf/ in every language |
@@ -51,6 +52,7 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `check-live.mjs` | Every live project, reached as a reader reaches it, in a real browser (Playwright) |
 | `check-local-ui.mjs` | Proves in a real browser what the local Majordomus UI does with this repository's intents (issue I0004) |
 | `check-mesh.mjs` | The mesh declaration opens this repository's servers to the owner's fleet |
+| `check-moved.mjs` | Tests of the addresses that moved (data/moved.toml, scripts/lib/moved.mjs, scripts/build-moved.mjs) and of the renaming that goes with a move (scripts/rename-repository.mjs), on scratch sites and scratch data |
 | `check-nda.mjs` | NDA gate |
 | `check-noise.mjs` | Unit tests of scripts/lib/noise.mjs, the console errors the browser audit leaves out, on the messages Chrome writes |
 | `check-numerals.mjs` | Number agreement over the built site (rule project.numerals-agree) |
@@ -93,6 +95,7 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `new-post.mjs` | Starts a blog post in every language of the site (rule project.blog-bilingual) |
 | `pictures.mjs` | Every picture of this site is a PNG or an SVG this site serves itself, never a JPEG |
 | `quality.mjs` | The quality ratchet (rule project.quality-ratchet) |
+| `rename-repository.mjs` | Carries the stored measurements of a repository over to its new name after GitHub renamed it |
 | `routes.mjs` | Every route of the built site, derived for the browser suite in tests/e2e |
 | `screens.mjs` | Measures the screens a project publishes and copies them here, so its work page shows the project's own interface in light and in dark (rule project.data-measured |
 | `serve.mjs` | Serves a built site on this machine as GitHub Pages serves it (scripts/routes.mjs answer |

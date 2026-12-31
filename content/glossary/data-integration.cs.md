@@ -18,7 +18,7 @@ how = "Konektor pro každý zdroj data stáhne a uchová originál, mapování j
 limits = "Zdroje se mění bez ohlášení, takže každý konektor potřebuje test, který pozná prázdnou nebo divnou odpověď. Dvě pole stejného jména mohou znamenat různé věci. Spojený pohled je tak čerstvý jako nejpomalejší zdroj a má to říct."
 aliases = []
 reference = { title = "Data integration (Wikipedia)", url = "https://en.wikipedia.org/wiki/Data_integration" }
-pages = ["cases/_index.cs.md", "cases/real-estate.cs.md", "projects/security.cs.md", "services/_index.cs.md", "services/interactive-data-products.cs.md", "skills/_index.cs.md", "skills/data-integration.cs.md", "work/grand-finale.cs.md", "work/magic.cs.md", "work/masscan.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/peacemaker.cs.md", "work/prismatic-site.cs.md", "work/ratnet.cs.md", "work/weapon.cs.md", "work/zlown.cs.md"]
+pages = ["cases/_index.cs.md", "cases/real-estate.cs.md", "projects/security.cs.md", "services/_index.cs.md", "services/interactive-data-products.cs.md", "skills/_index.cs.md", "skills/data-integration.cs.md", "work/grand-finale.cs.md", "work/magic.cs.md", "work/masscan.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/peacemaker.cs.md", "work/prismatic-site.cs.md", "work/ratnet.cs.md", "work/weaponized.cs.md", "work/zlown.cs.md"]
 related = ["decision-support-system", "knowledge-graph", "audit-trail", "due-diligence", "information-extraction", "insolvency", "market-intelligence", "mergers-and-acquisitions"]
 og_title = "Integrace dat: co to je a kde se používá"
 og_description = "Spojení dat z mnoha zdrojů (rejstříků, API, souborů) do jednoho jednotného pohledu, kde si každý záznam pamatuje, odkud pochází."

@@ -1,8 +1,8 @@
 // One browser test per route of the built site, derived from the build when the suite is collected.
 // Rule project.every-route-tested; owner order of 2026-12-19, verbatim: "kazda stranka, route by mela
 // mit playwright test a to by melo byt enforced a documented". The routes (scripts/routes.mjs) are:
-// every page of sitemap.xml, every built page the sitemap leaves out, and the not-found page in every
-// language. A test is named by its route's path and fails with every finding of that route at once:
+// every page of sitemap.xml, every built page the sitemap leaves out, every address that moved to
+// another home (data/moved.toml), and the not-found page in every language. A test is named by its route's path and fails with every finding of that route at once:
 //   - the status (200, or 404 for the not-found page), exactly one rendered h1 and one main landmark,
 //     the language of the route on <html>;
 //   - no console or page error and no failed request to this site;
@@ -18,7 +18,7 @@
 import { expect, test } from '@playwright/test';
 import { resolve } from 'node:path';
 import { foreignFailure } from '../../scripts/lib/noise.mjs';
-import { ROOT, answer, cardOwners, headsOf, judgePage, routesOf } from '../../scripts/routes.mjs';
+import { CARRIED, ROOT, answer, cardOwners, headsOf, judgeMoved, judgePage, routesOf } from '../../scripts/routes.mjs';
 import { CONTEXT } from './playwright.config.mjs';
 
 const SITE = resolve(ROOT, process.env.SITE_DIR || 'public');
@@ -49,16 +49,13 @@ const it = LIVE ? test.extend({
 
 // Here the build answers at the address it was built for, from disk, as GitHub Pages answers it; every
 // other host is refused, so a run never depends on the network.
-if (!LIVE) {
-  test.beforeEach(async ({ context: browser }) => {
-    await browser.route(() => true, (r) => {
-      const url = r.request().url();
-      if (!url.startsWith(base)) return r.abort('blockedbyclient');
-      const a = answer(SITE, base, url);
-      return a.location ? r.fulfill({ status: a.status, headers: { location: a.location } }) : r.fulfill({ status: a.status, path: a.path });
-    });
-  });
-}
+const answered = (r) => {
+  const url = r.request().url();
+  if (!url.startsWith(base)) return r.abort('blockedbyclient');
+  const a = answer(SITE, base, url);
+  return a.location ? r.fulfill({ status: a.status, headers: { location: a.location } }) : r.fulfill({ status: a.status, path: a.path });
+};
+if (!LIVE) test.beforeEach(({ context: browser }) => browser.route(() => true, answered));
 
 // What the page holds once loaded: its shape, its head, its pictures.
 async function look(page) {
@@ -135,7 +132,31 @@ async function look(page) {
   return { ...shape, pictures, card };
 }
 
-for (const route of routes) {
+// An address that moved: opened with a query and a fragment, by a reader with scripts and by one
+// without. The new home answers from here, so the test judges this site and never waits for another.
+async function follow(page, start, to) {
+  if (!to.startsWith(base)) await page.route((u) => u.href.startsWith(new URL('/', to).href), (r) => r.fulfill({ status: 200, contentType: 'text/html', body: '<title>there</title>' }));
+  const response = await page.goto(start, { waitUntil: 'commit' });
+  const wanted = LIVE && to.startsWith(base) ? LIVE + to.slice(base.length) : to;
+  await page.waitForURL((u) => u.href.startsWith(wanted), { timeout: 15_000 }).catch(() => {});
+  return { status: response?.status(), landed: page.url() };
+}
+for (const route of routes.filter((r) => r.to)) {
+  it(route.title, async ({ page, browser }) => {
+    const { status, landed } = await follow(page, served(route) + CARRIED, route.to);
+    let plain = null;
+    if (route.kind === 'moved') {
+      const bare = await browser.newContext({ ...CONTEXT, javaScriptEnabled: false });
+      if (!LIVE) await bare.route((u) => u.href.startsWith(base), answered);
+      plain = (await follow(await bare.newPage(), served(route), route.to)).landed;
+      await bare.close();
+    }
+    const findings = judgeMoved({ status, landed, plain }, route);
+    expect(findings, `${served(route)}\n  ${findings.join('\n  ')}`).toEqual([]);
+  });
+}
+
+for (const route of routes.filter((r) => !r.to)) {
   it(route.title, async ({ page }) => {
     const url = served(route);
     const errors = [];

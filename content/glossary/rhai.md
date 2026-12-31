@@ -18,7 +18,7 @@ how = "The host creates an engine, registers the functions and types a script ma
 limits = "It walks a syntax tree and is far slower than Rust, so it belongs to decisions and not to inner loops. Errors in types appear only when the line runs. The limits are off until the host sets them."
 aliases = []
 reference = { title = "The Rhai Book", url = "https://rhai.rs/book/" }
-pages = ["academy/_index.md", "academy/a-floor-you-can-prove.md", "blog/a-proof-with-a-hole-is-a-goal.md", "blog/a-receptionist-that-cites-and-waits.md", "blog/unknown-is-not-silence.md", "projects/ai.md", "projects/security.md", "quality.md", "work/algoglyph.md", "work/grand-finale.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md", "work/waveglass.md", "work/weapon.md"]
+pages = ["academy/_index.md", "academy/a-floor-you-can-prove.md", "blog/a-proof-with-a-hole-is-a-goal.md", "blog/a-receptionist-that-cites-and-waits.md", "blog/unknown-is-not-silence.md", "projects/ai.md", "projects/security.md", "quality.md", "work/algoglyph.md", "work/grand-finale.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md", "work/waveglass.md", "work/weaponized.md"]
 related = ["rust", "webassembly", "javascript", "repository", "github-actions", "mcp", "alpine-js", "apache-echarts"]
 og_title = "Rhai: what it is, and its use in 7 projects"
 og_description = "A small scripting language embedded in Rust programs, sandboxed by default, used to let data or users supply logic without recompiling. Appears beside Rust."

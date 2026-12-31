@@ -18,7 +18,7 @@ how = "Na začátku je otázka, třeba za kolik se tu prodává dům tohoto druh
 limits = "Nabídkové ceny nejsou zaplacené ceny. Co se snadno sbírá, nemusí být to důležité, a ticho v datech může znamenat, že nikdo nic nezveřejnil, ne že se nic nestalo. Stará čísla klamou, když se trh pohne."
 aliases = []
 reference = { title = "Market intelligence (Wikipedia)", url = "https://en.wikipedia.org/wiki/Market_intelligence" }
-pages = ["cases/_index.cs.md", "cases/real-estate.cs.md", "projects/security.cs.md", "services/_index.cs.md", "services/m-and-a.cs.md", "skills/_index.cs.md", "skills/market-intelligence.cs.md", "work/grand-finale.cs.md", "work/magic.cs.md", "work/masscan.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/peacemaker.cs.md", "work/prismatic-site.cs.md", "work/ratnet.cs.md", "work/weapon.cs.md", "work/zlown.cs.md"]
+pages = ["cases/_index.cs.md", "cases/real-estate.cs.md", "projects/security.cs.md", "services/_index.cs.md", "services/m-and-a.cs.md", "skills/_index.cs.md", "skills/market-intelligence.cs.md", "work/grand-finale.cs.md", "work/magic.cs.md", "work/masscan.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/peacemaker.cs.md", "work/prismatic-site.cs.md", "work/ratnet.cs.md", "work/weaponized.cs.md", "work/zlown.cs.md"]
 related = ["decision-support-system", "due-diligence", "mergers-and-acquisitions", "risk-assessment", "virtual-data-room", "audit-trail", "data-integration", "information-extraction"]
 og_title = "Tržní zpravodajství: co to je a kde se používá"
 og_description = "Poznatky o trhu (ceny, srovnatelné případy, konkurence a poptávka) sebrané z veřejných a licencovaných zdrojů jako podklad pro rozhodnutí."

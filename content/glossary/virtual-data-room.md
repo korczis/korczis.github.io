@@ -18,7 +18,7 @@ how = "The seller's side sorts documents into an agreed index and gives each gro
 limits = "It shows what the seller chose to upload; what is missing has to be asked for. A watermark discourages a photograph of the screen and does not prevent it. The final state should be archived, because later disputes turn on what the buyer could have known."
 aliases = ["data room"]
 reference = { title = "Virtual data room (Wikipedia)", url = "https://en.wikipedia.org/wiki/Virtual_data_room" }
-pages = ["cases/_index.md", "cases/real-estate.md", "projects/security.md", "services/_index.md", "services/m-and-a.md", "skills/_index.md", "skills/data-room.md", "work/grand-finale.md", "work/magic.md", "work/masscan.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/weapon.md", "work/zlown.md"]
+pages = ["cases/_index.md", "cases/real-estate.md", "projects/security.md", "services/_index.md", "services/m-and-a.md", "skills/_index.md", "skills/data-room.md", "work/grand-finale.md", "work/magic.md", "work/masscan.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/weaponized.md", "work/zlown.md"]
 related = ["decision-support-system", "due-diligence", "market-intelligence", "mergers-and-acquisitions", "risk-assessment", "audit-trail", "data-integration", "information-extraction"]
 og_title = "Virtual data room: what it is and where it is used"
 og_description = "A secure online repository where the documents of a transaction are shared with the parties allowed to see them, with every access recorded."

@@ -18,7 +18,7 @@ how = "Prodávající strana roztřídí dokumenty podle dohodnutého seznamu a 
 limits = "Ukazuje, co se prodávající rozhodl nahrát; na to, co chybí, je třeba se zeptat. Vodoznak od vyfocení obrazovky odradí, ale nezabrání mu. Konečný stav se má archivovat, protože pozdější spory stojí na tom, co kupující mohl vědět."
 aliases = ["data room"]
 reference = { title = "Virtual data room (Wikipedia)", url = "https://en.wikipedia.org/wiki/Virtual_data_room" }
-pages = ["cases/_index.cs.md", "cases/real-estate.cs.md", "projects/security.cs.md", "services/_index.cs.md", "services/m-and-a.cs.md", "skills/_index.cs.md", "skills/data-room.cs.md", "work/grand-finale.cs.md", "work/magic.cs.md", "work/masscan.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/peacemaker.cs.md", "work/prismatic-site.cs.md", "work/ratnet.cs.md", "work/weapon.cs.md", "work/zlown.cs.md"]
+pages = ["cases/_index.cs.md", "cases/real-estate.cs.md", "projects/security.cs.md", "services/_index.cs.md", "services/m-and-a.cs.md", "skills/_index.cs.md", "skills/data-room.cs.md", "work/grand-finale.cs.md", "work/magic.cs.md", "work/masscan.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/peacemaker.cs.md", "work/prismatic-site.cs.md", "work/ratnet.cs.md", "work/weaponized.cs.md", "work/zlown.cs.md"]
 related = ["decision-support-system", "due-diligence", "market-intelligence", "mergers-and-acquisitions", "risk-assessment", "audit-trail", "data-integration", "information-extraction"]
 og_title = "Virtuální datová místnost: co to je a kde se používá"
 og_description = "Zabezpečené online úložiště, kde se dokumenty transakce sdílejí se stranami, které je smějí vidět, a každý přístup se zaznamená."

@@ -49,7 +49,7 @@ It runs as a live site: <https://ifever.dev/en/>.
 
 Its source is on [GitHub](https://github.com/korczis/grand-finale).
 
-Related work in [Security and OSINT](@/projects/security.md): [weapon](@/work/weapon.md) (2026), [masscan surfaces](@/work/masscan.md) (2014–2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) (2026) and [Prismatic site](@/work/prismatic-site.md) (2026).
+Related work in [Security and OSINT](@/projects/security.md): [weapon](@/work/weaponized.md) (2026), [masscan surfaces](@/work/masscan.md) (2014–2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) (2026) and [Prismatic site](@/work/prismatic-site.md) (2026).
 
 Its source proves that it builds on [algoglyph](@/work/algoglyph.md) (library).
 

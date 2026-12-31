@@ -27,7 +27,7 @@ fn last() {
         "prismatic-flipperzero": "the same book on a device known for radio attacks",
         "the-psycho": "manipulation patterns",
         "masscan": "a port scanner",
-        "weapon": "a penetration testing tool",
+        "weaponized": "a penetration testing tool",
         "osint-case-ratcliffe-moscow-2026": "politics and a named official",
         "vomaste.cz": "public-interest cases on named subjects",
     }

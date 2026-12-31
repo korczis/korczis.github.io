@@ -18,7 +18,7 @@ how = "Dokument a výběr tvoří stav, který se na místě nemění: každá �
 limits = "Je to sada dílů, takže použitelný editor je potřeba nejdřív složit, a přechod ze starší hlavní verze znamená přepsání. Zná syntaxi, ne význam: napovídání napříč projektem potřebuje jazykový server. Každý jazyk zvětší stahovaný soubor."
 aliases = []
 reference = { title = "codemirror.net", url = "https://codemirror.net/" }
-pages = ["skills/chain-of-custody.cs.md", "work/algoglyph.cs.md", "work/weapon.cs.md"]
+pages = ["skills/chain-of-custody.cs.md", "work/algoglyph.cs.md", "work/weaponized.cs.md"]
 related = ["alpine-js", "javascript", "rust", "axum", "commit", "cytoscape-js", "elk", "flowbite-pro"]
 og_title = "CodeMirror: co to je a použití v 2 projektech"
 og_description = "Editor kódu pro webové stránky, který se skládá z rozšíření: zvýrazňování, čísla řádků, hledání a klávesové zkratky se přidávají podle potřeby."
@@ -47,7 +47,7 @@ CodeMirror je součástí 2 mých veřejných repozitářů, od roku 2026 do 202
 
 K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (1) a [Bezpečnost a OSINT](@/projects/security.cs.md) (1).
 
-Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [weapon](@/work/weapon.cs.md): Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.
+Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [weapon](@/work/weaponized.cs.md): Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.
 
 2 z těchto projektů běží jako živé weby.
 

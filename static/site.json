@@ -11356,15 +11356,16 @@
    ]
   },
   {
-   "url": "https://korczis.github.io/cs/work/weapon/",
+   "url": "https://korczis.github.io/cs/work/weaponized/",
    "lang": "cs",
    "title": "weapon: Bezpečnost a OSINT, JavaScript, 2026 · Tomáš Korčák",
    "description": "Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP.",
    "type": "project",
    "category": "security",
-   "og_image": "https://korczis.github.io/og/cs-work-weapon.png",
+   "og_image": "https://korczis.github.io/og/cs-work-weaponized.png",
    "keywords": [
     "weapon",
+    "weaponized",
     "Bezpečnost a OSINT",
     "JavaScript",
     "Rust",
@@ -21165,15 +21166,16 @@
    ]
   },
   {
-   "url": "https://korczis.github.io/work/weapon/",
+   "url": "https://korczis.github.io/work/weaponized/",
    "lang": "en",
    "title": "weapon: Security and OSINT in JavaScript, 2026 · Tomas Korcak",
    "description": "A penetration testing tool in Rust whose scan command stays inside the agreed scope.",
    "type": "project",
    "category": "security",
-   "og_image": "https://korczis.github.io/og/work-weapon.png",
+   "og_image": "https://korczis.github.io/og/work-weaponized.png",
    "keywords": [
     "weapon",
+    "weaponized",
     "Security and OSINT",
     "JavaScript",
     "Rust",
@@ -21724,9 +21726,9 @@
   },
   {
    "name": "weapon",
-   "repo": "https://github.com/korczis/weapon",
-   "url": "https://korczis.github.io/projects/?project=weapon",
-   "site": "https://korczis.github.io/weapon/",
+   "repo": "https://github.com/korczis/weaponized",
+   "url": "https://korczis.github.io/projects/?project=weaponized",
+   "site": "https://weaponized.dev/",
    "category": "security",
    "tagline": "A penetration testing tool in Rust whose scan command stays inside the agreed scope.",
    "stack": [
@@ -26087,18 +26089,18 @@
    "supervised": false
   },
   {
-   "name": "weapon",
+   "name": "weaponized",
    "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Its scan command stays inside the agreed scope.",
    "language": "JavaScript",
    "category": "security",
-   "page": "https://korczis.github.io/work/weapon/",
+   "page": "https://korczis.github.io/work/weaponized/",
    "pages": {
-    "en": "https://korczis.github.io/work/weapon/",
-    "cs": "https://korczis.github.io/cs/work/weapon/"
+    "en": "https://korczis.github.io/work/weaponized/",
+    "cs": "https://korczis.github.io/cs/work/weaponized/"
    },
-   "github": "https://github.com/korczis/weapon",
+   "github": "https://github.com/korczis/weaponized",
    "gitlab": null,
-   "site": "https://korczis.github.io/weapon/",
+   "site": "https://weaponized.dev/",
    "created": "2026-12-25T14:14:42Z",
    "active": "2026-12-31T15:29:54Z",
    "last_commit": "2026-12-31T14:55:06Z",

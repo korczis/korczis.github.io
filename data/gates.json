@@ -972,6 +972,23 @@
       ]
     },
     {
+      "id": "moved-lib",
+      "name": "An address that moved leads on with its query and fragment, a wrong list or a build that lost one is refused, and a renamed repository keeps its measurements; every line of the three modules run",
+      "rule": "project.every-route-tested",
+      "rule_file": ".ai/repo/rules/project/every-route-tested.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
       "id": "og-lib",
       "name": "A shared or missing social card and a repeated title with description are refused on fixture sites; every line of scripts/lib/og-site.mjs run",
       "rule": "project.seo-derived",
@@ -1229,6 +1246,23 @@
     {
       "id": "routes",
       "name": "Every route of the build has exactly one browser test (playwright test --list against the sitemap, the pages it leaves out and 404.html), and data/routes.json counts this build",
+      "rule": "project.every-route-tested",
+      "rule_file": ".ai/repo/rules/project/every-route-tested.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "moved",
+      "name": "Every address data/moved.toml lists leads on to its new home, 404.html leads on the rest, and no sitemap or index names one",
       "rule": "project.every-route-tested",
       "rule_file": ".ai/repo/rules/project/every-route-tested.v1.md",
       "ci": true,

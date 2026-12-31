@@ -7,7 +7,7 @@
     "prismatic-flipperzero": "the same book on a device known for radio attacks",
     "the-psycho": "manipulation patterns",
     "vomaste.cz": "public-interest cases on named subjects",
-    "weapon": "a penetration testing tool"
+    "weaponized": "a penetration testing tool"
   },
   "projects": [
     {
@@ -103,7 +103,7 @@
       "points": 12
     },
     {
-      "name": "weapon",
+      "name": "weaponized",
       "points": 10.5
     }
   ]

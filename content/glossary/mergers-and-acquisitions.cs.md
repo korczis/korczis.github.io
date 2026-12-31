@@ -18,7 +18,7 @@ how = "Zájem se zapíše do dopisu o záměru, firma se prověří a podle zji�
 limits = "Mnoho obchodů slíbený přínos nepřinese, nejčastěji proto, že se spojení plánovalo pozdě. Co záruka kryje, závisí na tom, co kupující už věděl. Čísla v modelu jsou předpoklady lidí, kteří obchod chtějí."
 aliases = ["M&A"]
 reference = { title = "Mergers and acquisitions (Wikipedia)", url = "https://en.wikipedia.org/wiki/Mergers_and_acquisitions" }
-pages = ["cases/_index.cs.md", "cases/financial-group.cs.md", "cases/real-estate.cs.md", "hire.cs.md", "projects/security.cs.md", "services/_index.cs.md", "services/m-and-a.cs.md", "skills/_index.cs.md", "skills/m-and-a-screening.cs.md", "work/grand-finale.cs.md", "work/magic.cs.md", "work/masscan.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/peacemaker.cs.md", "work/prismatic-site.cs.md", "work/ratnet.cs.md", "work/weapon.cs.md", "work/zlown.cs.md"]
+pages = ["cases/_index.cs.md", "cases/financial-group.cs.md", "cases/real-estate.cs.md", "hire.cs.md", "projects/security.cs.md", "services/_index.cs.md", "services/m-and-a.cs.md", "skills/_index.cs.md", "skills/m-and-a-screening.cs.md", "work/grand-finale.cs.md", "work/magic.cs.md", "work/masscan.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/peacemaker.cs.md", "work/prismatic-site.cs.md", "work/ratnet.cs.md", "work/weaponized.cs.md", "work/zlown.cs.md"]
 related = ["due-diligence", "decision-support-system", "osint", "audit-trail", "market-intelligence", "record-linkage", "risk-assessment", "virtual-data-room"]
 og_title = "Fúze a akvizice: co to je a kde se používá"
 og_description = "Transakce, při kterých se firmy spojují nebo jedna kupuje druhou; každou připravuje prověrka cíle, jeho stran a financování. Objevuje se vedle: Due diligence."

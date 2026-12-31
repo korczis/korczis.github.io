@@ -35,8 +35,8 @@ fn more_points_stand_first_and_a_last_one_after_all() {
 fn the_sites_policy_puts_finished_work_first_and_what_divides_readers_last() {
     let policy = include_str!("../../../data/project-order.rhai");
     let project = |name: &str, on: bool, n: u8| format!(r#"{{"name":"{name}","featured":{on},"live":{on},"verified":{on},"selected":{on},"spotlight":{on},"supervised":{on},"confident":{on},"highlights":{n},"posts":{n}}}"#);
-    let facts = format!("[{},{},{}]", project("weapon", true, 9), project("a-sketch", false, 0), project("finished", true, 9));
-    assert_eq!(names(&facts, policy), ["finished", "a-sketch", "weapon"]);
+    let facts = format!("[{},{},{}]", project("weaponized", true, 9), project("a-sketch", false, 0), project("finished", true, 9));
+    assert_eq!(names(&facts, policy), ["finished", "a-sketch", "weaponized"]);
 }
 
 #[test]

@@ -17,7 +17,7 @@ import { dirname, join } from 'node:path';
 import test from 'node:test';
 import { cliArgs } from './lib/cli.mjs';
 import {
-  DATA, HEAD_TAGS, MISSING, answer, cardOwners, compare, counts, headOf, headsOf, judgePage, listTests, main, ownCards,
+  CARRIED, DATA, HEAD_TAGS, MISSING, answer, cardOwners, compare, counts, headOf, headsOf, judgeMoved, judgePage, listTests, main, ownCards,
   pngSize, render, routesOf, sitemapOf, titlesOf,
 } from './routes.mjs';
 
@@ -242,6 +242,34 @@ test('a page outside the sitemap and the not-found page are judged for what they
   assert.deepEqual(judgePage(wrong, missing, CONTEXT), [
     'HTTP 200, not 404', 'og:locale cs_CZ is not of en', `og:image ${BASE}og-a.png is not the not-found page's card ${LOST}`,
     'robots "index, follow" lets a page outside the sitemap into the index',
+  ]);
+});
+
+test('an address that moved is a route of its own kind, one below it is led on, one that only looks like it is not', () => {
+  const site = build({ 'old/index.html': 'moved', 'old/cs/a/index.html': 'moved' });
+  const moved = [
+    { from: '/old/', to: 'https://new.test/', pages: ['', 'cs/a/', 'not-built/'] },
+    { from: '/elsewhere/', to: 'https://new.test/e/', pages: [''] },
+  ];
+  const { base, routes } = routesOf(site, LANGS, moved);
+  assert.deepEqual(routes.filter((r) => /old/.test(r.path)).map((r) => [r.path, r.kind, r.lang, r.to]), [
+    ['/old/', 'moved', 'en', 'https://new.test/'], ['/old/cs/a/', 'moved', 'cs', 'https://new.test/cs/a/'],
+    [`/old/${MISSING}`, 'moved-unlisted', 'en', `https://new.test/${MISSING}`], [`/old-${MISSING}`, 'not-found', 'en', undefined],
+  ]);
+  assert.ok(!routes.some((r) => r.path.startsWith('/elsewhere')), 'a place this build left no page at has no route');
+  const c = counts(site, base, routes, headsOf(site, routes));
+  assert.deepEqual([c.routes, c.pages, c.cards, c.kinds.moved], [10, 4, 4, 2], 'a moved address is no page of the site');
+  rmSync(join(site, '404.html'));
+  assert.deepEqual([...new Set(routesOf(site, LANGS, moved).routes.map((r) => r.kind))], ['indexable', 'noindex', 'moved']);
+  rmSync(site, { recursive: true });
+});
+
+test('a moved address that drops the query, leads elsewhere or nowhere is named', () => {
+  const to = 'https://new.test/a/';
+  assert.deepEqual(judgeMoved({ status: 200, landed: to + CARRIED, plain: to }, { kind: 'moved', to }), []);
+  assert.deepEqual(judgeMoved({ status: 404, landed: to + CARRIED, plain: null }, { kind: 'moved-unlisted', to }), []);
+  assert.deepEqual(judgeMoved({ landed: to, plain: `${BASE}old/a/` }, { kind: 'moved', to }), [
+    'HTTP no answer, not 200', `leads to ${to}, not ${to}${CARRIED}`, `without scripts leads to ${BASE}old/a/, not ${to}`,
   ]);
 });
 

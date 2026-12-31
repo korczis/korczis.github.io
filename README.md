@@ -49,6 +49,7 @@ Prerequisites (generated from the files that pin them):
 | `data/projects.toml` | The curated catalogue: words only, hand-written |
 | `data/cv.toml` | Work history, education and spoken languages: the owner's facts, written by the owner only ([ADR 0004](.ai/repo/adrs/)); shape `static/schemas/cv.schema.json` |
 | `data/github.json` | Measured snapshot written by `npm run data`; never edit it by hand |
+| `data/moved.toml` | The addresses of this host whose pages live elsewhere now, each place with its reason and the list of its pages: `scripts/build-moved.mjs` leaves a page at each that leads on with the query and the fragment kept, and `404.html` leads on every other address below them (rule `project.every-route-tested`) |
 | `data/recent.json` | Every original repository of `data/index.json` in detail: last commit, languages, README excerpt, supervision, and its period (the smallest of `[recent] periods` holding the last commit) or `null` for the archive (`npm run recent`, through `lib/forge.mjs` on either forge; only repositories with new activity are asked again) |
 | `content/blog/` | The blog: `<slug>.md` plus `<slug>.cs.md` per post, started by `npm run post` (`scripts/new-post.mjs`), checked by `scripts/check-blog.mjs`; `templates/blog.html`, `post.html`, and `atom.xml` (one feed per language) render it |
 | `content/academy/` | The academy: lessons in both languages, each with a live demonstration (`scripts/lib/demos.mjs`, or the depth laboratory), the repository's own code written in by `scripts/build-academy.mjs` between `<!-- code: path :: first line -->` markers, and tasks with answers; the `academy` gate refuses a lesson that drifted (rule `project.academy-in-sync`) |
@@ -205,6 +206,13 @@ Pages are front matter over data. Nothing on them is typed, so nothing needs upd
 - **Add a project.** Add an entry to `data/projects.toml`, then run `npm run data` and `npm run derive`.
   `check-data.mjs` refuses forks, private repositories, dead live URLs and a hand-typed
   "Majordomus" in `stack`.
+- **Rename a repository, or move a project's site.** Change `repo` (and `url`) in
+  `data/projects.toml` and the name in `data/project-order.rhai`, run
+  `node scripts/rename-repository.mjs --from <old> --to <new>` (it carries the stored measurements
+  and the dossier over, so the gates stay green before GitHub is asked again) and list the old
+  addresses in `data/moved.toml`: the project's pages, when they lived under this host, and
+  `/work/<old>/` in every language. Then `npm run derive`, `npm run build`, `npm run routes` and
+  build again. Once GitHub knows the new name, `npm run refresh` measures it.
 - **Refresh the numbers.** Run `npm run data` and `npm run index` (they need authenticated `gh` and
   `glab`), then `npm run derive`. Commit the results. Every page shows the date of its snapshot.
 - **Change a category rule or the mirrors/hidden lists.** Edit `data/projects.toml` and run
@@ -336,6 +344,7 @@ from it:
 | A JPEG by its name or first bytes, a text naming one, and a picture of a page that is a JPEG, dead, another repository's or on an unlisted host are refused on scratch trees; every line of scripts/pictures.mjs run | `node --test --experimental-test-coverage --test-coverage-include=scripts/pictures.mjs --test-coverage-lines=100 scripts/check-pictures.mjs` | check, verify, CI | `project.pictures-are-png` |
 | No JPEG anywhere: no tracked file is one by its name or first bytes, and no template, style, script, data, text or test names one | `node scripts/pictures.mjs` | check, verify, CI | `project.pictures-are-png` |
 | The routes are derived from the build (its sitemap, the pages it leaves out, the not-found page in every language) and every defect a route's browser test must name is named; every line of scripts/routes.mjs run | `node --test --experimental-test-coverage --test-coverage-include=scripts/routes.mjs --test-coverage-lines=100 scripts/check-routes.mjs` | check, verify, CI | `project.every-route-tested` |
+| An address that moved leads on with its query and fragment, a wrong list or a build that lost one is refused, and a renamed repository keeps its measurements; every line of the three modules run | `node --test --experimental-test-coverage --test-coverage-include=scripts/lib/moved.mjs --test-coverage-include=scripts/build-moved.mjs --test-coverage-include=scripts/rename-repository.mjs --test-coverage-lines=100 scripts/check-moved.mjs` | check, verify, CI | `project.every-route-tested` |
 | A shared or missing social card and a repeated title with description are refused on fixture sites; every line of scripts/lib/og-site.mjs run | `node --test --experimental-test-coverage --test-coverage-include=scripts/lib/og-site.mjs --test-coverage-lines=100 scripts/check-og.mjs` | check, verify, CI | `project.seo-derived` |
 | Every page's social card is laid out in every format with its text whole, its facts and picture described, in its own language | `node scripts/build-og.mjs --check` | check, verify, CI | `project.seo-derived` |
 | The data every page repeats moves into one file a language and comes back in its place; a page that differs is refused; every line of it run | `node --test scripts/share-data.mjs` | check, verify, CI | `project.seo-derived` |
@@ -352,6 +361,7 @@ from it:
 | Every built page names a card of its own in every format, at its size, with its address; the site stays under the size GitHub Pages publishes | `node scripts/build-og.mjs --check --site public` | check, verify, CI | `project.seo-derived` |
 | Every picture a built page names (img, source, poster, CSS, og:image, twitter:image) is a PNG or SVG this build serves, or on a host data/pictures.toml lists with its reason; no JPEG in the build | `node scripts/pictures.mjs --site public` | check, verify, CI | `project.pictures-are-png` |
 | Every route of the build has exactly one browser test (playwright test --list against the sitemap, the pages it leaves out and 404.html), and data/routes.json counts this build | `node scripts/routes.mjs --check` | check, verify, CI | `project.every-route-tested` |
+| Every address data/moved.toml lists leads on to its new home, 404.html leads on the rest, and no sitemap or index names one | `node scripts/build-moved.mjs --check` | check, verify, CI | `project.every-route-tested` |
 | Every declared markdown twin is the page as a reader extracts it | `node scripts/build-twins.mjs --check` | check, verify, CI | `project.bot-discoverability` |
 | Discoverable by answer engines and sourcing tools: crawlers admitted, hire head, JSON-LD parity, reader extraction, llms.txt, twin, resume, one entity | `node scripts/check-discoverability.mjs --check` | check, verify, CI | `project.bot-discoverability` |
 | The mesh declaration trusts the fleet, publishes no address and loads | `node scripts/check-mesh.mjs` | check, verify, CI | `project.mesh-fleet` |

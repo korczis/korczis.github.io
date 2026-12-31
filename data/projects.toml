@@ -521,7 +521,7 @@ stack = ["C", "Flipper Zero", "Python", "Apache ECharts"]
 featured = false
 
 [[projects]]
-repo = "weapon"
+repo = "weaponized"
 name = "weapon"
 tagline = "A penetration testing tool in Rust whose scan command stays inside the agreed scope."
 summary = """Drives masscan, a software radio and your own scripts from one place, over a command line, \
@@ -529,8 +529,7 @@ an HTTP API with Swagger UI, and MCP tools. Its scan command starts only inside 
 the client and written in a file; scripts you run through it are not checked against that scope. \
 The site has written-up use cases and the services offered."""
 category = "security"
-url = "https://korczis.github.io/weapon/"
-sitemap = true
+url = "https://weaponized.dev/"
 verify = "Verify production"
 tagline_cs = "Nástroj pro penetrační testy v Rustu, jehož příkaz scan drží dohodnutý rozsah."
 summary_cs = "Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby."

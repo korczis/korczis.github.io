@@ -18,7 +18,7 @@ how = "A statement is a type and its proof a value of that type, so checking a p
 limits = "It proves what was stated, and a badly stated theorem is proved just as firmly. The proof concerns a model; that the running program matches it is another claim, supported by tests. Proofs take much longer than the code they speak about."
 aliases = ["Lean 4"]
 reference = { title = "Lean documentation", url = "https://lean-lang.org/documentation/" }
-pages = ["academy/_index.md", "academy/a-floor-you-can-prove.md", "blog/a-proof-with-a-hole-is-a-goal.md", "quality.md", "services/digital-forensics.md", "work/algoglyph.md", "work/grand-finale.md", "work/korczis-github-io.md", "work/nette-benchmark.md", "work/waveglass.md", "work/weapon.md"]
+pages = ["academy/_index.md", "academy/a-floor-you-can-prove.md", "blog/a-proof-with-a-hole-is-a-goal.md", "quality.md", "services/digital-forensics.md", "work/algoglyph.md", "work/grand-finale.md", "work/korczis-github-io.md", "work/nette-benchmark.md", "work/waveglass.md", "work/weaponized.md"]
 related = ["rust", "github-actions", "rhai", "commit", "javascript", "repository", "alpine-js", "apache-echarts"]
 og_title = "Lean: what it is, and its use in 5 projects"
 og_description = "A functional language and proof assistant: programs and the mathematical proofs that they are correct, checked by the machine. Appears beside Rust."

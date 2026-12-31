@@ -1,0 +1,8 @@
+# The page left at an address that moved (data/moved.toml, scripts/build-moved.mjs).
+[moved_title]
+en = "This page has moved"
+cs = "Tato stránka se přestěhovala"
+
+[moved_lead]
+en = "Its new address is"
+cs = "Její nová adresa je"

@@ -22,7 +22,7 @@
     "data": "node scripts/fetch-github.mjs",
     "llms": "node scripts/build-llms.mjs",
     "resume": "node scripts/build-resume.mjs",
-    "build": "npm run --silent assets && zola build && node scripts/share-data.mjs public && node scripts/build-twins.mjs && target/release/page-depth public --own public/depth.json --report-only",
+    "build": "npm run --silent assets && zola build && node scripts/share-data.mjs public && node scripts/build-twins.mjs && target/release/page-depth public --own public/depth.json --report-only && node scripts/build-moved.mjs",
     "check": "node scripts/gates.mjs run --ci",
     "dev": "node scripts/dev.mjs",
     "test:audit": "node scripts/audit-ui.mjs",

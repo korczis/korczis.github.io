@@ -759,7 +759,7 @@
   {
    "name": "weapon",
    "description": "Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.",
-   "url": "https://korczis.github.io/weapon/",
+   "url": "https://weaponized.dev/",
    "keywords": [
     "Rust",
     "Rhai",

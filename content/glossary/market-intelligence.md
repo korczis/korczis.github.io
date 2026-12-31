@@ -18,7 +18,7 @@ how = "A question comes first, for example what a building of this kind sells fo
 limits = "Asking prices are not paid prices. What is easy to collect is not always what matters, and silence in the data may mean that nobody published, not that nothing happened. Old figures mislead when the market moves."
 aliases = []
 reference = { title = "Market intelligence (Wikipedia)", url = "https://en.wikipedia.org/wiki/Market_intelligence" }
-pages = ["cases/_index.md", "cases/real-estate.md", "projects/security.md", "services/_index.md", "services/m-and-a.md", "skills/_index.md", "skills/market-intelligence.md", "work/grand-finale.md", "work/magic.md", "work/masscan.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/weapon.md", "work/zlown.md"]
+pages = ["cases/_index.md", "cases/real-estate.md", "projects/security.md", "services/_index.md", "services/m-and-a.md", "skills/_index.md", "skills/market-intelligence.md", "work/grand-finale.md", "work/magic.md", "work/masscan.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/weaponized.md", "work/zlown.md"]
 related = ["decision-support-system", "due-diligence", "mergers-and-acquisitions", "risk-assessment", "virtual-data-room", "audit-trail", "data-integration", "information-extraction"]
 og_title = "Market intelligence: what it is and where it is used"
 og_description = "Knowledge about a market (prices, comparables, competitors and demand) gathered from public and licensed sources to support a decision."

@@ -10,13 +10,13 @@ updated = "2026-12-31T14:55:06Z"
 tags = ["Bezpečnost a OSINT", "JavaScript", "Rust", "HTML"]
 
 [extra]
-repo = "weapon"
+repo = "weaponized"
 seo_title = "weapon: Bezpečnost a OSINT, JavaScript, 2026 · Tomáš Korčák"
 og_title = "weapon: Nástroj pro penetrační testy v Rustu"
 og_description = "Nástroj pro penetrační testy v Rustu, jehož příkaz scan drží dohodnutý rozsah. Živý web. Zdrojový kód: GitHub. Pod dohledem Majordomu."
-og_image = "og/cs-work-weapon.png"
+og_image = "og/cs-work-weaponized.png"
 schema = "project"
-keywords = ["weapon", "Bezpečnost a OSINT", "JavaScript", "Rust", "HTML", "ceh", "ethical-hacking", "mcp", "openapi", "purple-team", "rhai", "2026", "GitHub", "Tomáš Korčák", "korczis"]
+keywords = ["weapon", "weaponized", "Bezpečnost a OSINT", "JavaScript", "Rust", "HTML", "ceh", "ethical-hacking", "mcp", "openapi", "purple-team", "rhai", "2026", "GitHub", "Tomáš Korčák", "korczis"]
 terms = ["javascript", "rust", "html", "lean", "shell", "css", "rhai", "cytoscape-js", "alpine-js", "flowbite-pro", "mcp", "openapi", "axum", "webassembly", "zola", "tailwind-css", "codemirror", "elk", "playwright", "github-actions", "github-pages", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "masscan", "prismatic-majordomus", "waveglass"]
 
@@ -45,9 +45,9 @@ tone = "night"
 
 Je postavený na [Rhai](@/glossary/rhai.cs.md), [Cytoscape.js](@/glossary/cytoscape-js.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md) a [Flowbite Pro](@/glossary/flowbite-pro.cs.md).
 
-Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https://korczis.github.io/weapon/>.
+Běží jako živý web: <https://weaponized.dev/>.
 
-Zdrojový kód: [GitHub](https://github.com/korczis/weapon).
+Zdrojový kód: [GitHub](https://github.com/korczis/weaponized).
 
 Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [Grand Finale](@/work/grand-finale.cs.md) (2026), [masscan surfaces](@/work/masscan.cs.md) (2014–2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026) a [Prismatic site](@/work/prismatic-site.cs.md) (2026).
 

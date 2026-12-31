@@ -22,6 +22,7 @@ What the scripts share, so none keeps its own copy.
 | `forge.mjs` | One connection to every forge the owner publishes on, asked the same questions |
 | `gitlab.mjs` | GitLab for the fetchers (fetch-index, fetch-recent), one client for both |
 | `hire.mjs` | The hire lead sentence for the generators (rule project.bot-discoverability) |
+| `moved.mjs` | Addresses that moved to another home (data/moved.toml) |
 | `nda.mjs` | The NDA denylist as a library (scripts/check-nda.mjs, scripts/mine-experience.mjs --check) |
 | `noise.mjs` | Which console errors of a page are the browser's echo of another origin failing, not a defect of the site |
 | `og-site.mjs` | The social cards of a built site |

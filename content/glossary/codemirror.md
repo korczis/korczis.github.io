@@ -18,7 +18,7 @@ how = "The document and the selection form a state that never changes in place: 
 limits = "It is a set of parts, so a useful editor has to be assembled first, and an upgrade from an older major version means a rewrite. It knows syntax, not meaning: completion across a project needs a language server. Each language adds to the download."
 aliases = []
 reference = { title = "codemirror.net", url = "https://codemirror.net/" }
-pages = ["skills/chain-of-custody.md", "work/algoglyph.md", "work/weapon.md"]
+pages = ["skills/chain-of-custody.md", "work/algoglyph.md", "work/weaponized.md"]
 related = ["alpine-js", "javascript", "rust", "axum", "commit", "cytoscape-js", "elk", "flowbite-pro"]
 og_title = "CodeMirror: what it is, and its use in 2 projects"
 og_description = "A code editor for web pages, put together from extensions: highlighting, line numbers, search and key bindings are added as needed. Appears beside Alpine.js."
@@ -47,7 +47,7 @@ CodeMirror is part of 2 of my public repositories, from 2026 to 2026.
 
 What it was for: [Science and visualisation](@/projects/science.md) (1) and [Security and OSINT](@/projects/security.md) (1).
 
-Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [weapon](@/work/weapon.md): Drives masscan, a software radio and your own scripts from one place, over a command line, an HTTP API with Swagger UI, and MCP tools. Its scan command starts only inside the scope agreed with the client and written in a file; scripts you run through it are not checked against that scope. The site has written-up use cases and the services offered.
+Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [weapon](@/work/weaponized.md): Drives masscan, a software radio and your own scripts from one place, over a command line, an HTTP API with Swagger UI, and MCP tools. Its scan command starts only inside the scope agreed with the client and written in a file; scripts you run through it are not checked against that scope. The site has written-up use cases and the services offered.
 
 2 of these projects run as live sites.
 

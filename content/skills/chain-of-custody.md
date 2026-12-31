@@ -33,6 +33,6 @@ Services that draw on it: [Digital forensics and evidence preservation](@/servic
 
 Practised with: [JavaScript](@/glossary/javascript.md), [Rust](@/glossary/rust.md), [Alpine.js](@/glossary/alpine-js.md), [axum](@/glossary/axum.md), [Babel](@/glossary/babel.md), [CodeMirror](@/glossary/codemirror.md), [Cytoscape.js](@/glossary/cytoscape-js.md) and [Dockerfile](@/glossary/dockerfile.md).
 
-Public work whose own words show it: [weapon](https://github.com/korczis/weapon) and [bcnode-old](https://github.com/korczis/bcnode-old).
+Public work whose own words show it: [weaponized](https://github.com/korczis/weaponized) and [bcnode-old](https://github.com/korczis/bcnode-old).
 
 How to read this page: the definition is the experience vocabulary's; the services, technologies, public [repositories](@/glossary/repository.md) and use cases are derived and each links to its page.
