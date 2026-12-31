@@ -24,6 +24,7 @@ The facts pages are derived from: measured snapshots (never edited by hand) and 
 | `integrations.json` |  |
 | `integrations.toml` | Which of the public projects really work together, and the line of source that proves it |
 | `link-graph.json` |  |
+| `moved.toml` | Addresses of this host whose pages live elsewhere now |
 | `nav.toml` | The site's navigation, once |
 | `order.json` |  |
 | `page-depth.json` |  |

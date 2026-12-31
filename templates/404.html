@@ -30,3 +30,13 @@
 </section>
 </div>
 {% endblock content %}
+
+{#- An address below a place that moved (data/moved.toml) leads on to the same path of its new home;
+    the listed pages have a page of their own there (scripts/build-moved.mjs, which checks this list). #}
+{% block head %}
+  <script>
+    [{% set old = load_data(path="data/moved.toml") %}{% for m in old.moved %}[{{ m.from | json_encode | safe }}, {{ m.to | json_encode | safe }}]{% if not loop.last %}, {% endif %}{% endfor %}].forEach(function (m) {
+      if (location.pathname.indexOf(m[0]) === 0) location.replace(m[1] + location.pathname.slice(m[0].length) + location.search + location.hash);
+    });
+  </script>
+{% endblock head %}

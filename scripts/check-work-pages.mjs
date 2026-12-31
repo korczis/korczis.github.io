@@ -37,6 +37,7 @@ import { isAbsolute, join, resolve } from 'node:path';
 import { ROOT, identity, isDefault, languages, limits, readJson, readToml, report, slug, t } from './lib/derive.mjs';
 import { loadStrings } from './lib/strings.mjs';
 import { cliArgs } from './lib/cli.mjs';
+import { pagesOf } from './lib/moved.mjs';
 import { proven } from './integrations.mjs';
 
 const opts = cliArgs({ '--dossiers': '<dir>' });
@@ -229,12 +230,14 @@ function checkIntegrations(rel, lang, html, r) {
   if (want.length) integrated += 1;
 }
 
-// No built work page without its repository.
+// No built work page without its repository. What a renamed repository left at its old address is no
+// work page: data/moved.toml lists it with its reason, and the gate `moved` holds it to where it leads.
 const own = new Set(index.repos.map((r) => slug(r.name)));
+const left = new Set(pagesOf(readToml('data/moved.toml').moved, LANGS).map((p) => p.path));
 for (const lang of LANGS) {
   const dir = join(SITE, `${prefixOf(lang)}work`);
   for (const e of existsSync(dir) ? readdirSync(dir, { withFileTypes: true }) : []) {
-    if (e.isDirectory() && !own.has(e.name)) fail(`${prefixOf(lang)}work/${e.name}/`, 'is a work page without an original repository in data/index.json');
+    if (e.isDirectory() && !own.has(e.name) && !left.has(`/${prefixOf(lang)}work/${e.name}/`)) fail(`${prefixOf(lang)}work/${e.name}/`, 'is a work page without an original repository in data/index.json');
   }
 }
 

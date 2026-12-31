@@ -37,6 +37,13 @@ goes stale the day a page is added; a list derived from the build cannot.
   Pages answers `404.html` for any; the site shows its Czech twin under `/cs/`).
   `tests/e2e/routes.spec.mjs` makes one test of each, named by its path, when the suite is
   collected, so a new page has its test the moment it is built.
+- **An address that moved is a route too.** `data/moved.toml` lists the addresses of this host whose
+  pages live elsewhere now, each with its reason; `scripts/build-moved.mjs` leaves a page at each of
+  them after Zola and `404.html` leads on every other address below them. Such a page is no page of
+  this site: it is in no sitemap, index or count of pages, and it carries a canonical and no
+  `noindex`. Its test opens it with a query and a fragment and requires the new address to carry
+  both, and requires a reader without scripts to arrive as well. One address below each moved place
+  that nobody listed must lead on, and one that only looks like it must stay the not-found page.
 - **What each test requires.** The route's status (200, 404 for the not-found page); exactly one
   rendered `h1` and one `main` landmark; `<html lang>` of the route's language; no console or page
   error and no failed request to this site; every picture loaded (each rendered one scrolled into
@@ -73,10 +80,16 @@ prints each route's findings together. `scripts/check-routes.mjs` (gate `routes-
 scratch builds each refusal of the gate and each finding `judgePage` must name, lists the suite on
 a scratch build through Playwright itself, and runs every line of `scripts/routes.mjs`.
 
+`node scripts/build-moved.mjs --check` (gate `moved`) exits 1 on a wrong list, a listed address the build
+left no page at, a sitemap or index that names an address that moved, a new address on this host that
+is no page of the build, and a `404.html` that does not lead on; `scripts/check-moved.mjs` (gate
+`moved-lib`) proves each refusal.
+
 # Verification
 
 ```sh
 node --test scripts/check-routes.mjs
+node --test scripts/check-moved.mjs
 npm run build && node scripts/routes.mjs --check && npm run test:e2e
 npm run test:e2e -- --grep ' /about/$'
 BASE_URL=https://korczis.github.io/ SITE_DIR=public npm run test:e2e

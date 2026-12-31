@@ -113,6 +113,15 @@ const CASES = [
     expect: ['data/routes.json does not count this build: run node scripts/routes.mjs --write, then build again'],
   },
   {
+    id: 'moved-stopped',
+    gate: ['scripts/build-moved.mjs', '--check', '--site', '{work}/site'],
+    site: {
+      'weapon/index.html': (html) => html.replace(' + location.search', ''),
+      '404.html': (html) => html.replace('["/weapon/", ', '["/weapons/", '),
+    },
+    expect: ['/weapon/ is not the page scripts/build-moved.mjs writes', '404.html does not lead /weapon/ on to https://weaponized.dev/'],
+  },
+  {
     // The browser suite itself, on one route of the real build with defects put in.
     id: 'e2e-route',
     gate: ['node_modules/@playwright/test/cli.js', 'test', '-c', 'tests/e2e', '--grep', ' /about/$', '--reporter=line'],

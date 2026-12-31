@@ -1,8 +1,9 @@
 #!/usr/bin/env node
 // Every route of the built site, derived for the browser suite in tests/e2e. Rule
 // project.every-route-tested. The routes are the pages of the built sitemap (indexable), the built
-// pages the sitemap leaves out (kept out of the index, such as a tag of one project) and the
-// not-found page in every language (Pages answers 404.html for any missing address, and the site
+// pages the sitemap leaves out (kept out of the index, such as a tag of one project), the addresses
+// that moved to another home (data/moved.toml: each page left behind, and one address below each that
+// nobody listed) and the not-found page in every language (Pages answers 404.html for any missing address, and the site
 // shows its Czech twin under /cs/). The suite opens
 // each route in a real browser as a test of its own, named by its path; this file derives the list
 // both read, what GitHub Pages answers for an address of the build (the suite serves the build so),
@@ -21,7 +22,8 @@ import { closeSync, existsSync, openSync, readFileSync, readSync, readdirSync, s
 import { dirname, join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { cliArgs } from './lib/cli.mjs';
-import { isDefault, languages } from './lib/derive.mjs';
+import { isDefault, languages, readToml } from './lib/derive.mjs';
+import { pagesOf } from './lib/moved.mjs';
 
 const SELF = fileURLToPath(import.meta.url);
 export const ROOT = join(dirname(SELF), '..');
@@ -59,18 +61,30 @@ function builtPages(site) {
 }
 
 // The routes of a build: { base, routes: [{ title, path, url, kind, lang }] }, kind one of
-// indexable, noindex and not-found; the title is the path, so a route is found by its address.
-export function routesOf(site, langs = languages()) {
+// indexable, noindex, moved, moved-unlisted and not-found; the title is the path, so a route is found
+// by its address. An address that moved carries `to`, where it leads. A page counts as moved only when
+// data/moved.toml lists it. Beside each moved place stands an address that only looks like it
+// ("/weapon-<missing>/" is not below "/weapon/"): it must stay a plain not-found page.
+export function routesOf(site, langs = languages(), moved = readToml('data/moved.toml').moved) {
   const { base, paths } = sitemapOf(site);
   const others = langs.filter((l) => !isDefault(l));
   const langOf = (path) => others.find((l) => path.startsWith(`/${l}/`)) ?? langs.find(isDefault);
   const listed = new Set(paths);
+  const built = builtPages(site);
+  const left = new Map(pagesOf(moved, langs).map((p) => [p.path, p]));
+  const places = moved.filter((e) => built.some((p) => left.has(p) && p.startsWith(e.from)));
+  const lost = existsSync(join(site, '404.html'));
   const routes = [
     ...paths.map((path) => ({ path, kind: 'indexable' })),
-    ...builtPages(site).filter((p) => !listed.has(p)).map((path) => ({ path, kind: 'noindex' })),
-    ...(existsSync(join(site, '404.html')) ? langs.map((l) => ({ path: `/${isDefault(l) ? '' : `${l}/`}${MISSING}`, kind: 'not-found' })) : []),
+    ...built.filter((p) => !listed.has(p) && !left.has(p)).map((path) => ({ path, kind: 'noindex' })),
+    ...built.filter((p) => !listed.has(p) && left.has(p)).map((path) => ({ ...left.get(path), kind: 'moved' })),
+    ...(lost ? places.flatMap((e) => [
+      { path: e.from + MISSING, to: e.to + MISSING, kind: 'moved-unlisted' },
+      { path: `${e.from.slice(0, -1)}-${MISSING}`, kind: 'not-found' },
+    ]) : []),
+    ...(lost ? langs.map((l) => ({ path: `/${isDefault(l) ? '' : `${l}/`}${MISSING}`, kind: 'not-found' })) : []),
   ];
-  return { base, routes: routes.map((r) => ({ title: r.path, ...r, url: base + r.path.slice(1), lang: langOf(r.path) })) };
+  return { base, routes: routes.map((r) => ({ title: r.path, ...r, url: base + r.path.slice(1), lang: r.lang ?? langOf(r.path) })) };
 }
 
 // What GitHub Pages answers for an address under base, from the built site: the file, a directory's
@@ -129,9 +143,12 @@ export function headOf(html) {
   };
 }
 
+// Whether a route is a page of this site: not the shared 404.html, and not an address that moved.
+export const isPage = (route) => ['indexable', 'noindex'].includes(route.kind);
+
 // The built head of every page route (the not-found routes share 404.html), by path.
 export function headsOf(site, routes) {
-  return Object.fromEntries(routes.filter((r) => r.kind !== 'not-found').map((r) => [r.path, headOf(readHead(join(site, r.path, 'index.html')))]));
+  return Object.fromEntries(routes.filter(isPage).map((r) => [r.path, headOf(readHead(join(site, r.path, 'index.html')))]));
 }
 
 // Width and height of a PNG from its IHDR chunk, or null for anything else.
@@ -144,13 +161,13 @@ export function pngSize(bytes) {
 // How many pages name each og:image (the not-found routes share 404.html and are left out).
 export function cardOwners(routes, heads) {
   const owners = new Map();
-  for (const r of routes.filter((x) => x.kind !== 'not-found')) owners.set(heads[r.path].image, (owners.get(heads[r.path].image) ?? 0) + 1);
+  for (const r of routes.filter(isPage)) owners.set(heads[r.path].image, (owners.get(heads[r.path].image) ?? 0) + 1);
   return owners;
 }
 
 // The pages whose og:image no other page names and is a PNG of 1200x630 the build serves.
 export function ownCards(site, base, routes, heads) {
-  const pages = routes.filter((r) => r.kind !== 'not-found');
+  const pages = routes.filter(isPage);
   const owners = cardOwners(routes, heads);
   return pages.filter((r) => {
     const image = heads[r.path].image;
@@ -249,14 +266,29 @@ export function judgePage(seen, route, { base, heads, owners, home, lost }) {
   return f;
 }
 
+// The query and the fragment every moved address is opened with: the new address must carry both.
+export const CARRIED = '?q=a%20b&n=1#part-2';
+
+// The findings of an address that moved, as the browser saw it: `status` of the old address, `landed`
+// the address a reader with scripts ended on, `plain` the one a reader without scripts did (null for an
+// address nobody listed: only a script can lead that one on).
+export function judgeMoved(seen, route) {
+  const f = [];
+  const want = route.kind === 'moved' ? 200 : 404;
+  if (seen.status !== want) f.push(`HTTP ${seen.status ?? 'no answer'}, not ${want}`);
+  if (seen.landed !== route.to + CARRIED) f.push(`leads to ${seen.landed}, not ${route.to}${CARRIED}`);
+  if (route.kind === 'moved' && seen.plain !== route.to) f.push(`without scripts leads to ${seen.plain}, not ${route.to}`);
+  return f;
+}
+
 // The counts the site shows (data/routes.json): no date, so the file changes only when they do.
 export function counts(site, base, routes, heads) {
   const tally = (key) => Object.fromEntries([...new Set(routes.map((r) => r[key]))].sort().map((k) => [k, routes.filter((r) => r[key] === k).length]));
   return {
     schema: 'korczis-hub-routes/v1',
-    source: 'node scripts/routes.mjs --write, from the built sitemap, the pages it leaves out and 404.html',
+    source: 'node scripts/routes.mjs --write, from the built sitemap, the pages it leaves out, the addresses that moved and 404.html',
     routes: routes.length,
-    pages: routes.filter((r) => r.kind !== 'not-found').length,
+    pages: routes.filter(isPage).length,
     cards: ownCards(site, base, routes, heads).length,
     kinds: tally('kind'),
     languages: tally('lang'),
@@ -321,7 +353,7 @@ export function main(argv, { root = ROOT, list = listTests, langs = languages() 
     return 0;
   }
   if (!opts.check) {
-    for (const r of routes) console.log(`${r.kind.padEnd(9)} ${r.lang} ${r.path}`);
+    for (const r of routes) console.log(`${r.kind.padEnd(14)} ${r.lang} ${r.path}`);
     console.log(`routes: ${summary}`);
     return 0;
   }
