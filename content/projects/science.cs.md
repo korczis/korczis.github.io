@@ -4,7 +4,7 @@ title = "Věda a vizualizace"
 description = "Poctivé přístroje a kreslené algoritmy v prohlížeči: akustika, fyzika, řazení, bludiště, každý údaj změřený."
 template = "category.html"
 weight = 2
-updated = "2026-12-30T22:36:10Z"
+updated = "2026-12-31T02:37:38Z"
 
 [taxonomies]
 tags = ["Věda a vizualizace", "algoglyph", "Prismatic BoxER", "Oscilla", "waveglass"]

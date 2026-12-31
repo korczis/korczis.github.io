@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-30T23:50:54Z",
-  "index": "2026-12-30T23:56:47Z"
+  "snapshot": "2026-12-31T06:57:08Z",
+  "index": "2026-12-31T07:02:59Z"
  },
  "pages": [
   {
@@ -7287,14 +7287,14 @@
    "keywords": [
     "Tomáš Korčák: projekty",
     "korczis",
+    "waveglass",
+    "nette-benchmark",
+    "prismatic-boxer",
     "grand-finale",
     "korczis.github.io",
+    "prismatic-majordomus",
     "oscilla",
-    "algoglyph",
-    "waveglass",
-    "sonic-playground",
-    "u-tygra",
-    "znojemska-trzni-ochrana"
+    "algoglyph"
    ]
   },
   {
@@ -9141,7 +9141,7 @@
    "url": "https://korczis.github.io/cs/work/korczis-github-io/",
    "lang": "cs",
    "title": "korczis.github.io: Web, JavaScript, 2024–2026 · Tomáš Korčák",
-   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 30. prosince 2026.",
+   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 31. prosince 2026.",
    "type": "project",
    "category": "web",
    "og_image": "https://korczis.github.io/og/cs-work-korczis-github-io.png",
@@ -17096,14 +17096,14 @@
    "keywords": [
     "Tomas Korcak projects",
     "korczis",
+    "waveglass",
+    "nette-benchmark",
+    "prismatic-boxer",
     "grand-finale",
     "korczis.github.io",
+    "prismatic-majordomus",
     "oscilla",
-    "algoglyph",
-    "waveglass",
-    "sonic-playground",
-    "u-tygra",
-    "znojemska-trzni-ochrana"
+    "algoglyph"
    ]
   },
   {
@@ -21740,24 +21740,24 @@
  ],
  "repositories": [
   {
-   "name": "grand-finale",
-   "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+   "name": "prismatic-majordomus",
+   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
    "language": "Rust",
-   "category": "security",
-   "page": "https://korczis.github.io/work/grand-finale/",
+   "category": "ai",
+   "page": "https://korczis.github.io/work/prismatic-majordomus/",
    "pages": {
-    "en": "https://korczis.github.io/work/grand-finale/",
-    "cs": "https://korczis.github.io/cs/work/grand-finale/"
+    "en": "https://korczis.github.io/work/prismatic-majordomus/",
+    "cs": "https://korczis.github.io/cs/work/prismatic-majordomus/"
    },
-   "github": "https://github.com/korczis/grand-finale",
+   "github": "https://github.com/korczis/prismatic-majordomus",
    "gitlab": null,
-   "site": "https://ifever.dev/en/",
-   "created": "2026-12-17T21:40:03Z",
-   "active": "2026-12-30T23:49:58Z",
-   "last_commit": "2026-12-30T22:50:36Z",
+   "site": "https://majordomus.dev",
+   "created": "2026-09-03T20:24:57Z",
+   "active": "2026-12-31T05:21:35Z",
+   "last_commit": "2026-12-30T23:35:03Z",
    "period": 12,
    "archive": false,
-   "stars": 0,
+   "stars": 1,
    "supervised": true
   },
   {
@@ -21774,8 +21774,92 @@
    "gitlab": null,
    "site": "https://korczis.github.io/waveglass/",
    "created": "2026-12-13T20:59:22Z",
-   "active": "2026-12-30T22:36:10Z",
-   "last_commit": "2026-12-30T16:49:25Z",
+   "active": "2026-12-31T02:37:38Z",
+   "last_commit": "2026-12-31T02:37:38Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "nette-benchmark",
+   "description": "What does rendering a page on every request cost? Nette measured against bare PHP, Rust, Elixir, a response cache and static files on ten machines. Paper, academy, raw data.",
+   "language": "JavaScript",
+   "category": "web",
+   "page": "https://korczis.github.io/work/nette-benchmark/",
+   "pages": {
+    "en": "https://korczis.github.io/work/nette-benchmark/",
+    "cs": "https://korczis.github.io/cs/work/nette-benchmark/"
+   },
+   "github": "https://github.com/korczis/nette-benchmark",
+   "gitlab": null,
+   "site": "https://korczis.github.io/nette-benchmark/",
+   "created": "2026-12-24T19:11:25Z",
+   "active": "2026-12-31T02:15:45Z",
+   "last_commit": "2026-12-31T02:15:45Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": false
+  },
+  {
+   "name": "prismatic-boxer",
+   "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+   "language": "TypeScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/prismatic-boxer/",
+   "pages": {
+    "en": "https://korczis.github.io/work/prismatic-boxer/",
+    "cs": "https://korczis.github.io/cs/work/prismatic-boxer/"
+   },
+   "github": "https://github.com/korczis/prismatic-boxer",
+   "gitlab": null,
+   "site": "https://korczis.github.io/prismatic-boxer/",
+   "created": "2026-12-06T16:52:20Z",
+   "active": "2026-12-31T01:28:25Z",
+   "last_commit": "2026-12-31T01:28:22Z",
+   "period": 12,
+   "archive": false,
+   "stars": 1,
+   "supervised": true
+  },
+  {
+   "name": "grand-finale",
+   "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+   "language": "Rust",
+   "category": "security",
+   "page": "https://korczis.github.io/work/grand-finale/",
+   "pages": {
+    "en": "https://korczis.github.io/work/grand-finale/",
+    "cs": "https://korczis.github.io/cs/work/grand-finale/"
+   },
+   "github": "https://github.com/korczis/grand-finale",
+   "gitlab": null,
+   "site": "https://ifever.dev/en/",
+   "created": "2026-12-17T21:40:03Z",
+   "active": "2026-12-31T01:09:37Z",
+   "last_commit": "2026-12-31T01:04:50Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "algoglyph",
+   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+   "language": "TypeScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/algoglyph/",
+   "pages": {
+    "en": "https://korczis.github.io/work/algoglyph/",
+    "cs": "https://korczis.github.io/cs/work/algoglyph/"
+   },
+   "github": "https://github.com/korczis/algoglyph",
+   "gitlab": null,
+   "site": "https://korczis.github.io/algoglyph/",
+   "created": "2026-11-11T18:09:38Z",
+   "active": "2026-12-31T00:49:02Z",
+   "last_commit": "2026-12-30T19:28:43Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -21795,8 +21879,8 @@
    "gitlab": null,
    "site": null,
    "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-30T22:19:33Z",
-   "last_commit": "2026-12-30T21:36:23Z",
+   "active": "2026-12-31T00:03:38Z",
+   "last_commit": "2026-12-31T00:00:32Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -21821,48 +21905,6 @@
    "period": 12,
    "archive": false,
    "stars": 2,
-   "supervised": true
-  },
-  {
-   "name": "prismatic-majordomus",
-   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-   "language": "Rust",
-   "category": "ai",
-   "page": "https://korczis.github.io/work/prismatic-majordomus/",
-   "pages": {
-    "en": "https://korczis.github.io/work/prismatic-majordomus/",
-    "cs": "https://korczis.github.io/cs/work/prismatic-majordomus/"
-   },
-   "github": "https://github.com/korczis/prismatic-majordomus",
-   "gitlab": null,
-   "site": "https://majordomus.dev",
-   "created": "2026-09-03T20:24:57Z",
-   "active": "2026-12-30T20:20:14Z",
-   "last_commit": "2026-12-30T06:01:31Z",
-   "period": 12,
-   "archive": false,
-   "stars": 1,
-   "supervised": true
-  },
-  {
-   "name": "algoglyph",
-   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-   "language": "TypeScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/algoglyph/",
-   "pages": {
-    "en": "https://korczis.github.io/work/algoglyph/",
-    "cs": "https://korczis.github.io/cs/work/algoglyph/"
-   },
-   "github": "https://github.com/korczis/algoglyph",
-   "gitlab": null,
-   "site": "https://korczis.github.io/algoglyph/",
-   "created": "2026-11-11T18:09:38Z",
-   "active": "2026-12-30T19:28:43Z",
-   "last_commit": "2026-12-30T19:28:43Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
    "supervised": true
   },
   {
@@ -21965,48 +22007,6 @@
    "created": "2026-06-15T09:04:31Z",
    "active": "2026-12-28T16:49:34Z",
    "last_commit": "2026-12-14T21:08:35Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
-  },
-  {
-   "name": "prismatic-boxer",
-   "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
-   "language": "TypeScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/prismatic-boxer/",
-   "pages": {
-    "en": "https://korczis.github.io/work/prismatic-boxer/",
-    "cs": "https://korczis.github.io/cs/work/prismatic-boxer/"
-   },
-   "github": "https://github.com/korczis/prismatic-boxer",
-   "gitlab": null,
-   "site": "https://korczis.github.io/prismatic-boxer/",
-   "created": "2026-12-06T16:52:20Z",
-   "active": "2026-12-27T18:56:54Z",
-   "last_commit": "2026-12-15T18:12:56Z",
-   "period": 12,
-   "archive": false,
-   "stars": 1,
-   "supervised": true
-  },
-  {
-   "name": "nette-benchmark",
-   "description": "What does rendering a page on every request cost? Nette measured against bare PHP, Rust, Elixir, a response cache and static files on ten machines. Paper, academy, raw data.",
-   "language": "JavaScript",
-   "category": "web",
-   "page": "https://korczis.github.io/work/nette-benchmark/",
-   "pages": {
-    "en": "https://korczis.github.io/work/nette-benchmark/",
-    "cs": "https://korczis.github.io/cs/work/nette-benchmark/"
-   },
-   "github": "https://github.com/korczis/nette-benchmark",
-   "gitlab": null,
-   "site": "https://korczis.github.io/nette-benchmark/",
-   "created": "2026-12-24T19:11:25Z",
-   "active": "2026-12-25T18:57:07Z",
-   "last_commit": "2026-12-25T17:45:28Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -26087,27 +26087,6 @@
    "supervised": false
   },
   {
-   "name": "weapon",
-   "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Its scan command stays inside the agreed scope.",
-   "language": "JavaScript",
-   "category": "security",
-   "page": "https://korczis.github.io/work/weapon/",
-   "pages": {
-    "en": "https://korczis.github.io/work/weapon/",
-    "cs": "https://korczis.github.io/cs/work/weapon/"
-   },
-   "github": "https://github.com/korczis/weapon",
-   "gitlab": null,
-   "site": "https://korczis.github.io/weapon/",
-   "created": "2026-12-25T14:14:42Z",
-   "active": "2026-12-30T23:50:57Z",
-   "last_commit": "2026-12-30T22:16:26Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
    "name": "masscan",
    "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
    "language": "C",
@@ -26121,11 +26100,32 @@
    "gitlab": "https://gitlab.com/korczis/masscan",
    "site": "https://korczis.github.io/masscan/",
    "created": "2014-09-26T00:05:33Z",
-   "active": "2026-12-30T23:22:21Z",
-   "last_commit": "2026-12-30T23:07:25Z",
+   "active": "2026-12-31T04:01:20Z",
+   "last_commit": "2026-12-31T02:35:21Z",
    "period": 12,
    "archive": false,
    "stars": 1,
+   "supervised": true
+  },
+  {
+   "name": "weapon",
+   "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Its scan command stays inside the agreed scope.",
+   "language": "JavaScript",
+   "category": "security",
+   "page": "https://korczis.github.io/work/weapon/",
+   "pages": {
+    "en": "https://korczis.github.io/work/weapon/",
+    "cs": "https://korczis.github.io/cs/work/weapon/"
+   },
+   "github": "https://github.com/korczis/weapon",
+   "gitlab": null,
+   "site": "https://korczis.github.io/weapon/",
+   "created": "2026-12-25T14:14:42Z",
+   "active": "2026-12-31T03:15:39Z",
+   "last_commit": "2026-12-31T02:10:39Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
    "supervised": true
   },
   {
@@ -26246,8 +26246,8 @@
    },
    "path": "native/Cargo.toml",
    "line": 20,
-   "commit": "b608881700f8e984469ba04127ec83ca3ca87dd0",
-   "proof": "https://github.com/korczis/waveglass/blob/b608881700f8e984469ba04127ec83ca3ca87dd0/native/Cargo.toml#L20"
+   "commit": "738719a67de42223bffc37e94164aef44c256373",
+   "proof": "https://github.com/korczis/waveglass/blob/738719a67de42223bffc37e94164aef44c256373/native/Cargo.toml#L20"
   },
   {
    "id": "grand-finale-library-algoglyph",
@@ -26260,8 +26260,8 @@
    },
    "path": "Cargo.toml",
    "line": 23,
-   "commit": "dcd674aa5a36eaff2265db0da0be5a09785accca",
-   "proof": "https://github.com/korczis/grand-finale/blob/dcd674aa5a36eaff2265db0da0be5a09785accca/Cargo.toml#L23"
+   "commit": "f890d4bc3815829e3fbd0cd8534c5036d971dc3c",
+   "proof": "https://github.com/korczis/grand-finale/blob/f890d4bc3815829e3fbd0cd8534c5036d971dc3c/Cargo.toml#L23"
   },
   {
    "id": "sig-service-algoglyph",
@@ -26302,8 +26302,8 @@
    },
    "path": "scripts/algoglyph.mjs",
    "line": 17,
-   "commit": "6e070bb432e0cb558a3a26cf2ffaa9cb1a98e6bb",
-   "proof": "https://github.com/korczis/prismatic-boxer/blob/6e070bb432e0cb558a3a26cf2ffaa9cb1a98e6bb/scripts/algoglyph.mjs#L17"
+   "commit": "5e473b6b8b079055277af0082ef440c6854c6d5d",
+   "proof": "https://github.com/korczis/prismatic-boxer/blob/5e473b6b8b079055277af0082ef440c6854c6d5d/scripts/algoglyph.mjs#L17"
   },
   {
    "id": "prismatic-flipperzero-data-kompendium-epistemicke-anihilace",
@@ -26335,11 +26335,11 @@
   }
  ],
  "counts": {
-  "github": 460,
+  "github": 461,
   "gitlab": 416,
-  "merged": 510,
+  "merged": 511,
   "own": 214,
-  "forks": 250,
+  "forks": 251,
   "mirrors": 37,
   "empty": 3,
   "unmeasured": 0,

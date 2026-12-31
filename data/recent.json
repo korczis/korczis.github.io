@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-recent/v2",
- "generated_at": "2026-12-30T23:56:47Z",
+ "generated_at": "2026-12-31T07:02:59Z",
  "window_days": 1461,
  "periods": [
   {
@@ -18,8 +18,633 @@
  ],
  "archive": 159,
  "rule": "every original repository of data/index.json; a repository is recent when its default branch has a commit in the window, archive otherwise; host activity dates are ignored",
- "asked": 8,
+ "asked": 9,
  "repos": [
+  {
+   "name": "waveglass",
+   "period": 12,
+   "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+   "category": "science",
+   "language": "JavaScript",
+   "created_at": "2026-12-13T20:59:22Z",
+   "pushed_at": "2026-12-31T02:37:38Z",
+   "last_commit": "2026-12-31T02:37:38Z",
+   "last_message": "Merge pull request #183 from korczis/fix/the-page-starts-without-its-radio",
+   "commits": [
+    {
+     "at": "2026-12-31T02:37:38Z",
+     "message": "Merge pull request #183 from korczis/fix/the-page-starts-without-its-radio",
+     "url": "https://github.com/korczis/waveglass/commit/738719a67de42223bffc37e94164aef44c256373"
+    },
+    {
+     "at": "2026-12-31T01:46:37Z",
+     "message": "Merge main (#182, recordings of any length) into fix/the-page-starts-without-its-radio",
+     "url": "https://github.com/korczis/waveglass/commit/361b9a6e56f8676324ea44b81cd4ac5ef2873424"
+    },
+    {
+     "at": "2026-12-31T00:51:37Z",
+     "message": "Merge pull request #182 from korczis/feature/recordings-of-any-length",
+     "url": "https://github.com/korczis/waveglass/commit/db60f1b73fbfde68689e91bafd841dd61c44972b"
+    },
+    {
+     "at": "2026-12-31T00:27:01Z",
+     "message": "test(room): the guest is away before the host's word of the press can reach them",
+     "url": "https://github.com/korczis/waveglass/commit/1f6ba80072d1eb4e11e669e9aa1fdbc32c1c94a5"
+    },
+    {
+     "at": "2026-12-30T22:09:46Z",
+     "message": "fix(share): a Stop and a revoke hold from the click, in every tab they reach, and no tap ends without a word",
+     "url": "https://github.com/korczis/waveglass/commit/7ae6ad4847361c95657fe390677c5a74a7ce558a"
+    },
+    {
+     "at": "2026-12-30T21:23:09Z",
+     "message": "chore(release): the version is 0.4.0",
+     "url": "https://github.com/korczis/waveglass/commit/4ee6225929151efd6e880efb8ec29e23fe13140c"
+    },
+    {
+     "at": "2026-12-30T21:10:42Z",
+     "message": "fix(share): Resume in the other tab frees the buttons though a Stop is still being stored",
+     "url": "https://github.com/korczis/waveglass/commit/94c139f08cc908669b1575e50209fe53308dad95"
+    },
+    {
+     "at": "2026-12-30T20:52:53Z",
+     "message": "merge: the test of a recording without RAW_Data, from #182",
+     "url": "https://github.com/korczis/waveglass/commit/3cb75cb84802db7161caeb7d369222ecd55fa447"
+    },
+    {
+     "at": "2026-12-30T20:44:23Z",
+     "message": "fix(server): a room is opened where it is used, and a page that is not there is tested",
+     "url": "https://github.com/korczis/waveglass/commit/8bc062e540977b95ee80b5fbb51d7bc267429197"
+    },
+    {
+     "at": "2026-12-30T20:20:23Z",
+     "message": "test(recording): a file without RAW_Data is refused by the list of its bursts too",
+     "url": "https://github.com/korczis/waveglass/commit/9e305e2d4a2509d5e1c6c30a789d1bb5558d5a8c"
+    },
+    {
+     "at": "2026-12-30T20:16:05Z",
+     "message": "test(demo): the Worker's program is loaded a second time while its address holds",
+     "url": "https://github.com/korczis/waveglass/commit/eec8746842ba1f6fe9fb360d6309fac34a81ab14"
+    },
+    {
+     "at": "2026-12-30T20:09:06Z",
+     "message": "test(share): a press that is lost, a choice that cannot be stored, a link that keeps its radio",
+     "url": "https://github.com/korczis/waveglass/commit/a6c7edcd0e34d80e75ad95c1f29ee5019f056224"
+    },
+    {
+     "at": "2026-12-30T19:23:34Z",
+     "message": "test(flipper): the page's Worker program is loaded a second time while its address holds",
+     "url": "https://github.com/korczis/waveglass/commit/19fbe3b7561f90695a87679ea6a613a176b96282"
+    },
+    {
+     "at": "2026-12-30T19:16:38Z",
+     "message": "test(share): a device whose owner is not in the room is \"reconnecting\"",
+     "url": "https://github.com/korczis/waveglass/commit/9750d833f8cd85c83be5e4278114f15c360f733d"
+    },
+    {
+     "at": "2026-12-30T18:04:49Z",
+     "message": "fix(ci): the sharing suite runs in the part that has room for it",
+     "url": "https://github.com/korczis/waveglass/commit/74a562a74465fda9b47aa634cdc8f2fcb75a064a"
+    },
+    {
+     "at": "2026-12-30T17:30:24Z",
+     "message": "fix(ui): a link pasted into the page is opened while the page still waits for its radio",
+     "url": "https://github.com/korczis/waveglass/commit/a3f9fe613f1d735aa24e3449d14fad4880861632"
+    },
+    {
+     "at": "2026-12-30T17:00:58Z",
+     "message": "merge: the last word of the recordings tests (#182, e74cca7d)",
+     "url": "https://github.com/korczis/waveglass/commit/cda6a16a0e124218ac2af9fb735099e7e73cbc08"
+    },
+    {
+     "at": "2026-12-30T16:58:51Z",
+     "message": "merge: main with #181 and #179 (b6088817)",
+     "url": "https://github.com/korczis/waveglass/commit/972cbf5697dd6d60c4df2daf71651f5273f589fe"
+    },
+    {
+     "at": "2026-12-30T16:49:25Z",
+     "message": "Merge pull request #179 from korczis/feature/sound-delay-on-main",
+     "url": "https://github.com/korczis/waveglass/commit/b608881700f8e984469ba04127ec83ca3ca87dd0"
+    },
+    {
+     "at": "2026-12-30T16:37:43Z",
+     "message": "test(recordings): the check of the devices' rows leaves out the answer of a file",
+     "url": "https://github.com/korczis/waveglass/commit/e74cca7db56423a2e872913e146bf8825e63b6a0"
+    },
+    {
+     "at": "2026-12-30T16:36:34Z",
+     "message": "merge: the sharing says when a page stops answering (#180, c746e6ce)",
+     "url": "https://github.com/korczis/waveglass/commit/4f7cab2c4a431256076d7d591367234d95d19da2"
+    },
+    {
+     "at": "2026-12-30T16:27:49Z",
+     "message": "test(recordings): the step under a scan opens its page once the scan runs",
+     "url": "https://github.com/korczis/waveglass/commit/9bb4ed68efa7115531427013d6e8b7f3d7d73d54"
+    },
+    {
+     "at": "2026-12-30T16:19:09Z",
+     "message": "Merge pull request #181 from korczis/fix/real-radio-keeps-the-tuning",
+     "url": "https://github.com/korczis/waveglass/commit/3a230939eaa4ac50f719bf28912d25847ddaaea9"
+    },
+    {
+     "at": "2026-12-30T16:17:07Z",
+     "message": "test(share): the link is read once it is the one that is stored",
+     "url": "https://github.com/korczis/waveglass/commit/c746e6cef7b51a5a94a6bdaf5437d1ab9b051757"
+    },
+    {
+     "at": "2026-12-30T16:14:25Z",
+     "message": "merge: a recording of any length is read in pieces (#182, 812de1a8)",
+     "url": "https://github.com/korczis/waveglass/commit/73cb8805286a9767c59e102661db9822f02ac20a"
+    },
+    {
+     "at": "2026-12-30T16:02:40Z",
+     "message": "fix(share): a click takes the device out also where the tab has not heard that it was shared again",
+     "url": "https://github.com/korczis/waveglass/commit/49d9f232cc0cb960ab51c313a01e7b2f5334ffa4"
+    },
+    {
+     "at": "2026-12-30T15:57:48Z",
+     "message": "merge: devices shared with a guest through a room at the gate (#180, 06c6c042)",
+     "url": "https://github.com/korczis/waveglass/commit/d0f6b229bfc298d323023181f0e1672739bb96fe"
+    },
+    {
+     "at": "2026-12-30T15:54:49Z",
+     "message": "fix(share): the page starts without a BroadcastChannel, and a tab that waits says what it knows",
+     "url": "https://github.com/korczis/waveglass/commit/d2d11160ecf7b1773d034e982518427dfa517317"
+    },
+    {
+     "at": "2026-12-30T15:52:50Z",
+     "message": "fix(recordings): the devices panel opens again after a file was read",
+     "url": "https://github.com/korczis/waveglass/commit/812de1a81b921d01b2288a06e898d239c5c25f82"
+    },
+    {
+     "at": "2026-12-30T15:49:30Z",
+     "message": "merge: a real radio is borrowed and given back as it was (#181, 1ef4f3c9)",
+     "url": "https://github.com/korczis/waveglass/commit/9fa5302fb28577b0bedb73c070a90d4124e0e35f"
+    }
+   ],
+   "languages": [
+    {
+     "name": "JavaScript",
+     "share": 59.1
+    },
+    {
+     "name": "Rust",
+     "share": 25.1
+    },
+    {
+     "name": "Lean",
+     "share": 7.1
+    },
+    {
+     "name": "Rhai",
+     "share": 5.9
+    },
+    {
+     "name": "HTML",
+     "share": 2.1
+    },
+    {
+     "name": "CSS",
+     "share": 0.4
+    }
+   ],
+   "readme": "A software-defined radio in your browser: spectrum, waterfall, and a WFM, NFM, AM and SSB receiver with stereo and RDS, shared by every browser, script and agent on your network.",
+   "readme_shared": false,
+   "description_shared": false,
+   "topics": [
+    "echarts",
+    "fm-radio",
+    "hackrf",
+    "mcp",
+    "sdr",
+    "soapysdr",
+    "software-defined-radio",
+    "webaudio"
+   ],
+   "hosts": {
+    "github": "https://github.com/korczis/waveglass"
+   },
+   "site": "https://korczis.github.io/waveglass/",
+   "curated": true,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "nette-benchmark",
+   "period": 12,
+   "description": "What does rendering a page on every request cost? Nette measured against bare PHP, Rust, Elixir, a response cache and static files on ten machines. Paper, academy, raw data.",
+   "category": "web",
+   "language": "JavaScript",
+   "created_at": "2026-12-24T19:11:25Z",
+   "pushed_at": "2026-12-31T02:15:45Z",
+   "last_commit": "2026-12-31T02:15:45Z",
+   "last_message": "Merge pull request #7 from korczis/fix/known-vulnerabilities",
+   "commits": [
+    {
+     "at": "2026-12-31T02:15:45Z",
+     "message": "Merge pull request #7 from korczis/fix/known-vulnerabilities",
+     "url": "https://github.com/korczis/nette-benchmark/commit/dbb726b4e2dcd763cc2845b2a8506b9a8fb5cc57"
+    },
+    {
+     "at": "2026-12-31T01:41:07Z",
+     "message": "Merge pull request #8 from korczis/fix/nette-advisories",
+     "url": "https://github.com/korczis/nette-benchmark/commit/a844d20d869cde1b906d24b83dd44f74fccd17b5"
+    },
+    {
+     "at": "2026-12-31T01:16:09Z",
+     "message": "fix(deps): latte, php-generator and utils without their December advisories",
+     "url": "https://github.com/korczis/nette-benchmark/commit/bf611c4e53c3ef78581b6703a56782584aa4cd92"
+    },
+    {
+     "at": "2026-12-31T00:50:26Z",
+     "message": "Merge pull request #6 from korczis/fix/site-audit",
+     "url": "https://github.com/korczis/nette-benchmark/commit/2fd215c4612edde067a0954c94d95a5e0ffc5e49"
+    },
+    {
+     "at": "2026-12-25T18:56:16Z",
+     "message": "ci: check the Rust and Elixir lockfiles for known vulnerabilities",
+     "url": "https://github.com/korczis/nette-benchmark/commit/bb2d1483bd3ff3a1cf868073ebaec7a6541dc1b8"
+    },
+    {
+     "at": "2026-12-25T17:45:28Z",
+     "message": "Merge pull request #5 from korczis/feat/rust-elixir",
+     "url": "https://github.com/korczis/nette-benchmark/commit/487946f2d2c0ed97916dd772aaf7a3936707a18f"
+    },
+    {
+     "at": "2026-12-25T17:39:21Z",
+     "message": "fix(academy): a shorter title and taller links, as the site audit asked",
+     "url": "https://github.com/korczis/nette-benchmark/commit/e22183bdfe77c545237d7263731f8c2644cc6ece"
+    },
+    {
+     "at": "2026-12-25T17:19:09Z",
+     "message": "feat(results): ten machines measured with Rust and Elixir",
+     "url": "https://github.com/korczis/nette-benchmark/commit/c1d4cf85f13a775316e12f8845ab47c8339f4801"
+    },
+    {
+     "at": "2026-12-25T15:57:08Z",
+     "message": "fix(site): descriptions fit into a search result",
+     "url": "https://github.com/korczis/nette-benchmark/commit/a2409aea646a2350e66bf97b1d627635892c545e"
+    },
+    {
+     "at": "2026-12-25T15:53:54Z",
+     "message": "feat(site): paper, front page and a lesson on what Rust and Elixir change",
+     "url": "https://github.com/korczis/nette-benchmark/commit/ea91be0d0c9396a28e96ad9354c281962213eb0d"
+    },
+    {
+     "at": "2026-12-25T15:53:54Z",
+     "message": "fix(ci): each machine uploads only its own measurement",
+     "url": "https://github.com/korczis/nette-benchmark/commit/46c0a34deac66016fabe2a39b9011685235c5685"
+    },
+    {
+     "at": "2026-12-25T15:53:53Z",
+     "message": "refactor(bench): the extractor is JavaScript, and a test keeps Python out",
+     "url": "https://github.com/korczis/nette-benchmark/commit/9f4f762980c47bc2f8b2a67423cc5c427109fca3"
+    },
+    {
+     "at": "2026-12-25T15:00:51Z",
+     "message": "fix(bench): the template converter refuses Latte that it does not understand",
+     "url": "https://github.com/korczis/nette-benchmark/commit/e2c7bd47e90c16d64a8fb45af932d8642f4e087b"
+    },
+    {
+     "at": "2026-12-25T14:53:33Z",
+     "message": "fix(report): a verdict that a saturated driver could turn over stays undecided",
+     "url": "https://github.com/korczis/nette-benchmark/commit/4eae19b85cf6b694089ce751255c070b69243abc"
+    },
+    {
+     "at": "2026-12-25T13:29:29Z",
+     "message": "feat(results): the results page shows eight arms, and a wrong expected value in a Rust test",
+     "url": "https://github.com/korczis/nette-benchmark/commit/d6b7f9efaab9ab35914fc4c5a1da8d568e85425c"
+    },
+    {
+     "at": "2026-12-25T13:22:55Z",
+     "message": "Merge pull request #4 from korczis/feat/academy",
+     "url": "https://github.com/korczis/nette-benchmark/commit/4e4c33854aa657ad7a6650ad8ebd604e1582a2ec"
+    },
+    {
+     "at": "2026-12-25T13:21:24Z",
+     "message": "Merge pull request #3 from korczis/feat/czech-and-raw-data",
+     "url": "https://github.com/korczis/nette-benchmark/commit/6abbeb36f21467e9b7794674c155bc72c2a0d6ca"
+    },
+    {
+     "at": "2026-12-25T13:15:06Z",
+     "message": "feat(bench): the same pages in Rust and Elixir, a front page for the study, and two proofs",
+     "url": "https://github.com/korczis/nette-benchmark/commit/0ee217aa168d905eccb25913de41407bb9715d68"
+    },
+    {
+     "at": "2026-12-25T12:50:11Z",
+     "message": "feat(academy): six lessons with demos, kept in step with the code and the data",
+     "url": "https://github.com/korczis/nette-benchmark/commit/ac42255bb86fffee171fca078a1c73e379fed29a"
+    },
+    {
+     "at": "2026-12-25T12:18:30Z",
+     "message": "fix(seo): keep every page description within 170 characters, and check it",
+     "url": "https://github.com/korczis/nette-benchmark/commit/b14c6e21fda2e3bd5967324874b7e5014fcc39e5"
+    },
+    {
+     "at": "2026-12-25T12:09:24Z",
+     "message": "fix: what two independent reviews found in the method and the code",
+     "url": "https://github.com/korczis/nette-benchmark/commit/2648583a551d17e3dcd70defc4c6f496f6083880"
+    },
+    {
+     "at": "2026-12-25T11:49:41Z",
+     "message": "Merge the licences into the bilingual version",
+     "url": "https://github.com/korczis/nette-benchmark/commit/3cf658b95d30aa9bc660174bc0e5fa7c934bf042"
+    },
+    {
+     "at": "2026-12-25T11:49:40Z",
+     "message": "ci: check the pages without results in both languages",
+     "url": "https://github.com/korczis/nette-benchmark/commit/4a9b8f261b5d903beb1fe7606643c1f3f2c2578e"
+    },
+    {
+     "at": "2026-12-25T11:22:40Z",
+     "message": "docs: license the code under MIT, the paper and data under CC BY 4.0",
+     "url": "https://github.com/korczis/nette-benchmark/commit/a335dc7692f903e2d05e5bccf3858b2e0915cf3b"
+    },
+    {
+     "at": "2026-12-25T11:12:54Z",
+     "message": "feat: Czech version of every page, every measured run, citation data",
+     "url": "https://github.com/korczis/nette-benchmark/commit/4a44f7e0a085e03fce57de699fd4bdd3a11f4837"
+    },
+    {
+     "at": "2026-12-25T11:03:09Z",
+     "message": "Merge pull request #2 from korczis/feat/results-simulator",
+     "url": "https://github.com/korczis/nette-benchmark/commit/4d107c168f988c26fa33f10c8a3356904226fe17"
+    },
+    {
+     "at": "2026-12-25T10:37:03Z",
+     "message": "feat(results): add a p5.js load simulator and version asset addresses",
+     "url": "https://github.com/korczis/nette-benchmark/commit/8f10fe2b5401fd79337d8b9117ac851f405b0e3a"
+    },
+    {
+     "at": "2026-12-25T10:17:03Z",
+     "message": "Merge pull request #1 from korczis/feat/benchmark-method",
+     "url": "https://github.com/korczis/nette-benchmark/commit/d947a7f82b18d8739189918f042ab12f8ec916e2"
+    },
+    {
+     "at": "2026-12-25T09:52:31Z",
+     "message": "feat(results): publish the controlled measurement and the paper",
+     "url": "https://github.com/korczis/nette-benchmark/commit/f00eba7a251a0a19008821a744b4682f1a38b410"
+    },
+    {
+     "at": "2026-12-25T09:05:26Z",
+     "message": "fix: correct the paper's description of the method and close review findings",
+     "url": "https://github.com/korczis/nette-benchmark/commit/a47ad6e1ad80e56d38e19d246d434fe23ff8f108"
+    }
+   ],
+   "languages": [
+    {
+     "name": "JavaScript",
+     "share": 31.3
+    },
+    {
+     "name": "Latte",
+     "share": 27.5
+    },
+    {
+     "name": "HTML",
+     "share": 18.7
+    },
+    {
+     "name": "PHP",
+     "share": 10.4
+    },
+    {
+     "name": "Rust",
+     "share": 4
+    },
+    {
+     "name": "Elixir",
+     "share": 3.5
+    }
+   ],
+   "readme": "What does rendering a page on every request cost, does an ordinary cache remove that cost, and how much would another runtime change? This repository answers that for a subset of korczis.github.io reimplemented in the Nette framework, with the same pages also rendered in Rust and Elixir. It exists to replace an argument about PHP with a measurement that could have proved its author wrong.",
+   "readme_shared": false,
+   "description_shared": false,
+   "topics": [
+    "benchmark",
+    "elixir",
+    "lean4",
+    "nette",
+    "php",
+    "reproducible-research",
+    "rust",
+    "web-performance"
+   ],
+   "hosts": {
+    "github": "https://github.com/korczis/nette-benchmark"
+   },
+   "site": "https://korczis.github.io/nette-benchmark/",
+   "curated": true,
+   "stars": 0,
+   "supervised": false
+  },
+  {
+   "name": "prismatic-boxer",
+   "period": 12,
+   "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+   "category": "science",
+   "language": "TypeScript",
+   "created_at": "2026-12-06T16:52:20Z",
+   "pushed_at": "2026-12-31T01:28:25Z",
+   "last_commit": "2026-12-31T01:28:22Z",
+   "last_message": "Merge pull request #147 from korczis/chore/fleet-pack-v8",
+   "commits": [
+    {
+     "at": "2026-12-31T01:28:22Z",
+     "message": "Merge pull request #147 from korczis/chore/fleet-pack-v8",
+     "url": "https://github.com/korczis/prismatic-boxer/commit/5e473b6b8b079055277af0082ef440c6854c6d5d"
+    },
+    {
+     "at": "2026-12-16T19:15:53Z",
+     "message": "docs(readme): derive the rule table with fleet pack v8",
+     "url": "https://github.com/korczis/prismatic-boxer/commit/190fe51227b96f3a88ff4b2fc7ae7163c030e3b0"
+    },
+    {
+     "at": "2026-12-16T12:12:27Z",
+     "message": "chore(ai): vendor the owner's fleet pack v8",
+     "url": "https://github.com/korczis/prismatic-boxer/commit/38978d15bb78b6c4e03e16a154afa32ad8b80d10"
+    },
+    {
+     "at": "2026-12-15T18:12:56Z",
+     "message": "Merge pull request #145 from korczis/fix/mesh-no-addresses",
+     "url": "https://github.com/korczis/prismatic-boxer/commit/6e070bb432e0cb558a3a26cf2ffaa9cb1a98e6bb"
+    },
+    {
+     "at": "2026-12-15T15:36:12Z",
+     "message": "Merge branch 'main' into fix/mesh-no-addresses",
+     "url": "https://github.com/korczis/prismatic-boxer/commit/a4506185590cccbc56c4ae1d3bcbe9495766e7bc"
+    },
+    {
+     "at": "2026-12-15T10:37:23Z",
+     "message": "Merge pull request #146 from korczis/dependabot/npm_and_yarn/dev-57c5a3ba59",
+     "url": "https://github.com/korczis/prismatic-boxer/commit/7afc22383b3bdb861c50d5b5dd609bc45bdc1be9"
+    },
+    {
+     "at": "2026-12-15T09:44:19Z",
+     "message": "docs(readme): derive the stack table from the bumped dev group",
+     "url": "https://github.com/korczis/prismatic-boxer/commit/4493ba8a764f62490ca326e3d534d2a88a677c31"
+    },
+    {
+     "at": "2026-12-14T22:48:16Z",
+     "message": "chore(deps-dev): Bump the dev group across 1 directory with 5 updates",
+     "url": "https://github.com/korczis/prismatic-boxer/commit/0ef9fce8292f7adbc62bb1144e2b2b4f6675aa4b"
+    },
+    {
+     "at": "2026-12-14T21:04:43Z",
+     "message": "fix(mesh): publish no address in the mesh declaration",
+     "url": "https://github.com/korczis/prismatic-boxer/commit/dff3a339d5a5b0a3647e82980c9f1cf3b28fa36e"
+    },
+    {
+     "at": "2026-12-14T20:44:45Z",
+     "message": "Merge pull request #144 from korczis/chore/majordomus-update-20261214",
+     "url": "https://github.com/korczis/prismatic-boxer/commit/a9930896982e7f8562f2b9751c7b7f126a702e20"
+    },
+    {
+     "at": "2026-12-14T18:26:47Z",
+     "message": "chore(ai): update the fleet pack to v5",
+     "url": "https://github.com/korczis/prismatic-boxer/commit/b6c3e6a0427b7dbc87f53115e682b6a1f50b71b4"
+    },
+    {
+     "at": "2026-12-13T00:16:59Z",
+     "message": "Merge pull request #142 from korczis/fix/mesh-join",
+     "url": "https://github.com/korczis/prismatic-boxer/commit/8ca3484cbb55df343a6aacc84b9c097875fdc2d9"
+    },
+    {
+     "at": "2026-12-12T22:49:20Z",
+     "message": "fix(mesh): proton joins the mesh",
+     "url": "https://github.com/korczis/prismatic-boxer/commit/d1cd5fa1fb3d3652a36c87c9a5a98a0d66a628c5"
+    },
+    {
+     "at": "2026-12-12T12:24:45Z",
+     "message": "fix(mesh): join the owner's fleet: six machine keys, the hubs and Tailscale",
+     "url": "https://github.com/korczis/prismatic-boxer/commit/a58f5cb33c3ee4ed6fc3602f22c25edddc78c1fe"
+    },
+    {
+     "at": "2026-12-10T07:53:46Z",
+     "message": "Merge pull request #141 from korczis/integrate/train-13",
+     "url": "https://github.com/korczis/prismatic-boxer/commit/727e8c9bb4d319455b219feae38f60ce02b1414a"
+    },
+    {
+     "at": "2026-12-10T05:52:30Z",
+     "message": "Merge remote-tracking branch 'origin/main' into integrate/train-13",
+     "url": "https://github.com/korczis/prismatic-boxer/commit/556a050cc54de04d6feed8b9c6a82e326da93f1f"
+    },
+    {
+     "at": "2026-12-10T05:51:53Z",
+     "message": "Merge pull request #134 from korczis/integrate/train-12",
+     "url": "https://github.com/korczis/prismatic-boxer/commit/eaa247f95ae904781d14ef9b96a25ba4d8a9638f"
+    },
+    {
+     "at": "2026-12-10T05:02:33Z",
+     "message": "fix(news): open every change that made an entry news, not only its first scope's",
+     "url": "https://github.com/korczis/prismatic-boxer/commit/f273efc3effba37fc896decd2116cbb630fec852"
+    },
+    {
+     "at": "2026-12-10T04:14:51Z",
+     "message": "Merge remote-tracking branch 'origin/integrate/train-12' into integrate/train-13",
+     "url": "https://github.com/korczis/prismatic-boxer/commit/9cf00da46a191ff60654e1188bc45905130dd812"
+    },
+    {
+     "at": "2026-12-10T04:14:22Z",
+     "message": "feat(existence): judge api and mcp by the API contract #138 ships",
+     "url": "https://github.com/korczis/prismatic-boxer/commit/a20d954b77c147a9d7c8fbb1bfbfed06fb7b46c3"
+    },
+    {
+     "at": "2026-12-10T04:12:11Z",
+     "message": "fix(train-12): restore #73's slowed-film framing spec, and drop the world gate attributes without a pose",
+     "url": "https://github.com/korczis/prismatic-boxer/commit/2e9330f59f76810110f6c0301dfa573029d376cc"
+    },
+    {
+     "at": "2026-12-10T04:12:00Z",
+     "message": "feat(app): give the API and MCP their own page, #/api",
+     "url": "https://github.com/korczis/prismatic-boxer/commit/733c1b560f03bbe6346d47bb5fd3c7aa2feb7885"
+    },
+    {
+     "at": "2026-12-10T04:11:14Z",
+     "message": "feat(api): name the features each resource serves, in OpenAPI and in MCP",
+     "url": "https://github.com/korczis/prismatic-boxer/commit/503a4bb63aef8458693fb1d8aa588d3b7bbf3395"
+    },
+    {
+     "at": "2026-12-10T04:10:35Z",
+     "message": "fix(gates): read a path as code in the claims gate, not as an accuracy claim",
+     "url": "https://github.com/korczis/prismatic-boxer/commit/efd2133a93285e41e35bfeafd991d59feb56422c"
+    },
+    {
+     "at": "2026-12-10T03:34:27Z",
+     "message": "fix(changelog): find references in the raw words, so an apostrophe stays one",
+     "url": "https://github.com/korczis/prismatic-boxer/commit/0131eb54707e074d3b0426df8fa688a8ad9b0dd1"
+    },
+    {
+     "at": "2026-12-10T03:29:10Z",
+     "message": "Merge remote-tracking branch 'origin/feature/news-from-changelog' into integrate/train-13",
+     "url": "https://github.com/korczis/prismatic-boxer/commit/639e38da45cdf3cb28f4a763eff981d01a137a98"
+    },
+    {
+     "at": "2026-12-10T03:27:13Z",
+     "message": "Merge remote-tracking branch 'origin/feature/api-mcp' into integrate/train-13",
+     "url": "https://github.com/korczis/prismatic-boxer/commit/425f46c16111ff13ee8af07d8ff705f846b35c9a"
+    },
+    {
+     "at": "2026-12-10T03:23:40Z",
+     "message": "Merge remote-tracking branch 'origin/feature/existence-matrix' into integrate/train-13",
+     "url": "https://github.com/korczis/prismatic-boxer/commit/b819a1a4854cd4cb650762655e2d6119f9c1afa8"
+    },
+    {
+     "at": "2026-12-10T03:04:50Z",
+     "message": "fix(landing): mark the landing's section links data-section, not the shell's data-nav",
+     "url": "https://github.com/korczis/prismatic-boxer/commit/cd95fbc9c154e9e6bb9a6989c11f1c84d876fe28"
+    },
+    {
+     "at": "2026-12-10T01:54:35Z",
+     "message": "fix(projekt): let the existence filters and cells wrap below xl",
+     "url": "https://github.com/korczis/prismatic-boxer/commit/4ee9d0858c0e599958b605eaccafdca6bc7a6c17"
+    }
+   ],
+   "languages": [
+    {
+     "name": "TypeScript",
+     "share": 85
+    },
+    {
+     "name": "JavaScript",
+     "share": 10.1
+    },
+    {
+     "name": "Rust",
+     "share": 3.4
+    },
+    {
+     "name": "Rhai",
+     "share": 0.6
+    },
+    {
+     "name": "HTML",
+     "share": 0.5
+    },
+    {
+     "name": "CSS",
+     "share": 0.3
+    }
+   ],
+   "readme": "Box + ER. An emergency room for your technique. You walk in, the camera does the triage. It recognises what you are doing (arm circles, push-ups, squats, lunges, jumping jacks, a plank, shadowboxing), counts it, and names what is wrong while you are still doing it. The phone leans on a bottle, the gloves stay on, and the journal holds only what was measured.",
+   "readme_shared": false,
+   "description_shared": false,
+   "topics": [
+    "boxing",
+    "fitness",
+    "github-pages",
+    "mediapipe",
+    "pose-estimation",
+    "typescript"
+   ],
+   "hosts": {
+    "github": "https://github.com/korczis/prismatic-boxer"
+   },
+   "site": "https://korczis.github.io/prismatic-boxer/",
+   "curated": true,
+   "stars": 1,
+   "supervised": true
+  },
   {
    "name": "grand-finale",
    "period": 12,
@@ -27,10 +652,20 @@
    "category": "security",
    "language": "Rust",
    "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2026-12-30T23:49:58Z",
-   "last_commit": "2026-12-30T22:50:36Z",
-   "last_message": "Merge pull request #207 from korczis/feature/quorum-train-20261230",
+   "pushed_at": "2026-12-31T01:09:37Z",
+   "last_commit": "2026-12-31T01:04:50Z",
+   "last_message": "Merge pull request #210 from korczis/fix/wrong-key-needs-a-key",
    "commits": [
+    {
+     "at": "2026-12-31T01:04:50Z",
+     "message": "Merge pull request #210 from korczis/fix/wrong-key-needs-a-key",
+     "url": "https://github.com/korczis/grand-finale/commit/f890d4bc3815829e3fbd0cd8534c5036d971dc3c"
+    },
+    {
+     "at": "2026-12-30T23:48:32Z",
+     "message": "test(engine): a wrong key on a code channel is refused in a fixed test, not by a random draw (I0513)",
+     "url": "https://github.com/korczis/grand-finale/commit/0f384ff95eaae7aba41cc910b044ca41f811d65b"
+    },
     {
      "at": "2026-12-30T22:50:36Z",
      "message": "Merge pull request #207 from korczis/feature/quorum-train-20261230",
@@ -170,16 +805,6 @@
      "at": "2026-12-27T01:38:07Z",
      "message": "test(bench): a trial by a signature is measured as the page runs it (I0512)",
      "url": "https://github.com/korczis/grand-finale/commit/8e1b8793d920e3d42297703def94162e1000582f"
-    },
-    {
-     "at": "2026-12-26T23:51:40Z",
-     "message": "fix(ci): the list of gaps is compared with the commit a change starts from (I0513)",
-     "url": "https://github.com/korczis/grand-finale/commit/2bc128e6155e6dc1b005653e497898497edabffb"
-    },
-    {
-     "at": "2026-12-26T23:29:00Z",
-     "message": "Merge remote-tracking branch 'origin/main' into feature/connector-trials-by-signature",
-     "url": "https://github.com/korczis/grand-finale/commit/fc00a3f9691e7d3838ec5ab9f39a3f43752f9755"
     }
    ],
    "languages": [
@@ -232,10 +857,15 @@
    "category": "web",
    "language": "JavaScript",
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-30T22:19:33Z",
-   "last_commit": "2026-12-30T21:36:23Z",
-   "last_message": "Merge pull request #136 from korczis/docs/a-tag-is-never-moved",
+   "pushed_at": "2026-12-31T00:03:38Z",
+   "last_commit": "2026-12-31T00:00:32Z",
+   "last_message": "chore(data): refresh the snapshot and the index",
    "commits": [
+    {
+     "at": "2026-12-31T00:00:32Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/a10853e72a51733303cdda51e0429dfb89c2cbb6"
+    },
     {
      "at": "2026-12-30T21:36:23Z",
      "message": "Merge pull request #136 from korczis/docs/a-tag-is-never-moved",
@@ -380,11 +1010,6 @@
      "at": "2026-12-29T13:53:59Z",
      "message": "chore(data): refresh the snapshot and the index",
      "url": "https://github.com/korczis/korczis.github.io/commit/8c680beaa221f314025a9e30215cbb2a708c60bc"
-    },
-    {
-     "at": "2026-12-29T04:53:04Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/2c332be43c76a2761629573e444ae1c04dc84c35"
     }
    ],
    "languages": [
@@ -438,6 +1063,226 @@
    "site": null,
    "curated": false,
    "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "prismatic-majordomus",
+   "period": 12,
+   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+   "category": "ai",
+   "language": "Rust",
+   "created_at": "2026-09-03T20:24:57Z",
+   "pushed_at": "2026-12-31T05:21:35Z",
+   "last_commit": "2026-12-30T23:35:03Z",
+   "last_message": "fix(test): a case that stops early on a stock Mac says it was skipped",
+   "commits": [
+    {
+     "at": "2026-12-30T23:35:03Z",
+     "message": "fix(test): a case that stops early on a stock Mac says it was skipped",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/48fefdb71a8e1160724cb4c1c029b8e96c079bb6"
+    },
+    {
+     "at": "2026-12-30T16:53:23Z",
+     "message": "fix(hooks): the linter is told who reads MJ_IN_HOOK",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/fca623c97b23f836f25ae29ac44695cc55d5fb61"
+    },
+    {
+     "at": "2026-12-30T12:33:08Z",
+     "message": "chore(derive): observe the head",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/aea496062fc7375edaa165456ebfca4e89dba22c"
+    },
+    {
+     "at": "2026-12-30T11:35:21Z",
+     "message": "merge: the parts of another repository's builds are reclaimed",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/1fee1bf036045d0957a2dee252c601c8778664ec"
+    },
+    {
+     "at": "2026-12-30T11:35:18Z",
+     "message": "merge: the macOS cases pass on a stock Mac",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/7a3e890ff6dba290f0a1529faf81685cfaa97c7a"
+    },
+    {
+     "at": "2026-12-30T11:35:16Z",
+     "message": "merge: a version nobody is assigned to raise stops",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/aa051634a82bd48186688eee33038dcdfc96c2e5"
+    },
+    {
+     "at": "2026-12-30T11:35:14Z",
+     "message": "merge: a provider hook never ends as 2, and says why it failed",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/02a44d95cb9a8ecc15fffa27e9e307a13340a112"
+    },
+    {
+     "at": "2026-12-30T09:18:35Z",
+     "message": "fix(plan): a plan command no longer takes minutes on a Mac (I5385)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/3d939d4b544763f624ccaeca0f36a21214fe18e3"
+    },
+    {
+     "at": "2026-12-30T06:55:31Z",
+     "message": "fix(test): the nightly macOS cases pass on a stock Mac (I5385)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/e8981b4958600a6cc16beae1eee4d22767e0dd3b"
+    },
+    {
+     "at": "2026-12-30T06:07:12Z",
+     "message": "docs(knowledge): a version nobody is assigned to raise stops",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/52523322588653c2d7ffe97866aeceb84467bbdd"
+    },
+    {
+     "at": "2026-12-30T06:01:31Z",
+     "message": "test(ci): the build job runs on the Ubuntu of the mesh lab image",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/aefe563c87e280c8bec562757511904811ae2c96"
+    },
+    {
+     "at": "2026-12-30T04:13:30Z",
+     "message": "fix(plan): two issue scopes name the case they add, not the whole suite",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/131cce9de58ea51f27e3eabdb84965b712bd5d6a"
+    },
+    {
+     "at": "2026-12-30T03:45:03Z",
+     "message": "test(reap): case 5396 writes its non-ASCII crate name as escapes (I5413)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/c046025a6d58dd09e74b5fb449f7edada2b5417e"
+    },
+    {
+     "at": "2026-12-30T03:20:41Z",
+     "message": "fix(capture): a provider hook never ends as 2, and says why it failed",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/7c10792c8099ab2e3fc48f2363da2094ec577498"
+    },
+    {
+     "at": "2026-12-30T02:54:06Z",
+     "message": "chore(derive): observe the head",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/7d39f1811b3aca1278b42f9fc9df8ecb517a1938"
+    },
+    {
+     "at": "2026-12-30T02:20:31Z",
+     "message": "fix(reap): the parts sweep sorts manifests in one order on every machine (I5413)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/9aacb5bd6cd0a711df87b7c4c34a78511593ccba"
+    },
+    {
+     "at": "2026-12-30T01:50:15Z",
+     "message": "fix(ci): backlog-check knows the reaper's guarded parts removal and refuses any wider one (I5413)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/de3a9b86677e196b5ffa56a44a77e8deb6bb7495"
+    },
+    {
+     "at": "2026-12-30T01:46:18Z",
+     "message": "merge: ten members into one top, derived once (I5162 I5167 I5223 I5242 I5243)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/8c62f04739625e25db0528c29c3022796c3bcf39"
+    },
+    {
+     "at": "2026-12-30T01:06:48Z",
+     "message": "merge: fix/I5223-an-at-finish-refusal-names-its-reason into the combined top on d523ca7568",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/49ddeabc9a20aeee41f8d3e89a4bef12d654800f"
+    },
+    {
+     "at": "2026-12-30T01:06:42Z",
+     "message": "merge: feature/I5242-a-public-surface-declares-its-gates into the combined top on d523ca7568",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/17eda1b91d3ba8f480c93b25485702bf7b4d4605"
+    },
+    {
+     "at": "2026-12-30T01:06:36Z",
+     "message": "merge: fix/I5167-only-the-release-deploy-holds-the-path into the combined top on d523ca7568",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/2bb25efd9aff875316e062c81293f90f40f77e84"
+    },
+    {
+     "at": "2026-12-30T01:06:32Z",
+     "message": "merge: fix/I5162-no-lock-trusts-mkdirs-exit-status into the combined top on d523ca7568",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/28f607fd9e7f5e221cd48497357b0c8bea2cb951"
+    },
+    {
+     "at": "2026-12-30T01:06:28Z",
+     "message": "merge: feature/I5243-the-fleet-pack-ships-pinned-tools into the combined top on d523ca7568",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/57314b6348ada4ada596c62c045e2ea764bbf3df"
+    },
+    {
+     "at": "2026-12-30T01:06:24Z",
+     "message": "Merge #3587 (fix/build-pins-ubuntu-24.04) into the combined top on d523ca7568",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/1d98d0dc9d52ad76dc2b9876af78230fb7a20602"
+    },
+    {
+     "at": "2026-12-30T01:06:24Z",
+     "message": "Merge #3637 (fix/audit) into the combined top on d523ca7568",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/eeb2c1c02627c31b5129e3cc46473f5e9d8adb42"
+    },
+    {
+     "at": "2026-12-30T01:06:24Z",
+     "message": "Merge #3815 (fix/restore-pr-metadata) into the combined top on d523ca7568",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/aedc946ef7ea1318aabae86f580d8fb31230bc70"
+    },
+    {
+     "at": "2026-12-30T01:06:22Z",
+     "message": "Merge #3814 (fix/rebase-I5275) into the combined top on d523ca7568",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/040f6f8b51f26bf9ee15c57165c8120bb9b4c9bc"
+    },
+    {
+     "at": "2026-12-30T01:06:21Z",
+     "message": "Merge #3813 (fix/evolve-integration-lessons) into the combined top on d523ca7568",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/71f94de93da1a7df22c0fbbbd136748329cc90d5"
+    },
+    {
+     "at": "2026-12-30T00:39:33Z",
+     "message": "feat(reap): reclaim incremental state and coverage builds of any repository (I5413)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/eaca77e9a91ab93a148f75d79ccc091e74b905bc"
+    },
+    {
+     "at": "2026-12-26T17:34:00Z",
+     "message": "Merge master into fix/audit with its derived artifacts regenerated",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/6426bc16a9243d13100c723378f123af961c19e5"
+    }
+   ],
+   "languages": [
+    {
+     "name": "Rust",
+     "share": 61.2
+    },
+    {
+     "name": "Shell",
+     "share": 29.4
+    },
+    {
+     "name": "JavaScript",
+     "share": 4.2
+    },
+    {
+     "name": "HTML",
+     "share": 3.5
+    },
+    {
+     "name": "CSS",
+     "share": 0.6
+    },
+    {
+     "name": "Python",
+     "share": 0.4
+    }
+   ],
+   "readme": "Your AI agents say the work is done. Majordomus makes them prove it.",
+   "readme_shared": false,
+   "description_shared": false,
+   "topics": [
+    "agentic-ai",
+    "ai",
+    "ai-agents",
+    "ai-governance",
+    "claude-code",
+    "cli",
+    "codex",
+    "continuous-integration",
+    "developer-tools",
+    "devops",
+    "gemini",
+    "llm",
+    "llmops",
+    "mcp",
+    "mermaid",
+    "model-context-protocol",
+    "multi-agent",
+    "policy-as-code",
+    "rust"
+   ],
+   "hosts": {
+    "github": "https://github.com/korczis/prismatic-majordomus"
+   },
+   "site": "https://majordomus.dev",
+   "curated": true,
+   "stars": 1,
    "supervised": true
   },
   {
@@ -653,7 +1498,7 @@
    "category": "science",
    "language": "TypeScript",
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-30T19:28:43Z",
+   "pushed_at": "2026-12-31T00:49:02Z",
    "last_commit": "2026-12-30T19:28:43Z",
    "last_message": "Merge pull request #192 from korczis/feature/dsp-mode-s-replies",
    "commits": [
@@ -855,215 +1700,6 @@
     "github": "https://github.com/korczis/algoglyph"
    },
    "site": "https://korczis.github.io/algoglyph/",
-   "curated": true,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "waveglass",
-   "period": 12,
-   "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-   "category": "science",
-   "language": "JavaScript",
-   "created_at": "2026-12-13T20:59:22Z",
-   "pushed_at": "2026-12-30T22:36:10Z",
-   "last_commit": "2026-12-30T16:49:25Z",
-   "last_message": "Merge pull request #179 from korczis/feature/sound-delay-on-main",
-   "commits": [
-    {
-     "at": "2026-12-30T16:49:25Z",
-     "message": "Merge pull request #179 from korczis/feature/sound-delay-on-main",
-     "url": "https://github.com/korczis/waveglass/commit/b608881700f8e984469ba04127ec83ca3ca87dd0"
-    },
-    {
-     "at": "2026-12-30T16:19:09Z",
-     "message": "Merge pull request #181 from korczis/fix/real-radio-keeps-the-tuning",
-     "url": "https://github.com/korczis/waveglass/commit/3a230939eaa4ac50f719bf28912d25847ddaaea9"
-    },
-    {
-     "at": "2026-12-30T12:37:02Z",
-     "message": "Merge pull request #178 from korczis/fix/a-cut-page-is-not-a-verdict",
-     "url": "https://github.com/korczis/waveglass/commit/8e1e28ae40c741516a1db166d7d9376c5dfcf13f"
-    },
-    {
-     "at": "2026-12-30T11:56:34Z",
-     "message": "merge: the recorder of coverage lets the pages go",
-     "url": "https://github.com/korczis/waveglass/commit/658f1a82a4b39d170dae58804d51d9d55830c79d"
-    },
-    {
-     "at": "2026-12-30T11:35:44Z",
-     "message": "test(dsp): fifty starts of the receiver leave no Worker and no instance behind",
-     "url": "https://github.com/korczis/waveglass/commit/42d32fd7efbaee86c62785d40734e0c6ce0f03a2"
-    },
-    {
-     "at": "2026-12-30T11:12:38Z",
-     "message": "fix(rules): the radios of a page share one interpreter",
-     "url": "https://github.com/korczis/waveglass/commit/5c1bf77269f2d4407a7d49c47f6cdce15a5190e7"
-    },
-    {
-     "at": "2026-12-30T11:06:00Z",
-     "message": "fix(test): the same tuning sent again is a person's in the words too, and the owner's memory of the channel is said to go",
-     "url": "https://github.com/korczis/waveglass/commit/1ef4f3c9a38761ed31436e2bf4a84fb7c0828f24"
-    },
-    {
-     "at": "2026-12-30T11:01:53Z",
-     "message": "fix(test): the recorder of coverage lets go of the pages a suite has left",
-     "url": "https://github.com/korczis/waveglass/commit/6d43839875b13cb105ab7586d5e277621d36cf50"
-    },
-    {
-     "at": "2026-12-30T10:43:29Z",
-     "message": "fix(ui): the radio of a link is called though the simulated one of the page does not load",
-     "url": "https://github.com/korczis/waveglass/commit/941398fefdf9361e46faf0499037b84671acec3d"
-    },
-    {
-     "at": "2026-12-30T10:01:58Z",
-     "message": "fix(test): the real-radio suite looks at the correction without looking at the whole status",
-     "url": "https://github.com/korczis/waveglass/commit/8d9adc190371f614de77dceb411c29f5a4bb0b31"
-    },
-    {
-     "at": "2026-12-30T09:10:39Z",
-     "message": "merge: main with #177",
-     "url": "https://github.com/korczis/waveglass/commit/6f3e5ce40ac38aeeb785c2cfca23b05b5ee6f9a0"
-    },
-    {
-     "at": "2026-12-30T09:07:29Z",
-     "message": "fix(quotes): a page that breaks off is no verdict on what it lacks",
-     "url": "https://github.com/korczis/waveglass/commit/1087da43e617a0fa9d4384348d80e50254bc7e64"
-    },
-    {
-     "at": "2026-12-30T09:06:48Z",
-     "message": "merge: main with the correction of the crystal (#177) into the real-radio suite",
-     "url": "https://github.com/korczis/waveglass/commit/a221bc1dc85e7ef6635a9962e240052bb53ca474"
-    },
-    {
-     "at": "2026-12-30T09:04:47Z",
-     "message": "test(e2e): the delay is changed while sound plays, and the last sound is timed",
-     "url": "https://github.com/korczis/waveglass/commit/c7909cc849a99f4230b4c26359fa89878257f285"
-    },
-    {
-     "at": "2026-12-30T09:03:53Z",
-     "message": "Merge pull request #177 from korczis/feature/one-correction-for-the-crystal",
-     "url": "https://github.com/korczis/waveglass/commit/22530fe3f19fec97a34eac24de5efacbfc6c4f42"
-    },
-    {
-     "at": "2026-12-30T08:54:15Z",
-     "message": "perf(test): the real-radio suite judges in half the processor time, and names a correction that is not back",
-     "url": "https://github.com/korczis/waveglass/commit/4bb39f968398f7d155bfd8985727d3274acbc9f2"
-    },
-    {
-     "at": "2026-12-30T08:41:44Z",
-     "message": "fix(test): the correction a program learns is nobody's tuning, and a person's right after a start is theirs",
-     "url": "https://github.com/korczis/waveglass/commit/45abad35f2008a67dcad5b681c1c37350c637e10"
-    },
-    {
-     "at": "2026-12-30T07:17:30Z",
-     "message": "test(e2e): every delay is chosen in the browser, and both engines end and change after a retune",
-     "url": "https://github.com/korczis/waveglass/commit/e3737f4406a513027630a5b882d9c885e8524152"
-    },
-    {
-     "at": "2026-12-30T07:13:46Z",
-     "message": "test(ui): an operation is left only when what it holds has been drawn",
-     "url": "https://github.com/korczis/waveglass/commit/c62df00cc11714a47ebc359675b751be46fcf4c4"
-    },
-    {
-     "at": "2026-12-30T07:01:56Z",
-     "message": "merge: #177, whose entity suite keeps its page in front",
-     "url": "https://github.com/korczis/waveglass/commit/faa682a87a7f9831cb8481800ca32dc78a1e0c1b"
-    },
-    {
-     "at": "2026-12-30T06:28:15Z",
-     "message": "fix(test): sound that arrives is asked whether it is a station's, and one station sets no clock",
-     "url": "https://github.com/korczis/waveglass/commit/ff5db015458094170a54fdfbf4dc4e6cdfd036ba"
-    },
-    {
-     "at": "2026-12-30T06:22:04Z",
-     "message": "test(ui): a link a script makes to save a file and takes away is no control",
-     "url": "https://github.com/korczis/waveglass/commit/cb5765411dadaa922b52a33012a433a496284f4b"
-    },
-    {
-     "at": "2026-12-30T06:16:50Z",
-     "message": "test(audio): another depth chosen while only silence waits",
-     "url": "https://github.com/korczis/waveglass/commit/f6158ad842efc988f281e6bd46ecd198154641b5"
-    },
-    {
-     "at": "2026-12-30T06:03:02Z",
-     "message": "test(ui): Swagger's controls are used with one operation open at a time",
-     "url": "https://github.com/korczis/waveglass/commit/8d177a8ace99fe31746c463a62b2bba3a0a8e79d"
-    },
-    {
-     "at": "2026-12-30T05:50:10Z",
-     "message": "test(ui): every kind of control Swagger UI draws is used by a test",
-     "url": "https://github.com/korczis/waveglass/commit/ef62f5bcd9a356954dc0e0e0af92de1c63bc947c"
-    },
-    {
-     "at": "2026-12-30T05:38:04Z",
-     "message": "fix(site): the navbar keeps its search field's room beside the new API link",
-     "url": "https://github.com/korczis/waveglass/commit/4956cf2492429d6bb6bca182741769cd712ce47a"
-    },
-    {
-     "at": "2026-12-30T05:10:57Z",
-     "message": "fix(audio): a second choice of the delay, and one just after a retune, do not click",
-     "url": "https://github.com/korczis/waveglass/commit/fa1935146b3250faacf1af395ed7af2d00739834"
-    },
-    {
-     "at": "2026-12-30T04:43:01Z",
-     "message": "fix(test): the entity suite keeps its page in front, and measures the figures it draws",
-     "url": "https://github.com/korczis/waveglass/commit/db531afb53bb4dcf6d5825e139fe6f1adde3b6fd"
-    },
-    {
-     "at": "2026-12-30T04:15:09Z",
-     "message": "feat(sound): the listener chooses how far the sound runs behind",
-     "url": "https://github.com/korczis/waveglass/commit/661d322119b7687ff99607daa7d1f3edd74080a1"
-    },
-    {
-     "at": "2026-12-30T03:59:10Z",
-     "message": "merge: #177, with the benchmarks judged by the processor's time",
-     "url": "https://github.com/korczis/waveglass/commit/86af8ed7f9655a9bb03ceb03b1add3f9b4a03556"
-    }
-   ],
-   "languages": [
-    {
-     "name": "JavaScript",
-     "share": 57.6
-    },
-    {
-     "name": "Rust",
-     "share": 26.1
-    },
-    {
-     "name": "Lean",
-     "share": 7.1
-    },
-    {
-     "name": "Rhai",
-     "share": 6.3
-    },
-    {
-     "name": "HTML",
-     "share": 2.1
-    },
-    {
-     "name": "CSS",
-     "share": 0.5
-    }
-   ],
-   "readme": "A software-defined radio in your browser: spectrum, waterfall, and a WFM, NFM, AM and SSB receiver with stereo and RDS, shared by every browser, script and agent on your network.",
-   "readme_shared": false,
-   "description_shared": false,
-   "topics": [
-    "echarts",
-    "fm-radio",
-    "hackrf",
-    "mcp",
-    "sdr",
-    "soapysdr",
-    "software-defined-radio",
-    "webaudio"
-   ],
-   "hosts": {
-    "github": "https://github.com/korczis/waveglass"
-   },
-   "site": "https://korczis.github.io/waveglass/",
    "curated": true,
    "stars": 0,
    "supervised": true
@@ -1854,435 +2490,6 @@
    "supervised": false
   },
   {
-   "name": "prismatic-majordomus",
-   "period": 12,
-   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-   "category": "ai",
-   "language": "Rust",
-   "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-30T20:20:14Z",
-   "last_commit": "2026-12-30T06:01:31Z",
-   "last_message": "test(ci): the build job runs on the Ubuntu of the mesh lab image",
-   "commits": [
-    {
-     "at": "2026-12-30T06:01:31Z",
-     "message": "test(ci): the build job runs on the Ubuntu of the mesh lab image",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/aefe563c87e280c8bec562757511904811ae2c96"
-    },
-    {
-     "at": "2026-12-30T04:13:30Z",
-     "message": "fix(plan): two issue scopes name the case they add, not the whole suite",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/131cce9de58ea51f27e3eabdb84965b712bd5d6a"
-    },
-    {
-     "at": "2026-12-30T02:54:06Z",
-     "message": "chore(derive): observe the head",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/7d39f1811b3aca1278b42f9fc9df8ecb517a1938"
-    },
-    {
-     "at": "2026-12-30T01:46:18Z",
-     "message": "merge: ten members into one top, derived once (I5162 I5167 I5223 I5242 I5243)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/8c62f04739625e25db0528c29c3022796c3bcf39"
-    },
-    {
-     "at": "2026-12-30T01:06:48Z",
-     "message": "merge: fix/I5223-an-at-finish-refusal-names-its-reason into the combined top on d523ca7568",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/49ddeabc9a20aeee41f8d3e89a4bef12d654800f"
-    },
-    {
-     "at": "2026-12-30T01:06:42Z",
-     "message": "merge: feature/I5242-a-public-surface-declares-its-gates into the combined top on d523ca7568",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/17eda1b91d3ba8f480c93b25485702bf7b4d4605"
-    },
-    {
-     "at": "2026-12-30T01:06:36Z",
-     "message": "merge: fix/I5167-only-the-release-deploy-holds-the-path into the combined top on d523ca7568",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/2bb25efd9aff875316e062c81293f90f40f77e84"
-    },
-    {
-     "at": "2026-12-30T01:06:32Z",
-     "message": "merge: fix/I5162-no-lock-trusts-mkdirs-exit-status into the combined top on d523ca7568",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/28f607fd9e7f5e221cd48497357b0c8bea2cb951"
-    },
-    {
-     "at": "2026-12-30T01:06:28Z",
-     "message": "merge: feature/I5243-the-fleet-pack-ships-pinned-tools into the combined top on d523ca7568",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/57314b6348ada4ada596c62c045e2ea764bbf3df"
-    },
-    {
-     "at": "2026-12-30T01:06:24Z",
-     "message": "Merge #3587 (fix/build-pins-ubuntu-24.04) into the combined top on d523ca7568",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/1d98d0dc9d52ad76dc2b9876af78230fb7a20602"
-    },
-    {
-     "at": "2026-12-30T01:06:24Z",
-     "message": "Merge #3637 (fix/audit) into the combined top on d523ca7568",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/eeb2c1c02627c31b5129e3cc46473f5e9d8adb42"
-    },
-    {
-     "at": "2026-12-30T01:06:24Z",
-     "message": "Merge #3815 (fix/restore-pr-metadata) into the combined top on d523ca7568",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/aedc946ef7ea1318aabae86f580d8fb31230bc70"
-    },
-    {
-     "at": "2026-12-30T01:06:22Z",
-     "message": "Merge #3814 (fix/rebase-I5275) into the combined top on d523ca7568",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/040f6f8b51f26bf9ee15c57165c8120bb9b4c9bc"
-    },
-    {
-     "at": "2026-12-30T01:06:21Z",
-     "message": "Merge #3813 (fix/evolve-integration-lessons) into the combined top on d523ca7568",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/71f94de93da1a7df22c0fbbbd136748329cc90d5"
-    },
-    {
-     "at": "2026-12-26T17:34:00Z",
-     "message": "Merge master into fix/audit with its derived artifacts regenerated",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/6426bc16a9243d13100c723378f123af961c19e5"
-    },
-    {
-     "at": "2026-12-26T15:17:18Z",
-     "message": "fix(ci): build the trunk reader without restoring a cached executable (I3970)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/109b45b7defc16601cfddce6a64a08f5af9fb622"
-    },
-    {
-     "at": "2026-12-26T14:52:38Z",
-     "message": "fix(site): keep stale series out of builds with --no-trends (I5275)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/22e4bdb6811dce306f1d33bf971047e4554dff77"
-    },
-    {
-     "at": "2026-12-26T14:42:15Z",
-     "message": "docs(knowledge): verify complete replays and prospective merges before landing",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/0ed2a0d0893725306a6d79bec3e242fb04568932"
-    },
-    {
-     "at": "2026-12-26T13:06:57Z",
-     "message": "chore(derive): refresh the site and plan after rebasing the manual deploy fix (I5275)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/bcff35301145fe18e8e89bf270408d13c5d58631"
-    },
-    {
-     "at": "2026-12-26T12:57:25Z",
-     "message": "fix(ci): build the plan reader before projecting pull request metadata (I3970)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/1ca241dda90034166ef02bb7c4f3bfce2aec9795"
-    },
-    {
-     "at": "2026-12-26T12:21:52Z",
-     "message": "chore(derive): the plan page of I5275 (I5275)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/1e81081d8b87eb1bc17de18a7025c8216f32b308"
-    },
-    {
-     "at": "2026-12-26T12:21:52Z",
-     "message": "fix(site): a hand deploy publishes every chart, and an anchor clears the header (I5275)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/6bd0d7cf7d0bf96ba07aa34514c29ca228917bdf"
-    },
-    {
-     "at": "2026-12-25T04:06:51Z",
-     "message": "fix(ci): the audit plan asks the executable guard, and a fork guard reads as a planned runner",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/d523ca7568f2b6f2f1e2db4caceba405ae2fdb7a"
-    },
-    {
-     "at": "2026-12-25T03:38:20Z",
-     "message": "chore(derive): observe the merge",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/77dee8d216b7de1d950d5498830fc3ced20ed6ed"
-    },
-    {
-     "at": "2026-12-25T03:17:27Z",
-     "message": "merge: the nightly macOS and bench jobs, cut into parts that can finish",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/e2713c20744b4710179936ae911d73cdea450f69"
-    },
-    {
-     "at": "2026-12-25T02:49:15Z",
-     "message": "fix(ci): the dev build keeps line tables only, and slow hosts fail no test",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/782fd30baf8efbe3c698983a78747d8dbb033218"
-    },
-    {
-     "at": "2026-12-25T00:26:02Z",
-     "message": "chore(derive): observe the head",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/92b4e5fe038e7d049acf206452f2162fc4698ceb"
-    },
-    {
-     "at": "2026-12-25T00:25:23Z",
-     "message": "fix(pack): a placeholder in capitals names no account's home",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/315719ec9b0037ee71c9f4f0392e2d67acbfab42"
-    },
-    {
-     "at": "2026-12-25T00:04:43Z",
-     "message": "fix(ci): at most four nightly macOS parts are queued at once, under measured bounds (I5381)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/ad1af0a38aef05e8414d414188391a222669406a"
-    },
-    {
-     "at": "2026-12-24T23:46:56Z",
-     "message": "fix(ci): a refused resume runs the whole run; a landing is dated by its push (I5383, I5379)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/4b45e9159b451b28f96bae15385361c89aab1f2c"
-    }
-   ],
-   "languages": [
-    {
-     "name": "Rust",
-     "share": 61.2
-    },
-    {
-     "name": "Shell",
-     "share": 29.3
-    },
-    {
-     "name": "JavaScript",
-     "share": 4.2
-    },
-    {
-     "name": "HTML",
-     "share": 3.5
-    },
-    {
-     "name": "CSS",
-     "share": 0.6
-    },
-    {
-     "name": "Python",
-     "share": 0.4
-    }
-   ],
-   "readme": "Your AI agents say the work is done. Majordomus makes them prove it.",
-   "readme_shared": false,
-   "description_shared": false,
-   "topics": [
-    "agentic-ai",
-    "ai",
-    "ai-agents",
-    "ai-governance",
-    "claude-code",
-    "cli",
-    "codex",
-    "continuous-integration",
-    "developer-tools",
-    "devops",
-    "gemini",
-    "llm",
-    "llmops",
-    "mcp",
-    "mermaid",
-    "model-context-protocol",
-    "multi-agent",
-    "policy-as-code",
-    "rust"
-   ],
-   "hosts": {
-    "github": "https://github.com/korczis/prismatic-majordomus"
-   },
-   "site": "https://majordomus.dev",
-   "curated": true,
-   "stars": 1,
-   "supervised": true
-  },
-  {
-   "name": "nette-benchmark",
-   "period": 12,
-   "description": "What does rendering a page on every request cost? Nette measured against bare PHP, Rust, Elixir, a response cache and static files on ten machines. Paper, academy, raw data.",
-   "category": "web",
-   "language": "JavaScript",
-   "created_at": "2026-12-24T19:11:25Z",
-   "pushed_at": "2026-12-25T18:57:07Z",
-   "last_commit": "2026-12-25T17:45:28Z",
-   "last_message": "Merge pull request #5 from korczis/feat/rust-elixir",
-   "commits": [
-    {
-     "at": "2026-12-25T17:45:28Z",
-     "message": "Merge pull request #5 from korczis/feat/rust-elixir",
-     "url": "https://github.com/korczis/nette-benchmark/commit/487946f2d2c0ed97916dd772aaf7a3936707a18f"
-    },
-    {
-     "at": "2026-12-25T17:19:09Z",
-     "message": "feat(results): ten machines measured with Rust and Elixir",
-     "url": "https://github.com/korczis/nette-benchmark/commit/c1d4cf85f13a775316e12f8845ab47c8339f4801"
-    },
-    {
-     "at": "2026-12-25T15:57:08Z",
-     "message": "fix(site): descriptions fit into a search result",
-     "url": "https://github.com/korczis/nette-benchmark/commit/a2409aea646a2350e66bf97b1d627635892c545e"
-    },
-    {
-     "at": "2026-12-25T15:53:54Z",
-     "message": "feat(site): paper, front page and a lesson on what Rust and Elixir change",
-     "url": "https://github.com/korczis/nette-benchmark/commit/ea91be0d0c9396a28e96ad9354c281962213eb0d"
-    },
-    {
-     "at": "2026-12-25T15:53:54Z",
-     "message": "fix(ci): each machine uploads only its own measurement",
-     "url": "https://github.com/korczis/nette-benchmark/commit/46c0a34deac66016fabe2a39b9011685235c5685"
-    },
-    {
-     "at": "2026-12-25T15:53:53Z",
-     "message": "refactor(bench): the extractor is JavaScript, and a test keeps Python out",
-     "url": "https://github.com/korczis/nette-benchmark/commit/9f4f762980c47bc2f8b2a67423cc5c427109fca3"
-    },
-    {
-     "at": "2026-12-25T15:00:51Z",
-     "message": "fix(bench): the template converter refuses Latte that it does not understand",
-     "url": "https://github.com/korczis/nette-benchmark/commit/e2c7bd47e90c16d64a8fb45af932d8642f4e087b"
-    },
-    {
-     "at": "2026-12-25T14:53:33Z",
-     "message": "fix(report): a verdict that a saturated driver could turn over stays undecided",
-     "url": "https://github.com/korczis/nette-benchmark/commit/4eae19b85cf6b694089ce751255c070b69243abc"
-    },
-    {
-     "at": "2026-12-25T13:29:29Z",
-     "message": "feat(results): the results page shows eight arms, and a wrong expected value in a Rust test",
-     "url": "https://github.com/korczis/nette-benchmark/commit/d6b7f9efaab9ab35914fc4c5a1da8d568e85425c"
-    },
-    {
-     "at": "2026-12-25T13:22:55Z",
-     "message": "Merge pull request #4 from korczis/feat/academy",
-     "url": "https://github.com/korczis/nette-benchmark/commit/4e4c33854aa657ad7a6650ad8ebd604e1582a2ec"
-    },
-    {
-     "at": "2026-12-25T13:21:24Z",
-     "message": "Merge pull request #3 from korczis/feat/czech-and-raw-data",
-     "url": "https://github.com/korczis/nette-benchmark/commit/6abbeb36f21467e9b7794674c155bc72c2a0d6ca"
-    },
-    {
-     "at": "2026-12-25T13:15:06Z",
-     "message": "feat(bench): the same pages in Rust and Elixir, a front page for the study, and two proofs",
-     "url": "https://github.com/korczis/nette-benchmark/commit/0ee217aa168d905eccb25913de41407bb9715d68"
-    },
-    {
-     "at": "2026-12-25T12:50:11Z",
-     "message": "feat(academy): six lessons with demos, kept in step with the code and the data",
-     "url": "https://github.com/korczis/nette-benchmark/commit/ac42255bb86fffee171fca078a1c73e379fed29a"
-    },
-    {
-     "at": "2026-12-25T12:18:30Z",
-     "message": "fix(seo): keep every page description within 170 characters, and check it",
-     "url": "https://github.com/korczis/nette-benchmark/commit/b14c6e21fda2e3bd5967324874b7e5014fcc39e5"
-    },
-    {
-     "at": "2026-12-25T12:09:24Z",
-     "message": "fix: what two independent reviews found in the method and the code",
-     "url": "https://github.com/korczis/nette-benchmark/commit/2648583a551d17e3dcd70defc4c6f496f6083880"
-    },
-    {
-     "at": "2026-12-25T11:49:41Z",
-     "message": "Merge the licences into the bilingual version",
-     "url": "https://github.com/korczis/nette-benchmark/commit/3cf658b95d30aa9bc660174bc0e5fa7c934bf042"
-    },
-    {
-     "at": "2026-12-25T11:49:40Z",
-     "message": "ci: check the pages without results in both languages",
-     "url": "https://github.com/korczis/nette-benchmark/commit/4a9b8f261b5d903beb1fe7606643c1f3f2c2578e"
-    },
-    {
-     "at": "2026-12-25T11:22:40Z",
-     "message": "docs: license the code under MIT, the paper and data under CC BY 4.0",
-     "url": "https://github.com/korczis/nette-benchmark/commit/a335dc7692f903e2d05e5bccf3858b2e0915cf3b"
-    },
-    {
-     "at": "2026-12-25T11:12:54Z",
-     "message": "feat: Czech version of every page, every measured run, citation data",
-     "url": "https://github.com/korczis/nette-benchmark/commit/4a44f7e0a085e03fce57de699fd4bdd3a11f4837"
-    },
-    {
-     "at": "2026-12-25T11:03:09Z",
-     "message": "Merge pull request #2 from korczis/feat/results-simulator",
-     "url": "https://github.com/korczis/nette-benchmark/commit/4d107c168f988c26fa33f10c8a3356904226fe17"
-    },
-    {
-     "at": "2026-12-25T10:37:03Z",
-     "message": "feat(results): add a p5.js load simulator and version asset addresses",
-     "url": "https://github.com/korczis/nette-benchmark/commit/8f10fe2b5401fd79337d8b9117ac851f405b0e3a"
-    },
-    {
-     "at": "2026-12-25T10:17:03Z",
-     "message": "Merge pull request #1 from korczis/feat/benchmark-method",
-     "url": "https://github.com/korczis/nette-benchmark/commit/d947a7f82b18d8739189918f042ab12f8ec916e2"
-    },
-    {
-     "at": "2026-12-25T09:52:31Z",
-     "message": "feat(results): publish the controlled measurement and the paper",
-     "url": "https://github.com/korczis/nette-benchmark/commit/f00eba7a251a0a19008821a744b4682f1a38b410"
-    },
-    {
-     "at": "2026-12-25T09:05:26Z",
-     "message": "fix: correct the paper's description of the method and close review findings",
-     "url": "https://github.com/korczis/nette-benchmark/commit/a47ad6e1ad80e56d38e19d246d434fe23ff8f108"
-    },
-    {
-     "at": "2026-12-25T08:46:35Z",
-     "message": "fix(docker): copy the results directory, which may hold no results yet",
-     "url": "https://github.com/korczis/nette-benchmark/commit/c64f03814220502aa0470e4d221c931b11517015"
-    },
-    {
-     "at": "2026-12-25T08:46:23Z",
-     "message": "fix(bench): keep the results directory in a fresh clone",
-     "url": "https://github.com/korczis/nette-benchmark/commit/ffe1c8a00754c483f76300226fbe06cb0f655f23"
-    },
-    {
-     "at": "2026-12-25T08:46:10Z",
-     "message": "fix(docker): build before any results exist",
-     "url": "https://github.com/korczis/nette-benchmark/commit/fe01af44229ec030947ea6de6aa8355c99ba297a"
-    },
-    {
-     "at": "2026-12-25T08:27:34Z",
-     "message": "feat(bench)!: replace the saturated load driver with a controlled five-arm benchmark",
-     "url": "https://github.com/korczis/nette-benchmark/commit/43e4b4231c77b4bff89695283db3daeef1b3ea41"
-    },
-    {
-     "at": "2026-12-25T07:41:26Z",
-     "message": "feat: results page with an interactive chart, JSON API and MCP server",
-     "url": "https://github.com/korczis/nette-benchmark/commit/289ea1bd3dcef7bc50dce4af9f4af1d60af33da7"
-    },
-    {
-     "at": "2026-12-25T01:05:54Z",
-     "message": "bench: refresh derived results on a dedicated ubuntu-latest host",
-     "url": "https://github.com/korczis/nette-benchmark/commit/e39a72acafdce417879530360c70f85ce0921748"
-    }
-   ],
-   "languages": [
-    {
-     "name": "JavaScript",
-     "share": 30.6
-    },
-    {
-     "name": "Latte",
-     "share": 27.8
-    },
-    {
-     "name": "HTML",
-     "share": 18.9
-    },
-    {
-     "name": "PHP",
-     "share": 10.5
-    },
-    {
-     "name": "Rust",
-     "share": 4
-    },
-    {
-     "name": "Elixir",
-     "share": 3.5
-    }
-   ],
-   "readme": "What does rendering a page on every request cost, does an ordinary cache remove that cost, and how much would another runtime change? This repository answers that for a subset of korczis.github.io reimplemented in the Nette framework, with the same pages also rendered in Rust and Elixir. It exists to replace an argument about PHP with a measurement that could have proved its author wrong.",
-   "readme_shared": false,
-   "description_shared": false,
-   "topics": [
-    "benchmark",
-    "elixir",
-    "lean4",
-    "nette",
-    "php",
-    "reproducible-research",
-    "rust",
-    "web-performance"
-   ],
-   "hosts": {
-    "github": "https://github.com/korczis/nette-benchmark"
-   },
-   "site": "https://korczis.github.io/nette-benchmark/",
-   "curated": true,
-   "stars": 0,
-   "supervised": false
-  },
-  {
    "name": "csv2psql",
    "period": 12,
    "description": "Tool for transforming CSV into SQL statements for insert or update into DB",
@@ -3013,213 +3220,6 @@
    "curated": true,
    "stars": 0,
    "supervised": false
-  },
-  {
-   "name": "prismatic-boxer",
-   "period": 12,
-   "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
-   "category": "science",
-   "language": "TypeScript",
-   "created_at": "2026-12-06T16:52:20Z",
-   "pushed_at": "2026-12-27T18:56:54Z",
-   "last_commit": "2026-12-15T18:12:56Z",
-   "last_message": "Merge pull request #145 from korczis/fix/mesh-no-addresses",
-   "commits": [
-    {
-     "at": "2026-12-15T18:12:56Z",
-     "message": "Merge pull request #145 from korczis/fix/mesh-no-addresses",
-     "url": "https://github.com/korczis/prismatic-boxer/commit/6e070bb432e0cb558a3a26cf2ffaa9cb1a98e6bb"
-    },
-    {
-     "at": "2026-12-15T15:36:12Z",
-     "message": "Merge branch 'main' into fix/mesh-no-addresses",
-     "url": "https://github.com/korczis/prismatic-boxer/commit/a4506185590cccbc56c4ae1d3bcbe9495766e7bc"
-    },
-    {
-     "at": "2026-12-15T10:37:23Z",
-     "message": "Merge pull request #146 from korczis/dependabot/npm_and_yarn/dev-57c5a3ba59",
-     "url": "https://github.com/korczis/prismatic-boxer/commit/7afc22383b3bdb861c50d5b5dd609bc45bdc1be9"
-    },
-    {
-     "at": "2026-12-15T09:44:19Z",
-     "message": "docs(readme): derive the stack table from the bumped dev group",
-     "url": "https://github.com/korczis/prismatic-boxer/commit/4493ba8a764f62490ca326e3d534d2a88a677c31"
-    },
-    {
-     "at": "2026-12-14T22:48:16Z",
-     "message": "chore(deps-dev): Bump the dev group across 1 directory with 5 updates",
-     "url": "https://github.com/korczis/prismatic-boxer/commit/0ef9fce8292f7adbc62bb1144e2b2b4f6675aa4b"
-    },
-    {
-     "at": "2026-12-14T21:04:43Z",
-     "message": "fix(mesh): publish no address in the mesh declaration",
-     "url": "https://github.com/korczis/prismatic-boxer/commit/dff3a339d5a5b0a3647e82980c9f1cf3b28fa36e"
-    },
-    {
-     "at": "2026-12-14T20:44:45Z",
-     "message": "Merge pull request #144 from korczis/chore/majordomus-update-20261214",
-     "url": "https://github.com/korczis/prismatic-boxer/commit/a9930896982e7f8562f2b9751c7b7f126a702e20"
-    },
-    {
-     "at": "2026-12-14T18:26:47Z",
-     "message": "chore(ai): update the fleet pack to v5",
-     "url": "https://github.com/korczis/prismatic-boxer/commit/b6c3e6a0427b7dbc87f53115e682b6a1f50b71b4"
-    },
-    {
-     "at": "2026-12-13T00:16:59Z",
-     "message": "Merge pull request #142 from korczis/fix/mesh-join",
-     "url": "https://github.com/korczis/prismatic-boxer/commit/8ca3484cbb55df343a6aacc84b9c097875fdc2d9"
-    },
-    {
-     "at": "2026-12-12T22:49:20Z",
-     "message": "fix(mesh): proton joins the mesh",
-     "url": "https://github.com/korczis/prismatic-boxer/commit/d1cd5fa1fb3d3652a36c87c9a5a98a0d66a628c5"
-    },
-    {
-     "at": "2026-12-12T12:24:45Z",
-     "message": "fix(mesh): join the owner's fleet: six machine keys, the hubs and Tailscale",
-     "url": "https://github.com/korczis/prismatic-boxer/commit/a58f5cb33c3ee4ed6fc3602f22c25edddc78c1fe"
-    },
-    {
-     "at": "2026-12-10T07:53:46Z",
-     "message": "Merge pull request #141 from korczis/integrate/train-13",
-     "url": "https://github.com/korczis/prismatic-boxer/commit/727e8c9bb4d319455b219feae38f60ce02b1414a"
-    },
-    {
-     "at": "2026-12-10T05:52:30Z",
-     "message": "Merge remote-tracking branch 'origin/main' into integrate/train-13",
-     "url": "https://github.com/korczis/prismatic-boxer/commit/556a050cc54de04d6feed8b9c6a82e326da93f1f"
-    },
-    {
-     "at": "2026-12-10T05:51:53Z",
-     "message": "Merge pull request #134 from korczis/integrate/train-12",
-     "url": "https://github.com/korczis/prismatic-boxer/commit/eaa247f95ae904781d14ef9b96a25ba4d8a9638f"
-    },
-    {
-     "at": "2026-12-10T05:02:33Z",
-     "message": "fix(news): open every change that made an entry news, not only its first scope's",
-     "url": "https://github.com/korczis/prismatic-boxer/commit/f273efc3effba37fc896decd2116cbb630fec852"
-    },
-    {
-     "at": "2026-12-10T04:14:51Z",
-     "message": "Merge remote-tracking branch 'origin/integrate/train-12' into integrate/train-13",
-     "url": "https://github.com/korczis/prismatic-boxer/commit/9cf00da46a191ff60654e1188bc45905130dd812"
-    },
-    {
-     "at": "2026-12-10T04:14:22Z",
-     "message": "feat(existence): judge api and mcp by the API contract #138 ships",
-     "url": "https://github.com/korczis/prismatic-boxer/commit/a20d954b77c147a9d7c8fbb1bfbfed06fb7b46c3"
-    },
-    {
-     "at": "2026-12-10T04:12:11Z",
-     "message": "fix(train-12): restore #73's slowed-film framing spec, and drop the world gate attributes without a pose",
-     "url": "https://github.com/korczis/prismatic-boxer/commit/2e9330f59f76810110f6c0301dfa573029d376cc"
-    },
-    {
-     "at": "2026-12-10T04:12:00Z",
-     "message": "feat(app): give the API and MCP their own page, #/api",
-     "url": "https://github.com/korczis/prismatic-boxer/commit/733c1b560f03bbe6346d47bb5fd3c7aa2feb7885"
-    },
-    {
-     "at": "2026-12-10T04:11:14Z",
-     "message": "feat(api): name the features each resource serves, in OpenAPI and in MCP",
-     "url": "https://github.com/korczis/prismatic-boxer/commit/503a4bb63aef8458693fb1d8aa588d3b7bbf3395"
-    },
-    {
-     "at": "2026-12-10T04:10:35Z",
-     "message": "fix(gates): read a path as code in the claims gate, not as an accuracy claim",
-     "url": "https://github.com/korczis/prismatic-boxer/commit/efd2133a93285e41e35bfeafd991d59feb56422c"
-    },
-    {
-     "at": "2026-12-10T03:34:27Z",
-     "message": "fix(changelog): find references in the raw words, so an apostrophe stays one",
-     "url": "https://github.com/korczis/prismatic-boxer/commit/0131eb54707e074d3b0426df8fa688a8ad9b0dd1"
-    },
-    {
-     "at": "2026-12-10T03:29:10Z",
-     "message": "Merge remote-tracking branch 'origin/feature/news-from-changelog' into integrate/train-13",
-     "url": "https://github.com/korczis/prismatic-boxer/commit/639e38da45cdf3cb28f4a763eff981d01a137a98"
-    },
-    {
-     "at": "2026-12-10T03:27:13Z",
-     "message": "Merge remote-tracking branch 'origin/feature/api-mcp' into integrate/train-13",
-     "url": "https://github.com/korczis/prismatic-boxer/commit/425f46c16111ff13ee8af07d8ff705f846b35c9a"
-    },
-    {
-     "at": "2026-12-10T03:23:40Z",
-     "message": "Merge remote-tracking branch 'origin/feature/existence-matrix' into integrate/train-13",
-     "url": "https://github.com/korczis/prismatic-boxer/commit/b819a1a4854cd4cb650762655e2d6119f9c1afa8"
-    },
-    {
-     "at": "2026-12-10T03:04:50Z",
-     "message": "fix(landing): mark the landing's section links data-section, not the shell's data-nav",
-     "url": "https://github.com/korczis/prismatic-boxer/commit/cd95fbc9c154e9e6bb9a6989c11f1c84d876fe28"
-    },
-    {
-     "at": "2026-12-10T01:54:35Z",
-     "message": "fix(projekt): let the existence filters and cells wrap below xl",
-     "url": "https://github.com/korczis/prismatic-boxer/commit/4ee9d0858c0e599958b605eaccafdca6bc7a6c17"
-    },
-    {
-     "at": "2026-12-10T01:52:30Z",
-     "message": "feat(landing): the news and the carousel's cards derived from the changelog (I069)",
-     "url": "https://github.com/korczis/prismatic-boxer/commit/63eac47b32899c9092facc5faefd3f130d434a89"
-    },
-    {
-     "at": "2026-12-10T01:51:55Z",
-     "message": "refactor(changelog): parse CHANGELOG.md in a pure module the Node side can load",
-     "url": "https://github.com/korczis/prismatic-boxer/commit/a84cbdcf700657a3222bc8953aef07fb06a4aa9f"
-    },
-    {
-     "at": "2026-12-10T01:43:01Z",
-     "message": "ci(e2e): run the pose project alone in a sixth job, and retry apt's install",
-     "url": "https://github.com/korczis/prismatic-boxer/commit/3e47b99bb4cbc69af9b6a1f78ee38a25c760d3fc"
-    }
-   ],
-   "languages": [
-    {
-     "name": "TypeScript",
-     "share": 85
-    },
-    {
-     "name": "JavaScript",
-     "share": 10.1
-    },
-    {
-     "name": "Rust",
-     "share": 3.4
-    },
-    {
-     "name": "Rhai",
-     "share": 0.6
-    },
-    {
-     "name": "HTML",
-     "share": 0.5
-    },
-    {
-     "name": "CSS",
-     "share": 0.3
-    }
-   ],
-   "readme": "Box + ER. An emergency room for your technique. You walk in, the camera does the triage. It recognises what you are doing (arm circles, push-ups, squats, lunges, jumping jacks, a plank, shadowboxing), counts it, and names what is wrong while you are still doing it. The phone leans on a bottle, the gloves stay on, and the journal holds only what was measured.",
-   "readme_shared": false,
-   "description_shared": false,
-   "topics": [
-    "boxing",
-    "fitness",
-    "github-pages",
-    "mediapipe",
-    "pose-estimation",
-    "typescript"
-   ],
-   "hosts": {
-    "github": "https://github.com/korczis/prismatic-boxer"
-   },
-   "site": "https://korczis.github.io/prismatic-boxer/",
-   "curated": true,
-   "stars": 1,
-   "supervised": true
   },
   {
    "name": "catharsis-as-a-service",
@@ -22004,14 +22004,74 @@
    "category": "security",
    "language": "C",
    "created_at": "2014-09-26T00:05:33Z",
-   "pushed_at": "2026-12-30T23:22:21Z",
-   "last_commit": "2026-12-30T23:07:25Z",
-   "last_message": "Merge pull request #16 from korczis/feature/site-in-czech",
+   "pushed_at": "2026-12-31T04:01:20Z",
+   "last_commit": "2026-12-31T02:35:21Z",
+   "last_message": "Merge pull request #17 from korczis/fix/job-page-follows-the-scan",
    "commits": [
+    {
+     "at": "2026-12-31T02:35:21Z",
+     "message": "Merge pull request #17 from korczis/fix/job-page-follows-the-scan",
+     "url": "https://github.com/korczis/masscan/commit/ddf93786b65662b14148339e44b9752cb95530c1"
+    },
+    {
+     "at": "2026-12-31T00:57:07Z",
+     "message": "docs: the figures and results of the last run of CI",
+     "url": "https://github.com/korczis/masscan/commit/3ff29d4144b80b2ef72142325df7bb5f702090e7"
+    },
+    {
+     "at": "2026-12-31T00:40:09Z",
+     "message": "merge: master with #16 and #13",
+     "url": "https://github.com/korczis/masscan/commit/94124f05392dfba8ccf6f49d8b365ea86a35013c"
+    },
+    {
+     "at": "2026-12-31T00:39:34Z",
+     "message": "fix(site): a sentence the results choose has its translation either way",
+     "url": "https://github.com/korczis/masscan/commit/f62f20d2d1832c447e4765adb93f45cb37955a60"
+    },
+    {
+     "at": "2026-12-31T00:11:26Z",
+     "message": "Merge pull request #13 from korczis/fix/status-tells-what-it-found",
+     "url": "https://github.com/korczis/masscan/commit/18a1d5057b4966f557f648f48a8b334390d8dca8"
+    },
     {
      "at": "2026-12-30T23:07:25Z",
      "message": "Merge pull request #16 from korczis/feature/site-in-czech",
      "url": "https://github.com/korczis/masscan/commit/4cc21337774a0af8e2faae14efb31af706768774"
+    },
+    {
+     "at": "2026-12-30T22:55:16Z",
+     "message": "docs: what each operation costs, measured by CI on an idle machine",
+     "url": "https://github.com/korczis/masscan/commit/90ae6c636f13bfdfd3767adbfd9b393020c0506b"
+    },
+    {
+     "at": "2026-12-30T22:17:22Z",
+     "message": "feat(page): a form fits one screen, and the server says its limits in words",
+     "url": "https://github.com/korczis/masscan/commit/b1ed60a022b98651d0ea47a6657631de02e8a88c"
+    },
+    {
+     "at": "2026-12-30T21:38:00Z",
+     "message": "fix(page): every list has columns on a desk and short lines on a phone",
+     "url": "https://github.com/korczis/masscan/commit/c612085a9215ba666d2238d46cca618c8443c892"
+    },
+    {
+     "at": "2026-12-30T20:25:15Z",
+     "message": "docs: the figures and results of the page as it is now",
+     "url": "https://github.com/korczis/masscan/commit/a699943e757cb4d2e822078aeb58049df4db81b3"
+    },
+    {
+     "at": "2026-12-30T20:24:50Z",
+     "message": "Merge remote-tracking branch 'origin/master' into fix/status-tells-what-it-found",
+     "url": "https://github.com/korczis/masscan/commit/4b50f1c0ddf7b764e624a7aca2706a7fedd43927"
+    },
+    {
+     "at": "2026-12-30T20:12:55Z",
+     "message": "merge: the last fix of #16, a document may show a checkout's command in every language",
+     "url": "https://github.com/korczis/masscan/commit/bf99111bfe528799c7659f433d584d59e2a35f9f"
+    },
+    {
+     "at": "2026-12-30T20:12:02Z",
+     "message": "fix(page): the table of addresses fits in every font, and holds sixteen long ports",
+     "url": "https://github.com/korczis/masscan/commit/881933f5bede921070a1175bc741d23f01f599cb"
     },
     {
      "at": "2026-12-30T19:42:30Z",
@@ -22024,14 +22084,49 @@
      "url": "https://github.com/korczis/masscan/commit/3cfeef28b2ba3f3d88e813beea1e4be279e7ec35"
     },
     {
+     "at": "2026-12-30T19:41:15Z",
+     "message": "merge: master with #15, an ARP scan is what it says",
+     "url": "https://github.com/korczis/masscan/commit/d0d0ff4980d67ecc35c24818339482dc5cd52baa"
+    },
+    {
+     "at": "2026-12-30T19:39:40Z",
+     "message": "feat(page): scans are columns on every width, named with their label, and numbers compare",
+     "url": "https://github.com/korczis/masscan/commit/1d433563a5189613dbebcc244519e406404ec4b1"
+    },
+    {
      "at": "2026-12-30T19:25:58Z",
      "message": "Merge pull request #15 from korczis/fix/arpscan-is-what-it-says",
      "url": "https://github.com/korczis/masscan/commit/8c49695f7d90b01c728e7e2fdd773312eb1b4fef"
     },
     {
+     "at": "2026-12-30T16:31:48Z",
+     "message": "merge: the table of two columns that fits a phone, from #16",
+     "url": "https://github.com/korczis/masscan/commit/29dbf8893ed275e446eca9a942bc2f8978175556"
+    },
+    {
      "at": "2026-12-30T16:04:14Z",
      "message": "fix(site): a table of two columns fits a phone, whatever word a test brings",
      "url": "https://github.com/korczis/masscan/commit/c01be55cbcd63b46941dc0770a2a2bdf7150e882"
+    },
+    {
+     "at": "2026-12-30T15:19:42Z",
+     "message": "style(engine): a test is laid out as cargo fmt does",
+     "url": "https://github.com/korczis/masscan/commit/151d7457a4e0aeba4635c054b537aa1366f09307"
+    },
+    {
+     "at": "2026-12-30T14:51:27Z",
+     "message": "merge: the Czech site of #16, with the Czech of the tree of results",
+     "url": "https://github.com/korczis/masscan/commit/70d6e9df50e3044b687b8c50f27fd0ab86fd05dd"
+    },
+    {
+     "at": "2026-12-30T14:17:34Z",
+     "message": "fix(site): the deploy waits for the proofs, and the MCP slide leads with a plan",
+     "url": "https://github.com/korczis/masscan/commit/0f054fb747e2c763468f4e7da7ef9727cfc7a12f"
+    },
+    {
+     "at": "2026-12-30T13:16:26Z",
+     "message": "feat(page): results are a tree of pages, and everything in it leads to one",
+     "url": "https://github.com/korczis/masscan/commit/31578f9f0d539097a8ece39f91ba5dcd50328075"
     },
     {
      "at": "2026-12-30T12:53:46Z",
@@ -22059,130 +22154,35 @@
      "url": "https://github.com/korczis/masscan/commit/d5cdf040efa0bb89d0b41e250e4a16077fe64b6e"
     },
     {
-     "at": "2026-12-30T11:59:49Z",
-     "message": "fix(site): the Czech catalogues are proofread, and axe looks at four pages at a time",
-     "url": "https://github.com/korczis/masscan/commit/88ef5ef542ce6d37f65d29c076a525cb0529ba40"
-    },
-    {
-     "at": "2026-12-30T11:49:50Z",
-     "message": "docs(rules): a name from the data needs no translation",
-     "url": "https://github.com/korczis/masscan/commit/844054a83b06a3269fa1fdb26825a79df720c26c"
-    },
-    {
-     "at": "2026-12-30T11:45:44Z",
-     "message": "feat(site): every page of the site in Czech",
-     "url": "https://github.com/korczis/masscan/commit/73ba601cbef6bcf366ad1aa256213d0aa37db520"
-    },
-    {
-     "at": "2026-12-30T11:34:02Z",
-     "message": "Merge remote-tracking branch 'origin/master' into fix/arpscan-is-what-it-says",
-     "url": "https://github.com/korczis/masscan/commit/d6cf131d41f394abdf0bec8902d196eb27eafcdd"
-    },
-    {
-     "at": "2026-12-30T11:32:30Z",
-     "message": "Merge branch 'feature/site-in-two-languages' into feature/site-in-czech",
-     "url": "https://github.com/korczis/masscan/commit/82d74c05585437e30a4de1e3677e87a9b5690e02"
-    },
-    {
-     "at": "2026-12-30T11:31:02Z",
-     "message": "feat(site): the features, the claims, the options, the switches and the tutorial in Czech",
-     "url": "https://github.com/korczis/masscan/commit/e9475e9383a952a75da1340aad03230556cf2510"
-    },
-    {
-     "at": "2026-12-30T11:17:44Z",
-     "message": "fix(site): the switch of the language is named by what it shows",
-     "url": "https://github.com/korczis/masscan/commit/707f6ea1ae12c32f8f535796e4f2b126c773a7c5"
-    },
-    {
-     "at": "2026-12-30T11:17:33Z",
-     "message": "feat(site): the words, the questions and the figures a reader drives, in Czech",
-     "url": "https://github.com/korczis/masscan/commit/f6086c057289a56be0b9ad3afedc1cd8f8237314"
-    },
-    {
-     "at": "2026-12-30T11:03:37Z",
-     "message": "test(site): one page of each kind in every language is drawn and judged by axe",
-     "url": "https://github.com/korczis/masscan/commit/702e1d0b5b88850c572ffd411835c7b49f88aa81"
-    },
-    {
-     "at": "2026-12-30T10:53:24Z",
-     "message": "feat(site): the front page, the reasons and the readers in Czech, with a switch",
-     "url": "https://github.com/korczis/masscan/commit/6e1c771ffe56abf29651f0e521404347d3c8fd2f"
-    },
-    {
-     "at": "2026-12-30T10:21:23Z",
-     "message": "feat(site): a pass that turns a finished page into one of another language",
-     "url": "https://github.com/korczis/masscan/commit/bd7bee1467a991f92392128218f386748d0ffc59"
-    },
-    {
-     "at": "2026-12-30T10:14:31Z",
-     "message": "Merge pull request #12 from korczis/feature/every-fact-leads",
-     "url": "https://github.com/korczis/masscan/commit/2e434b2b0b89e75c2f77d1dcbc3d9b0fef2264ca"
-    },
-    {
-     "at": "2026-12-30T10:04:02Z",
-     "message": "fix(core): --ttl leaves an ARP request alone, and \"arpscan = false\" is off",
-     "url": "https://github.com/korczis/masscan/commit/2d4124d2d02713e7fe562dc2165c5d366fc8ee9d"
-    },
-    {
-     "at": "2026-12-30T10:02:26Z",
-     "message": "Merge pull request #11 from korczis/fix/scans-at-once-lose-nothing",
-     "url": "https://github.com/korczis/masscan/commit/4a1adb7143e85199d698ac35afb2bf00eef6d0e9"
-    },
-    {
-     "at": "2026-12-30T07:04:51Z",
-     "message": "fix(templates): an ARP request asks everybody, also when a router address is given",
-     "url": "https://github.com/korczis/masscan/commit/42562b46d7af345bbefd4fd8b3a7c44f2b7d01a7"
-    },
-    {
-     "at": "2026-12-30T04:24:59Z",
-     "message": "merge: the head of #11, scans at once, into feature/every-fact-leads",
-     "url": "https://github.com/korczis/masscan/commit/8c72a25458ab23719f2dc0533c84311318ac5b3f"
-    },
-    {
-     "at": "2026-12-30T03:56:25Z",
-     "message": "fix(site): the gate on \"N of M\" follows a sentence through its tags, and a skipped test is said",
-     "url": "https://github.com/korczis/masscan/commit/2dc6b3932c6c3775514b54f3df1f5c9cfa2a71fd"
-    },
-    {
-     "at": "2026-12-30T03:43:54Z",
-     "message": "docs(generated): the results of CI on b662ac09",
-     "url": "https://github.com/korczis/masscan/commit/82475096aee10503cd572e260f77824e0d314820"
-    },
-    {
-     "at": "2026-12-30T03:24:37Z",
-     "message": "feat(site): all 149 options of masscan count, and every surface answers for each in a test",
-     "url": "https://github.com/korczis/masscan/commit/23cb11b8a05f5b2386e5f7340d094fa05fc78f5d"
-    },
-    {
-     "at": "2026-12-30T02:55:31Z",
-     "message": "merge: master 4e8fbeef into fix/scans-at-once-lose-nothing",
-     "url": "https://github.com/korczis/masscan/commit/b662ac09c15ed59f228021bca6ad8e68b728daae"
+     "at": "2026-12-30T12:09:41Z",
+     "message": "Merge remote-tracking branch 'origin/master' into fix/job-page-follows-the-scan",
+     "url": "https://github.com/korczis/masscan/commit/504cb9ca2e0aacd87ea44f237e9e6f6e97fc00e3"
     }
    ],
    "languages": [
     {
      "name": "C",
-     "share": 58.3
+     "share": 55
     },
     {
      "name": "JavaScript",
-     "share": 24.7
+     "share": 28.4
     },
     {
      "name": "Rust",
-     "share": 15.3
+     "share": 14.4
+    },
+    {
+     "name": "CSS",
+     "share": 0.7
     },
     {
      "name": "Shell",
-     "share": 0.7
+     "share": 0.6
     },
     {
      "name": "HTML",
      "share": 0.5
-    },
-    {
-     "name": "CSS",
-     "share": 0.3
     }
    ],
    "readme": "Website · Tutorial · In Claude Code · Plan a scan · Documents · Wiki",
@@ -22218,19 +22218,104 @@
    "category": "security",
    "language": "JavaScript",
    "created_at": "2026-12-25T14:14:42Z",
-   "pushed_at": "2026-12-30T23:50:57Z",
-   "last_commit": "2026-12-30T22:16:26Z",
-   "last_message": "Merge pull request #73 from korczis/feature/correlation-surfaces",
+   "pushed_at": "2026-12-31T03:15:39Z",
+   "last_commit": "2026-12-31T02:10:39Z",
+   "last_message": "Merge pull request #74 from korczis/fix/what-three-readings-found",
    "commits": [
+    {
+     "at": "2026-12-31T02:10:39Z",
+     "message": "Merge pull request #74 from korczis/fix/what-three-readings-found",
+     "url": "https://github.com/korczis/weapon/commit/c6ab01f04acd56be22d9c0bb8a19ebe58a42f673"
+    },
+    {
+     "at": "2026-12-31T01:20:23Z",
+     "message": "test(flow): a reader that stands still is left once the end is asked for",
+     "url": "https://github.com/korczis/weapon/commit/3a316e9de91278e519d4260d90f5938b760c23c6"
+    },
+    {
+     "at": "2026-12-31T01:01:18Z",
+     "message": "fix(ci): the step that installs just has a name",
+     "url": "https://github.com/korczis/weapon/commit/1030b38f79c05f84d073c98496ac988c0b60fa1a"
+    },
+    {
+     "at": "2026-12-31T00:49:48Z",
+     "message": "fix(ci): the browser suite has just, which the example of /invoke starts",
+     "url": "https://github.com/korczis/weapon/commit/27ce899639f7b561d7a42068600e0d77323191ea"
+    },
+    {
+     "at": "2026-12-31T00:09:50Z",
+     "message": "test(console): the test goes to the graph, which is drawn when a reader comes near",
+     "url": "https://github.com/korczis/weapon/commit/f26366352e71cf75905810910434a0e4bc7fdcce"
+    },
+    {
+     "at": "2026-12-30T23:49:05Z",
+     "message": "test(site): a server that never says hello is told once",
+     "url": "https://github.com/korczis/weapon/commit/dd7194cd3c5b54fb5ba3c6964be79b4287cc71b1"
+    },
+    {
+     "at": "2026-12-30T22:57:46Z",
+     "message": "test: a refused thread, a panic and a rehearsal without a log are seen",
+     "url": "https://github.com/korczis/weapon/commit/3da9a65116ed5780c02701f7e5f34e61be34168b"
+    },
+    {
+     "at": "2026-12-30T22:44:48Z",
+     "message": "Merge remote-tracking branch 'origin/main' into fix/what-three-readings-found",
+     "url": "https://github.com/korczis/weapon/commit/dc2da782ca5e054f6913c0efa3f3bbed0553982a"
+    },
+    {
+     "at": "2026-12-30T22:42:20Z",
+     "message": "perf(library): the interpreter of the libraries is optimized in a debug build too",
+     "url": "https://github.com/korczis/weapon/commit/0aa4228383324863ec56ac75955f9c48ef3d5f8a"
+    },
+    {
+     "at": "2026-12-30T22:37:39Z",
+     "message": "Merge #73 (correlation, rehearsal) into fix/what-three-readings-found",
+     "url": "https://github.com/korczis/weapon/commit/7ba596215a87132039206382c607a5e518703b60"
+    },
+    {
+     "at": "2026-12-30T22:29:19Z",
+     "message": "fix(rhai): a script has a stack of its own, so its deepest nesting fits every build",
+     "url": "https://github.com/korczis/weapon/commit/3a92e205d1d39bf81a2f80e8372df5c9269158f1"
+    },
+    {
+     "at": "2026-12-30T22:16:48Z",
+     "message": "Merge fix/what-three-readings-found (#74) into feature/correlation-surfaces",
+     "url": "https://github.com/korczis/weapon/commit/b6caec317ccece16fe2166ebdf8e388ce1f9b24a"
+    },
     {
      "at": "2026-12-30T22:16:26Z",
      "message": "Merge pull request #73 from korczis/feature/correlation-surfaces",
      "url": "https://github.com/korczis/weapon/commit/965455a6b89110adf89e15f44ea7f85c656bfe0b"
     },
     {
+     "at": "2026-12-30T21:38:59Z",
+     "message": "test(console): the comparison with the real library has a bound of its own and says what it saw",
+     "url": "https://github.com/korczis/weapon/commit/1ee25e1daf1a9f162a13bb541f4325848362a9c7"
+    },
+    {
+     "at": "2026-12-30T21:25:18Z",
+     "message": "test: every line of the joined tree runs, and the recorded console stays silent",
+     "url": "https://github.com/korczis/weapon/commit/eca949065830bf2467b04ad8836e78aed19cea60"
+    },
+    {
      "at": "2026-12-30T21:03:09Z",
      "message": "fix(site): the recorded console lists the two new operations",
      "url": "https://github.com/korczis/weapon/commit/7e5d2e6e5c17154a89e4100b8d1ee205960080af"
+    },
+    {
+     "at": "2026-12-30T20:44:20Z",
+     "message": "fix(console,editor): the keyboard stays where the reader writes, and a lost connection is told",
+     "url": "https://github.com/korczis/weapon/commit/b1b552e7fee1712c0f1aaa9815eebffc6bae3be1"
+    },
+    {
+     "at": "2026-12-30T20:31:46Z",
+     "message": "merge: the trunk with #69 and #71, into the second pull request",
+     "url": "https://github.com/korczis/weapon/commit/d78379a3172cd0777b253f35c417203424c2a35b"
+    },
+    {
+     "at": "2026-12-30T20:18:00Z",
+     "message": "test: every line of the joined tree runs, and a check says its reason on its own line",
+     "url": "https://github.com/korczis/weapon/commit/6ff98e4f8684ee37615dba9efd6a49548502ec34"
     },
     {
      "at": "2026-12-30T19:59:58Z",
@@ -22258,6 +22343,11 @@
      "url": "https://github.com/korczis/weapon/commit/6fa7c9e43462828a1425dc9a33787713e686500f"
     },
     {
+     "at": "2026-12-30T18:48:44Z",
+     "message": "fix(flow): a run that is over never holds the next one back",
+     "url": "https://github.com/korczis/weapon/commit/f1d068301c7afaf98443c12fed227d88d46725c7"
+    },
+    {
      "at": "2026-12-30T18:48:13Z",
      "message": "fix(site): the reason of a test that is left out breaks on a phone",
      "url": "https://github.com/korczis/weapon/commit/b8e39752a8d0f88c70ab794fdc8484ac68413bb4"
@@ -22273,122 +22363,32 @@
      "url": "https://github.com/korczis/weapon/commit/e3f4832c1ee91a0555470e932f58302f108957cd"
     },
     {
+     "at": "2026-12-30T18:01:20Z",
+     "message": "fix(test): a browser run that is ended from outside leaves no server running",
+     "url": "https://github.com/korczis/weapon/commit/2531340b44f57bea0e436a20d4ada6aa1d49271c"
+    },
+    {
      "at": "2026-12-30T17:39:34Z",
      "message": "docs(adr): the decision on the home page is number 0011",
      "url": "https://github.com/korczis/weapon/commit/3f2d12527ce931a78aee0dbdd0f6ccc90908dbdf"
-    },
-    {
-     "at": "2026-12-30T17:38:18Z",
-     "message": "merge: main with the new words of the home page",
-     "url": "https://github.com/korczis/weapon/commit/334ed77f326deafb90ec2fcf1e3ab85a045a7914"
-    },
-    {
-     "at": "2026-12-30T17:13:05Z",
-     "message": "fix(site): the home page names the trouble, and a rule keeps it so",
-     "url": "https://github.com/korczis/weapon/commit/e318dec5edaafc7fb6d099df8bcbf72a675a8863"
-    },
-    {
-     "at": "2026-12-30T17:06:43Z",
-     "message": "Merge pull request #70 from korczis/fix/landing-voice",
-     "url": "https://github.com/korczis/weapon/commit/c901726a5b9660d7546aca450a9dd8f63547303b"
-    },
-    {
-     "at": "2026-12-30T16:51:20Z",
-     "message": "Merge main (#68) into fix/landing-voice: the cards keep main's colours and this branch's words",
-     "url": "https://github.com/korczis/weapon/commit/561e935ab5fb2a3baa3bbe7a8b647f7139b3c96a"
-    },
-    {
-     "at": "2026-12-30T16:33:53Z",
-     "message": "Merge pull request #68 from korczis/fix/site-interaction",
-     "url": "https://github.com/korczis/weapon/commit/b29d671d25343a3e7b6d518310cc4a195f9e76db"
-    },
-    {
-     "at": "2026-12-30T16:33:23Z",
-     "message": "test(flow): what a failed ps tells is tested on every system",
-     "url": "https://github.com/korczis/weapon/commit/0bdeb20d31f04b7ab46a99379d5818c9b35d4f82"
-    },
-    {
-     "at": "2026-12-30T16:32:42Z",
-     "message": "fix(site): the home page says what we take on, not which tools we have",
-     "url": "https://github.com/korczis/weapon/commit/8dcb2d1fbf07ab6f42811d39f32c0ad05cf78d95"
-    },
-    {
-     "at": "2026-12-30T15:36:59Z",
-     "message": "merge: the touch fix of #68",
-     "url": "https://github.com/korczis/weapon/commit/5000a29c618a6d614190c81682af4f0ad4074b53"
-    },
-    {
-     "at": "2026-12-30T15:35:54Z",
-     "message": "fix(site): a graph asks the event whether a finger touched it",
-     "url": "https://github.com/korczis/weapon/commit/9d47b904de12eb213b1f91a58038ccb319097dea"
-    },
-    {
-     "at": "2026-12-30T15:28:17Z",
-     "message": "test: two tests no longer depend on the order of two events",
-     "url": "https://github.com/korczis/weapon/commit/92fc1b52b8aa8998a61966e0bc1af7be912565d1"
-    },
-    {
-     "at": "2026-12-30T14:35:13Z",
-     "message": "merge: the interaction fixes of #68",
-     "url": "https://github.com/korczis/weapon/commit/99c23d0ad636644d8976f9a3729a654968f216e9"
-    },
-    {
-     "at": "2026-12-30T14:34:22Z",
-     "message": "fix(ci): the closed network gets its variables by name",
-     "url": "https://github.com/korczis/weapon/commit/59ae92bdc3c6e30b62f634a3d2760c14511c3790"
-    },
-    {
-     "at": "2026-12-30T14:27:03Z",
-     "message": "fix(site): a click that follows a touch is that touch, and the focus stays",
-     "url": "https://github.com/korczis/weapon/commit/bc1d14be84a176feaff86fe282f087c073f748a4"
-    },
-    {
-     "at": "2026-12-30T13:44:14Z",
-     "message": "merge: the first touch of a graph counts as the first (#68)",
-     "url": "https://github.com/korczis/weapon/commit/1e7e3c0200724677fb92773728fa2dec732186e5"
-    },
-    {
-     "at": "2026-12-30T13:43:07Z",
-     "message": "fix(site): the first touch of a node never opens its page",
-     "url": "https://github.com/korczis/weapon/commit/0b2c8088ef80dee90d0d27f277446dfde481a7f2"
-    },
-    {
-     "at": "2026-12-30T13:38:00Z",
-     "message": "test(findings): the message of a check is on its line, so every line runs",
-     "url": "https://github.com/korczis/weapon/commit/74862e401226d41b98c6b26677a029a91f1b5bcd"
-    },
-    {
-     "at": "2026-12-30T13:32:37Z",
-     "message": "Merge branch 'feature/compare-knows-silence' into feature/flows",
-     "url": "https://github.com/korczis/weapon/commit/eade8e4e82a38d812694be67c9b3f614544ce953"
-    },
-    {
-     "at": "2026-12-30T13:19:22Z",
-     "message": "test(site): the rows of a filtered list are awaited, not read at once",
-     "url": "https://github.com/korczis/weapon/commit/4886a07e220730cc9b64b4fb3602a5da0d914d03"
-    },
-    {
-     "at": "2026-12-30T13:17:40Z",
-     "message": "merge: the site's interaction fixes of #68",
-     "url": "https://github.com/korczis/weapon/commit/82064be9acc5ce3cc1441cdd16d0f469f4394cb3"
     }
    ],
    "languages": [
     {
      "name": "JavaScript",
-     "share": 54.8
+     "share": 53
     },
     {
      "name": "Rust",
-     "share": 39.9
+     "share": 41.8
     },
     {
      "name": "HTML",
-     "share": 2.5
+     "share": 2.4
     },
     {
      "name": "Lean",
-     "share": 1.6
+     "share": 1.7
     },
     {
      "name": "Shell",
@@ -22399,7 +22399,7 @@
      "share": 0.5
     }
    ],
-   "readme": "Your pentest tools, run as one. weapon is a penetration testing tool in Rust. It drives scanners such as masscan, a software radio and your own scripts from one command line, and opens all of it to programs over HTTP and to agents over MCP. A scan starts only inside the addresses, ports, rate and time the client agreed to, and what weapon runs is logged.",
+   "readme": "Your pentest tools, run as one. weapon is a penetration testing tool in Rust. It drives scanners such as masscan, a software radio and your own scripts from one command line, and opens all of it to programs over HTTP and to agents over MCP. A scan you ask weapon for starts only inside the addresses, ports, rate and time the client agreed to, and what weapon runs is logged. A recipe of yours that starts a scanner…",
    "readme_shared": false,
    "description_shared": false,
    "topics": [

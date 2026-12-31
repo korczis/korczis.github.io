@@ -1,13 +1,13 @@
 {
  "schema": "korczis-hub-index/v1",
- "generated_at": "2026-12-30T23:56:47Z",
+ "generated_at": "2026-12-31T07:02:59Z",
  "rule": "original = the owner wrote at least half of the listed commits; a fork is listed only when the catalogue names its upstream, judged by the commits it adds; other forks and mirrors are counted, not listed",
  "counts": {
-  "github": 460,
+  "github": 461,
   "gitlab": 416,
-  "merged": 510,
+  "merged": 511,
   "own": 214,
-  "forks": 250,
+  "forks": 251,
   "mirrors": 37,
   "empty": 3,
   "unmeasured": 0,
@@ -18,7 +18,7 @@
  "dropped": [],
  "supervision": {
   "marker": ".ai/manifest.yaml",
-  "measured_at": "2026-12-30T23:56:47Z",
+  "measured_at": "2026-12-31T07:02:59Z",
   "kept": 0
  },
  "all_repos": [
@@ -60,7 +60,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-30T19:28:43Z",
+   "pushed_at": "2026-12-31T00:49:02Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -1342,7 +1342,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2026-12-30T23:49:58Z",
+   "pushed_at": "2026-12-31T01:09:37Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -1687,7 +1687,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-30T22:19:33Z",
+   "pushed_at": "2026-12-31T00:03:38Z",
    "archived": false,
    "share": 0.86,
    "hosts": {
@@ -1952,7 +1952,7 @@
    ],
    "stars": 1,
    "created_at": "2014-09-26T00:05:33Z",
-   "pushed_at": "2026-12-30T23:22:21Z",
+   "pushed_at": "2026-12-31T04:01:20Z",
    "archived": false,
    "share": 1,
    "fork_of": "robertdavidgraham/masscan",
@@ -2205,7 +2205,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-24T19:11:25Z",
-   "pushed_at": "2026-12-25T18:57:07Z",
+   "pushed_at": "2026-12-31T02:15:45Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -2521,7 +2521,7 @@
    ],
    "stars": 1,
    "created_at": "2026-12-06T16:52:20Z",
-   "pushed_at": "2026-12-27T18:56:54Z",
+   "pushed_at": "2026-12-31T01:28:25Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -2577,7 +2577,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-30T20:20:14Z",
+   "pushed_at": "2026-12-31T05:21:35Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
@@ -3581,7 +3581,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-13T20:59:22Z",
-   "pushed_at": "2026-12-30T22:36:10Z",
+   "pushed_at": "2026-12-31T02:37:38Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -3608,7 +3608,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-25T14:14:42Z",
-   "pushed_at": "2026-12-30T23:50:57Z",
+   "pushed_at": "2026-12-31T03:15:39Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -4574,10 +4574,10 @@
   }
  ],
  "by_category": {
-  "security": 9,
+  "ai": 6,
   "science": 14,
   "web": 16,
-  "ai": 6,
+  "security": 9,
   "media": 8,
   "systems": 18,
   "tools": 61,
@@ -4587,11 +4587,11 @@
   "learning": 21
  },
  "categories": {
-  "security": {
-   "repos": 9,
-   "sites": 5,
-   "top_language": "JavaScript",
-   "since": "2014"
+  "ai": {
+   "repos": 6,
+   "sites": 3,
+   "top_language": "Rust",
+   "since": "2025"
   },
   "science": {
    "repos": 14,
@@ -4605,11 +4605,11 @@
    "top_language": "JavaScript",
    "since": "2014"
   },
-  "ai": {
-   "repos": 6,
-   "sites": 3,
-   "top_language": "Rust",
-   "since": "2025"
+  "security": {
+   "repos": 9,
+   "sites": 5,
+   "top_language": "JavaScript",
+   "since": "2014"
   },
   "media": {
    "repos": 8,
@@ -4871,12 +4871,12 @@
       "url": "https://github.com/korczis/waveglass"
      },
      {
-      "name": "korczis.github.io",
-      "url": "https://github.com/korczis/korczis.github.io"
+      "name": "nette-benchmark",
+      "url": "https://github.com/korczis/nette-benchmark"
      },
      {
-      "name": "oscilla",
-      "url": "https://github.com/korczis/oscilla"
+      "name": "korczis.github.io",
+      "url": "https://github.com/korczis/korczis.github.io"
      }
     ]
    },
@@ -4921,12 +4921,12 @@
     "repos": 13,
     "evidence": [
      {
-      "name": "grand-finale",
-      "url": "https://github.com/korczis/grand-finale"
-     },
-     {
       "name": "prismatic-majordomus",
       "url": "https://github.com/korczis/prismatic-majordomus"
+     },
+     {
+      "name": "grand-finale",
+      "url": "https://github.com/korczis/grand-finale"
      },
      {
       "name": "sig",
@@ -5047,12 +5047,12 @@
     "repos": 4,
     "evidence": [
      {
-      "name": "algoglyph",
-      "url": "https://github.com/korczis/algoglyph"
-     },
-     {
       "name": "prismatic-boxer",
       "url": "https://github.com/korczis/prismatic-boxer"
+     },
+     {
+      "name": "algoglyph",
+      "url": "https://github.com/korczis/algoglyph"
      },
      {
       "name": "dispatcher",
@@ -5609,11 +5609,13 @@
  "recent": {
   "size": 100,
   "from": "2018-04-12T23:39:44Z",
-  "to": "2026-12-30T23:49:58Z",
+  "to": "2026-12-31T05:21:35Z",
   "mix": {
-   "security": {
-    "Rust": 1,
-    "JavaScript": 1
+   "ai": {
+    "Rust": 2,
+    "JavaScript": 1,
+    "Elixir": 1,
+    "Unspecified": 2
    },
    "science": {
     "JavaScript": 3,
@@ -5626,11 +5628,9 @@
     "HTML": 2,
     "Elixir": 1
    },
-   "ai": {
-    "Rust": 2,
-    "JavaScript": 1,
-    "Elixir": 1,
-    "Unspecified": 2
+   "security": {
+    "Rust": 1,
+    "JavaScript": 1
    },
    "media": {
     "JavaScript": 2,
@@ -5678,26 +5678,41 @@
  },
  "repos": [
   {
-   "name": "grand-finale",
-   "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+   "name": "prismatic-majordomus",
+   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
    "language": "Rust",
    "topics": [
-    "dead-mans-switch",
-    "majordomus",
-    "rust",
-    "zola"
+    "agentic-ai",
+    "ai",
+    "ai-agents",
+    "ai-governance",
+    "claude-code",
+    "cli",
+    "codex",
+    "continuous-integration",
+    "developer-tools",
+    "devops",
+    "gemini",
+    "llm",
+    "llmops",
+    "mcp",
+    "mermaid",
+    "model-context-protocol",
+    "multi-agent",
+    "policy-as-code",
+    "rust"
    ],
-   "stars": 0,
-   "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2026-12-30T23:49:58Z",
+   "stars": 1,
+   "created_at": "2026-09-03T20:24:57Z",
+   "pushed_at": "2026-12-31T05:21:35Z",
    "archived": false,
-   "share": 1,
+   "share": 0.99,
    "hosts": {
-    "github": "https://github.com/korczis/grand-finale"
+    "github": "https://github.com/korczis/prismatic-majordomus"
    },
-   "site": "https://ifever.dev/en/",
+   "site": "https://majordomus.dev",
    "supervised": true,
-   "category": "security",
+   "category": "ai",
    "curated": true
   },
   {
@@ -5716,13 +5731,119 @@
    ],
    "stars": 0,
    "created_at": "2026-12-13T20:59:22Z",
-   "pushed_at": "2026-12-30T22:36:10Z",
+   "pushed_at": "2026-12-31T02:37:38Z",
    "archived": false,
    "share": 1,
    "hosts": {
     "github": "https://github.com/korczis/waveglass"
    },
    "site": "https://korczis.github.io/waveglass/",
+   "supervised": true,
+   "category": "science",
+   "curated": true
+  },
+  {
+   "name": "nette-benchmark",
+   "description": "What does rendering a page on every request cost? Nette measured against bare PHP, Rust, Elixir, a response cache and static files on ten machines. Paper, academy, raw data.",
+   "language": "JavaScript",
+   "topics": [
+    "benchmark",
+    "elixir",
+    "lean4",
+    "nette",
+    "php",
+    "reproducible-research",
+    "rust",
+    "web-performance"
+   ],
+   "stars": 0,
+   "created_at": "2026-12-24T19:11:25Z",
+   "pushed_at": "2026-12-31T02:15:45Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/nette-benchmark"
+   },
+   "site": "https://korczis.github.io/nette-benchmark/",
+   "supervised": false,
+   "category": "web",
+   "curated": true
+  },
+  {
+   "name": "prismatic-boxer",
+   "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+   "language": "TypeScript",
+   "topics": [
+    "boxing",
+    "fitness",
+    "github-pages",
+    "mediapipe",
+    "pose-estimation",
+    "typescript"
+   ],
+   "stars": 1,
+   "created_at": "2026-12-06T16:52:20Z",
+   "pushed_at": "2026-12-31T01:28:25Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/prismatic-boxer"
+   },
+   "site": "https://korczis.github.io/prismatic-boxer/",
+   "supervised": true,
+   "category": "science",
+   "curated": true
+  },
+  {
+   "name": "grand-finale",
+   "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+   "language": "Rust",
+   "topics": [
+    "dead-mans-switch",
+    "majordomus",
+    "rust",
+    "zola"
+   ],
+   "stars": 0,
+   "created_at": "2026-12-17T21:40:03Z",
+   "pushed_at": "2026-12-31T01:09:37Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/grand-finale"
+   },
+   "site": "https://ifever.dev/en/",
+   "supervised": true,
+   "category": "security",
+   "curated": true
+  },
+  {
+   "name": "algoglyph",
+   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+   "language": "TypeScript",
+   "topics": [
+    "algorithms",
+    "alpinejs",
+    "creative-coding",
+    "data-visualization",
+    "flowbite",
+    "generative-art",
+    "majordomus",
+    "p5js",
+    "physics-simulation",
+    "tailwindcss",
+    "typescript",
+    "webgl"
+   ],
+   "stars": 0,
+   "created_at": "2026-11-11T18:09:38Z",
+   "pushed_at": "2026-12-31T00:49:02Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/algoglyph"
+   },
+   "site": "https://korczis.github.io/algoglyph/",
    "supervised": true,
    "category": "science",
    "curated": true
@@ -5749,7 +5870,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-30T22:19:33Z",
+   "pushed_at": "2026-12-31T00:03:38Z",
    "archived": false,
    "share": 0.86,
    "hosts": {
@@ -5784,75 +5905,6 @@
     "github": "https://github.com/korczis/oscilla"
    },
    "site": "https://korczis.github.io/oscilla/",
-   "supervised": true,
-   "category": "science",
-   "curated": true
-  },
-  {
-   "name": "prismatic-majordomus",
-   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-   "language": "Rust",
-   "topics": [
-    "agentic-ai",
-    "ai",
-    "ai-agents",
-    "ai-governance",
-    "claude-code",
-    "cli",
-    "codex",
-    "continuous-integration",
-    "developer-tools",
-    "devops",
-    "gemini",
-    "llm",
-    "llmops",
-    "mcp",
-    "mermaid",
-    "model-context-protocol",
-    "multi-agent",
-    "policy-as-code",
-    "rust"
-   ],
-   "stars": 1,
-   "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-30T20:20:14Z",
-   "archived": false,
-   "share": 0.99,
-   "hosts": {
-    "github": "https://github.com/korczis/prismatic-majordomus"
-   },
-   "site": "https://majordomus.dev",
-   "supervised": true,
-   "category": "ai",
-   "curated": true
-  },
-  {
-   "name": "algoglyph",
-   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-   "language": "TypeScript",
-   "topics": [
-    "algorithms",
-    "alpinejs",
-    "creative-coding",
-    "data-visualization",
-    "flowbite",
-    "generative-art",
-    "majordomus",
-    "p5js",
-    "physics-simulation",
-    "tailwindcss",
-    "typescript",
-    "webgl"
-   ],
-   "stars": 0,
-   "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-30T19:28:43Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/algoglyph"
-   },
-   "site": "https://korczis.github.io/algoglyph/",
    "supervised": true,
    "category": "science",
    "curated": true
@@ -5947,58 +5999,6 @@
    "supervised": false,
    "category": "tools",
    "curated": false
-  },
-  {
-   "name": "prismatic-boxer",
-   "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
-   "language": "TypeScript",
-   "topics": [
-    "boxing",
-    "fitness",
-    "github-pages",
-    "mediapipe",
-    "pose-estimation",
-    "typescript"
-   ],
-   "stars": 1,
-   "created_at": "2026-12-06T16:52:20Z",
-   "pushed_at": "2026-12-27T18:56:54Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/prismatic-boxer"
-   },
-   "site": "https://korczis.github.io/prismatic-boxer/",
-   "supervised": true,
-   "category": "science",
-   "curated": true
-  },
-  {
-   "name": "nette-benchmark",
-   "description": "What does rendering a page on every request cost? Nette measured against bare PHP, Rust, Elixir, a response cache and static files on ten machines. Paper, academy, raw data.",
-   "language": "JavaScript",
-   "topics": [
-    "benchmark",
-    "elixir",
-    "lean4",
-    "nette",
-    "php",
-    "reproducible-research",
-    "rust",
-    "web-performance"
-   ],
-   "stars": 0,
-   "created_at": "2026-12-24T19:11:25Z",
-   "pushed_at": "2026-12-25T18:57:07Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/nette-benchmark"
-   },
-   "site": "https://korczis.github.io/nette-benchmark/",
-   "supervised": false,
-   "category": "web",
-   "curated": true
   },
   {
    "name": "kanec",
@@ -9687,33 +9687,6 @@
    "curated": false
   },
   {
-   "name": "weapon",
-   "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Its scan command stays inside the agreed scope.",
-   "language": "JavaScript",
-   "topics": [
-    "ceh",
-    "ethical-hacking",
-    "mcp",
-    "openapi",
-    "purple-team",
-    "rhai",
-    "rust",
-    "security-tools"
-   ],
-   "stars": 0,
-   "created_at": "2026-12-25T14:14:42Z",
-   "pushed_at": "2026-12-30T23:50:57Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/weapon"
-   },
-   "site": "https://korczis.github.io/weapon/",
-   "supervised": true,
-   "category": "security",
-   "curated": true
-  },
-  {
    "name": "masscan",
    "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
    "language": "C",
@@ -9732,7 +9705,7 @@
    ],
    "stars": 1,
    "created_at": "2014-09-26T00:05:33Z",
-   "pushed_at": "2026-12-30T23:22:21Z",
+   "pushed_at": "2026-12-31T04:01:20Z",
    "archived": false,
    "share": 1,
    "fork_of": "robertdavidgraham/masscan",
@@ -9741,6 +9714,33 @@
     "gitlab": "https://gitlab.com/korczis/masscan"
    },
    "site": "https://korczis.github.io/masscan/",
+   "supervised": true,
+   "category": "security",
+   "curated": true
+  },
+  {
+   "name": "weapon",
+   "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Its scan command stays inside the agreed scope.",
+   "language": "JavaScript",
+   "topics": [
+    "ceh",
+    "ethical-hacking",
+    "mcp",
+    "openapi",
+    "purple-team",
+    "rhai",
+    "rust",
+    "security-tools"
+   ],
+   "stars": 0,
+   "created_at": "2026-12-25T14:14:42Z",
+   "pushed_at": "2026-12-31T03:15:39Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/weapon"
+   },
+   "site": "https://korczis.github.io/weapon/",
    "supervised": true,
    "category": "security",
    "curated": true

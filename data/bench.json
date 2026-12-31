@@ -1,82 +1,82 @@
 {
   "schema": "korczis-hub-bench/v1",
-  "measured_at": "2026-12-30T23:58:03.520Z",
+  "measured_at": "2026-12-31T07:04:20.633Z",
   "benches": [
     {
       "id": "post_figure",
       "budget": 2,
       "code": "scripts/lib/post-art.mjs",
-      "ms": 0.172,
+      "ms": 0.171,
       "share": 9
     },
     {
       "id": "post_cover",
       "budget": 2,
       "code": "scripts/lib/post-art.mjs",
-      "ms": 0.248,
+      "ms": 0.232,
       "share": 12
     },
     {
       "id": "post_card",
       "budget": 2,
       "code": "scripts/lib/post-art.mjs",
-      "ms": 0.248,
-      "share": 12
+      "ms": 0.255,
+      "share": 13
     },
     {
       "id": "feed",
       "budget": 5,
       "code": "scripts/lib/posts.mjs",
-      "ms": 0.079,
+      "ms": 0.1,
       "share": 2
     },
     {
       "id": "property",
       "budget": 50,
       "code": "scripts/lib/demos.mjs",
-      "ms": 8.13,
-      "share": 16
+      "ms": 7.71,
+      "share": 15
     },
     {
       "id": "ratchet",
       "budget": 50,
       "code": "scripts/lib/demos.mjs",
-      "ms": 14.5,
+      "ms": 14.3,
       "share": 29
     },
     {
       "id": "tags",
       "budget": 100,
       "code": "scripts/lib/tags.mjs",
-      "ms": 17.9,
-      "share": 18
+      "ms": 16.3,
+      "share": 16
     },
     {
       "id": "depth_page",
       "budget": 20,
       "code": "crates/page-depth/src/lib.rs",
-      "ms": 4.1,
-      "share": 20
+      "ms": 4.43,
+      "share": 22
     },
     {
       "id": "project_order",
       "budget": 20,
       "code": "crates/project-order/src/lib.rs",
-      "ms": 0.417,
+      "ms": 0.43,
       "share": 2
     },
     {
       "id": "social_card",
       "budget": 100,
       "code": "crates/social-card/src/lib.rs",
-      "ms": 23.2,
-      "share": 23
+      "ms": 23.5,
+      "share": 24
     },
     {
       "id": "release_version",
       "budget": 20,
       "code": "crates/release-version/src/lib.rs",
-      "ms": 0.379,
+      "ms": 0.381,
       "share": 2
     }
   ]

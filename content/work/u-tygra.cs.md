@@ -3,7 +3,7 @@
 title = "U Tygra"
 description = "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál."
 template = "work.html"
-weight = 7
+weight = 10
 updated = "2026-12-30T14:21:12Z"
 
 [taxonomies]

@@ -47,7 +47,7 @@ I have written Elixir in 42 public repositories, from 2016 to 2026; in 25 of the
 
 What it was for: [Tools](@/projects/tools.md) (15), [Data and GIS](@/projects/data.md) (6), [Web](@/projects/web.md) (5) and [Learning and experiments](@/projects/learning.md) (4).
 
-Most recently: [Kompendium](@/work/kompendium-epistemicke-anihilace.md): A book, a website and a wiki: mechanisms, detection signatures, defence and recovery, cross-linked into a graph you can explore; [Sonic Playground](@/work/sonic-playground.md): A hand-picked music blog built with Phoenix and Elixir on the Kita theme; [Nette benchmark](@/work/nette-benchmark.md): A subset of this hub reimplemented in the Nette framework and measured against bare PHP, Rust, Elixir, a response cache and static files, on several machines with intervals. With a paper, an academy of interactive lessons, the raw data and the correction of its own first result.
+Most recently: [Nette benchmark](@/work/nette-benchmark.md): A subset of this hub reimplemented in the Nette framework and measured against bare PHP, Rust, Elixir, a response cache and static files, on several machines with intervals. With a paper, an academy of interactive lessons, the raw data and the correction of its own first result; [Kompendium](@/work/kompendium-epistemicke-anihilace.md): A book, a website and a wiki: mechanisms, detection signatures, defence and recovery, cross-linked into a graph you can explore; [Sonic Playground](@/work/sonic-playground.md): A hand-picked music blog built with Phoenix and Elixir on the Kita theme.
 
 5 of these projects run as live sites.
 

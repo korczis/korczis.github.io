@@ -3,8 +3,8 @@
 title = "waveglass"
 description = "A software-defined radio in the browser: WFM, NFM and AM you can hear."
 template = "work.html"
-weight = 5
-updated = "2026-12-30T16:49:25Z"
+weight = 1
+updated = "2026-12-31T02:37:38Z"
 
 [taxonomies]
 tags = ["Science and visualisation", "JavaScript", "Rust", "Lean"]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**waveglass** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (57.6 %), with [Rust](@/glossary/rust.md), [Lean](@/glossary/lean.md) and [Rhai](@/glossary/rhai.md).
+**waveglass** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (59.1 %), with [Rust](@/glossary/rust.md), [Lean](@/glossary/lean.md) and [Rhai](@/glossary/rhai.md).
 
-The [repository](@/glossary/repository.md) was created on 13 December 2026; its latest [commit](@/glossary/commit.md) is from 30 December 2026. It reads “<span data-verbatim>Merge pull request \#179 from korczis/feature/sound-delay-on-main</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 13 December 2026; its latest [commit](@/glossary/commit.md) is from 31 December 2026. It reads “<span data-verbatim>Merge pull request \#183 from korczis/fix/the-page-starts-without-its-radio</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [Python](@/glossary/python.md), [WebAssembly](@/glossary/webassembly.md), [Apache ECharts](@/glossary/apache-echarts.md) and [Flowbite Pro](@/glossary/flowbite-pro.md).
 
@@ -49,7 +49,7 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/waveglass).
 
-Related work in [Science and visualisation](@/projects/science.md): [algoglyph](@/work/algoglyph.md) (2026), [Prismatic BoxER](@/work/prismatic-boxer.md) (2026), [maze-rs](@/work/maze-rs.md) (2016–2026) and [Oscilla](@/work/oscilla.md) (2026).
+Related work in [Science and visualisation](@/projects/science.md): [Prismatic BoxER](@/work/prismatic-boxer.md) (2026), [algoglyph](@/work/algoglyph.md) (2026), [maze-rs](@/work/maze-rs.md) (2016–2026) and [Oscilla](@/work/oscilla.md) (2026).
 
 Its source proves that it builds on [algoglyph](@/work/algoglyph.md) (library).
 

@@ -3,8 +3,8 @@
 title = "Nette benchmark"
 description = "What rendering a page on every request costs, measured instead of argued."
 template = "work.html"
-weight = 11
-updated = "2026-12-25T17:45:28Z"
+weight = 2
+updated = "2026-12-31T02:15:45Z"
 
 [taxonomies]
 tags = ["Web", "JavaScript", "Latte", "HTML"]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**Nette benchmark** is a project in [Web](@/projects/web.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (30.6 %), with [Latte](@/glossary/latte.md), [HTML](@/glossary/html.md) and [PHP](@/glossary/php.md).
+**Nette benchmark** is a project in [Web](@/projects/web.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (31.3 %), with [Latte](@/glossary/latte.md), [HTML](@/glossary/html.md) and [PHP](@/glossary/php.md).
 
-The [repository](@/glossary/repository.md) was created on 24 December 2026; its latest [commit](@/glossary/commit.md) is from 25 December 2026. It reads “<span data-verbatim>Merge pull request \#5 from korczis/feat/rust-elixir</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 24 December 2026; its latest [commit](@/glossary/commit.md) is from 31 December 2026. It reads “<span data-verbatim>Merge pull request \#7 from korczis/fix/known-vulnerabilities</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [Nette](@/glossary/nette.md) and [Docker](@/glossary/dockerfile.md).
 

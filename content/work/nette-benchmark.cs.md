@@ -3,8 +3,8 @@
 title = "Nette benchmark"
 description = "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům."
 template = "work.html"
-weight = 11
-updated = "2026-12-25T17:45:28Z"
+weight = 2
+updated = "2026-12-31T02:15:45Z"
 
 [taxonomies]
 tags = ["Web", "JavaScript", "Latte", "HTML"]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**Nette benchmark** je projekt z kategorie [Web](@/projects/web.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (30,6 %), dále [Latte](@/glossary/latte.cs.md), [HTML](@/glossary/html.cs.md) a [PHP](@/glossary/php.cs.md).
+**Nette benchmark** je projekt z kategorie [Web](@/projects/web.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (31,3 %), dále [Latte](@/glossary/latte.cs.md), [HTML](@/glossary/html.cs.md) a [PHP](@/glossary/php.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 24. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 25. prosince 2026. Zní „<span data-verbatim>Merge pull request \#5 from korczis/feat/rust-elixir</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 24. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 31. prosince 2026. Zní „<span data-verbatim>Merge pull request \#7 from korczis/fix/known-vulnerabilities</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [Nette](@/glossary/nette.cs.md) a [Docker](@/glossary/dockerfile.cs.md).
 

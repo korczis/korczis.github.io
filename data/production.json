@@ -1,22 +1,22 @@
 {
   "schema": "korczis-hub-production/v1",
-  "measured_at": "2026-12-30T23:57:08.105Z",
+  "measured_at": "2026-12-31T07:03:23.372Z",
   "max_gaps": 1,
   "totals": {
     "live": 22,
     "deploy": {
-      "current": 20,
-      "deploying": 2,
+      "current": 22,
+      "deploying": 0,
       "stale": 0,
       "hand": 0,
       "none": 0,
       "unknown": 0
     },
     "verify": {
-      "verified": 20,
+      "verified": 19,
       "verifying": 0,
       "gap": 1,
-      "failed": 1,
+      "failed": 2,
       "unrun": 0,
       "undeclared": 0
     }
@@ -49,11 +49,11 @@
       "repo": "prismatic-majordomus",
       "source": "https://github.com/korczis/prismatic-majordomus",
       "trunk": "master",
-      "head": "aefe563c87e280c8bec562757511904811ae2c96",
-      "served": "aefe563c87e280c8bec562757511904811ae2c96",
+      "head": "48fefdb71a8e1160724cb4c1c029b8e96c079bb6",
+      "served": "48fefdb71a8e1160724cb4c1c029b8e96c079bb6",
       "deploy": {
         "state": "current",
-        "detail": "production aefe563c, trunk master aefe563c",
+        "detail": "production 48fefdb7, trunk master 48fefdb7",
         "failing": false
       },
       "verify": {
@@ -70,18 +70,18 @@
       "repo": "prismatic-boxer",
       "source": "https://github.com/korczis/prismatic-boxer",
       "trunk": "main",
-      "head": "6e070bb432e0cb558a3a26cf2ffaa9cb1a98e6bb",
-      "served": "6e070bb432e0cb558a3a26cf2ffaa9cb1a98e6bb",
+      "head": "5e473b6b8b079055277af0082ef440c6854c6d5d",
+      "served": "5e473b6b8b079055277af0082ef440c6854c6d5d",
       "deploy": {
         "state": "current",
-        "detail": "production 6e070bb4 (revision.txt), trunk main 6e070bb4",
+        "detail": "production 5e473b6b (revision.txt), trunk main 5e473b6b",
         "failing": false
       },
       "verify": {
         "state": "verified",
-        "detail": "Verify production (1 job, run 49612083477) on the served 6e070bb4",
+        "detail": "Verify production (1 job, run 52878830555) on the served 5e473b6b",
         "job": "Verify production",
-        "run": "https://github.com/korczis/prismatic-boxer/actions/runs/49612083477",
+        "run": "https://github.com/korczis/prismatic-boxer/actions/runs/52878830555",
         "failing": false
       }
     },
@@ -91,18 +91,18 @@
       "repo": "grand-finale",
       "source": "https://github.com/korczis/grand-finale",
       "trunk": "main",
-      "head": "dcd674aa5a36eaff2265db0da0be5a09785accca",
-      "served": "744d4ed488acc422bc4b2ca8edf98a27ff1d6606",
+      "head": "f890d4bc3815829e3fbd0cd8534c5036d971dc3c",
+      "served": "f890d4bc3815829e3fbd0cd8534c5036d971dc3c",
       "deploy": {
-        "state": "deploying",
-        "detail": "production 744d4ed4, trunk main dcd674aa: 37 commit(s) ahead, undeployed since 2026-12-30T22:50:36Z (1 h)",
+        "state": "current",
+        "detail": "production f890d4bc, trunk main f890d4bc",
         "failing": false
       },
       "verify": {
         "state": "verified",
-        "detail": "verify (1 job, run 52116769777) on the served 744d4ed4",
+        "detail": "verify (1 job, run 52875677506) on the served f890d4bc",
         "job": "verify",
-        "run": "https://github.com/korczis/grand-finale/actions/runs/52116769777",
+        "run": "https://github.com/korczis/grand-finale/actions/runs/52875677506",
         "failing": false
       }
     },
@@ -133,19 +133,19 @@
       "repo": "waveglass",
       "source": "https://github.com/korczis/waveglass",
       "trunk": "main",
-      "head": "b608881700f8e984469ba04127ec83ca3ca87dd0",
-      "served": "b608881700f8e984469ba04127ec83ca3ca87dd0",
+      "head": "738719a67de42223bffc37e94164aef44c256373",
+      "served": "738719a67de42223bffc37e94164aef44c256373",
       "deploy": {
         "state": "current",
-        "detail": "production b6088817 (revision.txt), trunk main b6088817",
+        "detail": "production 738719a6 (revision.txt), trunk main 738719a6",
         "failing": false
       },
       "verify": {
-        "state": "verified",
-        "detail": "Verify production (2 jobs, run 52795586983) on the served b6088817",
+        "state": "failed",
+        "detail": "Verify production (2 jobs, run 52887712499) on the served 738719a6: Verify production failure",
         "job": "Verify production",
-        "run": "https://github.com/korczis/waveglass/actions/runs/52795586983",
-        "failing": false
+        "run": "https://github.com/korczis/waveglass/actions/runs/52887712499",
+        "failing": true
       }
     },
     {
@@ -364,18 +364,18 @@
       "repo": "nette-benchmark",
       "source": "https://github.com/korczis/nette-benchmark",
       "trunk": "main",
-      "head": "487946f2d2c0ed97916dd772aaf7a3936707a18f",
-      "served": "487946f2d2c0ed97916dd772aaf7a3936707a18f",
+      "head": "dbb726b4e2dcd763cc2845b2a8506b9a8fb5cc57",
+      "served": "dbb726b4e2dcd763cc2845b2a8506b9a8fb5cc57",
       "deploy": {
         "state": "current",
-        "detail": "production 487946f2, trunk main 487946f2",
+        "detail": "production dbb726b4, trunk main dbb726b4",
         "failing": false
       },
       "verify": {
         "state": "verified",
-        "detail": "Verify production in a browser (1 job, run 51824040300) on the served 487946f2",
+        "detail": "Verify production in a browser (1 job, run 52884906761) on the served dbb726b4",
         "job": "Verify production in a browser",
-        "run": "https://github.com/korczis/nette-benchmark/actions/runs/51824040300",
+        "run": "https://github.com/korczis/nette-benchmark/actions/runs/52884906761",
         "failing": false
       }
     },
@@ -406,18 +406,18 @@
       "repo": "masscan",
       "source": "https://github.com/korczis/masscan",
       "trunk": "master",
-      "head": "4cc21337774a0af8e2faae14efb31af706768774",
-      "served": "8c49695f7d90b01c728e7e2fdd773312eb1b4fef",
+      "head": "ddf93786b65662b14148339e44b9752cb95530c1",
+      "served": "ddf93786b65662b14148339e44b9752cb95530c1",
       "deploy": {
-        "state": "deploying",
-        "detail": "production 8c49695f (revision.txt), trunk master 4cc21337: 19 commit(s) ahead, undeployed since 2026-12-30T23:07:25Z (0 h)",
+        "state": "current",
+        "detail": "production ddf93786 (revision.txt), trunk master ddf93786",
         "failing": false
       },
       "verify": {
         "state": "verified",
-        "detail": "What a reader gets (1 job, run 52823179346) on the served 8c49695f",
+        "detail": "What a reader gets (1 job, run 52887419271) on the served ddf93786",
         "job": "What a reader gets",
-        "run": "https://github.com/korczis/masscan/actions/runs/52823179346",
+        "run": "https://github.com/korczis/masscan/actions/runs/52887419271",
         "failing": false
       }
     },
@@ -469,18 +469,18 @@
       "repo": "weapon",
       "source": "https://github.com/korczis/weapon",
       "trunk": "main",
-      "head": "965455a6b89110adf89e15f44ea7f85c656bfe0b",
-      "served": "965455a6b89110adf89e15f44ea7f85c656bfe0b",
+      "head": "c6ab01f04acd56be22d9c0bb8a19ebe58a42f673",
+      "served": "c6ab01f04acd56be22d9c0bb8a19ebe58a42f673",
       "deploy": {
         "state": "current",
-        "detail": "production 965455a6, trunk main 965455a6",
+        "detail": "production c6ab01f0, trunk main c6ab01f0",
         "failing": false
       },
       "verify": {
         "state": "verified",
-        "detail": "Verify production (1 job, run 52851255530) on the served 965455a6",
+        "detail": "Verify production (1 job, run 52884250832) on the served c6ab01f0",
         "job": "Verify production",
-        "run": "https://github.com/korczis/weapon/actions/runs/52851255530",
+        "run": "https://github.com/korczis/weapon/actions/runs/52884250832",
         "failing": false
       }
     }

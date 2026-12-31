@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:56:50.518Z",
+  "generated_at": "2026-12-31T07:03:02.739Z",
   "integrations": [
     {
       "id": "waveglass-library-algoglyph",
@@ -13,9 +13,9 @@
       },
       "path": "native/Cargo.toml",
       "contains": "algoglyph-kernels = { git = \"https://github.com/korczis/algoglyph\"",
-      "commit": "b608881700f8e984469ba04127ec83ca3ca87dd0",
+      "commit": "738719a67de42223bffc37e94164aef44c256373",
       "line": 20,
-      "url": "https://github.com/korczis/waveglass/blob/b608881700f8e984469ba04127ec83ca3ca87dd0/native/Cargo.toml#L20"
+      "url": "https://github.com/korczis/waveglass/blob/738719a67de42223bffc37e94164aef44c256373/native/Cargo.toml#L20"
     },
     {
       "id": "grand-finale-library-algoglyph",
@@ -29,9 +29,9 @@
       },
       "path": "Cargo.toml",
       "contains": "algoglyph-kernels = { git = \"https://github.com/korczis/algoglyph\"",
-      "commit": "dcd674aa5a36eaff2265db0da0be5a09785accca",
+      "commit": "f890d4bc3815829e3fbd0cd8534c5036d971dc3c",
       "line": 23,
-      "url": "https://github.com/korczis/grand-finale/blob/dcd674aa5a36eaff2265db0da0be5a09785accca/Cargo.toml#L23"
+      "url": "https://github.com/korczis/grand-finale/blob/f890d4bc3815829e3fbd0cd8534c5036d971dc3c/Cargo.toml#L23"
     },
     {
       "id": "sig-service-algoglyph",
@@ -77,9 +77,9 @@
       },
       "path": "scripts/algoglyph.mjs",
       "contains": "export const SITE = 'https://korczis.github.io/algoglyph/'",
-      "commit": "6e070bb432e0cb558a3a26cf2ffaa9cb1a98e6bb",
+      "commit": "5e473b6b8b079055277af0082ef440c6854c6d5d",
       "line": 17,
-      "url": "https://github.com/korczis/prismatic-boxer/blob/6e070bb432e0cb558a3a26cf2ffaa9cb1a98e6bb/scripts/algoglyph.mjs#L17"
+      "url": "https://github.com/korczis/prismatic-boxer/blob/5e473b6b8b079055277af0082ef440c6854c6d5d/scripts/algoglyph.mjs#L17"
     },
     {
       "id": "prismatic-flipperzero-data-kompendium-epistemicke-anihilace",
