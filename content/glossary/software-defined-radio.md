@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Software-defined radio is part of 2 of my public repositories, from 2017 to 2026.
+Software-defined radio is part of 2 of my public repositories, from 2017 to 2027.
 
 What it was for: [Science and visualisation](@/projects/science.md) (1) and [Security and OSINT](@/projects/security.md) (1).
 

@@ -3,20 +3,20 @@
 title = "Grand Finale"
 description = "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci."
 template = "work.html"
-weight = 6
-updated = "2026-12-31T01:04:50Z"
+weight = 1
+updated = "2027-01-01T10:46:47Z"
 
 [taxonomies]
 tags = ["Bezpečnost a OSINT", "Rust", "JavaScript", "HTML"]
 
 [extra]
 repo = "grand-finale"
-seo_title = "Grand Finale: Bezpečnost a OSINT, Rust, 2026 · Tomáš Korčák"
+seo_title = "Grand Finale: Bezpečnost a OSINT, Rust, 2026–2027 · Tomáš Korčák"
 og_title = "Grand Finale: Akce schválené předem, spuštěné po ztrátě kontaktu"
 og_description = "Akce schválené předem, spuštěné po ztrátě kontaktu, celé simulované. Živý web. Zdrojový kód: GitHub. Pod dohledem Majordomu."
 og_image = "og/cs-work-grand-finale.png"
 schema = "project"
-keywords = ["Grand Finale", "grand-finale", "Bezpečnost a OSINT", "Rust", "JavaScript", "HTML", "dead-mans-switch", "majordomus", "zola", "2026", "GitHub", "Tomáš Korčák", "korczis"]
+keywords = ["Grand Finale", "grand-finale", "Bezpečnost a OSINT", "Rust", "JavaScript", "HTML", "dead-mans-switch", "majordomus", "zola", "2026–2027", "GitHub", "Tomáš Korčák", "korczis"]
 terms = ["rust", "javascript", "html", "lean", "css", "shell", "rhai", "webassembly", "zola", "ed25519", "tailwind-css", "flowbite-pro", "alpine-js", "cytoscape-js", "elk", "apache-echarts", "playwright", "mcp", "webmcp", "github-actions", "github-pages", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "homenet-public", "korczis.github.io", "prismatic-majordomus"]
 
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**Grand Finale** je projekt z kategorie [Bezpečnost a OSINT](@/projects/security.cs.md). Jeho kód je napsaný hlavně v jazyce [Rust](@/glossary/rust.cs.md) (57,9 %), dále [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md) a [Lean](@/glossary/lean.cs.md).
+**Grand Finale** je projekt z kategorie [Bezpečnost a OSINT](@/projects/security.cs.md). Jeho kód je napsaný hlavně v jazyce [Rust](@/glossary/rust.cs.md) (58,5 %), dále [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md) a [Lean](@/glossary/lean.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 17. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 31. prosince 2026. Zní „<span data-verbatim>Merge pull request \#210 from korczis/fix/wrong-key-needs-a-key</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 17. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 1. ledna 2027. Zní „<span data-verbatim>Merge pull request \#216 from korczis/fix/daily-check</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [Rhai](@/glossary/rhai.cs.md), [WebAssembly](@/glossary/webassembly.cs.md) a [Zola](@/glossary/zola.cs.md).
 
@@ -49,7 +49,7 @@ Běží jako živý web: <https://ifever.dev/en/>.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/grand-finale).
 
-Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [weapon](@/work/weaponized.cs.md) (2026), [masscan surfaces](@/work/masscan.cs.md) (2014–2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026) a [Prismatic site](@/work/prismatic-site.cs.md) (2026).
+Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [weapon](@/work/weaponized.cs.md) (2026–2027), [masscan surfaces](@/work/masscan.cs.md) (2014–2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026) a [Prismatic site](@/work/prismatic-site.cs.md) (2026).
 
 Jeho zdrojový kód dokládá, na čem staví: [algoglyph](@/work/algoglyph.cs.md) (knihovna).
 

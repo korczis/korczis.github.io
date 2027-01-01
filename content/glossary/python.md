@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-I have written Python in 21 public repositories, from 2014 to 2026; in 5 of them it is the main language.
+I have written Python in 21 public repositories, from 2014 to 2027; in 5 of them it is the main language.
 
 What it was for: [Systems and infrastructure](@/projects/systems.md) (5), [Media and art](@/projects/media.md) (4), [Data and GIS](@/projects/data.md) (3) and [Tools](@/projects/tools.md) (3).
 

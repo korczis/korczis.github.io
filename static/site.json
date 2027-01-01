@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-31T22:55:35Z",
-  "index": "2026-12-31T23:01:25Z"
+  "snapshot": "2027-01-01T11:34:57Z",
+  "index": "2027-01-01T11:40:49Z"
  },
  "pages": [
   {
@@ -3586,7 +3586,7 @@
   {
    "url": "https://korczis.github.io/cs/glossary/html/",
    "lang": "cs",
-   "title": "HTML: definice, zdroje a 46 projektů · Tomáš Korčák",
+   "title": "HTML: definice, zdroje a 45 projektů · Tomáš Korčák",
    "description": "Značkovací jazyk webových stránek: struktura, se kterou pracují styly a skripty.",
    "type": "term",
    "category": null,
@@ -7287,14 +7287,14 @@
    "keywords": [
     "Tomáš Korčák: projekty",
     "korczis",
+    "grand-finale",
     "waveglass",
-    "korczis.github.io",
+    "algoglyph",
     "prismatic-majordomus",
+    "korczis.github.io",
     "nette-benchmark",
     "prismatic-boxer",
-    "grand-finale",
-    "oscilla",
-    "algoglyph"
+    "oscilla"
    ]
   },
   {
@@ -7318,7 +7318,7 @@
   {
    "url": "https://korczis.github.io/cs/work/algoglyph/",
    "lang": "cs",
-   "title": "algoglyph: Věda a vizualizace, TypeScript, 2026 · Tomáš Korčák",
+   "title": "algoglyph: Věda a vizualizace, 2026–2027 · Tomáš Korčák",
    "description": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
    "type": "project",
    "category": "science",
@@ -7335,7 +7335,7 @@
     "data-visualization",
     "flowbite",
     "generative-art",
-    "2026",
+    "2026–2027",
     "GitHub",
     "Tomáš Korčák",
     "korczis"
@@ -8723,7 +8723,7 @@
   {
    "url": "https://korczis.github.io/cs/work/grand-finale/",
    "lang": "cs",
-   "title": "Grand Finale: Bezpečnost a OSINT, Rust, 2026 · Tomáš Korčák",
+   "title": "Grand Finale: Bezpečnost a OSINT, Rust, 2026–2027 · Tomáš Korčák",
    "description": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci.",
    "type": "project",
    "category": "security",
@@ -8738,7 +8738,7 @@
     "dead-mans-switch",
     "majordomus",
     "zola",
-    "2026",
+    "2026–2027",
     "GitHub",
     "Tomáš Korčák",
     "korczis"
@@ -10345,7 +10345,7 @@
   {
    "url": "https://korczis.github.io/cs/work/prismatic-majordomus/",
    "lang": "cs",
-   "title": "Majordomus: Inženýrství AI, Rust, 2026 · Tomáš Korčák",
+   "title": "Majordomus: Inženýrství AI, Rust, 2026–2027 · Tomáš Korčák",
    "description": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta.",
    "type": "project",
    "category": "ai",
@@ -10363,7 +10363,7 @@
     "ai-governance",
     "claude-code",
     "cli",
-    "2026",
+    "2026–2027",
     "GitHub",
     "Tomáš Korčák",
     "korczis"
@@ -11332,7 +11332,7 @@
   {
    "url": "https://korczis.github.io/cs/work/waveglass/",
    "lang": "cs",
-   "title": "waveglass: Věda a vizualizace, JavaScript, 2026 · Tomáš Korčák",
+   "title": "waveglass: Věda a vizualizace, 2026–2027 · Tomáš Korčák",
    "description": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči.",
    "type": "project",
    "category": "science",
@@ -11349,7 +11349,7 @@
     "mcp",
     "sdr",
     "soapysdr",
-    "2026",
+    "2026–2027",
     "GitHub",
     "Tomáš Korčák",
     "korczis"
@@ -11358,7 +11358,7 @@
   {
    "url": "https://korczis.github.io/cs/work/weaponized/",
    "lang": "cs",
-   "title": "weapon: Bezpečnost a OSINT, Rust, 2026 · Tomáš Korčák",
+   "title": "weapon: Bezpečnost a OSINT, Rust, 2026–2027 · Tomáš Korčák",
    "description": "Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP.",
    "type": "project",
    "category": "security",
@@ -11369,14 +11369,14 @@
     "Bezpečnost a OSINT",
     "Rust",
     "JavaScript",
-    "HTML",
+    "Lean",
     "ceh",
     "ethical-hacking",
     "mcp",
     "openapi",
     "purple-team",
     "rhai",
-    "2026",
+    "2026–2027",
     "GitHub",
     "Tomáš Korčák",
     "korczis"
@@ -13417,7 +13417,7 @@
   {
    "url": "https://korczis.github.io/glossary/html/",
    "lang": "en",
-   "title": "HTML: definition, sources and 46 projects · Tomas Korcak",
+   "title": "HTML: definition, sources and 45 projects · Tomas Korcak",
    "description": "The markup language of web pages: the structure that styles and scripts work on.",
    "type": "term",
    "category": null,
@@ -17097,14 +17097,14 @@
    "keywords": [
     "Tomas Korcak projects",
     "korczis",
+    "grand-finale",
     "waveglass",
-    "korczis.github.io",
+    "algoglyph",
     "prismatic-majordomus",
+    "korczis.github.io",
     "nette-benchmark",
     "prismatic-boxer",
-    "grand-finale",
-    "oscilla",
-    "algoglyph"
+    "oscilla"
    ]
   },
   {
@@ -17128,7 +17128,7 @@
   {
    "url": "https://korczis.github.io/work/algoglyph/",
    "lang": "en",
-   "title": "algoglyph: Science and visualisation, 2026 · Tomas Korcak",
+   "title": "algoglyph: Science and visualisation, 2026–2027 · Tomas Korcak",
    "description": "Algorithms and physics drawn as glyphs. Active in the last 12 months; science and visualisation.",
    "type": "project",
    "category": "science",
@@ -17145,7 +17145,7 @@
     "data-visualization",
     "flowbite",
     "generative-art",
-    "2026",
+    "2026–2027",
     "GitHub",
     "Tomas Korcak",
     "korczis"
@@ -18533,7 +18533,7 @@
   {
    "url": "https://korczis.github.io/work/grand-finale/",
    "lang": "en",
-   "title": "Grand Finale: Security and OSINT in Rust, 2026 · Tomas Korcak",
+   "title": "Grand Finale: Security and OSINT, 2026–2027 · Tomas Korcak",
    "description": "Actions you authorize in advance, run after loss of contact, simulated end to end.",
    "type": "project",
    "category": "security",
@@ -18548,7 +18548,7 @@
     "dead-mans-switch",
     "majordomus",
     "zola",
-    "2026",
+    "2026–2027",
     "GitHub",
     "Tomas Korcak",
     "korczis"
@@ -20155,7 +20155,7 @@
   {
    "url": "https://korczis.github.io/work/prismatic-majordomus/",
    "lang": "en",
-   "title": "Majordomus: AI engineering in Rust, 2026 · Tomas Korcak",
+   "title": "Majordomus: AI engineering in Rust, 2026–2027 · Tomas Korcak",
    "description": "AI agents say the work is done; Majordomus makes them prove it. Active in the last 12 months; AI engineering.",
    "type": "project",
    "category": "ai",
@@ -20173,7 +20173,7 @@
     "ai-governance",
     "claude-code",
     "cli",
-    "2026",
+    "2026–2027",
     "GitHub",
     "Tomas Korcak",
     "korczis"
@@ -21142,7 +21142,7 @@
   {
    "url": "https://korczis.github.io/work/waveglass/",
    "lang": "en",
-   "title": "waveglass: Science and visualisation, 2026 · Tomas Korcak",
+   "title": "waveglass: Science and visualisation, 2026–2027 · Tomas Korcak",
    "description": "A software-defined radio in the browser: WFM, NFM and AM you can hear.",
    "type": "project",
    "category": "science",
@@ -21159,7 +21159,7 @@
     "mcp",
     "sdr",
     "soapysdr",
-    "2026",
+    "2026–2027",
     "GitHub",
     "Tomas Korcak",
     "korczis"
@@ -21168,7 +21168,7 @@
   {
    "url": "https://korczis.github.io/work/weaponized/",
    "lang": "en",
-   "title": "weapon: Security and OSINT in Rust, 2026 · Tomas Korcak",
+   "title": "weapon: Security and OSINT in Rust, 2026–2027 · Tomas Korcak",
    "description": "A penetration testing tool in Rust whose scan command stays inside the agreed scope.",
    "type": "project",
    "category": "security",
@@ -21179,14 +21179,14 @@
     "Security and OSINT",
     "Rust",
     "JavaScript",
-    "HTML",
+    "Lean",
     "ceh",
     "ethical-hacking",
     "mcp",
     "openapi",
     "purple-team",
     "rhai",
-    "2026",
+    "2026–2027",
     "GitHub",
     "Tomas Korcak",
     "korczis"
@@ -21742,42 +21742,21 @@
  ],
  "repositories": [
   {
-   "name": "algoglyph",
-   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-   "language": "TypeScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/algoglyph/",
+   "name": "grand-finale",
+   "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+   "language": "Rust",
+   "category": "security",
+   "page": "https://korczis.github.io/work/grand-finale/",
    "pages": {
-    "en": "https://korczis.github.io/work/algoglyph/",
-    "cs": "https://korczis.github.io/cs/work/algoglyph/"
+    "en": "https://korczis.github.io/work/grand-finale/",
+    "cs": "https://korczis.github.io/cs/work/grand-finale/"
    },
-   "github": "https://github.com/korczis/algoglyph",
+   "github": "https://github.com/korczis/grand-finale",
    "gitlab": null,
-   "site": "https://korczis.github.io/algoglyph/",
-   "created": "2026-11-11T18:09:38Z",
-   "active": "2026-12-31T22:46:19Z",
-   "last_commit": "2026-12-30T19:28:43Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "korczis.github.io",
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "language": "JavaScript",
-   "category": "web",
-   "page": "https://korczis.github.io/work/korczis-github-io/",
-   "pages": {
-    "en": "https://korczis.github.io/work/korczis-github-io/",
-    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
-   },
-   "github": "https://github.com/korczis/korczis.github.io",
-   "gitlab": null,
-   "site": null,
-   "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-31T22:30:00Z",
-   "last_commit": "2026-12-31T21:42:40Z",
+   "site": "https://ifever.dev/en/",
+   "created": "2026-12-17T21:40:03Z",
+   "active": "2027-01-01T11:32:01Z",
+   "last_commit": "2027-01-01T10:46:47Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -21797,8 +21776,8 @@
    "gitlab": null,
    "site": "https://korczis.github.io/waveglass/",
    "created": "2026-12-13T20:59:22Z",
-   "active": "2026-12-31T22:27:49Z",
-   "last_commit": "2026-12-31T22:27:49Z",
+   "active": "2027-01-01T10:57:14Z",
+   "last_commit": "2027-01-01T08:16:25Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -21818,11 +21797,53 @@
    "gitlab": null,
    "site": "https://majordomus.dev",
    "created": "2026-09-03T20:24:57Z",
-   "active": "2026-12-31T22:16:25Z",
-   "last_commit": "2026-12-31T17:31:12Z",
+   "active": "2027-01-01T10:47:15Z",
+   "last_commit": "2027-01-01T00:36:16Z",
    "period": 12,
    "archive": false,
    "stars": 1,
+   "supervised": true
+  },
+  {
+   "name": "algoglyph",
+   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+   "language": "TypeScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/algoglyph/",
+   "pages": {
+    "en": "https://korczis.github.io/work/algoglyph/",
+    "cs": "https://korczis.github.io/cs/work/algoglyph/"
+   },
+   "github": "https://github.com/korczis/algoglyph",
+   "gitlab": null,
+   "site": "https://korczis.github.io/algoglyph/",
+   "created": "2026-11-11T18:09:38Z",
+   "active": "2027-01-01T10:29:31Z",
+   "last_commit": "2027-01-01T03:57:59Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "korczis.github.io",
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "language": "JavaScript",
+   "category": "web",
+   "page": "https://korczis.github.io/work/korczis-github-io/",
+   "pages": {
+    "en": "https://korczis.github.io/work/korczis-github-io/",
+    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
+   },
+   "github": "https://github.com/korczis/korczis.github.io",
+   "gitlab": null,
+   "site": null,
+   "created": "2024-12-24T16:48:15Z",
+   "active": "2026-12-31T23:09:52Z",
+   "last_commit": "2026-12-31T23:06:23Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
    "supervised": true
   },
   {
@@ -21865,27 +21886,6 @@
    "period": 12,
    "archive": false,
    "stars": 1,
-   "supervised": true
-  },
-  {
-   "name": "grand-finale",
-   "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-   "language": "Rust",
-   "category": "security",
-   "page": "https://korczis.github.io/work/grand-finale/",
-   "pages": {
-    "en": "https://korczis.github.io/work/grand-finale/",
-    "cs": "https://korczis.github.io/cs/work/grand-finale/"
-   },
-   "github": "https://github.com/korczis/grand-finale",
-   "gitlab": null,
-   "site": "https://ifever.dev/en/",
-   "created": "2026-12-17T21:40:03Z",
-   "active": "2026-12-31T01:09:37Z",
-   "last_commit": "2026-12-31T01:04:50Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
    "supervised": true
   },
   {
@@ -26102,8 +26102,8 @@
    "gitlab": null,
    "site": "https://weaponized.dev/",
    "created": "2026-12-25T14:14:42Z",
-   "active": "2026-12-31T22:53:20Z",
-   "last_commit": "2026-12-31T22:49:40Z",
+   "active": "2027-01-01T11:25:06Z",
+   "last_commit": "2027-01-01T08:34:27Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -26248,8 +26248,8 @@
    },
    "path": "native/Cargo.toml",
    "line": 20,
-   "commit": "de968c8ead05bd91145ef0f5fb3daa515eae2321",
-   "proof": "https://github.com/korczis/waveglass/blob/de968c8ead05bd91145ef0f5fb3daa515eae2321/native/Cargo.toml#L20"
+   "commit": "d6724f18f764f3a6c4b92a306fcb50f5df01e90e",
+   "proof": "https://github.com/korczis/waveglass/blob/d6724f18f764f3a6c4b92a306fcb50f5df01e90e/native/Cargo.toml#L20"
   },
   {
    "id": "grand-finale-library-algoglyph",
@@ -26262,8 +26262,8 @@
    },
    "path": "Cargo.toml",
    "line": 23,
-   "commit": "f890d4bc3815829e3fbd0cd8534c5036d971dc3c",
-   "proof": "https://github.com/korczis/grand-finale/blob/f890d4bc3815829e3fbd0cd8534c5036d971dc3c/Cargo.toml#L23"
+   "commit": "20f8efbc20c4ac2e5b7c287216e5cef5c213f426",
+   "proof": "https://github.com/korczis/grand-finale/blob/20f8efbc20c4ac2e5b7c287216e5cef5c213f426/Cargo.toml#L23"
   },
   {
    "id": "sig-service-algoglyph",
@@ -26332,8 +26332,8 @@
    },
    "path": "crates/algoglyph-kernels/Cargo.toml",
    "line": 108,
-   "commit": "c6cf9e47bedefd716997eb44f926e6bd4fa50cc8",
-   "proof": "https://github.com/korczis/algoglyph/blob/c6cf9e47bedefd716997eb44f926e6bd4fa50cc8/crates/algoglyph-kernels/Cargo.toml#L108"
+   "commit": "438de9ba4dabab8ee0630f06cd9cb06dc32de07c",
+   "proof": "https://github.com/korczis/algoglyph/blob/438de9ba4dabab8ee0630f06cd9cb06dc32de07c/crates/algoglyph-kernels/Cargo.toml#L108"
   }
  ],
  "counts": {

@@ -43,11 +43,11 @@ span = 3
 height = "md"
 tone = "night"
 +++
-I have written JavaScript in 90 public repositories, from 2013 to 2026; in 50 of them it is the main language.
+I have written JavaScript in 90 public repositories, from 2013 to 2027; in 50 of them it is the main language.
 
 What it was for: [Data and GIS](@/projects/data.md) (26), [Tools](@/projects/tools.md) (18), [Web](@/projects/web.md) (13) and [Science and visualisation](@/projects/science.md) (7).
 
-Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Grand Finale](@/work/grand-finale.md): A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed; [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.
+Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Grand Finale](@/work/grand-finale.md): A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed; [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.
 
 27 of these projects run as live sites.
 

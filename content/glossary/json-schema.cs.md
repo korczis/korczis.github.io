@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-JSON Schema je součástí 4 mých veřejných repozitářů, od roku 2025 do 2026.
+JSON Schema je součástí 4 mých veřejných repozitářů, od roku 2025 do 2027.
 
 K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (2), [Inženýrství AI](@/projects/ai.cs.md) (1) a [Média a umění](@/projects/media.cs.md) (1).
 

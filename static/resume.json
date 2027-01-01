@@ -120,8 +120,8 @@
    "name": "JavaScript",
    "url": "https://korczis.github.io/glossary/javascript/",
    "keywords": [
-    "korczis.github.io",
     "waveglass",
+    "korczis.github.io",
     "nette-benchmark"
    ]
   },
@@ -147,8 +147,8 @@
    "name": "Rust",
    "url": "https://korczis.github.io/glossary/rust/",
    "keywords": [
-    "prismatic-majordomus",
     "grand-finale",
+    "prismatic-majordomus",
     "sig"
    ]
   },
@@ -772,6 +772,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-31T23:01:25Z"
+  "lastModified": "2027-01-01T11:40:49Z"
  }
 }

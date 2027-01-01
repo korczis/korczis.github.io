@@ -43,11 +43,11 @@ span = 3
 height = "md"
 tone = "night"
 +++
-axe-core is part of 15 of my public repositories, from 2014 to 2026.
+axe-core is part of 15 of my public repositories, from 2014 to 2027.
 
 What it was for: [Science and visualisation](@/projects/science.md) (5), [AI engineering](@/projects/ai.md) (2), [Security and OSINT](@/projects/security.md) (2) and [Web](@/projects/web.md) (2).
 
-Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [Prismatic BoxER](@/work/prismatic-boxer.md): A training diary that watches through the camera: pose recognition runs in the browser (MediaPipe with a Rust WebAssembly kernel), names form faults and keeps one record per training. No frame leaves the device.
+Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [waveglass](@/work/waveglass.md): Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools; [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.
 
 14 of these projects run as live sites.
 

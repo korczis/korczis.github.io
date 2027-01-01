@@ -43,11 +43,11 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Zola je součástí 15 mých veřejných repozitářů, od roku 2024 do 2026.
+Zola je součástí 15 mých veřejných repozitářů, od roku 2024 do 2027.
 
 K čemu to sloužilo: [Média a umění](@/projects/media.cs.md) (3), [Bezpečnost a OSINT](@/projects/security.cs.md) (3), [Web](@/projects/web.cs.md) (3) a [Inženýrství AI](@/projects/ai.cs.md) (2).
 
-Naposledy: [Grand Finale](@/work/grand-finale.cs.md): Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede; [korczis.github.io](@/work/korczis-github-io.cs.md); [Majordomus](@/work/prismatic-majordomus.cs.md): Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.
+Naposledy: [Grand Finale](@/work/grand-finale.cs.md): Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede; [Majordomus](@/work/prismatic-majordomus.cs.md): Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model; [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.
 
 13 z těchto projektů běží jako živé weby.
 

@@ -111,7 +111,7 @@
       },
       "own": {
         "least": 200,
-        "median": 451
+        "median": 456
       },
       "sections": {
         "least": 4,
@@ -175,7 +175,7 @@
       },
       "own": {
         "least": 1216,
-        "median": 1964
+        "median": 1969
       },
       "sections": {
         "least": 10,
@@ -187,7 +187,7 @@
       },
       "words": {
         "least": 1400,
-        "median": 2253
+        "median": 2258
       }
     }
   },
@@ -206,20 +206,20 @@
         "median": 19
       },
       "own": {
-        "least": 6421,
-        "median": 6525
+        "least": 6445,
+        "median": 6547
       },
       "sections": {
         "least": 32,
         "median": 32
       },
       "sources": {
-        "least": 92,
-        "median": 92
+        "least": 90,
+        "median": 90
       },
       "words": {
-        "least": 7364,
-        "median": 7709
+        "least": 7395,
+        "median": 7740
       }
     }
   },
@@ -302,20 +302,20 @@
         "median": 1
       },
       "own": {
-        "least": 937,
-        "median": 981
+        "least": 913,
+        "median": 958
       },
       "sections": {
         "least": 4,
         "median": 4
       },
       "sources": {
-        "least": 79,
-        "median": 79
+        "least": 78,
+        "median": 78
       },
       "words": {
-        "least": 1028,
-        "median": 1079
+        "least": 1006,
+        "median": 1058
       }
     }
   },
@@ -366,8 +366,8 @@
         "median": 3
       },
       "own": {
-        "least": 1190,
-        "median": 1312
+        "least": 1189,
+        "median": 1311
       },
       "sections": {
         "least": 8,
@@ -378,8 +378,8 @@
         "median": 27
       },
       "words": {
-        "least": 1321,
-        "median": 1455
+        "least": 1320,
+        "median": 1454
       }
     }
   },
@@ -439,11 +439,11 @@
       },
       "sources": {
         "least": 12,
-        "median": 27
+        "median": 29
       },
       "words": {
         "least": 882,
-        "median": 1536
+        "median": 1535
       }
     }
   },
@@ -519,15 +519,15 @@
       "sources": 6,
       "words": 130
     },
-    "pages": 100,
+    "pages": 102,
     "parts": {
       "figures": {
         "least": 1,
         "median": 1
       },
       "own": {
-        "least": 26,
-        "median": 66
+        "least": 23,
+        "median": 65
       },
       "sections": {
         "least": 4,

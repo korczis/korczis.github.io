@@ -43,11 +43,11 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Cytoscape.js je součástí 9 mých veřejných repozitářů, od roku 2014 do 2026.
+Cytoscape.js je součástí 9 mých veřejných repozitářů, od roku 2014 do 2027.
 
 K čemu to sloužilo: [Bezpečnost a OSINT](@/projects/security.cs.md) (3), [Inženýrství AI](@/projects/ai.cs.md) (1), [Znalosti](@/projects/knowledge.cs.md) (1) a [Média a umění](@/projects/media.cs.md) (1).
 
-Naposledy: [Grand Finale](@/work/grand-finale.cs.md): Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede; [korczis.github.io](@/work/korczis-github-io.cs.md); [masscan surfaces](@/work/masscan.cs.md): Fork programu masscan Roberta Grahama, který skenuje stejně jako originál. Jeden kontrakt, ověřovaný proti zdrojovému kódu masscanu v C, dává každé volbě a funkci typované HTTP API se Swagger UI, nástroje MCP, nástroje WebMCP v prohlížeči, GraphQL s GraphiQL, webovou stránku a příkazovou řádku, vše v jednom procesu, o který se může starat systemd. Síť a rychlost určuje provozovatel, dlouhé skeny jsou úlohy s událostmi a každá operace má své testy, příklad, benchmark a stránku.
+Naposledy: [Grand Finale](@/work/grand-finale.cs.md): Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede; [Majordomus](@/work/prismatic-majordomus.cs.md): Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model; [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.
 
 8 z těchto projektů běží jako živé weby.
 

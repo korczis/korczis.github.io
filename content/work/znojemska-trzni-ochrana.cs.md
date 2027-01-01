@@ -47,7 +47,7 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/znojemska-trzni-ochrana).
 
-Související práce v kategorii [Inženýrství AI](@/projects/ai.cs.md): [Majordomus](@/work/prismatic-majordomus.cs.md) (2026), [SIG](@/work/sig.cs.md) (2026), [llm](@/work/llm.cs.md) (2026) a [edna](@/work/edna.cs.md) (2025).
+Související práce v kategorii [Inženýrství AI](@/projects/ai.cs.md): [Majordomus](@/work/prismatic-majordomus.cs.md) (2026–2027), [SIG](@/work/sig.cs.md) (2026), [llm](@/work/llm.cs.md) (2026) a [edna](@/work/edna.cs.md) (2025).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algoglyph](@/work/algoglyph.cs.md) a [Majordomus](@/work/prismatic-majordomus.cs.md).
 

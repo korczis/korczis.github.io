@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Mermaid jsem psal ve 4 veřejných repozitářích, od roku 2025 do 2026.
+Mermaid jsem psal ve 4 veřejných repozitářích, od roku 2025 do 2027.
 
 K čemu to sloužilo: [Inženýrství AI](@/projects/ai.cs.md) (1), [Věda a vizualizace](@/projects/science.cs.md) (1), [Systémy a infrastruktura](@/projects/systems.cs.md) (1) a [Nástroje](@/projects/tools.cs.md) (1).
 

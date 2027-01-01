@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-I have written TypeScript in 11 public repositories, from 2019 to 2026; in 4 of them it is the main language.
+I have written TypeScript in 11 public repositories, from 2019 to 2027; in 4 of them it is the main language.
 
 What it was for: [Tools](@/projects/tools.md) (3), [Media and art](@/projects/media.md) (2), [Science and visualisation](@/projects/science.md) (2) and [AI engineering](@/projects/ai.md) (1).
 

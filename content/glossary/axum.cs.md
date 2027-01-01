@@ -43,11 +43,11 @@ span = 3
 height = "md"
 tone = "night"
 +++
-axum je součástí 2 mých veřejných repozitářů, od roku 2026 do 2026.
+axum je součástí 2 mých veřejných repozitářů, od roku 2026 do 2027.
 
 K čemu to sloužilo: [Bezpečnost a OSINT](@/projects/security.cs.md) (1) a [Web](@/projects/web.cs.md) (1).
 
-Naposledy: [Nette benchmark](@/work/nette-benchmark.cs.md): Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, akademií interaktivních lekcí, surovými daty a opravou vlastního prvního výsledku; [weapon](@/work/weaponized.cs.md): Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby.
+Naposledy: [weapon](@/work/weaponized.cs.md): Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP. Příkaz scan se spustí jen v rozsahu dohodnutém s klientem a zapsaném v souboru; skripty, které přes nástroj spouštíte, se s tímto rozsahem neporovnávají. Na webu jsou podrobně popsané případy užití a nabízené služby; [Nette benchmark](@/work/nette-benchmark.cs.md): Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, akademií interaktivních lekcí, surovými daty a opravou vlastního prvního výsledku.
 
 2 z těchto projektů běží jako živé weby.
 

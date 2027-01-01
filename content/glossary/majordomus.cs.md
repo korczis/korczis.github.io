@@ -19,7 +19,7 @@ limits = "Dokládá, že dohodnuté kontroly proběhly, ne že byly dohodnuté t
 aliases = []
 reference = { title = "majordomus.dev", url = "https://majordomus.dev" }
 pages = ["about.cs.md", "blog/agents-that-leave-records.cs.md", "blog/an-installer-that-runs-what-it-installs.cs.md", "blog/daily-bilingual-blog.cs.md", "blog/the-checker-that-read-another-source.cs.md", "blog/the-lock-that-forgot-who-was-alive.cs.md", "blog/three-programs-called-awk.cs.md", "blog/when-silence-means-consent.cs.md", "hire.cs.md", "interfaces.cs.md", "pf.cs.md", "production.cs.md", "quality.cs.md", "services/ai-engineering-governance.cs.md", "skills/data-integration.cs.md", "skills/data-room.cs.md", "skills/insolvency-monitoring.cs.md", "skills/knowledge-graph.cs.md", "skills/risk-scoring.cs.md", "stack.cs.md", "_index.cs.md"]
-related = ["github-actions", "ai-agent", "blog", "rust", "alpine-js", "flowbite-pro", "javascript", "html"]
+related = ["github-actions", "ai-agent", "blog", "rust", "alpine-js", "flowbite-pro", "javascript", "mcp"]
 og_title = "Majordomus: co to je a použití v 7 projektech"
 og_description = "Vlastníkova dohledová vrstva pro práci s AI: jedna politika pro každého agenta, vymezené úkoly a dokončení, která musí být doložena."
 og_image = "og/cs-glossary-majordomus.png"
@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Majordomus je součástí 7 mých veřejných repozitářů, od roku 2024 do 2026.
+Majordomus je součástí 7 mých veřejných repozitářů, od roku 2024 do 2027.
 
 K čemu to sloužilo: [Bezpečnost a OSINT](@/projects/security.cs.md) (2), [Inženýrství AI](@/projects/ai.cs.md) (1), [Znalosti](@/projects/knowledge.cs.md) (1) a [Média a umění](@/projects/media.cs.md) (1).
 

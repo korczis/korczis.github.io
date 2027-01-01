@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Three.js is part of 5 of my public repositories, from 2016 to 2026.
+Three.js is part of 5 of my public repositories, from 2016 to 2027.
 
 What it was for: [Science and visualisation](@/projects/science.md) (3), [Data and GIS](@/projects/data.md) (1) and [Media and art](@/projects/media.md) (1).
 

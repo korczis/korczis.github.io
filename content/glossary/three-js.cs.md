@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Three.js je součástí 5 mých veřejných repozitářů, od roku 2016 do 2026.
+Three.js je součástí 5 mých veřejných repozitářů, od roku 2016 do 2027.
 
 K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (3), [Data a GIS](@/projects/data.cs.md) (1) a [Média a umění](@/projects/media.cs.md) (1).
 

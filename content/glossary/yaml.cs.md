@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-YAML je součástí 1 mého veřejného repozitáře, od roku 2026 do 2026.
+YAML je součástí 1 mého veřejného repozitáře, od roku 2026 do 2027.
 
 K čemu to sloužilo: [Inženýrství AI](@/projects/ai.cs.md) (1).
 

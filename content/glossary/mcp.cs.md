@@ -19,7 +19,7 @@ limits = "Popis pochází od serveru a může se snažit model navést, takže s
 aliases = ["model-context-protocol", "Model Context Protocol"]
 reference = { title = "modelcontextprotocol.io", url = "https://modelcontextprotocol.io/" }
 pages = ["_index.cs.md", "blog/agents-that-leave-records.cs.md", "blog/every-flag-of-masscan-typed.cs.md", "hire.cs.md", "interfaces.cs.md", "projects/ai.cs.md", "projects/data.cs.md", "projects/security.cs.md", "projects/systems.cs.md", "services/ai-engineering-governance.cs.md", "services/decision-support-ai.cs.md", "skills/geospatial-analysis.cs.md", "skills/knowledge-graph.cs.md", "skills/llm-agents.cs.md", "work/algoglyph.cs.md", "work/crisis-map.cs.md", "work/data-atlas.cs.md", "work/grand-finale.cs.md", "work/homenet-public.cs.md", "work/masscan.cs.md", "work/nette-benchmark.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/sig.cs.md", "work/waveglass.cs.md", "work/weaponized.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
-related = ["javascript", "repository", "github-pages", "html", "rust", "flowbite-pro", "github-actions", "alpine-js"]
+related = ["javascript", "repository", "github-pages", "rust", "flowbite-pro", "html", "github-actions", "alpine-js"]
 og_title = "MCP: co to je a použití v 13 projektech"
 og_description = "Model Context Protocol: otevřený protokol, kterým AI aplikace přistupují k nástrojům a datům. Objevuje se vedle: JavaScript, Repozitář a GitHub Pages."
 og_image = "og/cs-glossary-mcp.png"
@@ -43,11 +43,11 @@ span = 3
 height = "md"
 tone = "night"
 +++
-MCP je součástí 13 mých veřejných repozitářů, od roku 2014 do 2026.
+MCP je součástí 13 mých veřejných repozitářů, od roku 2014 do 2027.
 
 K čemu to sloužilo: [Inženýrství AI](@/projects/ai.cs.md) (3), [Věda a vizualizace](@/projects/science.cs.md) (3), [Bezpečnost a OSINT](@/projects/security.cs.md) (3) a [Data a GIS](@/projects/data.cs.md) (2).
 
-Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [Grand Finale](@/work/grand-finale.cs.md): Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede; [masscan surfaces](@/work/masscan.cs.md): Fork programu masscan Roberta Grahama, který skenuje stejně jako originál. Jeden kontrakt, ověřovaný proti zdrojovému kódu masscanu v C, dává každé volbě a funkci typované HTTP API se Swagger UI, nástroje MCP, nástroje WebMCP v prohlížeči, GraphQL s GraphiQL, webovou stránku a příkazovou řádku, vše v jednom procesu, o který se může starat systemd. Síť a rychlost určuje provozovatel, dlouhé skeny jsou úlohy s událostmi a každá operace má své testy, příklad, benchmark a stránku.
+Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [Grand Finale](@/work/grand-finale.cs.md): Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede; [Majordomus](@/work/prismatic-majordomus.cs.md): Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.
 
 13 z těchto projektů běží jako živé weby.
 

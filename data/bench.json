@@ -1,82 +1,82 @@
 {
   "schema": "korczis-hub-bench/v1",
-  "measured_at": "2026-12-31T23:02:37.976Z",
+  "measured_at": "2027-01-01T11:42:04.315Z",
   "benches": [
     {
       "id": "post_figure",
       "budget": 2,
       "code": "scripts/lib/post-art.mjs",
-      "ms": 0.185,
+      "ms": 0.188,
       "share": 9
     },
     {
       "id": "post_cover",
       "budget": 2,
       "code": "scripts/lib/post-art.mjs",
-      "ms": 0.26,
-      "share": 13
+      "ms": 0.227,
+      "share": 11
     },
     {
       "id": "post_card",
       "budget": 2,
       "code": "scripts/lib/post-art.mjs",
-      "ms": 0.271,
-      "share": 14
+      "ms": 0.255,
+      "share": 13
     },
     {
       "id": "feed",
       "budget": 5,
       "code": "scripts/lib/posts.mjs",
-      "ms": 0.103,
+      "ms": 0.086,
       "share": 2
     },
     {
       "id": "property",
       "budget": 50,
       "code": "scripts/lib/demos.mjs",
-      "ms": 7.62,
-      "share": 15
+      "ms": 8.48,
+      "share": 17
     },
     {
       "id": "ratchet",
       "budget": 50,
       "code": "scripts/lib/demos.mjs",
-      "ms": 20.3,
-      "share": 41
+      "ms": 14.5,
+      "share": 29
     },
     {
       "id": "tags",
       "budget": 100,
       "code": "scripts/lib/tags.mjs",
-      "ms": 20,
-      "share": 20
+      "ms": 25.7,
+      "share": 26
     },
     {
       "id": "depth_page",
       "budget": 20,
       "code": "crates/page-depth/src/lib.rs",
-      "ms": 4.6,
-      "share": 23
+      "ms": 4.13,
+      "share": 21
     },
     {
       "id": "project_order",
       "budget": 20,
       "code": "crates/project-order/src/lib.rs",
-      "ms": 0.469,
+      "ms": 0.421,
       "share": 2
     },
     {
       "id": "social_card",
       "budget": 100,
       "code": "crates/social-card/src/lib.rs",
-      "ms": 26.6,
-      "share": 27
+      "ms": 23.6,
+      "share": 24
     },
     {
       "id": "release_version",
       "budget": 20,
       "code": "crates/release-version/src/lib.rs",
-      "ms": 0.43,
+      "ms": 0.378,
       "share": 2
     }
   ]

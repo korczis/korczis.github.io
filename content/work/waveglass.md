@@ -3,20 +3,20 @@
 title = "waveglass"
 description = "A software-defined radio in the browser: WFM, NFM and AM you can hear."
 template = "work.html"
-weight = 1
-updated = "2026-12-31T22:27:49Z"
+weight = 2
+updated = "2027-01-01T08:16:25Z"
 
 [taxonomies]
 tags = ["Science and visualisation", "JavaScript", "Rust", "Lean"]
 
 [extra]
 repo = "waveglass"
-seo_title = "waveglass: Science and visualisation, 2026 · Tomas Korcak"
+seo_title = "waveglass: Science and visualisation, 2026–2027 · Tomas Korcak"
 og_title = "waveglass: A software-defined radio in the browser: WFM"
 og_description = "A software-defined radio in the browser: WFM, NFM and AM you can hear. Live site. Source on GitHub. Supervised by Majordomus."
 og_image = "og/work-waveglass.png"
 schema = "project"
-keywords = ["waveglass", "Science and visualisation", "JavaScript", "Rust", "Lean", "echarts", "fm-radio", "hackrf", "mcp", "sdr", "soapysdr", "2026", "GitHub", "Tomas Korcak", "korczis"]
+keywords = ["waveglass", "Science and visualisation", "JavaScript", "Rust", "Lean", "echarts", "fm-radio", "hackrf", "mcp", "sdr", "soapysdr", "2026–2027", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["javascript", "rust", "lean", "rhai", "html", "css", "python", "webassembly", "apache-echarts", "flowbite-pro", "software-defined-radio", "web-audio", "web-workers", "mcp", "webmcp", "openapi", "cytoscape-js", "elk", "tailwind-css", "alpine-js", "zola", "playwright", "axe-core", "systemd", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "oscilla", "prismatic-majordomus", "weaponized"]
 
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**waveglass** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (59.5 %), with [Rust](@/glossary/rust.md), [Lean](@/glossary/lean.md) and [Rhai](@/glossary/rhai.md).
+**waveglass** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (60.4 %), with [Rust](@/glossary/rust.md), [Lean](@/glossary/lean.md) and [Rhai](@/glossary/rhai.md).
 
-The [repository](@/glossary/repository.md) was created on 13 December 2026; its latest [commit](@/glossary/commit.md) is from 31 December 2026. It reads “<span data-verbatim>Merge pull request \#185 from korczis/fix/a-held-address-is-the-pages-own</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 13 December 2026; its latest [commit](@/glossary/commit.md) is from 1 January 2027. It reads “<span data-verbatim>Merge pull request \#188 from korczis/feature/family-papers</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [Python](@/glossary/python.md), [WebAssembly](@/glossary/webassembly.md), [Apache ECharts](@/glossary/apache-echarts.md) and [Flowbite Pro](@/glossary/flowbite-pro.md).
 
@@ -49,7 +49,7 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/waveglass).
 
-Related work in [Science and visualisation](@/projects/science.md): [Prismatic BoxER](@/work/prismatic-boxer.md) (2026), [algoglyph](@/work/algoglyph.md) (2026), [maze-rs](@/work/maze-rs.md) (2016–2026) and [Oscilla](@/work/oscilla.md) (2026).
+Related work in [Science and visualisation](@/projects/science.md): [algoglyph](@/work/algoglyph.md) (2026–2027), [Prismatic BoxER](@/work/prismatic-boxer.md) (2026), [maze-rs](@/work/maze-rs.md) (2016–2026) and [Oscilla](@/work/oscilla.md) (2026).
 
 Its source proves that it builds on [algoglyph](@/work/algoglyph.md) (library).
 

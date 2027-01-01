@@ -18,8 +18,8 @@ how = "Funkce setup proběhne jednou a draw pro každý snímek. Kreslicí funkc
 limits = "Pohodlí se platí rychlostí: mnoho pohyblivých bodů běží rychleji ve WebGL nebo v prostém kódu pro plátno. Kresba, která běží stále, vybíjí baterii, takže se má zastavit mimo obrazovku nebo když si čtenář přeje méně pohybu."
 aliases = ["p5js"]
 reference = { title = "p5js.org", url = "https://p5js.org/" }
-pages = ["projects/science.cs.md", "services/interactive-data-products.cs.md", "skills/interactive-visualisation.cs.md", "stack.cs.md", "work/algoglyph.cs.md", "work/astronomists.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/korczis-github-io.cs.md", "work/majordomus-reel.cs.md", "work/masscan.cs.md", "work/nette-benchmark.cs.md", "work/oscilla.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/sonic-playground.cs.md"]
-related = ["flowbite-pro", "apache-echarts", "github-pages", "javascript", "alpine-js", "html", "repository", "commit"]
+pages = ["projects/science.cs.md", "services/interactive-data-products.cs.md", "skills/interactive-visualisation.cs.md", "skills/knowledge-graph.cs.md", "stack.cs.md", "work/algoglyph.cs.md", "work/astronomists.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/korczis-github-io.cs.md", "work/majordomus-reel.cs.md", "work/masscan.cs.md", "work/nette-benchmark.cs.md", "work/oscilla.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/sonic-playground.cs.md"]
+related = ["flowbite-pro", "apache-echarts", "github-pages", "javascript", "alpine-js", "github-actions", "html", "repository"]
 og_title = "p5.js: co to je a použití v 11 projektech"
 og_description = "Knihovna pro kreativní programování odvozená z Processingu, pro kreslení a simulace v prohlížeči. Objevuje se vedle: Flowbite Pro a Apache ECharts."
 og_image = "og/cs-glossary-p5-js.png"
@@ -43,11 +43,11 @@ span = 3
 height = "md"
 tone = "night"
 +++
-p5.js je součástí 11 mých veřejných repozitářů, od roku 2014 do 2026.
+p5.js je součástí 11 mých veřejných repozitářů, od roku 2014 do 2027.
 
 K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (3), [Média a umění](@/projects/media.cs.md) (2), [Web](@/projects/web.cs.md) (2) a [Inženýrství AI](@/projects/ai.cs.md) (1).
 
-Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [korczis.github.io](@/work/korczis-github-io.cs.md); [masscan surfaces](@/work/masscan.cs.md): Fork programu masscan Roberta Grahama, který skenuje stejně jako originál. Jeden kontrakt, ověřovaný proti zdrojovému kódu masscanu v C, dává každé volbě a funkci typované HTTP API se Swagger UI, nástroje MCP, nástroje WebMCP v prohlížeči, GraphQL s GraphiQL, webovou stránku a příkazovou řádku, vše v jednom procesu, o který se může starat systemd. Síť a rychlost určuje provozovatel, dlouhé skeny jsou úlohy s událostmi a každá operace má své testy, příklad, benchmark a stránku.
+Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [Majordomus](@/work/prismatic-majordomus.cs.md): Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model; [korczis.github.io](@/work/korczis-github-io.cs.md).
 
 10 z těchto projektů běží jako živé weby.
 

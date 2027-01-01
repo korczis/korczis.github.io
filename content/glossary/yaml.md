@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-YAML is part of 1 of my public repositories, from 2026 to 2026.
+YAML is part of 1 of my public repositories, from 2026 to 2027.
 
 What it was for: [AI engineering](@/projects/ai.md) (1).
 

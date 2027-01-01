@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-WebGL je součástí 3 mých veřejných repozitářů, od roku 2016 do 2026.
+WebGL je součástí 3 mých veřejných repozitářů, od roku 2016 do 2027.
 
 K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (2) a [Média a umění](@/projects/media.cs.md) (1).
 

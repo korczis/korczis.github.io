@@ -43,11 +43,11 @@ span = 3
 height = "md"
 tone = "night"
 +++
-I have written Lean in 5 public repositories, from 2026 to 2026.
+I have written Lean in 5 public repositories, from 2026 to 2027.
 
 What it was for: [Science and visualisation](@/projects/science.md) (2), [Security and OSINT](@/projects/security.md) (2) and [Web](@/projects/web.md) (1).
 
-Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Grand Finale](@/work/grand-finale.md): A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed; [Nette benchmark](@/work/nette-benchmark.md): A subset of this hub reimplemented in the Nette framework and measured against bare PHP, Rust, Elixir, a response cache and static files, on several machines with intervals. With a paper, an academy of interactive lessons, the raw data and the correction of its own first result.
+Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Grand Finale](@/work/grand-finale.md): A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed; [waveglass](@/work/waveglass.md): Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.
 
 5 of these projects run as live sites.
 

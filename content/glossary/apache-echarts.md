@@ -19,7 +19,7 @@ limits = "The full bundle is about a megabyte, so only the needed parts should b
 aliases = ["ECharts", "echarts"]
 reference = { title = "echarts.apache.org", url = "https://echarts.apache.org/en/index.html" }
 pages = ["_index.md", "projects/knowledge.md", "projects/science.md", "projects/security.md", "projects/systems.md", "quality.md", "services/interactive-data-products.md", "skills/compliance-mapping.md", "skills/interactive-visualisation.md", "skills/knowledge-graph.md", "skills/market-intelligence.md", "skills/orchestration.md", "skills/policy-as-code.md", "stack.md", "work/algoglyph.md", "work/grand-finale.md", "work/homenet-public.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/majordomus-reel.md", "work/masscan.md", "work/nette-benchmark.md", "work/prismatic-boxer.md", "work/prismatic-flipperzero.md", "work/prismatic-majordomus.md", "work/prismatic-site.md", "work/sig.md", "work/sonic-playground.md", "work/waveglass.md", "work/znojemska-trzni-ochrana.md"]
-related = ["flowbite-pro", "javascript", "alpine-js", "github-actions", "html", "repository", "github-pages", "playwright"]
+related = ["flowbite-pro", "javascript", "alpine-js", "github-actions", "repository", "github-pages", "html", "playwright"]
 og_title = "Apache ECharts: what it is, and its use in 16 projects"
 og_description = "An Apache project for interactive charts: calendars, sunbursts, maps and large data sets. Appears beside Flowbite Pro, JavaScript and Alpine.js."
 og_image = "og/glossary-apache-echarts.png"
@@ -43,11 +43,11 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Apache ECharts is part of 16 of my public repositories, from 2014 to 2026.
+Apache ECharts is part of 16 of my public repositories, from 2014 to 2027.
 
 What it was for: [AI engineering](@/projects/ai.md) (3), [Science and visualisation](@/projects/science.md) (3), [Security and OSINT](@/projects/security.md) (3) and [Knowledge](@/projects/knowledge.md) (2).
 
-Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Grand Finale](@/work/grand-finale.md): A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed; [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.
+Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Grand Finale](@/work/grand-finale.md): A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed; [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.
 
 15 of these projects run as live sites.
 

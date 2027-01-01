@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-JSON Schema is part of 4 of my public repositories, from 2025 to 2026.
+JSON Schema is part of 4 of my public repositories, from 2025 to 2027.
 
 What it was for: [Tools](@/projects/tools.md) (2), [AI engineering](@/projects/ai.md) (1) and [Media and art](@/projects/media.md) (1).
 

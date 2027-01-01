@@ -47,7 +47,7 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/osint-case-ratcliffe-moscow-2026).
 
-Related work in [Security and OSINT](@/projects/security.md): [Prismatic site](@/work/prismatic-site.md) (2026), [Grand Finale](@/work/grand-finale.md) (2026), [masscan surfaces](@/work/masscan.md) (2014–2026) and [weapon](@/work/weaponized.md) (2026).
+Related work in [Security and OSINT](@/projects/security.md): [Prismatic site](@/work/prismatic-site.md) (2026), [masscan surfaces](@/work/masscan.md) (2014–2026), [weapon](@/work/weaponized.md) (2026–2027) and [Grand Finale](@/work/grand-finale.md) (2026–2027).
 
 Its dossier, inferred from its files, relates it to [Data Atlas](@/work/data-atlas.md) and [vomaste.cz](@/work/vomaste-cz.md).
 

@@ -19,7 +19,7 @@ limits = "A description comes from the server and can try to steer the model, so
 aliases = ["model-context-protocol", "Model Context Protocol"]
 reference = { title = "modelcontextprotocol.io", url = "https://modelcontextprotocol.io/" }
 pages = ["_index.md", "blog/agents-that-leave-records.md", "blog/every-flag-of-masscan-typed.md", "hire.md", "interfaces.md", "projects/ai.md", "projects/data.md", "projects/security.md", "projects/systems.md", "services/ai-engineering-governance.md", "services/decision-support-ai.md", "skills/geospatial-analysis.md", "skills/knowledge-graph.md", "skills/llm-agents.md", "work/algoglyph.md", "work/crisis-map.md", "work/data-atlas.md", "work/grand-finale.md", "work/homenet-public.md", "work/masscan.md", "work/nette-benchmark.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md", "work/waveglass.md", "work/weaponized.md", "work/znojemska-trzni-ochrana.md"]
-related = ["javascript", "repository", "github-pages", "html", "rust", "flowbite-pro", "github-actions", "alpine-js"]
+related = ["javascript", "repository", "github-pages", "rust", "flowbite-pro", "html", "github-actions", "alpine-js"]
 og_title = "MCP: what it is, and its use in 13 projects"
 og_description = "The Model Context Protocol: an open protocol through which AI applications reach tools and data. Appears beside JavaScript, Repository and GitHub Pages."
 og_image = "og/glossary-mcp.png"
@@ -43,11 +43,11 @@ span = 3
 height = "md"
 tone = "night"
 +++
-MCP is part of 13 of my public repositories, from 2014 to 2026.
+MCP is part of 13 of my public repositories, from 2014 to 2027.
 
 What it was for: [AI engineering](@/projects/ai.md) (3), [Science and visualisation](@/projects/science.md) (3), [Security and OSINT](@/projects/security.md) (3) and [Data and GIS](@/projects/data.md) (2).
 
-Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Grand Finale](@/work/grand-finale.md): A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed; [masscan surfaces](@/work/masscan.md): A fork of Robert Graham's masscan that scans as the original does. One contract, checked against masscan's C source, gives every option and function a typed HTTP API with Swagger UI, MCP tools, WebMCP tools in the browser, GraphQL with GraphiQL, a web page and a command line, in one process that systemd can keep running. The operator sets the network and the rate, long scans are jobs with events, and each operation has its tests, example, benchmark and page.
+Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Grand Finale](@/work/grand-finale.md): A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed; [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.
 
 13 of these projects run as live sites.
 

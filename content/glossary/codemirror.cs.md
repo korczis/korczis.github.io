@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-CodeMirror je součástí 2 mých veřejných repozitářů, od roku 2026 do 2026.
+CodeMirror je součástí 2 mých veřejných repozitářů, od roku 2026 do 2027.
 
 K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (1) a [Bezpečnost a OSINT](@/projects/security.cs.md) (1).
 

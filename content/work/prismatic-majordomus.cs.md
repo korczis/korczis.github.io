@@ -3,20 +3,20 @@
 title = "Majordomus"
 description = "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta."
 template = "work.html"
-weight = 3
-updated = "2026-12-31T17:31:12Z"
+weight = 4
+updated = "2027-01-01T00:36:16Z"
 
 [taxonomies]
 tags = ["Inženýrství AI", "Rust", "Shell", "JavaScript"]
 
 [extra]
 repo = "prismatic-majordomus"
-seo_title = "Majordomus: Inženýrství AI, Rust, 2026 · Tomáš Korčák"
+seo_title = "Majordomus: Inženýrství AI, Rust, 2026–2027 · Tomáš Korčák"
 og_title = "Majordomus: AI agenti tvrdí, že je hotovo"
 og_description = "AI agenti tvrdí, že je hotovo; Majordomus je nutí to doložit. Živý web. Zdrojový kód: GitHub. Pod dohledem Majordomu. 1 hvězda."
 og_image = "og/cs-work-prismatic-majordomus.png"
 schema = "project"
-keywords = ["Majordomus", "prismatic-majordomus", "Inženýrství AI", "Rust", "Shell", "JavaScript", "agentic-ai", "ai", "ai-agents", "ai-governance", "claude-code", "cli", "2026", "GitHub", "Tomáš Korčák", "korczis"]
+keywords = ["Majordomus", "prismatic-majordomus", "Inženýrství AI", "Rust", "Shell", "JavaScript", "agentic-ai", "ai", "ai-agents", "ai-governance", "claude-code", "cli", "2026–2027", "GitHub", "Tomáš Korčák", "korczis"]
 terms = ["rust", "shell", "javascript", "html", "css", "python", "mcp", "zola", "webassembly", "git", "yaml", "json-schema", "openapi", "rhai", "ed25519", "tailwind-css", "flowbite-pro", "alpine-js", "cytoscape-js", "apache-echarts", "mermaid", "p5-js", "github-actions", "github-pages", "ai-agent", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "catharsis-as-a-service", "crisis-map", "data-atlas", "grand-finale", "homenet-public", "kompendium-epistemicke-anihilace", "korczis.github.io", "llm", "majordomus-reel", "masscan", "oscilla", "prismatic", "prismatic-boxer", "prismatic-flipperzero", "prismatic-site", "sig", "sonic-playground", "u-tygra", "waveglass", "weaponized", "znojemska-trzni-ochrana"]
 
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **Majordomus** je projekt z kategorie [Inženýrství AI](@/projects/ai.cs.md). Jeho kód je napsaný hlavně v jazyce [Rust](@/glossary/rust.cs.md) (61,2 %), dále [Shell](@/glossary/shell.cs.md), [JavaScript](@/glossary/javascript.cs.md) a [HTML](@/glossary/html.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 3. září 2026; poslední [commit](@/glossary/commit.cs.md) je z 31. prosince 2026. Zní „<span data-verbatim>fix(train): every line of the stack command runs in a test, and four stale companions follow</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 3. září 2026; poslední [commit](@/glossary/commit.cs.md) je z 1. ledna 2027. Zní „<span data-verbatim>chore(plan): eight landed issues are recorded done, and the Implement walk watches the page</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [MCP](@/glossary/mcp.cs.md) a [Zola](@/glossary/zola.cs.md).
 

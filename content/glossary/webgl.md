@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-WebGL is part of 3 of my public repositories, from 2016 to 2026.
+WebGL is part of 3 of my public repositories, from 2016 to 2027.
 
 What it was for: [Science and visualisation](@/projects/science.md) (2) and [Media and art](@/projects/media.md) (1).
 

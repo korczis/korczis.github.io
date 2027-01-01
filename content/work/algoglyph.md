@@ -3,20 +3,20 @@
 title = "algoglyph"
 description = "Algorithms and physics drawn as glyphs. Active in the last 12 months; science and visualisation."
 template = "work.html"
-weight = 8
-updated = "2026-12-30T19:28:43Z"
+weight = 3
+updated = "2027-01-01T03:57:59Z"
 
 [taxonomies]
 tags = ["Science and visualisation", "TypeScript", "Rust", "JavaScript"]
 
 [extra]
 repo = "algoglyph"
-seo_title = "algoglyph: Science and visualisation, 2026 · Tomas Korcak"
+seo_title = "algoglyph: Science and visualisation, 2026–2027 · Tomas Korcak"
 og_title = "algoglyph: Algorithms and physics drawn as glyphs"
-og_description = "Algorithms and physics drawn as glyphs. Live site. algoglyph: Science and visualisation in TypeScript, Rust and JavaScript, 2026, active in the last 12 months."
+og_description = "Algorithms and physics drawn as glyphs. Live site. Source on GitHub. Supervised by Majordomus."
 og_image = "og/work-algoglyph.png"
 schema = "project"
-keywords = ["algoglyph", "Science and visualisation", "TypeScript", "Rust", "JavaScript", "algorithms", "alpinejs", "creative-coding", "data-visualization", "flowbite", "generative-art", "2026", "GitHub", "Tomas Korcak", "korczis"]
+keywords = ["algoglyph", "Science and visualisation", "TypeScript", "Rust", "JavaScript", "algorithms", "alpinejs", "creative-coding", "data-visualization", "flowbite", "generative-art", "2026–2027", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["typescript", "rust", "javascript", "lean", "rhai", "html", "p5-js", "apache-echarts", "alpine-js", "flowbite-pro", "three-js", "mermaid", "codemirror", "vite", "tailwind-css", "vitest", "playwright", "axe-core", "webassembly", "mcp", "webmcp", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
 related_work = ["grand-finale", "homenet-public", "korczis.github.io", "majordomus-reel", "maze-rs", "oscilla", "prismatic-boxer", "prismatic-majordomus", "sig", "sonic-playground", "waveglass", "weaponized", "znojemska-trzni-ochrana"]
 
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**algoglyph** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [TypeScript](@/glossary/typescript.md) (59.6 %), with [Rust](@/glossary/rust.md), [JavaScript](@/glossary/javascript.md) and [Lean](@/glossary/lean.md).
+**algoglyph** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [TypeScript](@/glossary/typescript.md) (55.9 %), with [Rust](@/glossary/rust.md), [JavaScript](@/glossary/javascript.md) and [Lean](@/glossary/lean.md).
 
-The [repository](@/glossary/repository.md) was created on 11 November 2026; its latest [commit](@/glossary/commit.md) is from 30 December 2026. It reads “<span data-verbatim>Merge pull request \#192 from korczis/feature/dsp-mode-s-replies</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 11 November 2026; its latest [commit](@/glossary/commit.md) is from 1 January 2027. It reads “<span data-verbatim>Merge pull request \#226 from korczis/integration/ready-packages</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [p5.js](@/glossary/p5-js.md), [Apache ECharts](@/glossary/apache-echarts.md), [Alpine.js](@/glossary/alpine-js.md) and [Flowbite Pro](@/glossary/flowbite-pro.md).
 
@@ -49,7 +49,7 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/algoglyph).
 
-Related work in [Science and visualisation](@/projects/science.md): [Prismatic BoxER](@/work/prismatic-boxer.md) (2026), [waveglass](@/work/waveglass.md) (2026), [maze-rs](@/work/maze-rs.md) (2016–2026) and [Oscilla](@/work/oscilla.md) (2026).
+Related work in [Science and visualisation](@/projects/science.md): [waveglass](@/work/waveglass.md) (2026–2027), [Prismatic BoxER](@/work/prismatic-boxer.md) (2026), [maze-rs](@/work/maze-rs.md) (2016–2026) and [Oscilla](@/work/oscilla.md) (2026).
 
 Its source proves that it builds on [maze-rs](@/work/maze-rs.md) (port, not a dependency).
 

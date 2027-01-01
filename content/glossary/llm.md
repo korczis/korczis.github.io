@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-LLM is part of 5 of my public repositories, from 2025 to 2026.
+LLM is part of 5 of my public repositories, from 2025 to 2027.
 
 What it was for: [AI engineering](@/projects/ai.md) (3) and [Tools](@/projects/tools.md) (2).
 

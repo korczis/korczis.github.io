@@ -3,20 +3,20 @@
 title = "waveglass"
 description = "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči."
 template = "work.html"
-weight = 1
-updated = "2026-12-31T22:27:49Z"
+weight = 2
+updated = "2027-01-01T08:16:25Z"
 
 [taxonomies]
 tags = ["Věda a vizualizace", "JavaScript", "Rust", "Lean"]
 
 [extra]
 repo = "waveglass"
-seo_title = "waveglass: Věda a vizualizace, JavaScript, 2026 · Tomáš Korčák"
+seo_title = "waveglass: Věda a vizualizace, 2026–2027 · Tomáš Korčák"
 og_title = "waveglass: Softwarově definované rádio v prohlížeči: WFM, NFM a AM"
 og_description = "Softwarově definované rádio v prohlížeči: WFM, NFM a AM, které uslyšíte. Živý web. Zdrojový kód: GitHub. Pod dohledem Majordomu."
 og_image = "og/cs-work-waveglass.png"
 schema = "project"
-keywords = ["waveglass", "Věda a vizualizace", "JavaScript", "Rust", "Lean", "echarts", "fm-radio", "hackrf", "mcp", "sdr", "soapysdr", "2026", "GitHub", "Tomáš Korčák", "korczis"]
+keywords = ["waveglass", "Věda a vizualizace", "JavaScript", "Rust", "Lean", "echarts", "fm-radio", "hackrf", "mcp", "sdr", "soapysdr", "2026–2027", "GitHub", "Tomáš Korčák", "korczis"]
 terms = ["javascript", "rust", "lean", "rhai", "html", "css", "python", "webassembly", "apache-echarts", "flowbite-pro", "software-defined-radio", "web-audio", "web-workers", "mcp", "webmcp", "openapi", "cytoscape-js", "elk", "tailwind-css", "alpine-js", "zola", "playwright", "axe-core", "systemd", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "oscilla", "prismatic-majordomus", "weaponized"]
 
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**waveglass** je projekt z kategorie [Věda a vizualizace](@/projects/science.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (59,5 %), dále [Rust](@/glossary/rust.cs.md), [Lean](@/glossary/lean.cs.md) a [Rhai](@/glossary/rhai.cs.md).
+**waveglass** je projekt z kategorie [Věda a vizualizace](@/projects/science.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (60,4 %), dále [Rust](@/glossary/rust.cs.md), [Lean](@/glossary/lean.cs.md) a [Rhai](@/glossary/rhai.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 13. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 31. prosince 2026. Zní „<span data-verbatim>Merge pull request \#185 from korczis/fix/a-held-address-is-the-pages-own</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 13. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 1. ledna 2027. Zní „<span data-verbatim>Merge pull request \#188 from korczis/feature/family-papers</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [Python](@/glossary/python.cs.md), [WebAssembly](@/glossary/webassembly.cs.md), [Apache ECharts](@/glossary/apache-echarts.cs.md) a [Flowbite Pro](@/glossary/flowbite-pro.cs.md).
 
@@ -49,7 +49,7 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/waveglass).
 
-Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026), [algoglyph](@/work/algoglyph.cs.md) (2026), [maze-rs](@/work/maze-rs.cs.md) (2016–2026) a [Oscilla](@/work/oscilla.cs.md) (2026).
+Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [algoglyph](@/work/algoglyph.cs.md) (2026–2027), [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026), [maze-rs](@/work/maze-rs.cs.md) (2016–2026) a [Oscilla](@/work/oscilla.cs.md) (2026).
 
 Jeho zdrojový kód dokládá, na čem staví: [algoglyph](@/work/algoglyph.cs.md) (knihovna).
 

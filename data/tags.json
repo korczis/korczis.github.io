@@ -8,7 +8,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.md",
-    "day": "2026-12-31"
+    "day": "2027-01-01"
    },
    "with": [
     {
@@ -1235,7 +1235,7 @@
    "others": 1,
    "newest": {
     "file": "projects/security.md",
-    "day": "2026-12-31"
+    "day": "2027-01-01"
    },
    "with": [
     {
@@ -1313,19 +1313,19 @@
    ]
   },
   "HTML": {
-   "pages": 35,
-   "projects": 35,
+   "pages": 34,
+   "projects": 34,
    "posts": 0,
    "terms": 0,
    "others": 0,
    "newest": {
     "file": "work/grand-finale.md",
-    "day": "2026-12-31"
+    "day": "2027-01-01"
    },
    "with": [
     {
      "name": "JavaScript",
-     "pages": 28
+     "pages": 27
     },
     {
      "name": "CSS",
@@ -1344,10 +1344,6 @@
      "pages": 6
     },
     {
-     "name": "Rust",
-     "pages": 5
-    },
-    {
      "name": "Tools",
      "pages": 5
     },
@@ -1360,7 +1356,7 @@
      "pages": 4
     },
     {
-     "name": "Security and OSINT",
+     "name": "Rust",
      "pages": 4
     },
     {
@@ -1369,6 +1365,10 @@
     },
     {
      "name": "Ruby",
+     "pages": 3
+    },
+    {
+     "name": "Science and visualisation",
      "pages": 3
     }
    ],
@@ -1592,13 +1592,13 @@
    "terms": 0,
    "others": 0,
    "newest": {
-    "file": "work/grand-finale.md",
-    "day": "2026-12-31"
+    "file": "work/algoglyph.md",
+    "day": "2027-01-01"
    },
    "with": [
     {
      "name": "HTML",
-     "pages": 28
+     "pages": 27
     },
     {
      "name": "Data and GIS",
@@ -1865,38 +1865,42 @@
    ]
   },
   "Lean": {
-   "pages": 1,
-   "projects": 1,
+   "pages": 2,
+   "projects": 2,
    "posts": 0,
    "terms": 0,
    "others": 0,
    "newest": {
     "file": "work/waveglass.md",
-    "day": "2026-12-31"
+    "day": "2027-01-01"
    },
    "with": [
     {
      "name": "JavaScript",
-     "pages": 1
+     "pages": 2
     },
     {
      "name": "Rust",
-     "pages": 1
+     "pages": 2
     },
     {
      "name": "Science and visualisation",
+     "pages": 1
+    },
+    {
+     "name": "Security and OSINT",
      "pages": 1
     }
    ],
    "builds_on": [
     "lean",
     "alpine-js",
-    "apache-echarts",
-    "axe-core",
     "commit",
     "css",
     "cytoscape-js",
-    "data-visualisation"
+    "elk",
+    "flowbite-pro",
+    "github-actions"
    ]
   },
   "Learning and experiments": {
@@ -2107,7 +2111,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.md",
-    "day": "2026-12-31"
+    "day": "2027-01-01"
    },
    "with": [
     {
@@ -2585,7 +2589,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.md",
-    "day": "2026-12-31"
+    "day": "2027-01-01"
    },
    "with": [
     {
@@ -2723,7 +2727,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.md",
-    "day": "2026-12-31"
+    "day": "2027-01-01"
    },
    "with": [
     {
@@ -2801,7 +2805,7 @@
    "others": 1,
    "newest": {
     "file": "projects/security.md",
-    "day": "2026-12-31"
+    "day": "2027-01-01"
    },
    "with": [
     {
@@ -3155,8 +3159,8 @@
    "terms": 0,
    "others": 0,
    "newest": {
-    "file": "work/grand-finale.md",
-    "day": "2026-12-31"
+    "file": "work/algoglyph.md",
+    "day": "2027-01-01"
    },
    "with": [
     {
@@ -3176,15 +3180,15 @@
      "pages": 6
     },
     {
-     "name": "HTML",
-     "pages": 5
-    },
-    {
      "name": "Security and OSINT",
      "pages": 5
     },
     {
      "name": "AI engineering",
+     "pages": 4
+    },
+    {
+     "name": "HTML",
      "pages": 4
     },
     {
@@ -3204,7 +3208,7 @@
      "pages": 3
     },
     {
-     "name": "Learning and experiments",
+     "name": "Lean",
      "pages": 2
     }
    ],
@@ -3262,7 +3266,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.md",
-    "day": "2026-12-31"
+    "day": "2027-01-01"
    },
    "with": [
     {
@@ -3337,7 +3341,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.md",
-    "day": "2026-12-31"
+    "day": "2027-01-01"
    },
    "with": [
     {
@@ -3408,7 +3412,7 @@
    "others": 1,
    "newest": {
     "file": "projects/security.md",
-    "day": "2026-12-31"
+    "day": "2027-01-01"
    },
    "with": [
     {
@@ -3421,7 +3425,7 @@
     },
     {
      "name": "HTML",
-     "pages": 4
+     "pages": 3
     },
     {
      "name": "Shell",
@@ -3444,6 +3448,10 @@
      "pages": 1
     },
     {
+     "name": "Lean",
+     "pages": 1
+    },
+    {
      "name": "MCP",
      "pages": 1
     },
@@ -3453,10 +3461,6 @@
     },
     {
      "name": "Prismatic site",
-     "pages": 1
-    },
-    {
-     "name": "Python",
      "pages": 1
     }
    ],
@@ -3547,7 +3551,7 @@
    "others": 0,
    "newest": {
     "file": "work/prismatic-majordomus.md",
-    "day": "2026-12-31"
+    "day": "2027-01-01"
    },
    "with": [
     {
@@ -4139,8 +4143,8 @@
    "terms": 0,
    "others": 0,
    "newest": {
-    "file": "work/prismatic-boxer.md",
-    "day": "2026-12-31"
+    "file": "work/algoglyph.md",
+    "day": "2027-01-01"
    },
    "with": [
     {
@@ -4458,7 +4462,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.md",
-    "day": "2026-12-31"
+    "day": "2027-01-01"
    },
    "with": [
     {
@@ -5073,7 +5077,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.md",
-    "day": "2026-12-31"
+    "day": "2027-01-01"
    },
    "with": [
     {
@@ -5112,7 +5116,7 @@
    "others": 1,
    "newest": {
     "file": "projects/security.md",
-    "day": "2026-12-31"
+    "day": "2027-01-01"
    },
    "with": [
     {
@@ -5342,7 +5346,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.md",
-    "day": "2026-12-31"
+    "day": "2027-01-01"
    },
    "with": [
     {
@@ -5381,7 +5385,7 @@
    "others": 1,
    "newest": {
     "file": "projects/security.md",
-    "day": "2026-12-31"
+    "day": "2027-01-01"
    },
    "with": [
     {
@@ -5420,7 +5424,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.md",
-    "day": "2026-12-31"
+    "day": "2027-01-01"
    },
    "with": [
     {
@@ -5689,7 +5693,7 @@
    "others": 1,
    "newest": {
     "file": "projects/security.cs.md",
-    "day": "2026-12-31"
+    "day": "2027-01-01"
    },
    "with": [
     {
@@ -5702,7 +5706,7 @@
     },
     {
      "name": "HTML",
-     "pages": 4
+     "pages": 3
     },
     {
      "name": "Shell",
@@ -5725,6 +5729,10 @@
      "pages": 1
     },
     {
+     "name": "Lean",
+     "pages": 1
+    },
+    {
      "name": "MCP",
      "pages": 1
     },
@@ -5734,10 +5742,6 @@
     },
     {
      "name": "Prismatic site",
-     "pages": 1
-    },
-    {
-     "name": "Python",
      "pages": 1
     }
    ],
@@ -6516,7 +6520,7 @@
    "others": 1,
    "newest": {
     "file": "projects/security.cs.md",
-    "day": "2026-12-31"
+    "day": "2027-01-01"
    },
    "with": [
     {
@@ -6594,19 +6598,19 @@
    ]
   },
   "HTML": {
-   "pages": 35,
-   "projects": 35,
+   "pages": 34,
+   "projects": 34,
    "posts": 0,
    "terms": 0,
    "others": 0,
    "newest": {
     "file": "work/grand-finale.cs.md",
-    "day": "2026-12-31"
+    "day": "2027-01-01"
    },
    "with": [
     {
      "name": "JavaScript",
-     "pages": 28
+     "pages": 27
     },
     {
      "name": "CSS",
@@ -6629,14 +6633,6 @@
      "pages": 5
     },
     {
-     "name": "Rust",
-     "pages": 5
-    },
-    {
-     "name": "Bezpečnost a OSINT",
-     "pages": 4
-    },
-    {
      "name": "Elixir",
      "pages": 4
     },
@@ -6645,8 +6641,16 @@
      "pages": 4
     },
     {
+     "name": "Rust",
+     "pages": 4
+    },
+    {
      "name": "Shell",
      "pages": 4
+    },
+    {
+     "name": "Bezpečnost a OSINT",
+     "pages": 3
     },
     {
      "name": "Ruby",
@@ -6850,7 +6854,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.cs.md",
-    "day": "2026-12-31"
+    "day": "2027-01-01"
    },
    "with": [
     {
@@ -6940,13 +6944,13 @@
    "terms": 0,
    "others": 0,
    "newest": {
-    "file": "work/grand-finale.cs.md",
-    "day": "2026-12-31"
+    "file": "work/algoglyph.cs.md",
+    "day": "2027-01-01"
    },
    "with": [
     {
      "name": "HTML",
-     "pages": 28
+     "pages": 27
     },
     {
      "name": "Data a GIS",
@@ -7197,22 +7201,26 @@
    ]
   },
   "Lean": {
-   "pages": 1,
-   "projects": 1,
+   "pages": 2,
+   "projects": 2,
    "posts": 0,
    "terms": 0,
    "others": 0,
    "newest": {
     "file": "work/waveglass.cs.md",
-    "day": "2026-12-31"
+    "day": "2027-01-01"
    },
    "with": [
     {
      "name": "JavaScript",
-     "pages": 1
+     "pages": 2
     },
     {
      "name": "Rust",
+     "pages": 2
+    },
+    {
+     "name": "Bezpečnost a OSINT",
      "pages": 1
     },
     {
@@ -7223,12 +7231,12 @@
    "builds_on": [
     "lean",
     "alpine-js",
-    "apache-echarts",
-    "axe-core",
     "commit",
     "css",
     "cytoscape-js",
-    "data-visualisation"
+    "elk",
+    "flowbite-pro",
+    "github-actions"
    ]
   },
   "MCP": {
@@ -7277,7 +7285,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.cs.md",
-    "day": "2026-12-31"
+    "day": "2027-01-01"
    },
    "with": [
     {
@@ -7837,7 +7845,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.cs.md",
-    "day": "2026-12-31"
+    "day": "2027-01-01"
    },
    "with": [
     {
@@ -7975,7 +7983,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.cs.md",
-    "day": "2026-12-31"
+    "day": "2027-01-01"
    },
    "with": [
     {
@@ -8053,7 +8061,7 @@
    "others": 1,
    "newest": {
     "file": "projects/security.cs.md",
-    "day": "2026-12-31"
+    "day": "2027-01-01"
    },
    "with": [
     {
@@ -8487,8 +8495,8 @@
    "terms": 0,
    "others": 0,
    "newest": {
-    "file": "work/grand-finale.cs.md",
-    "day": "2026-12-31"
+    "file": "work/algoglyph.cs.md",
+    "day": "2027-01-01"
    },
    "with": [
     {
@@ -8513,7 +8521,7 @@
     },
     {
      "name": "HTML",
-     "pages": 5
+     "pages": 4
     },
     {
      "name": "Inženýrství AI",
@@ -8594,7 +8602,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.cs.md",
-    "day": "2026-12-31"
+    "day": "2027-01-01"
    },
    "with": [
     {
@@ -8690,7 +8698,7 @@
    "others": 0,
    "newest": {
     "file": "work/prismatic-majordomus.cs.md",
-    "day": "2026-12-31"
+    "day": "2027-01-01"
    },
    "with": [
     {
@@ -9347,8 +9355,8 @@
    "terms": 0,
    "others": 0,
    "newest": {
-    "file": "work/prismatic-boxer.cs.md",
-    "day": "2026-12-31"
+    "file": "work/algoglyph.cs.md",
+    "day": "2027-01-01"
    },
    "with": [
     {
@@ -9525,7 +9533,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.cs.md",
-    "day": "2026-12-31"
+    "day": "2027-01-01"
    },
    "with": [
     {
@@ -9879,7 +9887,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.cs.md",
-    "day": "2026-12-31"
+    "day": "2027-01-01"
    },
    "with": [
     {
@@ -10494,7 +10502,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.cs.md",
-    "day": "2026-12-31"
+    "day": "2027-01-01"
    },
    "with": [
     {
@@ -10533,7 +10541,7 @@
    "others": 1,
    "newest": {
     "file": "projects/security.cs.md",
-    "day": "2026-12-31"
+    "day": "2027-01-01"
    },
    "with": [
     {
@@ -10763,7 +10771,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.cs.md",
-    "day": "2026-12-31"
+    "day": "2027-01-01"
    },
    "with": [
     {
@@ -10802,7 +10810,7 @@
    "others": 1,
    "newest": {
     "file": "projects/security.cs.md",
-    "day": "2026-12-31"
+    "day": "2027-01-01"
    },
    "with": [
     {
@@ -10841,7 +10849,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.cs.md",
-    "day": "2026-12-31"
+    "day": "2027-01-01"
    },
    "with": [
     {

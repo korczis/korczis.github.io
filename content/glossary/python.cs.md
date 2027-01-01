@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Python jsem psal v 21 veřejných repozitářích, od roku 2014 do 2026; v 5 z nich je hlavním jazykem.
+Python jsem psal v 21 veřejných repozitářích, od roku 2014 do 2027; v 5 z nich je hlavním jazykem.
 
 K čemu to sloužilo: [Systémy a infrastruktura](@/projects/systems.cs.md) (5), [Média a umění](@/projects/media.cs.md) (4), [Data a GIS](@/projects/data.cs.md) (3) a [Nástroje](@/projects/tools.cs.md) (3).
 

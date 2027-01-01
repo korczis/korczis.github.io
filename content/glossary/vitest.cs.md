@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Vitest je součástí 4 mých veřejných repozitářů, od roku 2024 do 2026.
+Vitest je součástí 4 mých veřejných repozitářů, od roku 2024 do 2027.
 
 K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (2), [Systémy a infrastruktura](@/projects/systems.cs.md) (1) a [Nástroje](@/projects/tools.cs.md) (1).
 

@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-ELK is part of 5 of my public repositories, from 2019 to 2026.
+ELK is part of 5 of my public repositories, from 2019 to 2027.
 
 What it was for: [Security and OSINT](@/projects/security.md) (2), [Science and visualisation](@/projects/science.md) (1), [Systems and infrastructure](@/projects/systems.md) (1) and [Web](@/projects/web.md) (1).
 

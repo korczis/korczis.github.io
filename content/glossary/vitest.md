@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Vitest is part of 4 of my public repositories, from 2024 to 2026.
+Vitest is part of 4 of my public repositories, from 2024 to 2027.
 
 What it was for: [Science and visualisation](@/projects/science.md) (2), [Systems and infrastructure](@/projects/systems.md) (1) and [Tools](@/projects/tools.md) (1).
 

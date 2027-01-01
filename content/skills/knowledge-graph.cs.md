@@ -13,7 +13,7 @@ skill = "knowledge-graph"
 og_title = "Znalostní graf: dovednosti"
 og_image = "og/cs-skill-knowledge-graph.png"
 schema = "skill"
-terms = ["skill", "knowledge-graph", "alpine-js", "flowbite-pro", "github-actions", "javascript", "playwright", "apache-echarts", "github-pages", "html", "majordomus", "mcp"]
+terms = ["skill", "knowledge-graph", "alpine-js", "flowbite-pro", "github-actions", "javascript", "playwright", "apache-echarts", "github-pages", "majordomus", "mcp", "p5-js"]
 keywords = ["Znalostní graf", "Digitální vyšetřování a OSINT dossier", "Interaktivní datové produkty a simulátory", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -31,7 +31,7 @@ Pojem, na kterém stojí: [Znalostní graf](@/glossary/knowledge-graph.cs.md).
 
 Služby, které z ní čerpají: [Digitální vyšetřování a OSINT dossier](@/services/digital-investigation.cs.md) a [Interaktivní datové produkty a simulátory](@/services/interactive-data-products.cs.md).
 
-Praktikovaná s: [Alpine.js](@/glossary/alpine-js.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Playwright](@/glossary/playwright.cs.md), [Apache ECharts](@/glossary/apache-echarts.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md) a [HTML](@/glossary/html.cs.md).
+Praktikovaná s: [Alpine.js](@/glossary/alpine-js.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Playwright](@/glossary/playwright.cs.md), [Apache ECharts](@/glossary/apache-echarts.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md) a [Majordomus](@/glossary/majordomus.cs.md).
 
 Veřejná práce, jejíž vlastní slova ji dokládají: [algoglyph](https://github.com/korczis/algoglyph) a [masscan](https://github.com/korczis/masscan).
 

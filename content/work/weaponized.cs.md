@@ -4,20 +4,20 @@ title = "weapon"
 description = "Řídí masscan, softwarové rádio i vlastní skripty z jednoho místa: z příkazové řádky, přes HTTP API se Swagger UI a přes nástroje MCP."
 template = "work.html"
 weight = 208
-updated = "2026-12-31T22:49:40Z"
+updated = "2027-01-01T08:34:27Z"
 
 [taxonomies]
-tags = ["Bezpečnost a OSINT", "Rust", "JavaScript", "HTML"]
+tags = ["Bezpečnost a OSINT", "Rust", "JavaScript", "Lean"]
 
 [extra]
 repo = "weaponized"
-seo_title = "weapon: Bezpečnost a OSINT, Rust, 2026 · Tomáš Korčák"
+seo_title = "weapon: Bezpečnost a OSINT, Rust, 2026–2027 · Tomáš Korčák"
 og_title = "weapon: Nástroj pro penetrační testy v Rustu"
 og_description = "Nástroj pro penetrační testy v Rustu, jehož příkaz scan drží dohodnutý rozsah. Živý web. Zdrojový kód: GitHub. Pod dohledem Majordomu."
 og_image = "og/cs-work-weaponized.png"
 schema = "project"
-keywords = ["weapon", "weaponized", "Bezpečnost a OSINT", "Rust", "JavaScript", "HTML", "ceh", "ethical-hacking", "mcp", "openapi", "purple-team", "rhai", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["rust", "javascript", "html", "lean", "shell", "css", "rhai", "cytoscape-js", "alpine-js", "flowbite-pro", "mcp", "openapi", "axum", "webassembly", "zola", "tailwind-css", "codemirror", "elk", "playwright", "github-actions", "github-pages", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
+keywords = ["weapon", "weaponized", "Bezpečnost a OSINT", "Rust", "JavaScript", "Lean", "ceh", "ethical-hacking", "mcp", "openapi", "purple-team", "rhai", "2026–2027", "GitHub", "Tomáš Korčák", "korczis"]
+terms = ["rust", "javascript", "lean", "html", "shell", "css", "rhai", "cytoscape-js", "alpine-js", "flowbite-pro", "mcp", "openapi", "axum", "webassembly", "zola", "tailwind-css", "codemirror", "elk", "playwright", "github-actions", "github-pages", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "masscan", "prismatic-majordomus", "waveglass"]
 
 [[extra.viz]]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**weapon** je projekt z kategorie [Bezpečnost a OSINT](@/projects/security.cs.md). Jeho kód je napsaný hlavně v jazyce [Rust](@/glossary/rust.cs.md) (54,4 %), dále [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md) a [Lean](@/glossary/lean.cs.md).
+**weapon** je projekt z kategorie [Bezpečnost a OSINT](@/projects/security.cs.md). Jeho kód je napsaný hlavně v jazyce [Rust](@/glossary/rust.cs.md) (55,8 %), dále [JavaScript](@/glossary/javascript.cs.md), [Lean](@/glossary/lean.cs.md) a [HTML](@/glossary/html.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 25. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 31. prosince 2026. Zní „<span data-verbatim>Merge pull request \#98 from korczis/fix/ci-installs-just</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 25. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 1. ledna 2027. Zní „<span data-verbatim>Merge pull request \#106 from korczis/fix/first-steps</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [Rhai](@/glossary/rhai.cs.md), [Cytoscape.js](@/glossary/cytoscape-js.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md) a [Flowbite Pro](@/glossary/flowbite-pro.cs.md).
 
@@ -49,7 +49,7 @@ Běží jako živý web: <https://weaponized.dev/>.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/weaponized).
 
-Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [Grand Finale](@/work/grand-finale.cs.md) (2026), [masscan surfaces](@/work/masscan.cs.md) (2014–2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026) a [Prismatic site](@/work/prismatic-site.cs.md) (2026).
+Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [Grand Finale](@/work/grand-finale.cs.md) (2026–2027), [masscan surfaces](@/work/masscan.cs.md) (2014–2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026) a [Prismatic site](@/work/prismatic-site.cs.md) (2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algoglyph](@/work/algoglyph.cs.md), [masscan surfaces](@/work/masscan.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md) a [waveglass](@/work/waveglass.cs.md).
 

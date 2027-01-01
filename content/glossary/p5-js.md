@@ -18,8 +18,8 @@ how = "Setup runs once and draw runs for every frame. Drawing functions use a cu
 limits = "Ease is paid for in speed: many moving points run faster in WebGL or in plain canvas code. A sketch that draws forever drains a battery, so it should stop when it is out of view or when the reader asks for less motion."
 aliases = ["p5js"]
 reference = { title = "p5js.org", url = "https://p5js.org/" }
-pages = ["projects/science.md", "services/interactive-data-products.md", "skills/interactive-visualisation.md", "stack.md", "work/algoglyph.md", "work/astronomists.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/majordomus-reel.md", "work/masscan.md", "work/nette-benchmark.md", "work/oscilla.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sonic-playground.md"]
-related = ["flowbite-pro", "apache-echarts", "github-pages", "javascript", "alpine-js", "html", "repository", "commit"]
+pages = ["projects/science.md", "services/interactive-data-products.md", "skills/interactive-visualisation.md", "skills/knowledge-graph.md", "stack.md", "work/algoglyph.md", "work/astronomists.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/majordomus-reel.md", "work/masscan.md", "work/nette-benchmark.md", "work/oscilla.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sonic-playground.md"]
+related = ["flowbite-pro", "apache-echarts", "github-pages", "javascript", "alpine-js", "github-actions", "html", "repository"]
 og_title = "p5.js: what it is, and its use in 11 projects"
 og_description = "A creative-coding library descended from Processing, for drawing and simulation in the browser. Appears beside Flowbite Pro, Apache ECharts and GitHub Pages."
 og_image = "og/glossary-p5-js.png"
@@ -43,11 +43,11 @@ span = 3
 height = "md"
 tone = "night"
 +++
-p5.js is part of 11 of my public repositories, from 2014 to 2026.
+p5.js is part of 11 of my public repositories, from 2014 to 2027.
 
 What it was for: [Science and visualisation](@/projects/science.md) (3), [Media and art](@/projects/media.md) (2), [Web](@/projects/web.md) (2) and [AI engineering](@/projects/ai.md) (1).
 
-Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [masscan surfaces](@/work/masscan.md): A fork of Robert Graham's masscan that scans as the original does. One contract, checked against masscan's C source, gives every option and function a typed HTTP API with Swagger UI, MCP tools, WebMCP tools in the browser, GraphQL with GraphiQL, a web page and a command line, in one process that systemd can keep running. The operator sets the network and the rate, long scans are jobs with events, and each operation has its tests, example, benchmark and page.
+Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.
 
 10 of these projects run as live sites.
 

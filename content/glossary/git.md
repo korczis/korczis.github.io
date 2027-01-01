@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Git is part of 5 of my public repositories, from 2013 to 2026.
+Git is part of 5 of my public repositories, from 2013 to 2027.
 
 What it was for: [Learning and experiments](@/projects/learning.md) (2), [AI engineering](@/projects/ai.md) (1), [Data and GIS](@/projects/data.md) (1) and [Systems and infrastructure](@/projects/systems.md) (1).
 

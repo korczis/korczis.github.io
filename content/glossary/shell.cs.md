@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Shell jsem psal v 44 veřejných repozitářích, od roku 2013 do 2026; v 13 z nich je hlavním jazykem.
+Shell jsem psal v 44 veřejných repozitářích, od roku 2013 do 2027; v 13 z nich je hlavním jazykem.
 
 K čemu to sloužilo: [Systémy a infrastruktura](@/projects/systems.cs.md) (10), [Nástroje](@/projects/tools.cs.md) (10), [Data a GIS](@/projects/data.cs.md) (5) a [Média a umění](@/projects/media.cs.md) (5).
 

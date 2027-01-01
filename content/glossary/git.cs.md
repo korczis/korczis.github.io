@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Git je součástí 5 mých veřejných repozitářů, od roku 2013 do 2026.
+Git je součástí 5 mých veřejných repozitářů, od roku 2013 do 2027.
 
 K čemu to sloužilo: [Učení a experimenty](@/projects/learning.cs.md) (2), [Inženýrství AI](@/projects/ai.cs.md) (1), [Data a GIS](@/projects/data.cs.md) (1) a [Systémy a infrastruktura](@/projects/systems.cs.md) (1).
 

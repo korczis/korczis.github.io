@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Web Workers je součástí 2 mých veřejných repozitářů, od roku 2026 do 2026.
+Web Workers je součástí 2 mých veřejných repozitářů, od roku 2026 do 2027.
 
 K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (2).
 

@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-I have written Mermaid in 4 public repositories, from 2025 to 2026.
+I have written Mermaid in 4 public repositories, from 2025 to 2027.
 
 What it was for: [AI engineering](@/projects/ai.md) (1), [Science and visualisation](@/projects/science.md) (1), [Systems and infrastructure](@/projects/systems.md) (1) and [Tools](@/projects/tools.md) (1).
 

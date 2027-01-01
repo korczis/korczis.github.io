@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-LLM je součástí 5 mých veřejných repozitářů, od roku 2025 do 2026.
+LLM je součástí 5 mých veřejných repozitářů, od roku 2025 do 2027.
 
 K čemu to sloužilo: [Inženýrství AI](@/projects/ai.cs.md) (3) a [Nástroje](@/projects/tools.cs.md) (2).
 

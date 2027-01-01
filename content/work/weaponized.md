@@ -4,20 +4,20 @@ title = "weapon"
 description = "A penetration testing tool in Rust whose scan command stays inside the agreed scope."
 template = "work.html"
 weight = 208
-updated = "2026-12-31T22:49:40Z"
+updated = "2027-01-01T08:34:27Z"
 
 [taxonomies]
-tags = ["Security and OSINT", "Rust", "JavaScript", "HTML"]
+tags = ["Security and OSINT", "Rust", "JavaScript", "Lean"]
 
 [extra]
 repo = "weaponized"
-seo_title = "weapon: Security and OSINT in Rust, 2026 · Tomas Korcak"
+seo_title = "weapon: Security and OSINT in Rust, 2026–2027 · Tomas Korcak"
 og_title = "weapon: Security and OSINT in Rust"
 og_description = "A penetration testing tool in Rust whose scan command stays inside the agreed scope. Live site. Source on GitHub. Supervised by Majordomus."
 og_image = "og/work-weaponized.png"
 schema = "project"
-keywords = ["weapon", "weaponized", "Security and OSINT", "Rust", "JavaScript", "HTML", "ceh", "ethical-hacking", "mcp", "openapi", "purple-team", "rhai", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["rust", "javascript", "html", "lean", "shell", "css", "rhai", "cytoscape-js", "alpine-js", "flowbite-pro", "mcp", "openapi", "axum", "webassembly", "zola", "tailwind-css", "codemirror", "elk", "playwright", "github-actions", "github-pages", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
+keywords = ["weapon", "weaponized", "Security and OSINT", "Rust", "JavaScript", "Lean", "ceh", "ethical-hacking", "mcp", "openapi", "purple-team", "rhai", "2026–2027", "GitHub", "Tomas Korcak", "korczis"]
+terms = ["rust", "javascript", "lean", "html", "shell", "css", "rhai", "cytoscape-js", "alpine-js", "flowbite-pro", "mcp", "openapi", "axum", "webassembly", "zola", "tailwind-css", "codemirror", "elk", "playwright", "github-actions", "github-pages", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "masscan", "prismatic-majordomus", "waveglass"]
 
 [[extra.viz]]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**weapon** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [Rust](@/glossary/rust.md) (54.4 %), with [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md) and [Lean](@/glossary/lean.md).
+**weapon** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [Rust](@/glossary/rust.md) (55.8 %), with [JavaScript](@/glossary/javascript.md), [Lean](@/glossary/lean.md) and [HTML](@/glossary/html.md).
 
-The [repository](@/glossary/repository.md) was created on 25 December 2026; its latest [commit](@/glossary/commit.md) is from 31 December 2026. It reads “<span data-verbatim>Merge pull request \#98 from korczis/fix/ci-installs-just</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 25 December 2026; its latest [commit](@/glossary/commit.md) is from 1 January 2027. It reads “<span data-verbatim>Merge pull request \#106 from korczis/fix/first-steps</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [Rhai](@/glossary/rhai.md), [Cytoscape.js](@/glossary/cytoscape-js.md), [Alpine.js](@/glossary/alpine-js.md) and [Flowbite Pro](@/glossary/flowbite-pro.md).
 
@@ -49,7 +49,7 @@ It runs as a live site: <https://weaponized.dev/>.
 
 Its source is on [GitHub](https://github.com/korczis/weaponized).
 
-Related work in [Security and OSINT](@/projects/security.md): [Grand Finale](@/work/grand-finale.md) (2026), [masscan surfaces](@/work/masscan.md) (2014–2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) (2026) and [Prismatic site](@/work/prismatic-site.md) (2026).
+Related work in [Security and OSINT](@/projects/security.md): [Grand Finale](@/work/grand-finale.md) (2026–2027), [masscan surfaces](@/work/masscan.md) (2014–2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) (2026) and [Prismatic site](@/work/prismatic-site.md) (2026).
 
 Its dossier, inferred from its files, relates it to [algoglyph](@/work/algoglyph.md), [masscan surfaces](@/work/masscan.md), [Majordomus](@/work/prismatic-majordomus.md) and [waveglass](@/work/waveglass.md).
 

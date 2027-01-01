@@ -19,7 +19,7 @@ limits = "It proves that the agreed checks ran, not that the right checks were a
 aliases = []
 reference = { title = "majordomus.dev", url = "https://majordomus.dev" }
 pages = ["about.md", "blog/agents-that-leave-records.md", "blog/an-installer-that-runs-what-it-installs.md", "blog/daily-bilingual-blog.md", "blog/the-checker-that-read-another-source.md", "blog/the-lock-that-forgot-who-was-alive.md", "blog/three-programs-called-awk.md", "blog/when-silence-means-consent.md", "hire.md", "interfaces.md", "pf.md", "production.md", "quality.md", "services/ai-engineering-governance.md", "skills/data-integration.md", "skills/data-room.md", "skills/insolvency-monitoring.md", "skills/knowledge-graph.md", "skills/risk-scoring.md", "stack.md", "_index.md"]
-related = ["github-actions", "ai-agent", "blog", "rust", "alpine-js", "flowbite-pro", "javascript", "html"]
+related = ["github-actions", "ai-agent", "blog", "rust", "alpine-js", "flowbite-pro", "javascript", "mcp"]
 og_title = "Majordomus: what it is, and its use in 7 projects"
 og_description = "The owner's supervisory layer for AI-assisted work: one policy for every coding agent, scoped tasks, and finishes that must be proven."
 og_image = "og/glossary-majordomus.png"
@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Majordomus is part of 7 of my public repositories, from 2024 to 2026.
+Majordomus is part of 7 of my public repositories, from 2024 to 2027.
 
 What it was for: [Security and OSINT](@/projects/security.md) (2), [AI engineering](@/projects/ai.md) (1), [Knowledge](@/projects/knowledge.md) (1) and [Media and art](@/projects/media.md) (1).
 

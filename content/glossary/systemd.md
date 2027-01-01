@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-systemd is part of 3 of my public repositories, from 2016 to 2026.
+systemd is part of 3 of my public repositories, from 2016 to 2027.
 
 What it was for: [Data and GIS](@/projects/data.md) (1), [Science and visualisation](@/projects/science.md) (1) and [Security and OSINT](@/projects/security.md) (1).
 

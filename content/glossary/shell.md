@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-I have written Shell in 44 public repositories, from 2013 to 2026; in 13 of them it is the main language.
+I have written Shell in 44 public repositories, from 2013 to 2027; in 13 of them it is the main language.
 
 What it was for: [Systems and infrastructure](@/projects/systems.md) (10), [Tools](@/projects/tools.md) (10), [Data and GIS](@/projects/data.md) (5) and [Media and art](@/projects/media.md) (5).
 

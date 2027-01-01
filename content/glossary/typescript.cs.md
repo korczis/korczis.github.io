@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-TypeScript jsem psal v 11 veřejných repozitářích, od roku 2019 do 2026; ve 4 z nich je hlavním jazykem.
+TypeScript jsem psal v 11 veřejných repozitářích, od roku 2019 do 2027; ve 4 z nich je hlavním jazykem.
 
 K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (3), [Média a umění](@/projects/media.cs.md) (2), [Věda a vizualizace](@/projects/science.cs.md) (2) a [Inženýrství AI](@/projects/ai.cs.md) (1).
 

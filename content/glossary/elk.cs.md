@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-ELK je součástí 5 mých veřejných repozitářů, od roku 2019 do 2026.
+ELK je součástí 5 mých veřejných repozitářů, od roku 2019 do 2027.
 
 K čemu to sloužilo: [Bezpečnost a OSINT](@/projects/security.cs.md) (2), [Věda a vizualizace](@/projects/science.cs.md) (1), [Systémy a infrastruktura](@/projects/systems.cs.md) (1) a [Web](@/projects/web.cs.md) (1).
 
