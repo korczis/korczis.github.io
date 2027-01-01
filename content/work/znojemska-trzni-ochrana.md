@@ -3,7 +3,7 @@
 title = "znojemska-trzni-ochrana"
 description = "znojemska-trzni-ochrana: a project in AI engineering, main language JavaScript, last commit on 30 December 2026."
 template = "work.html"
-weight = 11
+weight = 12
 updated = "2026-12-30T13:44:20Z"
 
 [taxonomies]

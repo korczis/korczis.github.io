@@ -3,20 +3,20 @@
 title = "homenet"
 description = "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert."
 template = "work.html"
-weight = 12
-updated = "2026-12-30T13:11:57Z"
+weight = 4
+updated = "2027-01-01T13:41:01Z"
 
 [taxonomies]
 tags = ["Systémy a infrastruktura", "JavaScript", "TypeScript", "CSS"]
 
 [extra]
 repo = "homenet-public"
-seo_title = "homenet: Systémy a infrastruktura, 2026 · Tomáš Korčák"
+seo_title = "homenet: Systémy a infrastruktura, 2026–2027 · Tomáš Korčák"
 og_title = "homenet: Domácí a laboratorní síť generovaná z jednoho inventáře"
 og_description = "Domácí a laboratorní síť generovaná z jednoho inventáře, zveřejněná pseudonymizovaně. Živý web. Zdrojový kód: GitHub."
 og_image = "og/cs-work-homenet-public.png"
 schema = "project"
-keywords = ["homenet", "homenet-public", "Systémy a infrastruktura", "JavaScript", "TypeScript", "CSS", "2026", "GitHub", "Tomáš Korčák", "korczis"]
+keywords = ["homenet", "homenet-public", "Systémy a infrastruktura", "JavaScript", "TypeScript", "CSS", "2026–2027", "GitHub", "Tomáš Korčák", "korczis"]
 terms = ["javascript", "typescript", "css", "shell", "nextjs", "react", "apache-echarts", "mcp", "tailwind-css", "flowbite-pro", "cytoscape-js", "elk", "mermaid", "vitest", "playwright", "github-actions", "github-pages", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "grand-finale", "korczis.github.io", "masscan", "prismatic-majordomus"]
 
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **homenet** je projekt z kategorie [Systémy a infrastruktura](@/projects/systems.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (71,5 %), dále [TypeScript](@/glossary/typescript.cs.md), [CSS](@/glossary/css.cs.md) a [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 13. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 30. prosince 2026. Zní „<span data-verbatim>chore(ecosystem): daily refresh of the public ecosystem snapshot</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 13. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 1. ledna 2027. Zní „<span data-verbatim>chore(ecosystem): daily refresh of the public ecosystem snapshot</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [Next.js](@/glossary/nextjs.cs.md), [React](@/glossary/react.cs.md), [ECharts](@/glossary/apache-echarts.cs.md) a [MCP](@/glossary/mcp.cs.md).
 

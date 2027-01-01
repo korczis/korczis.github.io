@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Tera is part of 4 of my public repositories, from 2024 to 2026.
+Tera is part of 4 of my public repositories, from 2024 to 2027.
 
 What it was for: [Web](@/projects/web.md) (2), [Security and OSINT](@/projects/security.md) (1) and [Tools](@/projects/tools.md) (1).
 

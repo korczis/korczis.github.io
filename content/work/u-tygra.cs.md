@@ -3,7 +3,7 @@
 title = "U Tygra"
 description = "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál."
 template = "work.html"
-weight = 10
+weight = 11
 updated = "2026-12-30T14:21:12Z"
 
 [taxonomies]
@@ -49,7 +49,7 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/u-tygra) a [GitLab](https://gitlab.com/korczis/u-tygra).
 
-Související práce v kategorii [Web](@/projects/web.cs.md): [korczis.github.io](@/work/korczis-github-io.cs.md) (2024–2026), [nestravenkam](@/work/nestravenkam.cs.md) (2019), [tosh](@/work/tosh.cs.md) (2019) a [korczis-github-com](@/work/korczis-github-com.cs.md) (2014–2015).
+Související práce v kategorii [Web](@/projects/web.cs.md): [korczis.github.io](@/work/korczis-github-io.cs.md) (2024–2027), [nestravenkam](@/work/nestravenkam.cs.md) (2019), [tosh](@/work/tosh.cs.md) (2019) a [korczis-github-com](@/work/korczis-github-com.cs.md) (2014–2015).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [astronomists](@/work/astronomists.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md) a [vomaste.cz](@/work/vomaste-cz.cs.md).
 

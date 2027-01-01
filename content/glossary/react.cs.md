@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-React je součástí 5 mých veřejných repozitářů, od roku 2015 do 2026.
+React je součástí 5 mých veřejných repozitářů, od roku 2015 do 2027.
 
 K čemu to sloužilo: [Data a GIS](@/projects/data.cs.md) (2), [Věda a vizualizace](@/projects/science.cs.md) (1), [Systémy a infrastruktura](@/projects/systems.cs.md) (1) a [Web](@/projects/web.cs.md) (1).
 

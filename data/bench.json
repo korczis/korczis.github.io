@@ -1,83 +1,83 @@
 {
   "schema": "korczis-hub-bench/v1",
-  "measured_at": "2027-01-01T11:42:04.315Z",
+  "measured_at": "2027-01-01T20:17:48.984Z",
   "benches": [
     {
       "id": "post_figure",
       "budget": 2,
       "code": "scripts/lib/post-art.mjs",
-      "ms": 0.188,
-      "share": 9
+      "ms": 0.268,
+      "share": 13
     },
     {
       "id": "post_cover",
       "budget": 2,
       "code": "scripts/lib/post-art.mjs",
-      "ms": 0.227,
-      "share": 11
+      "ms": 0.351,
+      "share": 18
     },
     {
       "id": "post_card",
       "budget": 2,
       "code": "scripts/lib/post-art.mjs",
-      "ms": 0.255,
-      "share": 13
+      "ms": 0.372,
+      "share": 19
     },
     {
       "id": "feed",
       "budget": 5,
       "code": "scripts/lib/posts.mjs",
-      "ms": 0.086,
-      "share": 2
+      "ms": 0.147,
+      "share": 3
     },
     {
       "id": "property",
       "budget": 50,
       "code": "scripts/lib/demos.mjs",
-      "ms": 8.48,
-      "share": 17
+      "ms": 11.3,
+      "share": 23
     },
     {
       "id": "ratchet",
       "budget": 50,
       "code": "scripts/lib/demos.mjs",
-      "ms": 14.5,
-      "share": 29
+      "ms": 25.9,
+      "share": 52
     },
     {
       "id": "tags",
       "budget": 100,
       "code": "scripts/lib/tags.mjs",
-      "ms": 25.7,
+      "ms": 26.3,
       "share": 26
     },
     {
       "id": "depth_page",
       "budget": 20,
       "code": "crates/page-depth/src/lib.rs",
-      "ms": 4.13,
-      "share": 21
+      "ms": 5.6,
+      "share": 28
     },
     {
       "id": "project_order",
       "budget": 20,
       "code": "crates/project-order/src/lib.rs",
-      "ms": 0.421,
-      "share": 2
+      "ms": 0.635,
+      "share": 3
     },
     {
       "id": "social_card",
       "budget": 100,
       "code": "crates/social-card/src/lib.rs",
-      "ms": 23.6,
-      "share": 24
+      "ms": 32.1,
+      "share": 32
     },
     {
       "id": "release_version",
       "budget": 20,
       "code": "crates/release-version/src/lib.rs",
-      "ms": 0.378,
-      "share": 2
+      "ms": 0.597,
+      "share": 3
     }
   ]
 }

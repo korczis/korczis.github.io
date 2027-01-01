@@ -19,9 +19,9 @@ limits = "Zápis často opakuje, co kdo ohlásil, a nikdo to neověřil. Povinno
 aliases = []
 reference = { title = "Open Ownership: registers", url = "https://www.openownership.org/en/topics/beneficial-ownership-registers/" }
 pages = ["services/_index.cs.md", "services/continuous-monitoring.cs.md", "services/digital-investigation.cs.md", "services/due-diligence.cs.md", "skills/_index.cs.md", "skills/registry-intelligence.cs.md"]
-related = ["record-linkage", "service", "beneficial-ownership", "change-detection", "elixir", "playwright", "risk-assessment", "alpine-js"]
+related = ["playwright", "record-linkage", "service", "beneficial-ownership", "change-detection", "risk-assessment", "alpine-js", "attack-surface"]
 og_title = "Veřejný rejstřík: co to je a kde se používá"
-og_description = "Úřední rejstřík, který stát vede veřejně: firmy, insolvence, nemovitosti, skuteční majitelé; primární zdroj každé due diligence."
+og_description = "Úřední rejstřík, který stát vede veřejně: firmy, insolvence, nemovitosti, skuteční majitelé; primární zdroj každé due diligence. Objevuje se vedle: Playwright."
 og_image = "og/cs-glossary-public-registry.png"
 keywords = ["Veřejný rejstřík", "Public registry", "Koncept", "Slovník", "Tomáš Korčák"]
 

@@ -4,19 +4,19 @@ title = "korczis.github.io"
 description = "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them."
 template = "work.html"
 weight = 5
-updated = "2026-12-31T23:06:23Z"
+updated = "2027-01-01T11:44:38Z"
 
 [taxonomies]
 tags = ["Web", "JavaScript", "HTML", "Rust"]
 
 [extra]
 repo = "korczis.github.io"
-seo_title = "korczis.github.io: Web in JavaScript, 2024–2026 · Tomas Korcak"
+seo_title = "korczis.github.io: Web in JavaScript, 2024–2027 · Tomas Korcak"
 og_title = "korczis.github.io: Tomas Korcak (korczis)"
-og_description = "Tomas Korcak (korczis): software that proves its work. korczis.github.io: Web in JavaScript, HTML and Rust, 2024–2026, active in the last 12 months."
+og_description = "Tomas Korcak (korczis): software that proves its work. korczis.github.io: Web in JavaScript, HTML and Rust, 2024–2027, active in the last 12 months."
 og_image = "og/work-korczis-github-io.png"
 schema = "project"
-keywords = ["korczis.github.io", "Web", "JavaScript", "HTML", "Rust", "accessibility", "ai-agents", "alpinejs", "chartjs", "cytoscape", "echarts", "2024–2026", "GitHub", "Tomas Korcak", "korczis"]
+keywords = ["korczis.github.io", "Web", "JavaScript", "HTML", "Rust", "accessibility", "ai-agents", "alpinejs", "chartjs", "cytoscape", "echarts", "2024–2027", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["javascript", "html", "rust", "shell", "css", "lean", "zola", "tera", "tailwind-css", "flowbite-pro", "alpine-js", "apache-echarts", "d3", "p5-js", "nodejs", "esbuild", "playwright", "axe-core", "github-actions", "github-pages", "static-site-generator", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "astronomists", "bubbler", "catharsis-as-a-service", "grand-finale", "homenet-public", "kompendium-epistemicke-anihilace", "korczis-com", "korczis-github-com", "korczis.gitlab.io", "majordomus-reel", "masscan", "nette-benchmark", "oscilla", "prismatic-blog", "prismatic-flipperzero", "prismatic-majordomus", "prismatic-site", "sig", "sonic-playground", "u-tygra", "vomaste.cz"]
 
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **korczis.github.io** is a project in [Web](@/projects/web.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (67.4 %), with [HTML](@/glossary/html.md), [Rust](@/glossary/rust.md) and [Shell](@/glossary/shell.md).
 
-The [repository](@/glossary/repository.md) was created on 24 December 2024; its latest [commit](@/glossary/commit.md) is from 31 December 2026. It reads “<span data-verbatim>chore(data): refresh the snapshot and the index</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 24 December 2024; its latest [commit](@/glossary/commit.md) is from 1 January 2027. It reads “<span data-verbatim>chore(data): refresh the snapshot and the index</span>”. That places it among the projects active in the last 12 months.
 
 Its source is on [GitHub](https://github.com/korczis/korczis.github.io).
 

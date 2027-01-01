@@ -4,7 +4,7 @@ title = "algoglyph"
 description = "Algorithms and physics drawn as glyphs. Active in the last 12 months; science and visualisation."
 template = "work.html"
 weight = 3
-updated = "2027-01-01T03:57:59Z"
+updated = "2027-01-01T15:59:24Z"
 
 [taxonomies]
 tags = ["Science and visualisation", "TypeScript", "Rust", "JavaScript"]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **algoglyph** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [TypeScript](@/glossary/typescript.md) (55.9 %), with [Rust](@/glossary/rust.md), [JavaScript](@/glossary/javascript.md) and [Lean](@/glossary/lean.md).
 
-The [repository](@/glossary/repository.md) was created on 11 November 2026; its latest [commit](@/glossary/commit.md) is from 1 January 2027. It reads “<span data-verbatim>Merge pull request \#226 from korczis/integration/ready-packages</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 11 November 2026; its latest [commit](@/glossary/commit.md) is from 1 January 2027. It reads “<span data-verbatim>Merge pull request \#228 from korczis/feature/security-evidence-wing</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [p5.js](@/glossary/p5-js.md), [Apache ECharts](@/glossary/apache-echarts.md), [Alpine.js](@/glossary/alpine-js.md) and [Flowbite Pro](@/glossary/flowbite-pro.md).
 

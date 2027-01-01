@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-index/v1",
- "generated_at": "2027-01-01T11:40:49Z",
+ "generated_at": "2027-01-01T20:16:13Z",
  "rule": "original = the owner wrote at least half of the listed commits; a fork is listed only when the catalogue names its upstream, judged by the commits it adds; other forks and mirrors are counted, not listed",
  "counts": {
   "github": 462,
@@ -18,7 +18,7 @@
  "dropped": [],
  "supervision": {
   "marker": ".ai/manifest.yaml",
-  "measured_at": "2027-01-01T11:40:49Z",
+  "measured_at": "2027-01-01T20:16:13Z",
   "kept": 0
  },
  "all_repos": [
@@ -60,7 +60,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2027-01-01T10:29:31Z",
+   "pushed_at": "2027-01-01T15:59:25Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -1342,7 +1342,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2027-01-01T11:32:01Z",
+   "pushed_at": "2027-01-01T19:36:39Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -1436,9 +1436,9 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-12-13T16:00:05Z",
-   "pushed_at": "2026-12-30T13:11:58Z",
+   "pushed_at": "2027-01-01T13:41:02Z",
    "archived": false,
-   "share": 0.86,
+   "share": 0.84,
    "hosts": {
     "github": "https://github.com/korczis/homenet-public"
    },
@@ -1687,7 +1687,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-31T23:09:52Z",
+   "pushed_at": "2027-01-01T11:47:46Z",
    "archived": false,
    "share": 0.86,
    "hosts": {
@@ -2521,7 +2521,7 @@
    ],
    "stars": 1,
    "created_at": "2026-12-06T16:52:20Z",
-   "pushed_at": "2026-12-31T01:28:25Z",
+   "pushed_at": "2027-01-01T19:05:30Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -2577,7 +2577,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2027-01-01T10:47:15Z",
+   "pushed_at": "2027-01-01T19:24:22Z",
    "archived": false,
    "share": 0.98,
    "hosts": {
@@ -3581,7 +3581,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-13T20:59:22Z",
-   "pushed_at": "2027-01-01T10:57:14Z",
+   "pushed_at": "2027-01-01T20:00:53Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -3608,7 +3608,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-25T14:14:42Z",
-   "pushed_at": "2027-01-01T11:25:06Z",
+   "pushed_at": "2027-01-01T19:56:32Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -4574,12 +4574,12 @@
   }
  ],
  "by_category": {
-  "security": 9,
   "science": 14,
+  "security": 9,
   "ai": 6,
+  "systems": 18,
   "web": 16,
   "media": 8,
-  "systems": 18,
   "tools": 61,
   "data": 49,
   "libraries": 6,
@@ -4587,16 +4587,16 @@
   "learning": 21
  },
  "categories": {
-  "security": {
-   "repos": 9,
-   "sites": 5,
-   "top_language": "Rust",
-   "since": "2014"
-  },
   "science": {
    "repos": 14,
    "sites": 5,
    "top_language": "JavaScript",
+   "since": "2014"
+  },
+  "security": {
+   "repos": 9,
+   "sites": 5,
+   "top_language": "Rust",
    "since": "2014"
   },
   "ai": {
@@ -4604,6 +4604,12 @@
    "sites": 3,
    "top_language": "Rust",
    "since": "2025"
+  },
+  "systems": {
+   "repos": 18,
+   "sites": 2,
+   "top_language": "Shell",
+   "since": "2013"
   },
   "web": {
    "repos": 16,
@@ -4616,12 +4622,6 @@
    "sites": 4,
    "top_language": "JavaScript",
    "since": "2015"
-  },
-  "systems": {
-   "repos": 18,
-   "sites": 2,
-   "top_language": "Shell",
-   "since": "2013"
   },
   "tools": {
    "repos": 61,
@@ -4851,8 +4851,8 @@
    "Dockerfile": 1
   },
   "2026": {
-   "Rust": 4,
    "JavaScript": 9,
+   "Rust": 4,
    "TypeScript": 2,
    "Python": 3,
    "HTML": 2,
@@ -4871,12 +4871,12 @@
       "url": "https://github.com/korczis/waveglass"
      },
      {
-      "name": "korczis.github.io",
-      "url": "https://github.com/korczis/korczis.github.io"
+      "name": "homenet-public",
+      "url": "https://github.com/korczis/homenet-public"
      },
      {
-      "name": "nette-benchmark",
-      "url": "https://github.com/korczis/nette-benchmark"
+      "name": "korczis.github.io",
+      "url": "https://github.com/korczis/korczis.github.io"
      }
     ]
    },
@@ -5047,12 +5047,12 @@
     "repos": 4,
     "evidence": [
      {
-      "name": "algoglyph",
-      "url": "https://github.com/korczis/algoglyph"
-     },
-     {
       "name": "prismatic-boxer",
       "url": "https://github.com/korczis/prismatic-boxer"
+     },
+     {
+      "name": "algoglyph",
+      "url": "https://github.com/korczis/algoglyph"
      },
      {
       "name": "dispatcher",
@@ -5609,21 +5609,27 @@
  "recent": {
   "size": 100,
   "from": "2018-04-12T23:39:44Z",
-  "to": "2027-01-01T11:32:01Z",
+  "to": "2027-01-01T20:00:53Z",
   "mix": {
-   "security": {
-    "Rust": 1,
-    "JavaScript": 1
-   },
    "science": {
     "JavaScript": 3,
     "TypeScript": 2,
     "Elixir": 1
    },
+   "security": {
+    "Rust": 1,
+    "JavaScript": 1
+   },
    "ai": {
     "Rust": 2,
     "JavaScript": 1,
     "Elixir": 1,
+    "Unspecified": 2
+   },
+   "systems": {
+    "JavaScript": 1,
+    "Dockerfile": 3,
+    "Shell": 5,
     "Unspecified": 2
    },
    "web": {
@@ -5638,12 +5644,6 @@
     "Python": 1,
     "Dockerfile": 1,
     "Elixir": 1
-   },
-   "systems": {
-    "JavaScript": 1,
-    "Dockerfile": 3,
-    "Shell": 5,
-    "Unspecified": 2
    },
    "tools": {
     "Python": 2,
@@ -5678,29 +5678,6 @@
  },
  "repos": [
   {
-   "name": "grand-finale",
-   "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-   "language": "Rust",
-   "topics": [
-    "dead-mans-switch",
-    "majordomus",
-    "rust",
-    "zola"
-   ],
-   "stars": 0,
-   "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2027-01-01T11:32:01Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/grand-finale"
-   },
-   "site": "https://ifever.dev/en/",
-   "supervised": true,
-   "category": "security",
-   "curated": true
-  },
-  {
    "name": "waveglass",
    "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
    "language": "JavaScript",
@@ -5716,7 +5693,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-13T20:59:22Z",
-   "pushed_at": "2027-01-01T10:57:14Z",
+   "pushed_at": "2027-01-01T20:00:53Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -5725,6 +5702,29 @@
    "site": "https://korczis.github.io/waveglass/",
    "supervised": true,
    "category": "science",
+   "curated": true
+  },
+  {
+   "name": "grand-finale",
+   "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+   "language": "Rust",
+   "topics": [
+    "dead-mans-switch",
+    "majordomus",
+    "rust",
+    "zola"
+   ],
+   "stars": 0,
+   "created_at": "2026-12-17T21:40:03Z",
+   "pushed_at": "2027-01-01T19:36:39Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/grand-finale"
+   },
+   "site": "https://ifever.dev/en/",
+   "supervised": true,
+   "category": "security",
    "curated": true
   },
   {
@@ -5754,7 +5754,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2027-01-01T10:47:15Z",
+   "pushed_at": "2027-01-01T19:24:22Z",
    "archived": false,
    "share": 0.98,
    "hosts": {
@@ -5763,6 +5763,31 @@
    "site": "https://majordomus.dev",
    "supervised": true,
    "category": "ai",
+   "curated": true
+  },
+  {
+   "name": "prismatic-boxer",
+   "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+   "language": "TypeScript",
+   "topics": [
+    "boxing",
+    "fitness",
+    "github-pages",
+    "mediapipe",
+    "pose-estimation",
+    "typescript"
+   ],
+   "stars": 1,
+   "created_at": "2026-12-06T16:52:20Z",
+   "pushed_at": "2027-01-01T19:05:30Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/prismatic-boxer"
+   },
+   "site": "https://korczis.github.io/prismatic-boxer/",
+   "supervised": true,
+   "category": "science",
    "curated": true
   },
   {
@@ -5785,7 +5810,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2027-01-01T10:29:31Z",
+   "pushed_at": "2027-01-01T15:59:25Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -5794,6 +5819,24 @@
    "site": "https://korczis.github.io/algoglyph/",
    "supervised": true,
    "category": "science",
+   "curated": true
+  },
+  {
+   "name": "homenet-public",
+   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+   "language": "JavaScript",
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-12-13T16:00:05Z",
+   "pushed_at": "2027-01-01T13:41:02Z",
+   "archived": false,
+   "share": 0.84,
+   "hosts": {
+    "github": "https://github.com/korczis/homenet-public"
+   },
+   "site": "https://korczis.github.io/homenet-public/",
+   "supervised": false,
+   "category": "systems",
    "curated": true
   },
   {
@@ -5818,7 +5861,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-31T23:09:52Z",
+   "pushed_at": "2027-01-01T11:47:46Z",
    "archived": false,
    "share": 0.86,
    "hosts": {
@@ -5854,31 +5897,6 @@
    "site": "https://korczis.github.io/nette-benchmark/",
    "supervised": false,
    "category": "web",
-   "curated": true
-  },
-  {
-   "name": "prismatic-boxer",
-   "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
-   "language": "TypeScript",
-   "topics": [
-    "boxing",
-    "fitness",
-    "github-pages",
-    "mediapipe",
-    "pose-estimation",
-    "typescript"
-   ],
-   "stars": 1,
-   "created_at": "2026-12-06T16:52:20Z",
-   "pushed_at": "2026-12-31T01:28:25Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/prismatic-boxer"
-   },
-   "site": "https://korczis.github.io/prismatic-boxer/",
-   "supervised": true,
-   "category": "science",
    "curated": true
   },
   {
@@ -5963,24 +5981,6 @@
    "supervised": true,
    "category": "ai",
    "curated": false
-  },
-  {
-   "name": "homenet-public",
-   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-   "language": "JavaScript",
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-12-13T16:00:05Z",
-   "pushed_at": "2026-12-30T13:11:58Z",
-   "archived": false,
-   "share": 0.86,
-   "hosts": {
-    "github": "https://github.com/korczis/homenet-public"
-   },
-   "site": "https://korczis.github.io/homenet-public/",
-   "supervised": false,
-   "category": "systems",
-   "curated": true
   },
   {
    "name": "astronomists",
@@ -9702,7 +9702,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-25T14:14:42Z",
-   "pushed_at": "2027-01-01T11:25:06Z",
+   "pushed_at": "2027-01-01T19:56:32Z",
    "archived": false,
    "share": 1,
    "hosts": {

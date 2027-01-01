@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-esbuild je součástí 4 mých veřejných repozitářů, od roku 2024 do 2026.
+esbuild je součástí 4 mých veřejných repozitářů, od roku 2024 do 2027.
 
 K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (1), [Bezpečnost a OSINT](@/projects/security.cs.md) (1), [Nástroje](@/projects/tools.cs.md) (1) a [Web](@/projects/web.cs.md) (1).
 

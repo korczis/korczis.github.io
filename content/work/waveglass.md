@@ -4,7 +4,7 @@ title = "waveglass"
 description = "A software-defined radio in the browser: WFM, NFM and AM you can hear."
 template = "work.html"
 weight = 2
-updated = "2027-01-01T08:16:25Z"
+updated = "2027-01-01T17:34:34Z"
 
 [taxonomies]
 tags = ["Science and visualisation", "JavaScript", "Rust", "Lean"]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**waveglass** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (60.4 %), with [Rust](@/glossary/rust.md), [Lean](@/glossary/lean.md) and [Rhai](@/glossary/rhai.md).
+**waveglass** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (61.1 %), with [Rust](@/glossary/rust.md), [Lean](@/glossary/lean.md) and [Rhai](@/glossary/rhai.md).
 
-The [repository](@/glossary/repository.md) was created on 13 December 2026; its latest [commit](@/glossary/commit.md) is from 1 January 2027. It reads “<span data-verbatim>Merge pull request \#188 from korczis/feature/family-papers</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 13 December 2026; its latest [commit](@/glossary/commit.md) is from 1 January 2027. It reads “<span data-verbatim>Merge pull request \#190 from korczis/feature/module-and-decision-pages</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [Python](@/glossary/python.md), [WebAssembly](@/glossary/webassembly.md), [Apache ECharts](@/glossary/apache-echarts.md) and [Flowbite Pro](@/glossary/flowbite-pro.md).
 

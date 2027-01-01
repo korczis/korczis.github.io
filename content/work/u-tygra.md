@@ -3,7 +3,7 @@
 title = "U Tygra"
 description = "A pub website with live beer lists, TV signage and a staff admin panel (Czech)."
 template = "work.html"
-weight = 10
+weight = 11
 updated = "2026-12-30T14:21:12Z"
 
 [taxonomies]
@@ -49,7 +49,7 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/u-tygra) and [GitLab](https://gitlab.com/korczis/u-tygra).
 
-Related work in [Web](@/projects/web.md): [korczis.github.io](@/work/korczis-github-io.md) (2024–2026), [nestravenkam](@/work/nestravenkam.md) (2019), [tosh](@/work/tosh.md) (2019) and [korczis-github-com](@/work/korczis-github-com.md) (2014–2015).
+Related work in [Web](@/projects/web.md): [korczis.github.io](@/work/korczis-github-io.md) (2024–2027), [nestravenkam](@/work/nestravenkam.md) (2019), [tosh](@/work/tosh.md) (2019) and [korczis-github-com](@/work/korczis-github-com.md) (2014–2015).
 
 Its dossier, inferred from its files, relates it to [astronomists](@/work/astronomists.md), [korczis.github.io](@/work/korczis-github-io.md), [Majordomus](@/work/prismatic-majordomus.md) and [vomaste.cz](@/work/vomaste-cz.md).
 

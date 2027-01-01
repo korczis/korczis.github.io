@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Next.js je součástí 1 mého veřejného repozitáře, od roku 2026 do 2026.
+Next.js je součástí 1 mého veřejného repozitáře, od roku 2026 do 2027.
 
 K čemu to sloužilo: [Systémy a infrastruktura](@/projects/systems.cs.md) (1).
 

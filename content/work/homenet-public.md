@@ -3,20 +3,20 @@
 title = "homenet"
 description = "A home and lab network generated from one inventory, published pseudonymised."
 template = "work.html"
-weight = 12
-updated = "2026-12-30T13:11:57Z"
+weight = 4
+updated = "2027-01-01T13:41:01Z"
 
 [taxonomies]
 tags = ["Systems and infrastructure", "JavaScript", "TypeScript", "CSS"]
 
 [extra]
 repo = "homenet-public"
-seo_title = "homenet: Systems and infrastructure, 2026 · Tomas Korcak"
+seo_title = "homenet: Systems and infrastructure, 2026–2027 · Tomas Korcak"
 og_title = "homenet: A home and lab network generated from one inventory"
 og_description = "A home and lab network generated from one inventory, published pseudonymised. Live site. Source on GitHub."
 og_image = "og/work-homenet-public.png"
 schema = "project"
-keywords = ["homenet", "homenet-public", "Systems and infrastructure", "JavaScript", "TypeScript", "CSS", "2026", "GitHub", "Tomas Korcak", "korczis"]
+keywords = ["homenet", "homenet-public", "Systems and infrastructure", "JavaScript", "TypeScript", "CSS", "2026–2027", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["javascript", "typescript", "css", "shell", "nextjs", "react", "apache-echarts", "mcp", "tailwind-css", "flowbite-pro", "cytoscape-js", "elk", "mermaid", "vitest", "playwright", "github-actions", "github-pages", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "grand-finale", "korczis.github.io", "masscan", "prismatic-majordomus"]
 
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **homenet** is a project in [Systems and infrastructure](@/projects/systems.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (71.5 %), with [TypeScript](@/glossary/typescript.md), [CSS](@/glossary/css.md) and [Shell](@/glossary/shell.md).
 
-The [repository](@/glossary/repository.md) was created on 13 December 2026; its latest [commit](@/glossary/commit.md) is from 30 December 2026. It reads “<span data-verbatim>chore(ecosystem): daily refresh of the public ecosystem snapshot</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 13 December 2026; its latest [commit](@/glossary/commit.md) is from 1 January 2027. It reads “<span data-verbatim>chore(ecosystem): daily refresh of the public ecosystem snapshot</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [Next.js](@/glossary/nextjs.md), [React](@/glossary/react.md), [ECharts](@/glossary/apache-echarts.md) and [MCP](@/glossary/mcp.md).
 

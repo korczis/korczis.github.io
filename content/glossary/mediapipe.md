@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-MediaPipe is part of 1 of my public repositories, from 2026 to 2026.
+MediaPipe is part of 1 of my public repositories, from 2026 to 2027.
 
 What it was for: [Science and visualisation](@/projects/science.md) (1).
 

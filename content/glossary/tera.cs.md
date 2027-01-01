@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Tera je součástí 4 mých veřejných repozitářů, od roku 2024 do 2026.
+Tera je součástí 4 mých veřejných repozitářů, od roku 2024 do 2027.
 
 K čemu to sloužilo: [Web](@/projects/web.cs.md) (2), [Bezpečnost a OSINT](@/projects/security.cs.md) (1) a [Nástroje](@/projects/tools.cs.md) (1).
 

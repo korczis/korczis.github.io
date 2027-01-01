@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Next.js is part of 1 of my public repositories, from 2026 to 2026.
+Next.js is part of 1 of my public repositories, from 2026 to 2027.
 
 What it was for: [Systems and infrastructure](@/projects/systems.md) (1).
 

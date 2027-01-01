@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-React is part of 5 of my public repositories, from 2015 to 2026.
+React is part of 5 of my public repositories, from 2015 to 2027.
 
 What it was for: [Data and GIS](@/projects/data.md) (2), [Science and visualisation](@/projects/science.md) (1), [Systems and infrastructure](@/projects/systems.md) (1) and [Web](@/projects/web.md) (1).
 

@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2027-01-01T11:34:57Z",
-  "index": "2027-01-01T11:40:49Z"
+  "snapshot": "2027-01-01T20:10:19Z",
+  "index": "2027-01-01T20:16:13Z"
  },
  "pages": [
   {
@@ -7290,11 +7290,11 @@
     "grand-finale",
     "waveglass",
     "algoglyph",
-    "prismatic-majordomus",
+    "homenet-public",
     "korczis.github.io",
+    "prismatic-majordomus",
     "nette-benchmark",
-    "prismatic-boxer",
-    "oscilla"
+    "prismatic-boxer"
    ]
   },
   {
@@ -8826,7 +8826,7 @@
   {
    "url": "https://korczis.github.io/cs/work/homenet-public/",
    "lang": "cs",
-   "title": "homenet: Systémy a infrastruktura, 2026 · Tomáš Korčák",
+   "title": "homenet: Systémy a infrastruktura, 2026–2027 · Tomáš Korčák",
    "description": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert.",
    "type": "project",
    "category": "systems",
@@ -8838,7 +8838,7 @@
     "JavaScript",
     "TypeScript",
     "CSS",
-    "2026",
+    "2026–2027",
     "GitHub",
     "Tomáš Korčák",
     "korczis"
@@ -9140,8 +9140,8 @@
   {
    "url": "https://korczis.github.io/cs/work/korczis-github-io/",
    "lang": "cs",
-   "title": "korczis.github.io: Web, JavaScript, 2024–2026 · Tomáš Korčák",
-   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 31. prosince 2026.",
+   "title": "korczis.github.io: Web, JavaScript, 2024–2027 · Tomáš Korčák",
+   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 1. ledna 2027.",
    "type": "project",
    "category": "web",
    "og_image": "https://korczis.github.io/og/cs-work-korczis-github-io.png",
@@ -9157,7 +9157,7 @@
     "chartjs",
     "cytoscape",
     "echarts",
-    "2024–2026",
+    "2024–2027",
     "GitHub",
     "Tomáš Korčák",
     "korczis"
@@ -17100,11 +17100,11 @@
     "grand-finale",
     "waveglass",
     "algoglyph",
-    "prismatic-majordomus",
+    "homenet-public",
     "korczis.github.io",
+    "prismatic-majordomus",
     "nette-benchmark",
-    "prismatic-boxer",
-    "oscilla"
+    "prismatic-boxer"
    ]
   },
   {
@@ -18636,7 +18636,7 @@
   {
    "url": "https://korczis.github.io/work/homenet-public/",
    "lang": "en",
-   "title": "homenet: Systems and infrastructure, 2026 · Tomas Korcak",
+   "title": "homenet: Systems and infrastructure, 2026–2027 · Tomas Korcak",
    "description": "A home and lab network generated from one inventory, published pseudonymised.",
    "type": "project",
    "category": "systems",
@@ -18648,7 +18648,7 @@
     "JavaScript",
     "TypeScript",
     "CSS",
-    "2026",
+    "2026–2027",
     "GitHub",
     "Tomas Korcak",
     "korczis"
@@ -18950,7 +18950,7 @@
   {
    "url": "https://korczis.github.io/work/korczis-github-io/",
    "lang": "en",
-   "title": "korczis.github.io: Web in JavaScript, 2024–2026 · Tomas Korcak",
+   "title": "korczis.github.io: Web in JavaScript, 2024–2027 · Tomas Korcak",
    "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them.",
    "type": "project",
    "category": "web",
@@ -18967,7 +18967,7 @@
     "chartjs",
     "cytoscape",
     "echarts",
-    "2024–2026",
+    "2024–2027",
     "GitHub",
     "Tomas Korcak",
     "korczis"
@@ -21742,27 +21742,6 @@
  ],
  "repositories": [
   {
-   "name": "grand-finale",
-   "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-   "language": "Rust",
-   "category": "security",
-   "page": "https://korczis.github.io/work/grand-finale/",
-   "pages": {
-    "en": "https://korczis.github.io/work/grand-finale/",
-    "cs": "https://korczis.github.io/cs/work/grand-finale/"
-   },
-   "github": "https://github.com/korczis/grand-finale",
-   "gitlab": null,
-   "site": "https://ifever.dev/en/",
-   "created": "2026-12-17T21:40:03Z",
-   "active": "2027-01-01T11:32:01Z",
-   "last_commit": "2027-01-01T10:46:47Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
    "name": "waveglass",
    "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
    "language": "JavaScript",
@@ -21776,8 +21755,29 @@
    "gitlab": null,
    "site": "https://korczis.github.io/waveglass/",
    "created": "2026-12-13T20:59:22Z",
-   "active": "2027-01-01T10:57:14Z",
-   "last_commit": "2027-01-01T08:16:25Z",
+   "active": "2027-01-01T20:00:53Z",
+   "last_commit": "2027-01-01T17:34:34Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "grand-finale",
+   "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+   "language": "Rust",
+   "category": "security",
+   "page": "https://korczis.github.io/work/grand-finale/",
+   "pages": {
+    "en": "https://korczis.github.io/work/grand-finale/",
+    "cs": "https://korczis.github.io/cs/work/grand-finale/"
+   },
+   "github": "https://github.com/korczis/grand-finale",
+   "gitlab": null,
+   "site": "https://ifever.dev/en/",
+   "created": "2026-12-17T21:40:03Z",
+   "active": "2027-01-01T19:36:39Z",
+   "last_commit": "2027-01-01T19:17:13Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -21797,8 +21797,29 @@
    "gitlab": null,
    "site": "https://majordomus.dev",
    "created": "2026-09-03T20:24:57Z",
-   "active": "2027-01-01T10:47:15Z",
+   "active": "2027-01-01T19:24:22Z",
    "last_commit": "2027-01-01T00:36:16Z",
+   "period": 12,
+   "archive": false,
+   "stars": 1,
+   "supervised": true
+  },
+  {
+   "name": "prismatic-boxer",
+   "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+   "language": "TypeScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/prismatic-boxer/",
+   "pages": {
+    "en": "https://korczis.github.io/work/prismatic-boxer/",
+    "cs": "https://korczis.github.io/cs/work/prismatic-boxer/"
+   },
+   "github": "https://github.com/korczis/prismatic-boxer",
+   "gitlab": null,
+   "site": "https://korczis.github.io/prismatic-boxer/",
+   "created": "2026-12-06T16:52:20Z",
+   "active": "2027-01-01T19:05:30Z",
+   "last_commit": "2026-12-31T01:28:22Z",
    "period": 12,
    "archive": false,
    "stars": 1,
@@ -21818,12 +21839,33 @@
    "gitlab": null,
    "site": "https://korczis.github.io/algoglyph/",
    "created": "2026-11-11T18:09:38Z",
-   "active": "2027-01-01T10:29:31Z",
-   "last_commit": "2027-01-01T03:57:59Z",
+   "active": "2027-01-01T15:59:25Z",
+   "last_commit": "2027-01-01T15:59:24Z",
    "period": 12,
    "archive": false,
    "stars": 0,
    "supervised": true
+  },
+  {
+   "name": "homenet-public",
+   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+   "language": "JavaScript",
+   "category": "systems",
+   "page": "https://korczis.github.io/work/homenet-public/",
+   "pages": {
+    "en": "https://korczis.github.io/work/homenet-public/",
+    "cs": "https://korczis.github.io/cs/work/homenet-public/"
+   },
+   "github": "https://github.com/korczis/homenet-public",
+   "gitlab": null,
+   "site": "https://korczis.github.io/homenet-public/",
+   "created": "2026-12-13T16:00:05Z",
+   "active": "2027-01-01T13:41:02Z",
+   "last_commit": "2027-01-01T13:41:01Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": false
   },
   {
    "name": "korczis.github.io",
@@ -21839,8 +21881,8 @@
    "gitlab": null,
    "site": null,
    "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-31T23:09:52Z",
-   "last_commit": "2026-12-31T23:06:23Z",
+   "active": "2027-01-01T11:47:46Z",
+   "last_commit": "2027-01-01T11:44:38Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -21866,27 +21908,6 @@
    "archive": false,
    "stars": 0,
    "supervised": false
-  },
-  {
-   "name": "prismatic-boxer",
-   "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
-   "language": "TypeScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/prismatic-boxer/",
-   "pages": {
-    "en": "https://korczis.github.io/work/prismatic-boxer/",
-    "cs": "https://korczis.github.io/cs/work/prismatic-boxer/"
-   },
-   "github": "https://github.com/korczis/prismatic-boxer",
-   "gitlab": null,
-   "site": "https://korczis.github.io/prismatic-boxer/",
-   "created": "2026-12-06T16:52:20Z",
-   "active": "2026-12-31T01:28:25Z",
-   "last_commit": "2026-12-31T01:28:22Z",
-   "period": 12,
-   "archive": false,
-   "stars": 1,
-   "supervised": true
   },
   {
    "name": "oscilla",
@@ -21971,27 +21992,6 @@
    "archive": false,
    "stars": 0,
    "supervised": true
-  },
-  {
-   "name": "homenet-public",
-   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-   "language": "JavaScript",
-   "category": "systems",
-   "page": "https://korczis.github.io/work/homenet-public/",
-   "pages": {
-    "en": "https://korczis.github.io/work/homenet-public/",
-    "cs": "https://korczis.github.io/cs/work/homenet-public/"
-   },
-   "github": "https://github.com/korczis/homenet-public",
-   "gitlab": null,
-   "site": "https://korczis.github.io/homenet-public/",
-   "created": "2026-12-13T16:00:05Z",
-   "active": "2026-12-30T13:11:58Z",
-   "last_commit": "2026-12-30T13:11:57Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
   },
   {
    "name": "astronomists",
@@ -26102,8 +26102,8 @@
    "gitlab": null,
    "site": "https://weaponized.dev/",
    "created": "2026-12-25T14:14:42Z",
-   "active": "2027-01-01T11:25:06Z",
-   "last_commit": "2027-01-01T08:34:27Z",
+   "active": "2027-01-01T19:56:32Z",
+   "last_commit": "2027-01-01T19:00:38Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -26248,8 +26248,8 @@
    },
    "path": "native/Cargo.toml",
    "line": 20,
-   "commit": "d6724f18f764f3a6c4b92a306fcb50f5df01e90e",
-   "proof": "https://github.com/korczis/waveglass/blob/d6724f18f764f3a6c4b92a306fcb50f5df01e90e/native/Cargo.toml#L20"
+   "commit": "1c3679ef530d1b86f9b1dff2ef72319dac795987",
+   "proof": "https://github.com/korczis/waveglass/blob/1c3679ef530d1b86f9b1dff2ef72319dac795987/native/Cargo.toml#L20"
   },
   {
    "id": "grand-finale-library-algoglyph",
@@ -26261,9 +26261,9 @@
     "cs": "Kroky simulovaného plánu řadí topologické třídění z AlgoGlyphu."
    },
    "path": "Cargo.toml",
-   "line": 23,
-   "commit": "20f8efbc20c4ac2e5b7c287216e5cef5c213f426",
-   "proof": "https://github.com/korczis/grand-finale/blob/20f8efbc20c4ac2e5b7c287216e5cef5c213f426/Cargo.toml#L23"
+   "line": 24,
+   "commit": "0954099b0c2cd3f4ae710b08faa48463a7c0396f",
+   "proof": "https://github.com/korczis/grand-finale/blob/0954099b0c2cd3f4ae710b08faa48463a7c0396f/Cargo.toml#L24"
   },
   {
    "id": "sig-service-algoglyph",
@@ -26332,8 +26332,8 @@
    },
    "path": "crates/algoglyph-kernels/Cargo.toml",
    "line": 108,
-   "commit": "438de9ba4dabab8ee0630f06cd9cb06dc32de07c",
-   "proof": "https://github.com/korczis/algoglyph/blob/438de9ba4dabab8ee0630f06cd9cb06dc32de07c/crates/algoglyph-kernels/Cargo.toml#L108"
+   "commit": "8b4c18f3952c22fc51ab373e1234f8da61abb13e",
+   "proof": "https://github.com/korczis/algoglyph/blob/8b4c18f3952c22fc51ab373e1234f8da61abb13e/crates/algoglyph-kernels/Cargo.toml#L108"
   }
  ],
  "counts": {

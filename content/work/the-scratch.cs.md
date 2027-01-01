@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/the-scratch) a [GitLab](https://gitlab.com/korczis/the-scratch).
 
-Související práce v kategorii [Web](@/projects/web.cs.md): [web-spa](@/work/web-spa.cs.md) (2017), [Nette benchmark](@/work/nette-benchmark.cs.md) (2026), [tosh](@/work/tosh.cs.md) (2019) a [korczis.github.io](@/work/korczis-github-io.cs.md) (2024–2026).
+Související práce v kategorii [Web](@/projects/web.cs.md): [web-spa](@/work/web-spa.cs.md) (2017), [Nette benchmark](@/work/nette-benchmark.cs.md) (2026), [tosh](@/work/tosh.cs.md) (2019) a [korczis.github.io](@/work/korczis-github-io.cs.md) (2024–2027).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [gauc.ex](@/work/gauc-ex.cs.md), [generator-the-scratch](@/work/generator-the-scratch.cs.md), [microscratch](@/work/microscratch.cs.md) a [tosh](@/work/tosh.cs.md).
 

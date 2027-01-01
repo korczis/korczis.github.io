@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Node.js is part of 46 of my public repositories, from 2013 to 2026.
+Node.js is part of 46 of my public repositories, from 2013 to 2027.
 
 What it was for: [Data and GIS](@/projects/data.md) (17), [Tools](@/projects/tools.md) (7), [Web](@/projects/web.md) (5) and [Learning and experiments](@/projects/learning.md) (4).
 

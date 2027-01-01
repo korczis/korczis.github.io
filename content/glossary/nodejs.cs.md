@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Node.js je součástí 46 mých veřejných repozitářů, od roku 2013 do 2026.
+Node.js je součástí 46 mých veřejných repozitářů, od roku 2013 do 2027.
 
 K čemu to sloužilo: [Data a GIS](@/projects/data.cs.md) (17), [Nástroje](@/projects/tools.cs.md) (7), [Web](@/projects/web.cs.md) (5) a [Učení a experimenty](@/projects/learning.cs.md) (4).
 

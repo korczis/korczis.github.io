@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-MediaPipe je součástí 1 mého veřejného repozitáře, od roku 2026 do 2026.
+MediaPipe je součástí 1 mého veřejného repozitáře, od roku 2026 do 2027.
 
 K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (1).
 
