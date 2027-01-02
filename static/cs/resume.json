@@ -147,8 +147,8 @@
    "name": "Rust",
    "url": "https://korczis.github.io/cs/glossary/rust/",
    "keywords": [
-    "grand-finale",
     "prismatic-majordomus",
+    "grand-finale",
     "sig"
    ]
   },
@@ -283,6 +283,13 @@
    "url": "https://korczis.github.io/cs/glossary/just/",
    "keywords": [
     "comtesse"
+   ]
+  },
+  {
+   "name": "Makefile",
+   "url": "https://korczis.github.io/cs/glossary/makefile/",
+   "keywords": [
+    "skull-nodejs"
    ]
   },
   {
@@ -765,6 +772,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/cs/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2027-01-02T08:00:09Z"
+  "lastModified": "2027-01-02T15:53:09Z"
  }
 }

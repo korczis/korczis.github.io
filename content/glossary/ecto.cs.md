@@ -18,8 +18,8 @@ how = "Schéma spojuje tabulku se strukturou. Changeset drží navržené změny
 limits = "Související data se samy nenačtou; musí se vyžádat, což brání skrytým dotazům a štve začátečníky. Pravidla jako jedinečnost platí, jen když omezení má i databáze. Velmi neobvyklé dotazy skončí jako kusy SQL."
 aliases = []
 reference = { title = "Ecto documentation", url = "https://hexdocs.pm/ecto/" }
-pages = ["skills/media-forensics.cs.md", "work/crisis-map.cs.md", "work/kanec.cs.md", "work/llm.cs.md", "work/prismatic.cs.md", "work/test-elixir.cs.md", "work/the-psycho.cs.md", "work/tosh.cs.md"]
-related = ["elixir", "commit", "open-source", "postgresql", "repository", "css", "javascript", "phoenix"]
+pages = ["skills/media-forensics.cs.md", "skills/registry-intelligence.cs.md", "work/crisis-map.cs.md", "work/kanec.cs.md", "work/llm.cs.md", "work/prismatic.cs.md", "work/test-elixir.cs.md", "work/the-psycho.cs.md", "work/tosh.cs.md"]
+related = ["elixir", "commit", "css", "javascript", "open-source", "postgresql", "repository", "html"]
 og_title = "Ecto: co to je a použití v 8 projektech"
 og_description = "Databázová sada nástrojů Elixiru: schémata, changesety ověřující data, skládatelné dotazy a migrace, nejčastěji nad PostgreSQL. Objevuje se vedle: Elixir."
 og_image = "og/cs-glossary-ecto.png"

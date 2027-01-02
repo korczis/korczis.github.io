@@ -4,7 +4,7 @@ title = "weapon"
 description = "A penetration testing tool in Rust whose scan command stays inside the agreed scope."
 template = "work.html"
 weight = 208
-updated = "2027-01-02T02:21:36Z"
+updated = "2027-01-02T15:00:39Z"
 
 [taxonomies]
 tags = ["Security and OSINT", "Rust", "JavaScript", "Lean"]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**weapon** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [Rust](@/glossary/rust.md) (57.6 %), with [JavaScript](@/glossary/javascript.md), [Lean](@/glossary/lean.md) and [HTML](@/glossary/html.md).
+**weapon** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [Rust](@/glossary/rust.md) (57.8 %), with [JavaScript](@/glossary/javascript.md), [Lean](@/glossary/lean.md) and [HTML](@/glossary/html.md).
 
-The [repository](@/glossary/repository.md) was created on 25 December 2026; its latest [commit](@/glossary/commit.md) is from 2 January 2027. It reads “<span data-verbatim>Merge pull request \#120 from korczis/feature/jq-runs-locally</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 25 December 2026; its latest [commit](@/glossary/commit.md) is from 2 January 2027. It reads “<span data-verbatim>Merge pull request \#125 from korczis/feature/last-topics</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [Rhai](@/glossary/rhai.md), [Cytoscape.js](@/glossary/cytoscape-js.md), [Alpine.js](@/glossary/alpine-js.md) and [Flowbite Pro](@/glossary/flowbite-pro.md).
 

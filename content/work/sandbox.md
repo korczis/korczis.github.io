@@ -7,16 +7,16 @@ weight = 207
 updated = "2012-01-02T01:13:21Z"
 
 [taxonomies]
-tags = ["Learning and experiments"]
+tags = ["Learning and experiments", "Ruby"]
 
 [extra]
 repo = "sandbox"
 seo_title = "sandbox: Something just for fun, 2012 · Tomas Korcak"
 og_title = "sandbox: Something just for fun (2012)"
-og_description = "Something just for fun. sandbox: Learning and experiments, 2012, archive. Source on GitHub and GitLab. 1 star."
+og_description = "Something just for fun. sandbox: Learning and experiments in Ruby, 2012, archive. Source on GitHub and GitLab. 1 star."
 og_image = "og/work-sandbox.png"
 schema = "project"
-keywords = ["sandbox", "Learning and experiments", "2012", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
+keywords = ["sandbox", "Learning and experiments", "Ruby", "2012", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["ruby", "postgresql", "oauth", "repository", "commit", "open-source"]
 related_work = ["the-scratch", "twitter-analysis"]
 
@@ -39,13 +39,13 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**sandbox** is a project in [Learning and experiments](@/projects/learning.md).
+**sandbox** is a project in [Learning and experiments](@/projects/learning.md). Its code is written mainly in [Ruby](@/glossary/ruby.md).
 
 The [repository](@/glossary/repository.md) was created on 1 January 2012; its latest [commit](@/glossary/commit.md) is from 2 January 2012. It reads “<span data-verbatim>DBC & COC changes in program options of TweetStream app</span>”. With no commit in the last 48 months it is listed as archive: work from 2012, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/sandbox) and [GitLab](https://gitlab.com/korczis/sandbox).
 
-Related work in [Learning and experiments](@/projects/learning.md): [malina](@/work/malina.md) (2013), [Rocnikac4](@/work/rocnikac4.md) (2013), [generator-the-scratch](@/work/generator-the-scratch.md) (2013) and [cs-benchmark](@/work/cs-benchmark.md) (2014).
+Related work in [Learning and experiments](@/projects/learning.md): [skull-ruby](@/work/skull-ruby.md) (2014), [skull](@/work/skull.md) (2014), [grache-test](@/work/grache-test.md) (2015) and [malina](@/work/malina.md) (2013).
 
 Its dossier, inferred from its files, relates it to [the-scratch](@/work/the-scratch.md) and [twitter-analysis](@/work/twitter-analysis.md).
 

@@ -19,7 +19,7 @@ limits = "An entry often repeats what was declared, and nobody checked it. Oblig
 aliases = []
 reference = { title = "Open Ownership: registers", url = "https://www.openownership.org/en/topics/beneficial-ownership-registers/" }
 pages = ["services/_index.md", "services/continuous-monitoring.md", "services/digital-investigation.md", "services/due-diligence.md", "skills/_index.md", "skills/registry-intelligence.md"]
-related = ["playwright", "record-linkage", "service", "beneficial-ownership", "change-detection", "risk-assessment", "alpine-js", "attack-surface"]
+related = ["record-linkage", "service", "beneficial-ownership", "change-detection", "elixir", "playwright", "risk-assessment", "alpine-js"]
 og_title = "Public registry: what it is and where it is used"
 og_description = "An official register a state keeps open to the public: companies, insolvencies, property, beneficial owners; the primary source of a due diligence."
 og_image = "og/glossary-public-registry.png"

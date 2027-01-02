@@ -3,8 +3,8 @@
 title = "waveglass"
 description = "A software-defined radio in the browser: WFM, NFM and AM you can hear."
 template = "work.html"
-weight = 3
-updated = "2027-01-02T03:08:53Z"
+weight = 1
+updated = "2027-01-02T15:03:28Z"
 
 [taxonomies]
 tags = ["Science and visualisation", "JavaScript", "Rust", "Lean"]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **waveglass** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (61.6 %), with [Rust](@/glossary/rust.md), [Lean](@/glossary/lean.md) and [Rhai](@/glossary/rhai.md).
 
-The [repository](@/glossary/repository.md) was created on 13 December 2026; its latest [commit](@/glossary/commit.md) is from 2 January 2027. It reads “<span data-verbatim>Merge pull request \#193 from korczis/fix/a-phone-sees-whole-rows</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 13 December 2026; its latest [commit](@/glossary/commit.md) is from 2 January 2027. It reads “<span data-verbatim>Merge pull request \#194 from korczis/feature/a-key-to-listen</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [Python](@/glossary/python.md), [WebAssembly](@/glossary/webassembly.md), [Apache ECharts](@/glossary/apache-echarts.md) and [Flowbite Pro](@/glossary/flowbite-pro.md).
 

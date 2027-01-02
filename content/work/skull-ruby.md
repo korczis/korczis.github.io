@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 22 July 2014; its late
 
 Its source is on [GitHub](https://github.com/korczis/skull-ruby) and [GitLab](https://gitlab.com/korczis/skull-ruby).
 
-Related work in [Learning and experiments](@/projects/learning.md): [skull](@/work/skull.md) (2014), [grache-test](@/work/grache-test.md) (2015), [skull-nodejs](@/work/skull-nodejs.md) (2014) and [skull-haskell](@/work/skull-haskell.md) (2014).
+Related work in [Learning and experiments](@/projects/learning.md): [skull](@/work/skull.md) (2014), [grache-test](@/work/grache-test.md) (2015), [sandbox](@/work/sandbox.md) (2012) and [skull-nodejs](@/work/skull-nodejs.md) (2014).
 
 Its dossier, inferred from its files, relates it to [algorithms-ruby](@/work/algorithms-ruby.md), [codecademy](@/work/codecademy.md), [skull](@/work/skull.md), [skull-c](@/work/skull-c.md), [skull-cpp](@/work/skull-cpp.md), [skull-haskell](@/work/skull-haskell.md), [skull-java](@/work/skull-java.md) and [skull-nodejs](@/work/skull-nodejs.md).
 

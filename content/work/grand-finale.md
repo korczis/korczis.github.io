@@ -4,7 +4,7 @@ title = "Grand Finale"
 description = "Actions you authorize in advance, run after loss of contact, simulated end to end."
 template = "work.html"
 weight = 2
-updated = "2027-01-02T07:15:06Z"
+updated = "2027-01-02T12:18:50Z"
 
 [taxonomies]
 tags = ["Security and OSINT", "Rust", "JavaScript", "HTML"]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**Grand Finale** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [Rust](@/glossary/rust.md) (58.2 %), with [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md) and [Lean](@/glossary/lean.md).
+**Grand Finale** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [Rust](@/glossary/rust.md) (59.6 %), with [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md) and [Lean](@/glossary/lean.md).
 
-The [repository](@/glossary/repository.md) was created on 17 December 2026; its latest [commit](@/glossary/commit.md) is from 2 January 2027. It reads “<span data-verbatim>Merge pull request \#224 from korczis/feature/verification-pages-from-the-report</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 17 December 2026; its latest [commit](@/glossary/commit.md) is from 2 January 2027. It reads “<span data-verbatim>Merge pull request \#228 from korczis/chore/records-of-2027-01-02</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [Rhai](@/glossary/rhai.md), [WebAssembly](@/glossary/webassembly.md) and [Zola](@/glossary/zola.md).
 

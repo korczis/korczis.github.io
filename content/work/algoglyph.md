@@ -3,7 +3,7 @@
 title = "algoglyph"
 description = "Algorithms and physics drawn as glyphs. Active in the last 12 months; science and visualisation."
 template = "work.html"
-weight = 1
+weight = 4
 updated = "2027-01-02T07:48:26Z"
 
 [taxonomies]
@@ -39,7 +39,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**algoglyph** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [TypeScript](@/glossary/typescript.md) (55.8 %), with [Rust](@/glossary/rust.md), [JavaScript](@/glossary/javascript.md) and [Lean](@/glossary/lean.md).
+**algoglyph** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [TypeScript](@/glossary/typescript.md) (55.7 %), with [Rust](@/glossary/rust.md), [JavaScript](@/glossary/javascript.md) and [Lean](@/glossary/lean.md).
 
 The [repository](@/glossary/repository.md) was created on 11 November 2026; its latest [commit](@/glossary/commit.md) is from 2 January 2027. It reads “<span data-verbatim>Merge pull request \#231 from korczis/feature/mcp-loose-ends</span>”. That places it among the projects active in the last 12 months.
 

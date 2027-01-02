@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 29 May 2017; its lates
 
 Its source is on [GitHub](https://github.com/korczis/magic) and [GitLab](https://gitlab.com/korczis/magic).
 
-Related work in [Security and OSINT](@/projects/security.md): [masscan surfaces](@/work/masscan.md) (2014–2026), [weapon](@/work/weaponized.md) (2026–2027), [Grand Finale](@/work/grand-finale.md) (2026–2027) and [peacemaker](@/work/peacemaker.md) (2014).
+Related work in [Security and OSINT](@/projects/security.md): [masscan surfaces](@/work/masscan.md) (2014–2026), [Grand Finale](@/work/grand-finale.md) (2026–2027), [weapon](@/work/weaponized.md) (2026–2027) and [peacemaker](@/work/peacemaker.md) (2014).
 
 Its dossier, inferred from its files, relates it to [rustler-test](@/work/rustler-test.md), [rustler\_mix](@/work/rustler-mix.md) and [streamflow](@/work/streamflow.md).
 

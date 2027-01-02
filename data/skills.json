@@ -1079,7 +1079,7 @@
           "created": "2026-12-17",
           "pushed": "2027-01-02",
           "primary": false,
-          "share": 28,
+          "share": 26.9,
           "via": [
             "code"
           ],
@@ -1259,7 +1259,7 @@
           "created": "2026-12-25",
           "pushed": "2027-01-02",
           "primary": false,
-          "share": 37.5,
+          "share": 37,
           "via": [
             "code"
           ],
@@ -4084,7 +4084,7 @@
           "created": "2026-11-11",
           "pushed": "2027-01-02",
           "primary": true,
-          "share": 55.8,
+          "share": 55.7,
           "via": [
             "primary",
             "code",
@@ -4586,7 +4586,7 @@
       "kind": "language",
       "counts": {
         "repos": 27,
-        "primary": 18,
+        "primary": 19,
         "sites": 2,
         "work": 27,
         "engagements": 0
@@ -5363,9 +5363,10 @@
           "summary_cs": null,
           "created": "2012-01-01",
           "pushed": "2012-01-02",
-          "primary": false,
+          "primary": true,
           "share": null,
           "via": [
+            "primary",
             "files"
           ],
           "supervised": false,
@@ -7335,7 +7336,7 @@
           "created": "2026-12-17",
           "pushed": "2027-01-02",
           "primary": true,
-          "share": 58.2,
+          "share": 59.6,
           "via": [
             "primary",
             "code",
@@ -7521,7 +7522,7 @@
           "created": "2026-12-25",
           "pushed": "2027-01-02",
           "primary": true,
-          "share": 57.6,
+          "share": 57.8,
           "via": [
             "primary",
             "code",
@@ -11111,7 +11112,7 @@
           "created": "2026-12-17",
           "pushed": "2027-01-02",
           "primary": false,
-          "share": 7.3,
+          "share": 6.9,
           "via": [
             "code"
           ],
@@ -26155,7 +26156,7 @@
       "kind": "language",
       "counts": {
         "repos": 13,
-        "primary": 0,
+        "primary": 1,
         "sites": 1,
         "work": 13,
         "engagements": 0
@@ -26551,15 +26552,16 @@
           "summary_cs": null,
           "created": "2014-07-22",
           "pushed": "2014-08-03",
-          "primary": false,
+          "primary": true,
           "share": null,
           "via": [
+            "primary",
             "files"
           ],
           "supervised": false,
           "uses": [
-            "Node.js",
             "Makefile",
+            "Node.js",
             "Travis CI"
           ]
         }
@@ -31869,7 +31871,7 @@
           "created": "2026-12-17",
           "pushed": "2027-01-02",
           "primary": false,
-          "share": 5.4,
+          "share": 5.6,
           "via": [
             "code",
             "files"
@@ -31960,7 +31962,7 @@
           "created": "2026-12-25",
           "pushed": "2027-01-02",
           "primary": false,
-          "share": 2.4,
+          "share": 2.8,
           "via": [
             "code",
             "files"
@@ -33850,8 +33852,8 @@
           ],
           "supervised": false,
           "uses": [
-            "Node.js",
             "Makefile",
+            "Node.js",
             "Travis CI"
           ]
         },
@@ -34608,8 +34610,8 @@
           ],
           "supervised": false,
           "uses": [
-            "Node.js",
             "Makefile",
+            "Node.js",
             "Travis CI"
           ]
         },

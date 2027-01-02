@@ -18,8 +18,8 @@ how = "A schema ties a table to a struct. A changeset holds proposed changes wit
 limits = "Related data is never loaded by itself; it must be asked for, which prevents hidden queries and annoys beginners. Rules such as uniqueness hold only when the database has the constraint too. Very unusual queries end as fragments of SQL."
 aliases = []
 reference = { title = "Ecto documentation", url = "https://hexdocs.pm/ecto/" }
-pages = ["skills/media-forensics.md", "work/crisis-map.md", "work/kanec.md", "work/llm.md", "work/prismatic.md", "work/test-elixir.md", "work/the-psycho.md", "work/tosh.md"]
-related = ["elixir", "commit", "open-source", "postgresql", "repository", "css", "javascript", "phoenix"]
+pages = ["skills/media-forensics.md", "skills/registry-intelligence.md", "work/crisis-map.md", "work/kanec.md", "work/llm.md", "work/prismatic.md", "work/test-elixir.md", "work/the-psycho.md", "work/tosh.md"]
+related = ["elixir", "commit", "css", "javascript", "open-source", "postgresql", "repository", "html"]
 og_title = "Ecto: what it is, and its use in 8 projects"
 og_description = "Elixir's database toolkit: schemas, changesets that validate data, composable queries and migrations, most often over PostgreSQL. Appears beside Elixir."
 og_image = "og/glossary-ecto.png"

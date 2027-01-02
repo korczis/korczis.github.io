@@ -1915,6 +1915,10 @@
    },
    "with": [
     {
+     "name": "Ruby",
+     "pages": 4
+    },
+    {
      "name": "Shell",
      "pages": 4
     },
@@ -1927,8 +1931,8 @@
      "pages": 3
     },
     {
-     "name": "Ruby",
-     "pages": 3
+     "name": "Makefile",
+     "pages": 2
     },
     {
      "name": "Rust",
@@ -1955,10 +1959,6 @@
      "pages": 1
     },
     {
-     "name": "Makefile",
-     "pages": 1
-    },
-    {
      "name": "Objective-C",
      "pages": 1
     }
@@ -1971,7 +1971,7 @@
     "shell",
     "elixir",
     "javascript",
-    "ruby"
+    "makefile"
    ]
   },
   "Libraries": {
@@ -2197,8 +2197,8 @@
    ]
   },
   "Makefile": {
-   "pages": 8,
-   "projects": 8,
+   "pages": 9,
+   "projects": 9,
    "posts": 0,
    "terms": 0,
    "others": 0,
@@ -2228,15 +2228,15 @@
      "pages": 2
     },
     {
+     "name": "Learning and experiments",
+     "pages": 2
+    },
+    {
      "name": "CMake",
      "pages": 1
     },
     {
      "name": "Dockerfile",
-     "pages": 1
-    },
-    {
-     "name": "Learning and experiments",
      "pages": 1
     },
     {
@@ -3086,8 +3086,8 @@
    ]
   },
   "Ruby": {
-   "pages": 22,
-   "projects": 22,
+   "pages": 23,
+   "projects": 23,
    "posts": 0,
    "terms": 0,
    "others": 0,
@@ -3109,11 +3109,11 @@
      "pages": 7
     },
     {
-     "name": "HTML",
-     "pages": 3
+     "name": "Learning and experiments",
+     "pages": 4
     },
     {
-     "name": "Learning and experiments",
+     "name": "HTML",
      "pages": 3
     },
     {
@@ -3643,7 +3643,7 @@
     "flowbite-pro",
     "github-actions",
     "dockerfile",
-    "playwright"
+    "claude-api"
    ]
   },
   "Smarty": {
@@ -6199,7 +6199,7 @@
     "flowbite-pro",
     "github-actions",
     "dockerfile",
-    "playwright"
+    "claude-api"
    ]
   },
   "Due diligence": {
@@ -7371,8 +7371,8 @@
    ]
   },
   "Makefile": {
-   "pages": 8,
-   "projects": 8,
+   "pages": 9,
+   "projects": 9,
    "posts": 0,
    "terms": 0,
    "others": 0,
@@ -7402,6 +7402,10 @@
      "pages": 2
     },
     {
+     "name": "Učení a experimenty",
+     "pages": 2
+    },
+    {
      "name": "CMake",
      "pages": 1
     },
@@ -7411,10 +7415,6 @@
     },
     {
      "name": "Python",
-     "pages": 1
-    },
-    {
-     "name": "Učení a experimenty",
      "pages": 1
     }
    ],
@@ -8422,8 +8422,8 @@
    ]
   },
   "Ruby": {
-   "pages": 22,
-   "projects": 22,
+   "pages": 23,
+   "projects": 23,
    "posts": 0,
    "terms": 0,
    "others": 0,
@@ -8445,11 +8445,11 @@
      "pages": 7
     },
     {
-     "name": "HTML",
-     "pages": 3
+     "name": "Učení a experimenty",
+     "pages": 4
     },
     {
-     "name": "Učení a experimenty",
+     "name": "HTML",
      "pages": 3
     },
     {
@@ -9466,6 +9466,10 @@
    },
    "with": [
     {
+     "name": "Ruby",
+     "pages": 4
+    },
+    {
      "name": "Shell",
      "pages": 4
     },
@@ -9478,8 +9482,8 @@
      "pages": 3
     },
     {
-     "name": "Ruby",
-     "pages": 3
+     "name": "Makefile",
+     "pages": 2
     },
     {
      "name": "Rust",
@@ -9506,10 +9510,6 @@
      "pages": 1
     },
     {
-     "name": "Makefile",
-     "pages": 1
-    },
-    {
      "name": "Objective-C",
      "pages": 1
     }
@@ -9522,7 +9522,7 @@
     "shell",
     "elixir",
     "javascript",
-    "ruby"
+    "makefile"
    ]
   },
   "Věda a vizualizace": {

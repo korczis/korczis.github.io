@@ -4,7 +4,7 @@ title = "Security and OSINT"
 description = "Open-source intelligence, radio and network security research: cases, proofs of concept and the tooling around them."
 template = "category.html"
 weight = 6
-updated = "2027-01-02T07:48:30Z"
+updated = "2027-01-02T15:24:28Z"
 
 [taxonomies]
 tags = ["Security and OSINT", "Grand Finale", "Prismatic site", "masscan surfaces", "weapon"]
