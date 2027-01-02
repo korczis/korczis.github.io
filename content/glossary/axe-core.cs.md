@@ -47,7 +47,7 @@ axe-core je součástí 15 mých veřejných repozitářů, od roku 2014 do 2027
 
 K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (5), [Inženýrství AI](@/projects/ai.cs.md) (2), [Bezpečnost a OSINT](@/projects/security.cs.md) (2) a [Web](@/projects/web.cs.md) (2).
 
-Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP; [korczis.github.io](@/work/korczis-github-io.cs.md).
+Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [korczis.github.io](@/work/korczis-github-io.cs.md); [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.
 
 14 z těchto projektů běží jako živé weby.
 

@@ -4,7 +4,7 @@ title = "waveglass"
 description = "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči."
 template = "work.html"
 weight = 3
-updated = "2027-01-01T20:18:04Z"
+updated = "2027-01-02T03:08:53Z"
 
 [taxonomies]
 tags = ["Věda a vizualizace", "JavaScript", "Rust", "Lean"]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **waveglass** je projekt z kategorie [Věda a vizualizace](@/projects/science.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (61,6 %), dále [Rust](@/glossary/rust.cs.md), [Lean](@/glossary/lean.cs.md) a [Rhai](@/glossary/rhai.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 13. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 1. ledna 2027. Zní „<span data-verbatim>Merge pull request \#192 from korczis/feature/family-papers-constellations</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 13. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 2. ledna 2027. Zní „<span data-verbatim>Merge pull request \#193 from korczis/fix/a-phone-sees-whole-rows</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [Python](@/glossary/python.cs.md), [WebAssembly](@/glossary/webassembly.cs.md), [Apache ECharts](@/glossary/apache-echarts.cs.md) a [Flowbite Pro](@/glossary/flowbite-pro.cs.md).
 

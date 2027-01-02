@@ -18,10 +18,10 @@ how = "A rule names a target, what it depends on and the commands that make it. 
 limits = "Commands must be indented by a tab, a trap for everyone once. A dependency that is not written down gives a stale result without a warning. Versions on macOS and Linux differ, and as a mere list of commands just is clearer."
 aliases = ["Make", "make"]
 reference = { title = "GNU make manual", url = "https://www.gnu.org/software/make/manual/make.html" }
-pages = ["projects/learning.md", "skills/media-forensics.md", "work/bcnode-old.md", "work/charon.md", "work/ctu-cz.md", "work/dj-schnapps.md", "work/el-magico-cache.md", "work/gooddata-fs.md", "work/microcrawler-elixir.md", "work/microcrawler-js.md", "work/pdf-renderer.md", "work/rest-hello-world-benchmark.md", "work/skull-cpp.md", "work/skull-emscripten.md", "work/skull-erlang.md", "work/skull-nodejs.md", "work/sli2dli.md", "work/streamflow.md", "work/u-tygra.md"]
-related = ["repository", "commit", "open-source", "javascript", "rust", "shell", "dockerfile", "elixir"]
+pages = ["skills/media-forensics.md", "work/bcnode-old.md", "work/charon.md", "work/ctu-cz.md", "work/dj-schnapps.md", "work/el-magico-cache.md", "work/gooddata-fs.md", "work/microcrawler-elixir.md", "work/microcrawler-js.md", "work/pdf-renderer.md", "work/rest-hello-world-benchmark.md", "work/skull-cpp.md", "work/skull-emscripten.md", "work/skull-erlang.md", "work/skull-nodejs.md", "work/sli2dli.md", "work/streamflow.md", "work/u-tygra.md"]
+related = ["commit", "open-source", "repository", "javascript", "rust", "shell", "dockerfile", "elixir"]
 og_title = "Makefile: what it is, and its use in 13 projects"
-og_description = "The build language of make: targets, the files they depend on and the commands that rebuild them when a dependency changes. Appears beside Repository."
+og_description = "The build language of make: targets, the files they depend on and the commands that rebuild them when a dependency changes. Appears beside Commit."
 og_image = "og/glossary-makefile.png"
 keywords = ["Makefile", "Programming language", "Glossary", "Tomas Korcak"]
 
@@ -43,7 +43,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-I have written Makefile in 13 public repositories, from 2014 to 2026; in 1 of them it is the main language.
+I have written Makefile in 13 public repositories, from 2014 to 2026.
 
 What it was for: [Tools](@/projects/tools.md) (5), [Learning and experiments](@/projects/learning.md) (4), [Data and GIS](@/projects/data.md) (2) and [Media and art](@/projects/media.md) (1).
 

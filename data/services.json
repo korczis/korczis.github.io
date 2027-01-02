@@ -58,7 +58,7 @@
         {
           "name": "grand-finale",
           "title": "Grand Finale",
-          "score": 3,
+          "score": 3.8,
           "slug": "grand-finale",
           "url": "https://github.com/korczis/grand-finale",
           "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
@@ -424,6 +424,18 @@
       ],
       "repos": [
         {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "score": 3.8,
+          "slug": "grand-finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "category": "security",
+          "site": "https://ifever.dev/en/",
+          "pushed": "2027-01-02",
+          "skill": "decision-support"
+        },
+        {
           "name": "cs-benchmark",
           "title": "cs-benchmark",
           "score": 3.2,
@@ -434,18 +446,6 @@
           "site": null,
           "pushed": "2014-01-07",
           "skill": "market-intelligence"
-        },
-        {
-          "name": "grand-finale",
-          "title": "Grand Finale",
-          "score": 3,
-          "slug": "grand-finale",
-          "url": "https://github.com/korczis/grand-finale",
-          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-          "category": "security",
-          "site": "https://ifever.dev/en/",
-          "pushed": "2027-01-02",
-          "skill": "decision-support"
         },
         {
           "name": "prismatic-site",
@@ -1405,18 +1405,6 @@
           "skill": "audit-trail"
         },
         {
-          "name": "grand-finale",
-          "title": "Grand Finale",
-          "score": 2.6,
-          "slug": "grand-finale",
-          "url": "https://github.com/korczis/grand-finale",
-          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-          "category": "security",
-          "site": "https://ifever.dev/en/",
-          "pushed": "2027-01-02",
-          "skill": "audit-trail"
-        },
-        {
           "name": "catharsis-as-a-service",
           "title": "Catharsis as a Service",
           "score": 2.6,
@@ -1543,51 +1531,46 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 11
+          "n": 10
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 9
+          "n": 8
         },
         {
           "id": "playwright",
           "name": "Playwright",
-          "n": 9
+          "n": 8
         },
         {
           "id": "github-pages",
           "name": "GitHub Pages",
-          "n": 8
+          "n": 7
         },
         {
           "id": "tailwind-css",
           "name": "Tailwind CSS",
-          "n": 8
+          "n": 7
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 7
+          "n": 6
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 7
+          "n": 6
         },
         {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 7
+          "n": 6
         },
         {
           "id": "python",
           "name": "Python",
-          "n": 6
-        },
-        {
-          "id": "rust",
-          "name": "Rust",
           "n": 6
         },
         {
@@ -1596,14 +1579,9 @@
           "n": 6
         },
         {
-          "id": "majordomus",
-          "name": "Majordomus",
+          "id": "nodejs",
+          "name": "Node.js",
           "n": 5
-        },
-        {
-          "id": "apache-echarts",
-          "name": "Apache ECharts",
-          "n": 4
         },
         {
           "id": "axe-core",
@@ -1611,14 +1589,24 @@
           "n": 4
         },
         {
-          "id": "mcp",
-          "name": "MCP",
+          "id": "css",
+          "name": "CSS",
           "n": 4
         },
         {
-          "id": "zola",
-          "name": "Zola",
+          "id": "majordomus",
+          "name": "Majordomus",
           "n": 4
+        },
+        {
+          "id": "apache-echarts",
+          "name": "Apache ECharts",
+          "n": 3
+        },
+        {
+          "id": "mcp",
+          "name": "MCP",
+          "n": 3
         }
       ],
       "related": [
@@ -1746,6 +1734,18 @@
       ],
       "repos": [
         {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "score": 3.8,
+          "slug": "grand-finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "category": "security",
+          "site": "https://ifever.dev/en/",
+          "pushed": "2027-01-02",
+          "skill": "decision-support"
+        },
+        {
           "name": "osint-case-ratcliffe-moscow-2026",
           "title": "osint-case-ratcliffe-moscow-2026",
           "score": 3.6,
@@ -1756,18 +1756,6 @@
           "site": "https://korczis.github.io/osint-case-ratcliffe-moscow-2026/",
           "pushed": "2026-12-15",
           "skill": "osint-investigation"
-        },
-        {
-          "name": "grand-finale",
-          "title": "Grand Finale",
-          "score": 3,
-          "slug": "grand-finale",
-          "url": "https://github.com/korczis/grand-finale",
-          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-          "category": "security",
-          "site": "https://ifever.dev/en/",
-          "pushed": "2027-01-02",
-          "skill": "decision-support"
         },
         {
           "name": "prismatic-site",
@@ -3185,21 +3173,9 @@
           "skill": "llm-agents"
         },
         {
-          "name": "weaponized",
-          "title": "weapon",
-          "score": 4,
-          "slug": "weaponized",
-          "url": "https://github.com/korczis/weaponized",
-          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Its scan command stays inside the agreed scope.",
-          "category": "security",
-          "site": "https://weaponized.dev/",
-          "pushed": "2027-01-02",
-          "skill": "llm-agents"
-        },
-        {
           "name": "grand-finale",
           "title": "Grand Finale",
-          "score": 3,
+          "score": 3.8,
           "slug": "grand-finale",
           "url": "https://github.com/korczis/grand-finale",
           "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
@@ -3207,6 +3183,18 @@
           "site": "https://ifever.dev/en/",
           "pushed": "2027-01-02",
           "skill": "decision-support"
+        },
+        {
+          "name": "weaponized",
+          "title": "weapon",
+          "score": 3,
+          "slug": "weaponized",
+          "url": "https://github.com/korczis/weaponized",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Its scan command stays inside the agreed scope.",
+          "category": "security",
+          "site": "https://weaponized.dev/",
+          "pushed": "2027-01-02",
+          "skill": "llm-agents"
         },
         {
           "name": "prismatic-site",
@@ -3326,7 +3314,7 @@
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
           "pushed": "2027-01-02",
-          "skill": "audit-trail"
+          "skill": "llm-agents"
         },
         {
           "name": "data-atlas",
@@ -3430,7 +3418,7 @@
         {
           "id": "html",
           "name": "HTML",
-          "n": 27
+          "n": 26
         },
         {
           "id": "flowbite-pro",
@@ -3463,29 +3451,34 @@
           "n": 20
         },
         {
-          "id": "shell",
-          "name": "Shell",
-          "n": 17
-        },
-        {
-          "id": "python",
-          "name": "Python",
-          "n": 15
-        },
-        {
           "id": "apache-echarts",
           "name": "Apache ECharts",
           "n": 12
         },
         {
+          "id": "shell",
+          "name": "Shell",
+          "n": 12
+        },
+        {
+          "id": "axe-core",
+          "name": "axe-core",
+          "n": 10
+        },
+        {
+          "id": "python",
+          "name": "Python",
+          "n": 10
+        },
+        {
           "id": "majordomus",
           "name": "Majordomus",
-          "n": 10
+          "n": 9
         },
         {
           "id": "rust",
           "name": "Rust",
-          "n": 10
+          "n": 7
         },
         {
           "id": "dockerfile",
@@ -3496,11 +3489,6 @@
           "id": "openapi",
           "name": "OpenAPI",
           "n": 6
-        },
-        {
-          "id": "axe-core",
-          "name": "axe-core",
-          "n": 5
         }
       ],
       "related": [
@@ -3597,13 +3585,13 @@
         {
           "id": "rust",
           "name": "Rust",
-          "n": 17,
+          "n": 15,
           "declared": true
         },
         {
           "id": "mcp",
           "name": "MCP",
-          "n": 16,
+          "n": 17,
           "declared": true
         },
         {
@@ -3615,13 +3603,13 @@
         {
           "id": "majordomus",
           "name": "Majordomus",
-          "n": 12,
+          "n": 11,
           "declared": true
         },
         {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 29,
+          "n": 30,
           "declared": true
         }
       ],
@@ -3695,16 +3683,16 @@
           "skill": "llm-agents"
         },
         {
-          "name": "weaponized",
-          "title": "weapon",
-          "score": 4,
-          "slug": "weaponized",
-          "url": "https://github.com/korczis/weaponized",
-          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Its scan command stays inside the agreed scope.",
-          "category": "security",
-          "site": "https://weaponized.dev/",
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "score": 3.6,
+          "slug": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "category": "science",
+          "site": "https://korczis.github.io/algoglyph/",
           "pushed": "2027-01-02",
-          "skill": "llm-agents"
+          "skill": "policy-as-code"
         },
         {
           "name": "kompendium-epistemicke-anihilace",
@@ -3719,18 +3707,6 @@
           "skill": "policy-as-code"
         },
         {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "score": 3,
-          "slug": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "category": "science",
-          "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2027-01-02",
-          "skill": "policy-as-code"
-        },
-        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "score": 3,
@@ -3739,8 +3715,20 @@
           "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
           "category": "web",
           "site": null,
-          "pushed": "2027-01-01",
+          "pushed": "2027-01-02",
           "skill": "policy-as-code"
+        },
+        {
+          "name": "weaponized",
+          "title": "weapon",
+          "score": 3,
+          "slug": "weaponized",
+          "url": "https://github.com/korczis/weaponized",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Its scan command stays inside the agreed scope.",
+          "category": "security",
+          "site": "https://weaponized.dev/",
+          "pushed": "2027-01-02",
+          "skill": "llm-agents"
         },
         {
           "name": "data-atlas",
@@ -3789,18 +3777,6 @@
           "site": null,
           "pushed": "2026-12-13",
           "skill": "llm-agents"
-        },
-        {
-          "name": "grand-finale",
-          "title": "Grand Finale",
-          "score": 2.6,
-          "slug": "grand-finale",
-          "url": "https://github.com/korczis/grand-finale",
-          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-          "category": "security",
-          "site": "https://ifever.dev/en/",
-          "pushed": "2027-01-02",
-          "skill": "audit-trail"
         },
         {
           "name": "catharsis-as-a-service",
@@ -3932,16 +3908,21 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 34
+          "n": 35
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 30
+          "n": 31
         },
         {
           "id": "github-pages",
           "name": "GitHub Pages",
+          "n": 30
+        },
+        {
+          "id": "alpine-js",
+          "name": "Alpine.js",
           "n": 29
         },
         {
@@ -3950,24 +3931,14 @@
           "n": 29
         },
         {
-          "id": "alpine-js",
-          "name": "Alpine.js",
-          "n": 28
-        },
-        {
           "id": "playwright",
           "name": "Playwright",
-          "n": 28
+          "n": 29
         },
         {
           "id": "tailwind-css",
           "name": "Tailwind CSS",
-          "n": 28
-        },
-        {
-          "id": "shell",
-          "name": "Shell",
-          "n": 22
+          "n": 29
         },
         {
           "id": "apache-echarts",
@@ -3975,39 +3946,44 @@
           "n": 19
         },
         {
-          "id": "python",
-          "name": "Python",
-          "n": 16
+          "id": "shell",
+          "name": "Shell",
+          "n": 17
         },
         {
           "id": "axe-core",
           "name": "axe-core",
-          "n": 11
+          "n": 16
         },
         {
           "id": "openapi",
           "name": "OpenAPI",
+          "n": 12
+        },
+        {
+          "id": "zola",
+          "name": "Zola",
+          "n": 7
+        },
+        {
+          "id": "rhai",
+          "name": "Rhai",
+          "n": 6
+        },
+        {
+          "id": "webassembly",
+          "name": "WebAssembly",
           "n": 6
         },
         {
           "id": "p5-js",
           "name": "p5.js",
-          "n": 6
-        },
-        {
-          "id": "rhai",
-          "name": "Rhai",
           "n": 5
         },
         {
-          "id": "webassembly",
-          "name": "WebAssembly",
+          "id": "python",
+          "name": "Python",
           "n": 5
-        },
-        {
-          "id": "zola",
-          "name": "Zola",
-          "n": 4
         }
       ],
       "related": [
@@ -4104,7 +4080,7 @@
         {
           "id": "apache-echarts",
           "name": "Apache ECharts",
-          "n": 10,
+          "n": 9,
           "declared": true
         },
         {
@@ -4116,7 +4092,7 @@
         {
           "id": "p5-js",
           "name": "p5.js",
-          "n": 7,
+          "n": 6,
           "declared": true
         },
         {
@@ -4146,6 +4122,18 @@
         "decision-support"
       ],
       "repos": [
+        {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "score": 3.8,
+          "slug": "grand-finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "category": "security",
+          "site": "https://ifever.dev/en/",
+          "pushed": "2027-01-02",
+          "skill": "decision-support"
+        },
         {
           "name": "algoglyph",
           "title": "algoglyph",
@@ -4195,18 +4183,6 @@
           "skill": "data-integration"
         },
         {
-          "name": "grand-finale",
-          "title": "Grand Finale",
-          "score": 3,
-          "slug": "grand-finale",
-          "url": "https://github.com/korczis/grand-finale",
-          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-          "category": "security",
-          "site": "https://ifever.dev/en/",
-          "pushed": "2027-01-02",
-          "skill": "decision-support"
-        },
-        {
           "name": "prismatic-site",
           "title": "Prismatic site",
           "score": 3,
@@ -4229,18 +4205,6 @@
           "site": "https://korczis.github.io/data-atlas/",
           "pushed": "2026-12-15",
           "skill": "geospatial-analysis"
-        },
-        {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "score": 2.6,
-          "slug": "korczis-github-io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "category": "web",
-          "site": null,
-          "pushed": "2027-01-01",
-          "skill": "interactive-visualisation"
         },
         {
           "name": "nette-benchmark",
@@ -4503,51 +4467,51 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 32
+          "n": 31
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 17
+          "n": 16
         },
         {
           "id": "playwright",
           "name": "Playwright",
-          "n": 17
+          "n": 16
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 16
+          "n": 15
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 16
+          "n": 15
         },
         {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 15
-        },
-        {
-          "id": "nodejs",
-          "name": "Node.js",
           "n": 14
         },
         {
           "id": "tailwind-css",
           "name": "Tailwind CSS",
-          "n": 14
+          "n": 13
         },
         {
           "id": "github-pages",
           "name": "GitHub Pages",
-          "n": 13
+          "n": 12
         },
         {
-          "id": "majordomus",
-          "name": "Majordomus",
+          "id": "nodejs",
+          "name": "Node.js",
+          "n": 11
+        },
+        {
+          "id": "dockerfile",
+          "name": "Dockerfile",
           "n": 10
         },
         {
@@ -4556,19 +4520,19 @@
           "n": 9
         },
         {
-          "id": "dockerfile",
-          "name": "Dockerfile",
-          "n": 8
-        },
-        {
           "id": "mcp",
           "name": "MCP",
           "n": 8
         },
         {
+          "id": "majordomus",
+          "name": "Majordomus",
+          "n": 7
+        },
+        {
           "id": "rust",
           "name": "Rust",
-          "n": 7
+          "n": 6
         },
         {
           "id": "elixir",
@@ -5291,7 +5255,7 @@
         {
           "name": "grand-finale",
           "title": "Grand Finale",
-          "score": 3,
+          "score": 3.8,
           "slug": "grand-finale",
           "url": "https://github.com/korczis/grand-finale",
           "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
@@ -6309,17 +6273,6 @@
           "pushed": "2026-12-16"
         },
         {
-          "name": "grand-finale",
-          "title": "Grand Finale",
-          "score": 2.6,
-          "slug": "grand-finale",
-          "url": "https://github.com/korczis/grand-finale",
-          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-          "category": "security",
-          "site": "https://ifever.dev/en/",
-          "pushed": "2027-01-02"
-        },
-        {
           "name": "catharsis-as-a-service",
           "title": "Catharsis as a Service",
           "score": 2.6,
@@ -6411,46 +6364,41 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 9
+          "n": 8
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 8
+          "n": 7
         },
         {
           "id": "playwright",
           "name": "Playwright",
-          "n": 8
+          "n": 7
         },
         {
           "id": "github-pages",
           "name": "GitHub Pages",
-          "n": 7
+          "n": 6
         },
         {
           "id": "tailwind-css",
           "name": "Tailwind CSS",
-          "n": 7
+          "n": 6
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 6
+          "n": 5
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 6
+          "n": 5
         },
         {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 6
-        },
-        {
-          "id": "majordomus",
-          "name": "Majordomus",
           "n": 5
         },
         {
@@ -6464,28 +6412,33 @@
           "n": 5
         },
         {
+          "id": "majordomus",
+          "name": "Majordomus",
+          "n": 4
+        },
+        {
           "id": "apache-echarts",
           "name": "Apache ECharts",
-          "n": 4
-        },
-        {
-          "id": "mcp",
-          "name": "MCP",
-          "n": 4
-        },
-        {
-          "id": "rust",
-          "name": "Rust",
-          "n": 4
-        },
-        {
-          "id": "zola",
-          "name": "Zola",
-          "n": 4
+          "n": 3
         },
         {
           "id": "axe-core",
           "name": "axe-core",
+          "n": 3
+        },
+        {
+          "id": "css",
+          "name": "CSS",
+          "n": 3
+        },
+        {
+          "id": "mcp",
+          "name": "MCP",
+          "n": 3
+        },
+        {
+          "id": "nodejs",
+          "name": "Node.js",
           "n": 3
         }
       ]
@@ -6644,7 +6597,7 @@
         {
           "name": "weaponized",
           "title": "weapon",
-          "score": 4,
+          "score": 3,
           "slug": "weaponized",
           "url": "https://github.com/korczis/weaponized",
           "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Its scan command stays inside the agreed scope.",
@@ -6708,6 +6661,17 @@
           "pushed": "2026-12-28"
         },
         {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "score": 2,
+          "slug": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "category": "science",
+          "site": "https://korczis.github.io/algoglyph/",
+          "pushed": "2027-01-02"
+        },
+        {
           "name": "sig",
           "title": "SIG",
           "score": 2,
@@ -6741,31 +6705,36 @@
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 9
+          "n": 10
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 9
+          "n": 10
         },
         {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 9
+          "n": 10
         },
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 9
+          "n": 10
         },
         {
           "id": "github-pages",
           "name": "GitHub Pages",
-          "n": 8
+          "n": 9
         },
         {
           "id": "playwright",
           "name": "Playwright",
+          "n": 9
+        },
+        {
+          "id": "tailwind-css",
+          "name": "Tailwind CSS",
           "n": 8
         },
         {
@@ -6774,13 +6743,18 @@
           "n": 7
         },
         {
-          "id": "tailwind-css",
-          "name": "Tailwind CSS",
+          "id": "mcp",
+          "name": "MCP",
           "n": 7
         },
         {
-          "id": "mcp",
-          "name": "MCP",
+          "id": "rust",
+          "name": "Rust",
+          "n": 7
+        },
+        {
+          "id": "apache-echarts",
+          "name": "Apache ECharts",
           "n": 6
         },
         {
@@ -6789,33 +6763,23 @@
           "n": 6
         },
         {
-          "id": "rust",
-          "name": "Rust",
-          "n": 6
-        },
-        {
-          "id": "apache-echarts",
-          "name": "Apache ECharts",
-          "n": 5
-        },
-        {
-          "id": "python",
-          "name": "Python",
-          "n": 5
-        },
-        {
           "id": "rhai",
           "name": "Rhai",
-          "n": 5
-        },
-        {
-          "id": "shell",
-          "name": "Shell",
-          "n": 5
+          "n": 6
         },
         {
           "id": "webassembly",
           "name": "WebAssembly",
+          "n": 6
+        },
+        {
+          "id": "axe-core",
+          "name": "axe-core",
+          "n": 5
+        },
+        {
+          "id": "p5-js",
+          "name": "p5.js",
           "n": 5
         }
       ]
@@ -8132,6 +8096,17 @@
           "pushed": "2026-12-30"
         },
         {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "score": 3.6,
+          "slug": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "category": "science",
+          "site": "https://korczis.github.io/algoglyph/",
+          "pushed": "2027-01-02"
+        },
+        {
           "name": "kompendium-epistemicke-anihilace",
           "title": "Kompendium",
           "score": 3.6,
@@ -8143,17 +8118,6 @@
           "pushed": "2026-12-30"
         },
         {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "score": 3,
-          "slug": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "category": "science",
-          "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2027-01-02"
-        },
-        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "score": 3,
@@ -8162,7 +8126,7 @@
           "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
           "category": "web",
           "site": null,
-          "pushed": "2027-01-01"
+          "pushed": "2027-01-02"
         },
         {
           "name": "data-atlas",
@@ -8209,6 +8173,17 @@
           "pushed": "2026-12-21"
         },
         {
+          "name": "weaponized",
+          "title": "weapon",
+          "score": 2,
+          "slug": "weaponized",
+          "url": "https://github.com/korczis/weaponized",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Its scan command stays inside the agreed scope.",
+          "category": "security",
+          "site": "https://weaponized.dev/",
+          "pushed": "2027-01-02"
+        },
+        {
           "name": "crisis-map",
           "title": "Crisis map",
           "score": 2,
@@ -8225,42 +8200,42 @@
         {
           "id": "github-pages",
           "name": "GitHub Pages",
-          "n": 13
+          "n": 14
         },
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 13
+          "n": 14
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 12
+          "n": 13
         },
         {
           "id": "tailwind-css",
           "name": "Tailwind CSS",
-          "n": 12
+          "n": 13
         },
         {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 11
+          "n": 12
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 11
+          "n": 12
         },
         {
           "id": "playwright",
           "name": "Playwright",
-          "n": 11
+          "n": 12
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 10
+          "n": 11
         },
         {
           "id": "apache-echarts",
@@ -8273,13 +8248,23 @@
           "n": 8
         },
         {
+          "id": "rust",
+          "name": "Rust",
+          "n": 8
+        },
+        {
           "id": "shell",
           "name": "Shell",
           "n": 8
         },
         {
-          "id": "rust",
-          "name": "Rust",
+          "id": "mcp",
+          "name": "MCP",
+          "n": 7
+        },
+        {
+          "id": "zola",
+          "name": "Zola",
           "n": 7
         },
         {
@@ -8288,18 +8273,8 @@
           "n": 6
         },
         {
-          "id": "mcp",
-          "name": "MCP",
-          "n": 6
-        },
-        {
-          "id": "p5-js",
-          "name": "p5.js",
-          "n": 6
-        },
-        {
-          "id": "python",
-          "name": "Python",
+          "id": "openapi",
+          "name": "OpenAPI",
           "n": 6
         }
       ]
@@ -8332,17 +8307,6 @@
           "category": "security",
           "site": "https://korczis.github.io/masscan/",
           "pushed": "2026-12-31"
-        },
-        {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "score": 2.6,
-          "slug": "korczis-github-io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "category": "web",
-          "site": null,
-          "pushed": "2027-01-01"
         },
         {
           "name": "nette-benchmark",
@@ -8394,57 +8358,42 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 7
+          "n": 6
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 6
+          "n": 5
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 6
+          "n": 5
         },
         {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 6
+          "n": 5
         },
         {
           "id": "github-pages",
           "name": "GitHub Pages",
-          "n": 6
+          "n": 5
         },
         {
           "id": "playwright",
           "name": "Playwright",
-          "n": 6
+          "n": 5
         },
         {
           "id": "apache-echarts",
           "name": "Apache ECharts",
-          "n": 5
+          "n": 4
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 5
-        },
-        {
-          "id": "p5-js",
-          "name": "p5.js",
-          "n": 5
-        },
-        {
-          "id": "rust",
-          "name": "Rust",
-          "n": 5
-        },
-        {
-          "id": "tailwind-css",
-          "name": "Tailwind CSS",
-          "n": 5
+          "n": 4
         },
         {
           "id": "mcp",
@@ -8452,9 +8401,19 @@
           "n": 4
         },
         {
-          "id": "cytoscape-js",
-          "name": "Cytoscape.js",
-          "n": 3
+          "id": "p5-js",
+          "name": "p5.js",
+          "n": 4
+        },
+        {
+          "id": "rust",
+          "name": "Rust",
+          "n": 4
+        },
+        {
+          "id": "tailwind-css",
+          "name": "Tailwind CSS",
+          "n": 4
         },
         {
           "id": "lean",
@@ -8462,14 +8421,19 @@
           "n": 3
         },
         {
-          "id": "majordomus",
-          "name": "Majordomus",
+          "id": "webmcp",
+          "name": "WebMCP",
           "n": 3
         },
         {
-          "id": "nodejs",
-          "name": "Node.js",
-          "n": 3
+          "id": "cytoscape-js",
+          "name": "Cytoscape.js",
+          "n": 2
+        },
+        {
+          "id": "dockerfile",
+          "name": "Dockerfile",
+          "n": 2
         }
       ]
     },

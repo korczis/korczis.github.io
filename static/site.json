@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2027-01-02T01:23:42Z",
-  "index": "2027-01-02T01:29:35Z"
+  "snapshot": "2027-01-02T07:59:09Z",
+  "index": "2027-01-02T08:00:09Z"
  },
  "pages": [
   {
@@ -7287,11 +7287,11 @@
    "keywords": [
     "Tomáš Korčák: projekty",
     "korczis",
-    "grand-finale",
-    "korczis.github.io",
-    "waveglass",
-    "prismatic-majordomus",
     "algoglyph",
+    "grand-finale",
+    "waveglass",
+    "korczis.github.io",
+    "prismatic-majordomus",
     "homenet-public",
     "nette-benchmark",
     "prismatic-boxer"
@@ -9141,7 +9141,7 @@
    "url": "https://korczis.github.io/cs/work/korczis-github-io/",
    "lang": "cs",
    "title": "korczis.github.io: Web, JavaScript, 2024–2027 · Tomáš Korčák",
-   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 1. ledna 2027.",
+   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 2. ledna 2027.",
    "type": "project",
    "category": "web",
    "og_image": "https://korczis.github.io/og/cs-work-korczis-github-io.png",
@@ -10608,15 +10608,14 @@
   {
    "url": "https://korczis.github.io/cs/work/sandbox/",
    "lang": "cs",
-   "title": "sandbox: Učení a experimenty, Ruby, 2012 · Tomáš Korčák",
-   "description": "sandbox: archivní projekt z kategorie Učení a experimenty, hlavní jazyk Ruby, 2012; poslední commit 2. ledna 2012.",
+   "title": "sandbox: Učení a experimenty, 2012 · Tomáš Korčák",
+   "description": "sandbox: archivní projekt z kategorie Učení a experimenty, 2012; poslední commit 2. ledna 2012.",
    "type": "project",
    "category": "learning",
    "og_image": "https://korczis.github.io/og/cs-work-sandbox.png",
    "keywords": [
     "sandbox",
     "Učení a experimenty",
-    "Ruby",
     "2012",
     "GitHub",
     "GitLab",
@@ -10901,15 +10900,14 @@
   {
    "url": "https://korczis.github.io/cs/work/skull-nodejs/",
    "lang": "cs",
-   "title": "skull-nodejs: Učení a experimenty, Makefile, 2014 · Tomáš Korčák",
-   "description": "skull-nodejs: archivní projekt z kategorie Učení a experimenty, hlavní jazyk Makefile, 2014; poslední commit 3. srpna 2014.",
+   "title": "skull-nodejs: Učení a experimenty, 2014 · Tomáš Korčák",
+   "description": "skull-nodejs: archivní projekt z kategorie Učení a experimenty, 2014; poslední commit 3. srpna 2014.",
    "type": "project",
    "category": "learning",
    "og_image": "https://korczis.github.io/og/cs-work-skull-nodejs.png",
    "keywords": [
     "skull-nodejs",
     "Učení a experimenty",
-    "Makefile",
     "2014",
     "GitHub",
     "GitLab",
@@ -17097,11 +17095,11 @@
    "keywords": [
     "Tomas Korcak projects",
     "korczis",
-    "grand-finale",
-    "korczis.github.io",
-    "waveglass",
-    "prismatic-majordomus",
     "algoglyph",
+    "grand-finale",
+    "waveglass",
+    "korczis.github.io",
+    "prismatic-majordomus",
     "homenet-public",
     "nette-benchmark",
     "prismatic-boxer"
@@ -20426,7 +20424,6 @@
    "keywords": [
     "sandbox",
     "Learning and experiments",
-    "Ruby",
     "2012",
     "GitHub",
     "GitLab",
@@ -20719,7 +20716,6 @@
    "keywords": [
     "skull-nodejs",
     "Learning and experiments",
-    "Makefile",
     "2014",
     "GitHub",
     "GitLab",
@@ -21755,29 +21751,8 @@
    "gitlab": null,
    "site": "https://korczis.github.io/algoglyph/",
    "created": "2026-11-11T18:09:38Z",
-   "active": "2027-01-02T01:20:04Z",
-   "last_commit": "2027-01-01T15:59:24Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "waveglass",
-   "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-   "language": "JavaScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/waveglass/",
-   "pages": {
-    "en": "https://korczis.github.io/work/waveglass/",
-    "cs": "https://korczis.github.io/cs/work/waveglass/"
-   },
-   "github": "https://github.com/korczis/waveglass",
-   "gitlab": null,
-   "site": "https://korczis.github.io/waveglass/",
-   "created": "2026-12-13T20:59:22Z",
-   "active": "2027-01-02T01:05:03Z",
-   "last_commit": "2027-01-01T20:18:04Z",
+   "active": "2027-01-02T07:51:50Z",
+   "last_commit": "2027-01-02T07:48:26Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -21797,8 +21772,8 @@
    "gitlab": null,
    "site": "https://ifever.dev/en/",
    "created": "2026-12-17T21:40:03Z",
-   "active": "2027-01-02T00:55:14Z",
-   "last_commit": "2027-01-02T00:20:24Z",
+   "active": "2027-01-02T07:15:07Z",
+   "last_commit": "2027-01-02T07:15:06Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -21818,11 +21793,32 @@
    "gitlab": null,
    "site": "https://majordomus.dev",
    "created": "2026-09-03T20:24:57Z",
-   "active": "2027-01-02T00:55:05Z",
+   "active": "2027-01-02T06:59:25Z",
    "last_commit": "2027-01-01T17:54:58Z",
    "period": 12,
    "archive": false,
    "stars": 1,
+   "supervised": true
+  },
+  {
+   "name": "waveglass",
+   "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+   "language": "JavaScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/waveglass/",
+   "pages": {
+    "en": "https://korczis.github.io/work/waveglass/",
+    "cs": "https://korczis.github.io/cs/work/waveglass/"
+   },
+   "github": "https://github.com/korczis/waveglass",
+   "gitlab": null,
+   "site": "https://korczis.github.io/waveglass/",
+   "created": "2026-12-13T20:59:22Z",
+   "active": "2027-01-02T05:06:32Z",
+   "last_commit": "2027-01-02T03:08:53Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
    "supervised": true
   },
   {
@@ -21839,8 +21835,8 @@
    "gitlab": null,
    "site": null,
    "created": "2024-12-24T16:48:15Z",
-   "active": "2027-01-01T20:25:51Z",
-   "last_commit": "2027-01-01T20:21:23Z",
+   "active": "2027-01-02T01:35:28Z",
+   "last_commit": "2027-01-02T01:32:47Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -25524,7 +25520,7 @@
   {
    "name": "skull-nodejs",
    "description": "Node.js Skull",
-   "language": "Makefile",
+   "language": null,
    "category": "learning",
    "page": "https://korczis.github.io/work/skull-nodejs/",
    "pages": {
@@ -26070,7 +26066,7 @@
   {
    "name": "sandbox",
    "description": "Something just for fun. This is place where I play with new techs...",
-   "language": "Ruby",
+   "language": null,
    "category": "learning",
    "page": "https://korczis.github.io/work/sandbox/",
    "pages": {
@@ -26102,8 +26098,8 @@
    "gitlab": null,
    "site": "https://weaponized.dev/",
    "created": "2026-12-25T14:14:42Z",
-   "active": "2027-01-02T01:07:35Z",
-   "last_commit": "2027-01-01T21:42:57Z",
+   "active": "2027-01-02T07:48:30Z",
+   "last_commit": "2027-01-02T02:21:36Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -26248,8 +26244,8 @@
    },
    "path": "native/Cargo.toml",
    "line": 20,
-   "commit": "0078e976e85687f364bde83f8e54569737bf6f11",
-   "proof": "https://github.com/korczis/waveglass/blob/0078e976e85687f364bde83f8e54569737bf6f11/native/Cargo.toml#L20"
+   "commit": "70cc3c4a8757c2597c4d83657b656e40fd3e77f9",
+   "proof": "https://github.com/korczis/waveglass/blob/70cc3c4a8757c2597c4d83657b656e40fd3e77f9/native/Cargo.toml#L20"
   },
   {
    "id": "grand-finale-library-algoglyph",
@@ -26262,8 +26258,8 @@
    },
    "path": "Cargo.toml",
    "line": 25,
-   "commit": "7c5d53e0b42e372f8a31b697b5b1fd3fdeba7561",
-   "proof": "https://github.com/korczis/grand-finale/blob/7c5d53e0b42e372f8a31b697b5b1fd3fdeba7561/Cargo.toml#L25"
+   "commit": "5d1f03591ec9382bc3864306da42b3bc92c76e4c",
+   "proof": "https://github.com/korczis/grand-finale/blob/5d1f03591ec9382bc3864306da42b3bc92c76e4c/Cargo.toml#L25"
   },
   {
    "id": "sig-service-algoglyph",
@@ -26332,21 +26328,21 @@
    },
    "path": "crates/algoglyph-kernels/Cargo.toml",
    "line": 108,
-   "commit": "8b4c18f3952c22fc51ab373e1234f8da61abb13e",
-   "proof": "https://github.com/korczis/algoglyph/blob/8b4c18f3952c22fc51ab373e1234f8da61abb13e/crates/algoglyph-kernels/Cargo.toml#L108"
+   "commit": "6dc147c2d6cf0a9d5713c22c0e1dfccfe2d949f4",
+   "proof": "https://github.com/korczis/algoglyph/blob/6dc147c2d6cf0a9d5713c22c0e1dfccfe2d949f4/crates/algoglyph-kernels/Cargo.toml#L108"
   }
  ],
  "counts": {
   "github": 462,
-  "gitlab": 416,
-  "merged": 512,
+  "gitlab": 195,
+  "merged": 507,
   "own": 214,
   "forks": 252,
-  "mirrors": 37,
-  "empty": 3,
+  "mirrors": 33,
+  "empty": 2,
   "unmeasured": 0,
   "hidden": 6,
-  "mirrors_measured": 21,
+  "mirrors_measured": 17,
   "supervised": 19
  }
 }

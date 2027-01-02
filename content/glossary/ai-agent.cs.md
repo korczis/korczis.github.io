@@ -19,7 +19,7 @@ limits = "Drobné chyby se přes mnoho kroků sčítají a agent může ohlásit
 aliases = []
 reference = { title = "Anthropic: building effective agents", url = "https://www.anthropic.com/research/building-effective-agents" }
 pages = ["_index.cs.md", "about.cs.md", "blog/a-receptionist-that-cites-and-waits.cs.md", "blog/agents-that-leave-records.cs.md", "blog/when-silence-means-consent.cs.md", "cases/_index.cs.md", "cases/real-estate.cs.md", "hire-machines.cs.md", "hire.cs.md", "interfaces.cs.md", "pf.cs.md", "projects/_index.cs.md", "projects/ai.cs.md", "services/_index.cs.md", "services/ai-engineering-governance.cs.md", "services/decision-support-ai.cs.md", "skills/_index.cs.md", "skills/ai-transformation.cs.md", "skills/llm-agents.cs.md", "work/cognitive-reasoning.cs.md", "work/edna.cs.md", "work/llm.cs.md", "work/prismatic-majordomus.cs.md", "work/sig.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
-related = ["mcp", "open-source", "orchestration", "repository", "rust", "audit-trail", "flowbite-pro", "github-actions"]
+related = ["mcp", "rust", "open-source", "orchestration", "repository", "audit-trail", "flowbite-pro", "github-actions"]
 og_title = "AI agent: co to je a kde se používá"
 og_description = "Program, který s pomocí jazykového modelu plánuje a jedná (upravuje kód, spouští příkazy) k cíli; Majordomus nutí takové agenty doložit práci."
 og_image = "og/cs-glossary-ai-agent.png"

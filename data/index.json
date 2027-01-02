@@ -1,24 +1,24 @@
 {
  "schema": "korczis-hub-index/v1",
- "generated_at": "2027-01-02T01:29:35Z",
+ "generated_at": "2027-01-02T08:00:09Z",
  "rule": "original = the owner wrote at least half of the listed commits; a fork is listed only when the catalogue names its upstream, judged by the commits it adds; other forks and mirrors are counted, not listed",
  "counts": {
   "github": 462,
-  "gitlab": 416,
-  "merged": 512,
+  "gitlab": 195,
+  "merged": 507,
   "own": 214,
   "forks": 252,
-  "mirrors": 37,
-  "empty": 3,
+  "mirrors": 33,
+  "empty": 2,
   "unmeasured": 0,
   "hidden": 6,
-  "mirrors_measured": 21,
+  "mirrors_measured": 17,
   "supervised": 19
  },
  "dropped": [],
  "supervision": {
   "marker": ".ai/manifest.yaml",
-  "measured_at": "2027-01-02T01:29:35Z",
+  "measured_at": "2027-01-02T08:00:09Z",
   "kept": 0
  },
  "all_repos": [
@@ -60,7 +60,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2027-01-02T01:20:04Z",
+   "pushed_at": "2027-01-02T07:51:50Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -998,7 +998,7 @@
   {
    "name": "ev",
    "description": "Import of http://dist.schmorp.de/libev/",
-   "language": "Shell",
+   "language": null,
    "topics": [],
    "stars": 1,
    "created_at": "2012-06-17T18:42:31Z",
@@ -1342,7 +1342,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2027-01-02T00:55:14Z",
+   "pushed_at": "2027-01-02T07:15:07Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -1687,7 +1687,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2027-01-01T20:25:51Z",
+   "pushed_at": "2027-01-02T01:35:28Z",
    "archived": false,
    "share": 0.86,
    "hosts": {
@@ -1739,7 +1739,7 @@
   {
    "name": "libnet",
    "description": "Libnet is a high-level API (toolkit) allowing the application programmer to construct and inject network packets. It provides a portable and simplified interface for low-level network packet shaping, handling and injection. Libnet hides much of the tedium of packet creation from the application programmer such as multiplexing, buffer management, arcane packet header information, byte-ordering, OS-dependent issues, and much more. Libnet features portable packet creation interfaces at both the IP-layer and link-layer, as well as a host of supplementary and complementary functionality. Using libnet, quick and simple packet assembly applications can be whipped up with little effort. With a bit more time, more complex programs can be written (Traceroute and Ping were easily rewritten using libnet and libpcap).",
-   "language": "C",
+   "language": null,
    "topics": [],
    "stars": 15,
    "created_at": "2012-06-21T17:04:23Z",
@@ -1756,7 +1756,7 @@
   {
    "name": "libnids",
    "description": "Libnids is an implementation of an E-component of Network Intrusion Detection System. It emulates the IP stack of Linux 2.0.x. Libnids offers IP defragmentation, TCP stream assembly and TCP port scan detection.",
-   "language": "C",
+   "language": null,
    "topics": [],
    "stars": 53,
    "created_at": "2012-06-21T16:56:41Z",
@@ -2156,7 +2156,7 @@
   {
    "name": "mongo-cxx-driver",
    "description": null,
-   "language": "C++",
+   "language": null,
    "topics": [],
    "stars": 1,
    "created_at": "2012-06-20T13:30:52Z",
@@ -2577,7 +2577,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2027-01-02T00:55:05Z",
+   "pushed_at": "2027-01-02T06:59:25Z",
    "archived": false,
    "share": 0.98,
    "hosts": {
@@ -2827,7 +2827,7 @@
   {
    "name": "sandbox",
    "description": "Something just for fun. This is place where I play with new techs...",
-   "language": "Ruby",
+   "language": null,
    "topics": [],
    "stars": 1,
    "created_at": "2012-01-01T23:48:41Z",
@@ -3118,7 +3118,7 @@
   {
    "name": "skull-nodejs",
    "description": "Node.js Skull",
-   "language": "Makefile",
+   "language": null,
    "topics": [],
    "stars": 0,
    "created_at": "2014-07-22T04:14:32Z",
@@ -3371,7 +3371,7 @@
   {
    "name": "tinyxpath",
    "description": "TinyXpath - Just cloned from http://sourceforge.net/projects/tinyxpath/files/latest/download",
-   "language": "C++",
+   "language": null,
    "topics": [],
    "stars": 3,
    "created_at": "2012-06-11T00:05:43Z",
@@ -3581,7 +3581,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-13T20:59:22Z",
-   "pushed_at": "2027-01-02T01:05:03Z",
+   "pushed_at": "2027-01-02T05:06:32Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -3608,7 +3608,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-25T14:14:42Z",
-   "pushed_at": "2027-01-02T01:07:35Z",
+   "pushed_at": "2027-01-02T07:48:30Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -4665,7 +4665,7 @@
   },
   {
    "name": "Ruby",
-   "repos": 19
+   "repos": 18
   },
   {
    "name": "Rust",
@@ -4736,10 +4736,6 @@
    "repos": 1
   },
   {
-   "name": "Makefile",
-   "repos": 1
-  },
-  {
    "name": "OpenSCAD",
    "repos": 1
   },
@@ -4758,7 +4754,7 @@
  ],
  "languages_by_year": {
   "2012": {
-   "Ruby": 2,
+   "Ruby": 1,
    "C#": 1
   },
   "2013": {
@@ -4776,7 +4772,6 @@
    "C": 2,
    "Shell": 2,
    "Java": 1,
-   "Makefile": 1,
    "Haskell": 1,
    "Erlang": 1,
    "XSLT": 1,
@@ -4852,8 +4847,8 @@
   },
   "2026": {
    "TypeScript": 2,
-   "JavaScript": 9,
    "Rust": 4,
+   "JavaScript": 9,
    "Python": 3,
    "HTML": 2,
    "Elixir": 3,
@@ -4900,7 +4895,7 @@
    },
    {
     "name": "Ruby",
-    "repos": 19,
+    "repos": 18,
     "evidence": [
      {
       "name": "gdc-dumpator",
@@ -5175,16 +5170,6 @@
      {
       "name": "comtesse",
       "url": "https://gitlab.com/korczis/comtesse"
-     }
-    ]
-   },
-   {
-    "name": "Makefile",
-    "repos": 1,
-    "evidence": [
-     {
-      "name": "skull-nodejs",
-      "url": "https://github.com/korczis/skull-nodejs"
      }
     ]
    },
@@ -5609,7 +5594,7 @@
  "recent": {
   "size": 100,
   "from": "2018-04-12T23:39:44Z",
-  "to": "2027-01-02T01:20:04Z",
+  "to": "2027-01-02T07:51:50Z",
   "mix": {
    "science": {
     "TypeScript": 2,
@@ -5697,40 +5682,13 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2027-01-02T01:20:04Z",
+   "pushed_at": "2027-01-02T07:51:50Z",
    "archived": false,
    "share": 1,
    "hosts": {
     "github": "https://github.com/korczis/algoglyph"
    },
    "site": "https://korczis.github.io/algoglyph/",
-   "supervised": true,
-   "category": "science",
-   "curated": true
-  },
-  {
-   "name": "waveglass",
-   "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-   "language": "JavaScript",
-   "topics": [
-    "echarts",
-    "fm-radio",
-    "hackrf",
-    "mcp",
-    "sdr",
-    "soapysdr",
-    "software-defined-radio",
-    "webaudio"
-   ],
-   "stars": 0,
-   "created_at": "2026-12-13T20:59:22Z",
-   "pushed_at": "2027-01-02T01:05:03Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/waveglass"
-   },
-   "site": "https://korczis.github.io/waveglass/",
    "supervised": true,
    "category": "science",
    "curated": true
@@ -5747,7 +5705,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2027-01-02T00:55:14Z",
+   "pushed_at": "2027-01-02T07:15:07Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -5785,7 +5743,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2027-01-02T00:55:05Z",
+   "pushed_at": "2027-01-02T06:59:25Z",
    "archived": false,
    "share": 0.98,
    "hosts": {
@@ -5794,6 +5752,33 @@
    "site": "https://majordomus.dev",
    "supervised": true,
    "category": "ai",
+   "curated": true
+  },
+  {
+   "name": "waveglass",
+   "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+   "language": "JavaScript",
+   "topics": [
+    "echarts",
+    "fm-radio",
+    "hackrf",
+    "mcp",
+    "sdr",
+    "soapysdr",
+    "software-defined-radio",
+    "webaudio"
+   ],
+   "stars": 0,
+   "created_at": "2026-12-13T20:59:22Z",
+   "pushed_at": "2027-01-02T05:06:32Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/waveglass"
+   },
+   "site": "https://korczis.github.io/waveglass/",
+   "supervised": true,
+   "category": "science",
    "curated": true
   },
   {
@@ -5818,7 +5803,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2027-01-01T20:25:51Z",
+   "pushed_at": "2027-01-02T01:35:28Z",
    "archived": false,
    "share": 0.86,
    "hosts": {
@@ -9176,7 +9161,7 @@
   {
    "name": "skull-nodejs",
    "description": "Node.js Skull",
-   "language": "Makefile",
+   "language": null,
    "topics": [],
    "stars": 0,
    "created_at": "2014-07-22T04:14:32Z",
@@ -9670,7 +9655,7 @@
   {
    "name": "sandbox",
    "description": "Something just for fun. This is place where I play with new techs...",
-   "language": "Ruby",
+   "language": null,
    "topics": [],
    "stars": 1,
    "created_at": "2012-01-01T23:48:41Z",
@@ -9702,7 +9687,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-25T14:14:42Z",
-   "pushed_at": "2027-01-02T01:07:35Z",
+   "pushed_at": "2027-01-02T07:48:30Z",
    "archived": false,
    "share": 1,
    "hosts": {

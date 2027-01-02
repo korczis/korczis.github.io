@@ -27,11 +27,11 @@ Tomas Korcak is available for hire: Staff engineer for AI agent infrastructure, 
 
 ## Skills
 
-Measured from every original public repository on GitHub and GitLab, derived 2027-01-02T01:29:35Z.
+Measured from every original public repository on GitHub and GitLab, derived 2027-01-02T08:00:09Z.
 
 - [JavaScript](https://korczis.github.io/glossary/javascript/): primary language of 50 original repositories; evidence: [waveglass](https://github.com/korczis/waveglass), [korczis.github.io](https://github.com/korczis/korczis.github.io), [homenet-public](https://github.com/korczis/homenet-public)
 - [Elixir](https://korczis.github.io/glossary/elixir/): primary language of 25 original repositories; evidence: [kanec](https://github.com/korczis/kanec), [crisis-map](https://github.com/korczis/crisis-map), [simple_geocoder](https://gitlab.com/korczis/simple_geocoder)
-- [Ruby](https://korczis.github.io/glossary/ruby/): primary language of 19 original repositories; evidence: [gdc-dumpator](https://github.com/korczis/gdc-dumpator), [zeman-ucet](https://github.com/korczis/zeman-ucet), [cluster](https://github.com/korczis/cluster)
+- [Ruby](https://korczis.github.io/glossary/ruby/): primary language of 18 original repositories; evidence: [gdc-dumpator](https://github.com/korczis/gdc-dumpator), [zeman-ucet](https://github.com/korczis/zeman-ucet), [cluster](https://github.com/korczis/cluster)
 - [Rust](https://korczis.github.io/glossary/rust/): primary language of 14 original repositories; evidence: [grand-finale](https://github.com/korczis/grand-finale), [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus), [sig](https://github.com/korczis/sig)
 - [Shell](https://korczis.github.io/glossary/shell/): primary language of 13 original repositories; evidence: [microcrawler](https://gitlab.com/korczis/microcrawler), [home](https://github.com/korczis/home), [server-archlinux](https://github.com/korczis/server-archlinux)
 - [C++](https://korczis.github.io/glossary/cpp/): primary language of 6 original repositories; evidence: [happ](https://github.com/korczis/happ), [algorithms-ruby](https://github.com/korczis/algorithms-ruby), [iCave](https://github.com/korczis/iCave)
@@ -49,7 +49,6 @@ Measured from every original public repository on GitHub and GitLab, derived 202
 - [Erlang](https://korczis.github.io/glossary/erlang/): primary language of 1 original repository; evidence: [skull-erlang](https://github.com/korczis/skull-erlang)
 - [Java](https://korczis.github.io/glossary/java/): primary language of 1 original repository; evidence: [skull-java](https://github.com/korczis/skull-java)
 - [Just](https://korczis.github.io/glossary/just/): primary language of 1 original repository; evidence: [comtesse](https://gitlab.com/korczis/comtesse)
-- [Makefile](https://korczis.github.io/glossary/makefile/): primary language of 1 original repository; evidence: [skull-nodejs](https://github.com/korczis/skull-nodejs)
 - [OpenSCAD](https://korczis.github.io/glossary/openscad/): primary language of 1 original repository; evidence: [3d-print](https://github.com/korczis/3d-print)
 - [R](https://korczis.github.io/glossary/r/): primary language of 1 original repository; evidence: [datascience](https://github.com/korczis/datascience)
 - [TeX](https://korczis.github.io/glossary/tex/): primary language of 1 original repository; evidence: [corvidae](https://gitlab.com/korczis/corvidae)

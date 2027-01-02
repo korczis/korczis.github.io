@@ -286,13 +286,6 @@
    ]
   },
   {
-   "name": "Makefile",
-   "url": "https://korczis.github.io/glossary/makefile/",
-   "keywords": [
-    "skull-nodejs"
-   ]
-  },
-  {
    "name": "OpenSCAD",
    "url": "https://korczis.github.io/glossary/openscad/",
    "keywords": [
@@ -772,6 +765,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2027-01-02T01:29:35Z"
+  "lastModified": "2027-01-02T08:00:09Z"
  }
 }

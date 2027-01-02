@@ -1,23 +1,23 @@
 {
   "schema": "korczis-hub-production/v1",
-  "measured_at": "2027-01-02T01:29:55.170Z",
+  "measured_at": "2027-01-02T08:00:27.508Z",
   "max_gaps": 1,
   "totals": {
     "live": 22,
     "deploy": {
-      "current": 21,
-      "deploying": 1,
+      "current": 20,
+      "deploying": 2,
       "stale": 0,
       "hand": 0,
       "none": 0,
       "unknown": 0
     },
     "verify": {
-      "verified": 19,
-      "verifying": 0,
+      "verified": 18,
+      "verifying": 1,
       "gap": 1,
-      "failed": 1,
-      "unrun": 1,
+      "failed": 2,
+      "unrun": 0,
       "undeclared": 0
     }
   },
@@ -28,18 +28,18 @@
       "repo": "algoglyph",
       "source": "https://github.com/korczis/algoglyph",
       "trunk": "main",
-      "head": "8b4c18f3952c22fc51ab373e1234f8da61abb13e",
-      "served": "8b4c18f3952c22fc51ab373e1234f8da61abb13e",
+      "head": "6dc147c2d6cf0a9d5713c22c0e1dfccfe2d949f4",
+      "served": "6dc147c2d6cf0a9d5713c22c0e1dfccfe2d949f4",
       "deploy": {
         "state": "current",
-        "detail": "production 8b4c18f3 (revision.txt), trunk main 8b4c18f3",
+        "detail": "production 6dc147c2 (revision.txt), trunk main 6dc147c2",
         "failing": false
       },
       "verify": {
-        "state": "verified",
-        "detail": "Verify production (1 job, run 53162467005) on the served 8b4c18f3",
+        "state": "verifying",
+        "detail": "Verify production (1 job, run 53268258084) on the served 6dc147c2: still running",
         "job": "Verify production",
-        "run": "https://github.com/korczis/algoglyph/actions/runs/53162467005",
+        "run": "https://github.com/korczis/algoglyph/actions/runs/53268258084",
         "failing": false
       }
     },
@@ -91,19 +91,19 @@
       "repo": "grand-finale",
       "source": "https://github.com/korczis/grand-finale",
       "trunk": "main",
-      "head": "7c5d53e0b42e372f8a31b697b5b1fd3fdeba7561",
-      "served": "7c5d53e0b42e372f8a31b697b5b1fd3fdeba7561",
+      "head": "5d1f03591ec9382bc3864306da42b3bc92c76e4c",
+      "served": "f0ca41ca4373445713c2debb1472229834a8c6a5",
       "deploy": {
-        "state": "current",
-        "detail": "production 7c5d53e0, trunk main 7c5d53e0",
+        "state": "deploying",
+        "detail": "production f0ca41ca, trunk main 5d1f0359: 17 commit(s) ahead, undeployed since 2027-01-02T07:15:06Z (0 h)",
         "failing": false
       },
       "verify": {
-        "state": "unrun",
-        "detail": "no verify job ran on the served 7c5d53e0",
+        "state": "verified",
+        "detail": "verify (1 job, run 53250054882) on the served f0ca41ca",
         "job": "verify",
-        "run": null,
-        "failing": true
+        "run": "https://github.com/korczis/grand-finale/actions/runs/53250054882",
+        "failing": false
       }
     },
     {
@@ -133,19 +133,19 @@
       "repo": "waveglass",
       "source": "https://github.com/korczis/waveglass",
       "trunk": "main",
-      "head": "0078e976e85687f364bde83f8e54569737bf6f11",
-      "served": "1c3679ef530d1b86f9b1dff2ef72319dac795987",
+      "head": "70cc3c4a8757c2597c4d83657b656e40fd3e77f9",
+      "served": "70cc3c4a8757c2597c4d83657b656e40fd3e77f9",
       "deploy": {
-        "state": "deploying",
-        "detail": "production 1c3679ef (revision.txt), trunk main 0078e976: 7 commit(s) ahead, undeployed since 2027-01-01T20:18:04Z (5 h)",
+        "state": "current",
+        "detail": "production 70cc3c4a (revision.txt), trunk main 70cc3c4a",
         "failing": false
       },
       "verify": {
-        "state": "verified",
-        "detail": "Verify production (2 jobs, run 53174081729) on the served 1c3679ef",
+        "state": "failed",
+        "detail": "Verify production (2 jobs, run 53240063659) on the served 70cc3c4a: Verify production cancelled",
         "job": "Verify production",
-        "run": "https://github.com/korczis/waveglass/actions/runs/53174081729",
-        "failing": false
+        "run": "https://github.com/korczis/waveglass/actions/runs/53240063659",
+        "failing": true
       }
     },
     {
@@ -469,11 +469,11 @@
       "repo": "weaponized",
       "source": "https://github.com/korczis/weaponized",
       "trunk": "main",
-      "head": "d36703900120cdfee7d33161edf824e1087fc864",
+      "head": "c79b4ba0def54aa677e29f3412d03b92a70ea841",
       "served": "d36703900120cdfee7d33161edf824e1087fc864",
       "deploy": {
-        "state": "current",
-        "detail": "production d3670390, trunk main d3670390",
+        "state": "deploying",
+        "detail": "production d3670390, trunk main c79b4ba0: 14 commit(s) ahead, undeployed since 2027-01-02T02:21:36Z (5 h)",
         "failing": false
       },
       "verify": {

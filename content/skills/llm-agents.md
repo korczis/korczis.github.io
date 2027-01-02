@@ -13,7 +13,7 @@ skill = "llm-agents"
 og_title = "LLM agents: skills"
 og_image = "og/skill-llm-agents.png"
 schema = "skill"
-terms = ["skill", "ai-agent", "alpine-js", "flowbite-pro", "github-actions", "javascript", "github-pages", "playwright", "html", "tailwind-css", "mcp", "openapi"]
+terms = ["skill", "ai-agent", "alpine-js", "flowbite-pro", "github-actions", "javascript", "github-pages", "playwright", "tailwind-css", "html", "mcp", "rust"]
 keywords = ["LLM agents", "Decision support and AI agents for analysts", "Governed AI-assisted software delivery", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -31,7 +31,7 @@ The concept behind it: [AI agent](@/glossary/ai-agent.md).
 
 Services that draw on it: [Decision support and AI agents for analysts](@/services/decision-support-ai.md) and [Governed AI-assisted software delivery](@/services/ai-engineering-governance.md).
 
-Practised with: [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [JavaScript](@/glossary/javascript.md), [GitHub Pages](@/glossary/github-pages.md), [Playwright](@/glossary/playwright.md), [HTML](@/glossary/html.md) and [Tailwind CSS](@/glossary/tailwind-css.md).
+Practised with: [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [JavaScript](@/glossary/javascript.md), [GitHub Pages](@/glossary/github-pages.md), [Playwright](@/glossary/playwright.md), [Tailwind CSS](@/glossary/tailwind-css.md) and [HTML](@/glossary/html.md).
 
 Public work whose own words show it: [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus), [masscan](https://github.com/korczis/masscan), [weaponized](https://github.com/korczis/weaponized) and [osint-case-ratcliffe-moscow-2026](https://github.com/korczis/osint-case-ratcliffe-moscow-2026).
 

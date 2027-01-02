@@ -18,10 +18,10 @@ how = "A server announces its tools, each with a description and a JSON schema o
 limits = "A description comes from the server and can try to steer the model, so a server is trusted like a program one installs. Every tool takes space in the context. What a tool returns is data to be judged, never an instruction."
 aliases = ["model-context-protocol", "Model Context Protocol"]
 reference = { title = "modelcontextprotocol.io", url = "https://modelcontextprotocol.io/" }
-pages = ["_index.md", "blog/agents-that-leave-records.md", "blog/every-flag-of-masscan-typed.md", "hire.md", "interfaces.md", "projects/ai.md", "projects/data.md", "projects/security.md", "projects/systems.md", "services/ai-engineering-governance.md", "services/decision-support-ai.md", "skills/geospatial-analysis.md", "skills/knowledge-graph.md", "skills/llm-agents.md", "skills/registry-intelligence.md", "work/algoglyph.md", "work/crisis-map.md", "work/data-atlas.md", "work/grand-finale.md", "work/homenet-public.md", "work/masscan.md", "work/nette-benchmark.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md", "work/waveglass.md", "work/weaponized.md", "work/znojemska-trzni-ochrana.md"]
-related = ["javascript", "github-pages", "repository", "flowbite-pro", "html", "rust", "github-actions", "alpine-js"]
+pages = ["_index.md", "blog/agents-that-leave-records.md", "blog/every-flag-of-masscan-typed.md", "hire.md", "interfaces.md", "projects/ai.md", "projects/data.md", "projects/security.md", "projects/systems.md", "services/ai-engineering-governance.md", "services/decision-support-ai.md", "skills/geospatial-analysis.md", "skills/interactive-visualisation.md", "skills/knowledge-graph.md", "skills/llm-agents.md", "skills/registry-intelligence.md", "work/algoglyph.md", "work/crisis-map.md", "work/data-atlas.md", "work/grand-finale.md", "work/homenet-public.md", "work/masscan.md", "work/nette-benchmark.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md", "work/waveglass.md", "work/weaponized.md", "work/znojemska-trzni-ochrana.md"]
+related = ["javascript", "github-pages", "flowbite-pro", "html", "repository", "rust", "github-actions", "alpine-js"]
 og_title = "MCP: what it is, and its use in 13 projects"
-og_description = "The Model Context Protocol: an open protocol through which AI applications reach tools and data. Appears beside JavaScript, GitHub Pages and Repository."
+og_description = "The Model Context Protocol: an open protocol through which AI applications reach tools and data. Appears beside JavaScript, GitHub Pages and Flowbite Pro."
 og_image = "og/glossary-mcp.png"
 keywords = ["MCP", "Technology", "Glossary", "Tomas Korcak"]
 

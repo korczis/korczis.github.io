@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-recent/v2",
- "generated_at": "2027-01-02T01:29:35Z",
+ "generated_at": "2027-01-02T08:00:10Z",
  "window_days": 1461,
  "periods": [
   {
@@ -21,20 +21,338 @@
  "asked": 6,
  "repos": [
   {
+   "name": "algoglyph",
+   "period": 12,
+   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+   "category": "science",
+   "language": "TypeScript",
+   "created_at": "2026-11-11T18:09:38Z",
+   "pushed_at": "2027-01-02T07:51:50Z",
+   "last_commit": "2027-01-02T07:48:26Z",
+   "last_message": "Merge pull request #231 from korczis/feature/mcp-loose-ends",
+   "commits": [
+    {
+     "at": "2027-01-02T07:48:26Z",
+     "message": "Merge pull request #231 from korczis/feature/mcp-loose-ends",
+     "url": "https://github.com/korczis/algoglyph/commit/6dc147c2d6cf0a9d5713c22c0e1dfccfe2d949f4"
+    },
+    {
+     "at": "2027-01-02T04:12:15Z",
+     "message": "Merge pull request #221 from korczis/feature/dsp-afsk-live",
+     "url": "https://github.com/korczis/algoglyph/commit/2dd4ccd8d86f35aa12fb4c771129252793229fbf"
+    },
+    {
+     "at": "2027-01-02T01:20:01Z",
+     "message": "Merge fix/browser-gate-parts: the browser gate in twelve parts",
+     "url": "https://github.com/korczis/algoglyph/commit/5c9074e9d4a611e47179482c782770b9c56bcda3"
+    },
+    {
+     "at": "2027-01-01T21:01:05Z",
+     "message": "Merge main 8b4c18f3 into feature/mcp-loose-ends",
+     "url": "https://github.com/korczis/algoglyph/commit/de2ccee5e7a03236cdb291c3c5434d8abdd7536b"
+    },
+    {
+     "at": "2027-01-01T20:09:48Z",
+     "message": "Merge the browser gate in twelve parts: one of eight ran into its 90 minutes",
+     "url": "https://github.com/korczis/algoglyph/commit/bf60825c0ef877c0adbf506c47818f1c45cf3bbe"
+    },
+    {
+     "at": "2027-01-01T20:09:47Z",
+     "message": "Merge main into the live AFSK receiver",
+     "url": "https://github.com/korczis/algoglyph/commit/53ee745b25020d66d2779c16bc56f9d990a745fe"
+    },
+    {
+     "at": "2027-01-01T19:58:07Z",
+     "message": "feat(contract): a new package brings a refused request",
+     "url": "https://github.com/korczis/algoglyph/commit/a8542bbef31a2dd19dd4e4aae98ab9d8c125c726"
+    },
+    {
+     "at": "2027-01-01T19:47:33Z",
+     "message": "feat(mcp): the answers of A* are certified",
+     "url": "https://github.com/korczis/algoglyph/commit/3f4f6a04a4dd6b6f43e81840c60fe3faa68fcad3"
+    },
+    {
+     "at": "2027-01-01T19:30:53Z",
+     "message": "feat(runtime): a refusal names the precondition it breaks",
+     "url": "https://github.com/korczis/algoglyph/commit/ab17d85e9a40d1f8a7af93b6614719bf59e5efa4"
+    },
+    {
+     "at": "2027-01-01T19:11:19Z",
+     "message": "feat(coverage): a tool without an entry has one written reason",
+     "url": "https://github.com/korczis/algoglyph/commit/1e6f17c8cd8348c1a7629b4099fb9acc380d9754"
+    },
+    {
+     "at": "2027-01-01T18:44:16Z",
+     "message": "fix(runtime): a graph step names the catalogue entry it computes",
+     "url": "https://github.com/korczis/algoglyph/commit/62a74365578aa50cd857adfd534473492ea4cc77"
+    },
+    {
+     "at": "2027-01-01T15:59:24Z",
+     "message": "Merge pull request #228 from korczis/feature/security-evidence-wing",
+     "url": "https://github.com/korczis/algoglyph/commit/8b4c18f3952c22fc51ab373e1234f8da61abb13e"
+    },
+    {
+     "at": "2027-01-01T12:21:55Z",
+     "message": "Merge pull request #206 from korczis/derive/after-everything",
+     "url": "https://github.com/korczis/algoglyph/commit/19f837d867c2171236c1c242f7d9a7394511cd3b"
+    },
+    {
+     "at": "2027-01-01T11:09:18Z",
+     "message": "fix(ci): the browser gate runs in twelve measured parts",
+     "url": "https://github.com/korczis/algoglyph/commit/1f43f8605572e22182bb77ceae00a7c4f4b5b6c1"
+    },
+    {
+     "at": "2027-01-01T10:02:41Z",
+     "message": "feat(proofs): whole payloads come through the frames, and a new receiver begins after two flags",
+     "url": "https://github.com/korczis/algoglyph/commit/da10105a8d23ae0afd142f8feb9c01dc500d703a"
+    },
+    {
+     "at": "2027-01-01T08:00:51Z",
+     "message": "fix(capabilities): the manifest names what a live receiver gives",
+     "url": "https://github.com/korczis/algoglyph/commit/5fc9e9f8e220e7a99a1d029bcc7c746bb98028ae"
+    },
+    {
+     "at": "2027-01-01T07:46:37Z",
+     "message": "fix(modem): a wrong symbol rate is not called held",
+     "url": "https://github.com/korczis/algoglyph/commit/dde1b95f524d0f082e82b36eacdcc84450a25b1d"
+    },
+    {
+     "at": "2027-01-01T07:33:03Z",
+     "message": "Merge origin/main into feature/dsp-afsk-live",
+     "url": "https://github.com/korczis/algoglyph/commit/79e2c0593026196ddec54bfff163624bf239b4f4"
+    },
+    {
+     "at": "2027-01-01T06:38:54Z",
+     "message": "fix(page): a long source address wraps in an algorithm's notes",
+     "url": "https://github.com/korczis/algoglyph/commit/49cf7b5b0fce342e44b32c64a38e88e28b2eca3b"
+    },
+    {
+     "at": "2027-01-01T04:15:23Z",
+     "message": "chore(derive): the trunk-owned outputs follow main after #226",
+     "url": "https://github.com/korczis/algoglyph/commit/726be301d0acde64ae94e097caae21dec60f8502"
+    },
+    {
+     "at": "2027-01-01T04:13:29Z",
+     "message": "chore(catalogue): merge origin/main into the security and evidence wing",
+     "url": "https://github.com/korczis/algoglyph/commit/5808a2a90a5c42f76ca839e40740a6f433a34767"
+    },
+    {
+     "at": "2027-01-01T03:57:59Z",
+     "message": "Merge pull request #226 from korczis/integration/ready-packages",
+     "url": "https://github.com/korczis/algoglyph/commit/438de9ba4dabab8ee0630f06cd9cb06dc32de07c"
+    },
+    {
+     "at": "2026-12-31T22:31:15Z",
+     "message": "fix(coverage): every changed line runs in the browser gate",
+     "url": "https://github.com/korczis/algoglyph/commit/cee49640f44f7d8e3bb8c771fb3c385e9c9da270"
+    },
+    {
+     "at": "2026-12-31T18:33:39Z",
+     "message": "feat(catalogue): add a security and evidence wing with 180 planned algorithms",
+     "url": "https://github.com/korczis/algoglyph/commit/7003ea9e283434d1bce2d4f0ea1cd9f25a6ace1b"
+    },
+    {
+     "at": "2026-12-31T15:37:33Z",
+     "message": "fix(gate): every bilingual package is walked in a page of its own",
+     "url": "https://github.com/korczis/algoglyph/commit/7a823968324646802f170866cfab27ddc563c12c"
+    },
+    {
+     "at": "2026-12-31T14:52:58Z",
+     "message": "fix(i18n): rds-block-sync's pages name its new contract",
+     "url": "https://github.com/korczis/algoglyph/commit/cdc4067890429f523152eb8206c170e1046b5dd9"
+    },
+    {
+     "at": "2026-12-31T13:43:49Z",
+     "message": "test(contracts): the walk edit is judged on the example a reader sees",
+     "url": "https://github.com/korczis/algoglyph/commit/86b6a2e8dad9162c693899ea4db0a883cf4d8aad"
+    },
+    {
+     "at": "2026-12-31T13:01:50Z",
+     "message": "fix(contracts): every caption tells which step it shows",
+     "url": "https://github.com/korczis/algoglyph/commit/aab43c0c8f5f3012c3ae9433dea9fcf2ac1690b4"
+    },
+    {
+     "at": "2026-12-31T12:56:37Z",
+     "message": "fix(ide): a text field of the contract panel is taken as it is typed",
+     "url": "https://github.com/korczis/algoglyph/commit/d4b3a68e99c09ea057934650c697840801548090"
+    },
+    {
+     "at": "2026-12-31T12:21:19Z",
+     "message": "fix(ide): the contract panel draws a run with the request it came from",
+     "url": "https://github.com/korczis/algoglyph/commit/e30245f746800288315532d60d2faef2624f9cc7"
+    }
+   ],
+   "languages": [
+    {
+     "name": "TypeScript",
+     "share": 55.8
+    },
+    {
+     "name": "Rust",
+     "share": 14.2
+    },
+    {
+     "name": "JavaScript",
+     "share": 12.6
+    },
+    {
+     "name": "Lean",
+     "share": 11.6
+    },
+    {
+     "name": "Rhai",
+     "share": 4.6
+    },
+    {
+     "name": "HTML",
+     "share": 0.9
+    }
+   ],
+   "readme": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js simulations whose every number is measured from the running state.",
+   "readme_shared": false,
+   "description_shared": false,
+   "topics": [
+    "algorithms",
+    "alpinejs",
+    "creative-coding",
+    "data-visualization",
+    "flowbite",
+    "generative-art",
+    "majordomus",
+    "p5js",
+    "physics-simulation",
+    "tailwindcss",
+    "typescript",
+    "webgl"
+   ],
+   "hosts": {
+    "github": "https://github.com/korczis/algoglyph"
+   },
+   "site": "https://korczis.github.io/algoglyph/",
+   "curated": true,
+   "stars": 0,
+   "supervised": true
+  },
+  {
    "name": "grand-finale",
    "period": 12,
    "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
    "category": "security",
    "language": "Rust",
    "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2027-01-02T00:55:14Z",
-   "last_commit": "2027-01-02T00:20:24Z",
-   "last_message": "Merge pull request #221 from korczis/feature/verification-from-real-runs",
+   "pushed_at": "2027-01-02T07:15:07Z",
+   "last_commit": "2027-01-02T07:15:06Z",
+   "last_message": "Merge pull request #224 from korczis/feature/verification-pages-from-the-report",
    "commits": [
+    {
+     "at": "2027-01-02T07:15:06Z",
+     "message": "Merge pull request #224 from korczis/feature/verification-pages-from-the-report",
+     "url": "https://github.com/korczis/grand-finale/commit/5d1f03591ec9382bc3864306da42b3bc92c76e4c"
+    },
+    {
+     "at": "2027-01-02T06:00:39Z",
+     "message": "test(site): journey 3 waits for the step's address to come back (I0450)",
+     "url": "https://github.com/korczis/grand-finale/commit/7554e3cce1edef2b30d96e7d1e1791629dbd3b07"
+    },
+    {
+     "at": "2027-01-02T04:47:07Z",
+     "message": "merge: main with #225 into the verification page (I0450)",
+     "url": "https://github.com/korczis/grand-finale/commit/7b0e5ce0e38aec23a27f94ab1a70df8a284ac236"
+    },
+    {
+     "at": "2027-01-02T04:46:28Z",
+     "message": "Merge pull request #225 from korczis/feature/tool-results-are-readable",
+     "url": "https://github.com/korczis/grand-finale/commit/f0ca41ca4373445713c2debb1472229834a8c6a5"
+    },
+    {
+     "at": "2027-01-02T04:17:55Z",
+     "message": "merge: #225 at ce18738c, the readable tool results, into the verification page (I0450)",
+     "url": "https://github.com/korczis/grand-finale/commit/84abbe8a65f28b4091b5583f5a3036799cebb4be"
+    },
+    {
+     "at": "2027-01-02T03:53:04Z",
+     "message": "Merge remote-tracking branch 'origin/main' into feature/verification-pages-from-the-report",
+     "url": "https://github.com/korczis/grand-finale/commit/cb35a0550a66706f8d5896d84a79c2342417956a"
+    },
+    {
+     "at": "2027-01-02T02:37:24Z",
+     "message": "Merge pull request #222 from korczis/feature/one-list-one-composition",
+     "url": "https://github.com/korczis/grand-finale/commit/466a2d36050643ce201d2eb82850629442515312"
+    },
+    {
+     "at": "2027-01-02T02:07:59Z",
+     "message": "merge: #222 at 1eb55e12 into the verification page, whose browser check gets the engine (I0450)",
+     "url": "https://github.com/korczis/grand-finale/commit/bd3c870d6453830c3ed1f815978d7191f5fa8ef8"
+    },
+    {
+     "at": "2027-01-02T01:42:02Z",
+     "message": "merge: one list and one composition (#222) into the readable tool results (I0540)",
+     "url": "https://github.com/korczis/grand-finale/commit/ce18738c5b13bed88a177c71bbfd90c15bd965e9"
+    },
+    {
+     "at": "2027-01-02T01:17:43Z",
+     "message": "feat(api): every tool shows a result a person can read (I0540)",
+     "url": "https://github.com/korczis/grand-finale/commit/97dbce102083d22df1bcaa3f2fd0b0b709054217"
+    },
+    {
+     "at": "2027-01-02T00:47:00Z",
+     "message": "merge: the home page and timeline fixes of #223 into one list and one composition (I0431)",
+     "url": "https://github.com/korczis/grand-finale/commit/1eb55e1241ccd47678a63b6d7af84bb34964b481"
+    },
+    {
+     "at": "2027-01-02T00:42:30Z",
+     "message": "merge: main with the verification report into the home page fixes (I0432)",
+     "url": "https://github.com/korczis/grand-finale/commit/94e296347ec21eb2c539cf4a64d7cb68b2ee776a"
+    },
+    {
+     "at": "2027-01-02T00:38:01Z",
+     "message": "merge: main at 7c5d53e0b into the verification page (I0450)",
+     "url": "https://github.com/korczis/grand-finale/commit/fb5bea02f2867a6dbd364c3a630444f576fb56e7"
+    },
+    {
+     "at": "2027-01-02T00:35:57Z",
+     "message": "merge: #222's head, with main's #219 and #221, into the verification page (I0450)",
+     "url": "https://github.com/korczis/grand-finale/commit/d231d876ecdc50ce8d7a8184b8c34a95f5044488"
+    },
+    {
+     "at": "2027-01-02T00:21:16Z",
+     "message": "merge: main with one report of what a run tested (#221) into one list and one composition (I0431)",
+     "url": "https://github.com/korczis/grand-finale/commit/50aab1cc9834de607d360f3d25783837aace9fca"
+    },
+    {
+     "at": "2027-01-02T00:20:55Z",
+     "message": "fix(verify): the third review: one test per rule, one digest, and what the oldest Rust skips (I0450)",
+     "url": "https://github.com/korczis/grand-finale/commit/03e601394c4f06a5be36f4e1fd2fd25a575ee718"
+    },
     {
      "at": "2027-01-02T00:20:24Z",
      "message": "Merge pull request #221 from korczis/feature/verification-from-real-runs",
      "url": "https://github.com/korczis/grand-finale/commit/7c5d53e0b42e372f8a31b697b5b1fd3fdeba7561"
+    },
+    {
+     "at": "2027-01-01T23:14:00Z",
+     "message": "fix(verify): the page links to the checked code and production to this digest (I0450)",
+     "url": "https://github.com/korczis/grand-finale/commit/e3d011318ad35f553696808ba26aadfe93a2382e"
+    },
+    {
+     "at": "2027-01-01T22:57:29Z",
+     "message": "fix(verify): a module of a program is found in its suite (I0450)",
+     "url": "https://github.com/korczis/grand-finale/commit/7fa43d2f706276e4e2a5e1cd1fc888bd2a3c5f7c"
+    },
+    {
+     "at": "2027-01-01T22:57:15Z",
+     "message": "fix(site): a filter of a list shows the whole of its choice (I0431)",
+     "url": "https://github.com/korczis/grand-finale/commit/1a1b964950882cfe405c20bd4116c21f99034e72"
+    },
+    {
+     "at": "2027-01-01T22:50:34Z",
+     "message": "fix(verify): the published results are of exactly this tree, test and report (I0450)",
+     "url": "https://github.com/korczis/grand-finale/commit/1453fb046e163c82c728b968f6b6b09361e8e89d"
+    },
+    {
+     "at": "2027-01-01T22:32:56Z",
+     "message": "merge: main with every operation as a tool (#219) into one list and one composition (I0431)",
+     "url": "https://github.com/korczis/grand-finale/commit/eaeb9af0fad481c3137f4c4455485ccf8376a0bc"
     },
     {
      "at": "2027-01-01T22:30:21Z",
@@ -42,162 +360,57 @@
      "url": "https://github.com/korczis/grand-finale/commit/2fad7ee42f4cc787787b5ec54e11b83641effeac"
     },
     {
+     "at": "2027-01-01T22:28:05Z",
+     "message": "fix(site): a list and a figure leave data-tab to the page, and a group heading fits a finger (I0431)",
+     "url": "https://github.com/korczis/grand-finale/commit/38e27ec641f07a6a6105c9a01c2d16dd16aeccb5"
+    },
+    {
      "at": "2027-01-01T22:26:03Z",
      "message": "Merge pull request #219 from korczis/feature/last-owed-operations",
      "url": "https://github.com/korczis/grand-finale/commit/cb5355c840cbe521c9526dde17477f033725a122"
     },
     {
-     "at": "2027-01-01T21:12:02Z",
-     "message": "test(verify): a measurement of nothing has no share (I0450)",
-     "url": "https://github.com/korczis/grand-finale/commit/6972a3dbcfee5dfe904fc4addbf742753090687c"
+     "at": "2027-01-01T22:22:43Z",
+     "message": "merge: the tools of #219 into the home page and timeline fixes (I0432)",
+     "url": "https://github.com/korczis/grand-finale/commit/364770c40afe2ee4ab1f3ab984956657db44066a"
     },
     {
-     "at": "2027-01-01T21:05:51Z",
-     "message": "fix(test): the home page's specs ask the sitemap, which production has too (I0432)",
-     "url": "https://github.com/korczis/grand-finale/commit/407ef202bd2701d2fd7632ba91605f928d3a9f26"
+     "at": "2027-01-01T22:21:02Z",
+     "message": "feat(verify): the page names skipped and retried tests (I0450)",
+     "url": "https://github.com/korczis/grand-finale/commit/ce63e76ca650b902d3a1a2f0d5155f71b16590de"
     },
     {
-     "at": "2027-01-01T21:02:44Z",
-     "message": "style(verify): what clippy asks of the runner and a test (I0450)",
-     "url": "https://github.com/korczis/grand-finale/commit/ffb4f9187347f61540a42a6fe24623c4be213d42"
+     "at": "2027-01-01T21:52:47Z",
+     "message": "test(xtask): the trait check has no line a passing run leaves out (I0237)",
+     "url": "https://github.com/korczis/grand-finale/commit/ae9c8ce5f5217996fbef8f41b4c7c4e00e84348e"
     },
     {
-     "at": "2027-01-01T20:09:21Z",
-     "message": "fix(verify): evidence that is empty, misfiled, contradictory or of a changed tree never passes (I0450)",
-     "url": "https://github.com/korczis/grand-finale/commit/661db73deb7b4aec4d310bef4706dd825622482b"
+     "at": "2027-01-01T21:44:34Z",
+     "message": "test(site): every open cell of the verification page is read (I0450)",
+     "url": "https://github.com/korczis/grand-finale/commit/17b810e43a901390ca5f3f48a32293a3bca02391"
     },
     {
-     "at": "2027-01-01T19:35:16Z",
-     "message": "merge: main with the home page into the last owed operations (I0538)",
-     "url": "https://github.com/korczis/grand-finale/commit/57668370cb05ed81d13d4fde829ffc123508f4cc"
-    },
-    {
-     "at": "2027-01-01T19:33:52Z",
-     "message": "merge: main at the home that leads with a run into the verification report (I0450)",
-     "url": "https://github.com/korczis/grand-finale/commit/e321cbe47abbf4698090f7d377ead11f5f6db47b"
-    },
-    {
-     "at": "2027-01-01T19:32:30Z",
-     "message": "fix(tools): what an opposing review found in the ten tools (I0538)",
-     "url": "https://github.com/korczis/grand-finale/commit/175d20774a26b86bad8d2d29ecb9210cd9a149a1"
-    },
-    {
-     "at": "2027-01-01T19:29:12Z",
-     "message": "feat(verify): one report of everything a run tested, and only a pass is a pass (I0450)",
-     "url": "https://github.com/korczis/grand-finale/commit/6836477e7682c204617b5c608a3430a9400be60b"
-    },
-    {
-     "at": "2027-01-01T19:17:13Z",
-     "message": "Merge pull request #218 from korczis/feature/home-leads-with-a-run",
-     "url": "https://github.com/korczis/grand-finale/commit/0954099b0c2cd3f4ae710b08faa48463a7c0396f"
-    },
-    {
-     "at": "2027-01-01T17:59:23Z",
-     "message": "test(tools): the kept operations are named without evaluate, which is a tool now (I0538)",
-     "url": "https://github.com/korczis/grand-finale/commit/fd13c69ee7173f46ddcfd01387e4602f3fc5511b"
-    },
-    {
-     "at": "2027-01-01T17:34:19Z",
-     "message": "merge: main at 34d661fc into the home page led by a run (I0432)",
-     "url": "https://github.com/korczis/grand-finale/commit/6832892eeede71704b98382402b607477b3b0c3e"
-    },
-    {
-     "at": "2027-01-01T17:30:51Z",
-     "message": "test(tools): the digest of a statement names its hash (I0538)",
-     "url": "https://github.com/korczis/grand-finale/commit/c0ececbe0d6a3e0199af7a0686207fc618c11fdc"
-    },
-    {
-     "at": "2027-01-01T17:30:36Z",
-     "message": "merge: main with the linked headings into the last owed operations (I0538)",
-     "url": "https://github.com/korczis/grand-finale/commit/e0b489471e185212ecc385c38fd4684b43bc7f66"
-    },
-    {
-     "at": "2027-01-01T17:28:26Z",
-     "message": "fix(tools): an optional document may stay empty in its form (I0538)",
-     "url": "https://github.com/korczis/grand-finale/commit/9afea360f2b99e314ad9d4ad1f4a1211e061a84a"
-    },
-    {
-     "at": "2027-01-01T17:22:46Z",
-     "message": "Merge pull request #220 from korczis/feature/headings-links-and-scenario-tests",
-     "url": "https://github.com/korczis/grand-finale/commit/34d661fc100609e1e2bdf4825cb708a99987f81e"
-    },
-    {
-     "at": "2027-01-01T16:07:36Z",
-     "message": "fix(site): the home page's scripts stay in their byte budget (I0432)",
-     "url": "https://github.com/korczis/grand-finale/commit/cea8e32586b409a3bbbf3bce1e72bf38052f5735"
-    },
-    {
-     "at": "2027-01-01T15:30:29Z",
-     "message": "fix(site): a mark is as wide as its label, and the axis says the time since the start (I0432)",
-     "url": "https://github.com/korczis/grand-finale/commit/6dab54d1410f25b007412e315b62ace524fe5774"
-    },
-    {
-     "at": "2027-01-01T15:07:01Z",
-     "message": "feat(tools): the plan tools show a small plan as their example (I0538)",
-     "url": "https://github.com/korczis/grand-finale/commit/fd1e43feb13e0890a37a1798218a567042ddc0f5"
-    },
-    {
-     "at": "2027-01-01T15:04:39Z",
-     "message": "merge: the trunk into the owed operations (I0538)",
-     "url": "https://github.com/korczis/grand-finale/commit/f03d6a1b2c70f699835fdfb763cb73f41d3834d0"
-    },
-    {
-     "at": "2027-01-01T15:03:05Z",
-     "message": "fix(site): the home page holds its layout in a wider font than the site's (I0432)",
-     "url": "https://github.com/korczis/grand-finale/commit/7e97aec32946cd8160eaec254757345d0c7bbecb"
-    },
-    {
-     "at": "2027-01-01T15:00:52Z",
-     "message": "fix(site): the parts of a connector have a linked heading too, and no check runs twice (I0217)",
-     "url": "https://github.com/korczis/grand-finale/commit/6dea26d9bc2237d1eb86a4fa5a65671bca1ae028"
-    },
-    {
-     "at": "2027-01-01T14:59:18Z",
-     "message": "feat(tools): every operation of the engine that answers a question is a tool (I0538)",
-     "url": "https://github.com/korczis/grand-finale/commit/095b4b7daf6f703b0364d9d123a64ce97568ae84"
-    },
-    {
-     "at": "2027-01-01T13:49:48Z",
-     "message": "merge: main at 71f38139 into the headings, links and scenario tests (I0217)",
-     "url": "https://github.com/korczis/grand-finale/commit/659758bfb835610b443a311e787b0e8c054e75a8"
-    },
-    {
-     "at": "2027-01-01T13:46:30Z",
-     "message": "fix(site): a run's four facts are equally wide wherever they fit (I0432)",
-     "url": "https://github.com/korczis/grand-finale/commit/fbb7e6ed4884ad34a3a8b039846cd02e33a8b840"
-    },
-    {
-     "at": "2027-01-01T13:43:58Z",
-     "message": "merge: the trunk with the tools in one implementation into the home page (I0432)",
-     "url": "https://github.com/korczis/grand-finale/commit/29a6cb1eb94e1521f5b3d966647c8e0b036cd109"
-    },
-    {
-     "at": "2027-01-01T13:31:59Z",
-     "message": "fix(site): the longest lane's name is written whole (I0432)",
-     "url": "https://github.com/korczis/grand-finale/commit/fe53985ee135885c3057390e606c46117070c97d"
-    },
-    {
-     "at": "2027-01-01T13:31:28Z",
-     "message": "Merge pull request #217 from korczis/feature/every-operation-a-tool",
-     "url": "https://github.com/korczis/grand-finale/commit/71f3813948d7c99225c750406c28886ed1e8c3db"
+     "at": "2027-01-01T21:41:52Z",
+     "message": "merge: the lists of #222 into the verification page, filled after the tests (I0450)",
+     "url": "https://github.com/korczis/grand-finale/commit/5b07806e960a78e97bf321b3f784d6f5fbc47595"
     }
    ],
    "languages": [
     {
      "name": "Rust",
-     "share": 59.1
+     "share": 58.2
     },
     {
      "name": "JavaScript",
-     "share": 27.1
+     "share": 28
     },
     {
      "name": "HTML",
-     "share": 7.2
+     "share": 7.3
     },
     {
      "name": "Lean",
-     "share": 5.6
+     "share": 5.4
     },
     {
      "name": "CSS",
@@ -226,16 +439,230 @@
    "supervised": true
   },
   {
+   "name": "waveglass",
+   "period": 12,
+   "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+   "category": "science",
+   "language": "JavaScript",
+   "created_at": "2026-12-13T20:59:22Z",
+   "pushed_at": "2027-01-02T05:06:32Z",
+   "last_commit": "2027-01-02T03:08:53Z",
+   "last_message": "Merge pull request #193 from korczis/fix/a-phone-sees-whole-rows",
+   "commits": [
+    {
+     "at": "2027-01-02T03:08:53Z",
+     "message": "Merge pull request #193 from korczis/fix/a-phone-sees-whole-rows",
+     "url": "https://github.com/korczis/waveglass/commit/70cc3c4a8757c2597c4d83657b656e40fd3e77f9"
+    },
+    {
+     "at": "2027-01-02T01:14:42Z",
+     "message": "ci: the gates and the browser suites of one part run side by side",
+     "url": "https://github.com/korczis/waveglass/commit/d7c43c77ff11e049aff4f4fbe06861493f4fd53e"
+    },
+    {
+     "at": "2027-01-01T20:18:04Z",
+     "message": "Merge pull request #192 from korczis/feature/family-papers-constellations",
+     "url": "https://github.com/korczis/waveglass/commit/0078e976e85687f364bde83f8e54569737bf6f11"
+    },
+    {
+     "at": "2027-01-01T19:39:59Z",
+     "message": "fix(ui): a stacked table keeps its head, and its labels are the head as it is drawn",
+     "url": "https://github.com/korczis/waveglass/commit/7980819ffc4582052ddf9b8e2d3f12d695e0959b"
+    },
+    {
+     "at": "2027-01-01T18:13:32Z",
+     "message": "merge: main (#190, #191) into the papers for the last 11 digital modes",
+     "url": "https://github.com/korczis/waveglass/commit/323c1138d012ed681efe737a8350d3d565fac207"
+    },
+    {
+     "at": "2027-01-01T18:07:01Z",
+     "message": "fix(ui): on a phone a table stands row below row, and a card ends where its words do",
+     "url": "https://github.com/korczis/waveglass/commit/4b930b144a10d31e7529ea2e1b40cb217ed3fbc4"
+    },
+    {
+     "at": "2027-01-01T17:34:34Z",
+     "message": "Merge pull request #190 from korczis/feature/module-and-decision-pages",
+     "url": "https://github.com/korczis/waveglass/commit/1c3679ef530d1b86f9b1dff2ef72319dac795987"
+    },
+    {
+     "at": "2027-01-01T15:28:29Z",
+     "message": "fix(guides): the papers on grids and turns count what gathers, and say what tells a carrier from a turn",
+     "url": "https://github.com/korczis/waveglass/commit/7c9580fa0be8c012ba8ede3c3649f45e8e68d771"
+    },
+    {
+     "at": "2027-01-01T14:26:21Z",
+     "message": "fix(site): the index in the repository holds no number that moves with every edit",
+     "url": "https://github.com/korczis/waveglass/commit/52272e2dc8b14e9b5191ea6b5e8ee4fae2e5ea30"
+    },
+    {
+     "at": "2027-01-01T13:43:26Z",
+     "message": "merge: bring main into the papers on constellations",
+     "url": "https://github.com/korczis/waveglass/commit/7672085e80d160dab755e942fadeb4ee4fe9e85e"
+    },
+    {
+     "at": "2027-01-01T13:03:56Z",
+     "message": "fix(guides): the papers on steps, turns, grids and rings say what the receiver really did",
+     "url": "https://github.com/korczis/waveglass/commit/7ae0bb0823c1dd4d9280f4d38cce2b8b5edaac42"
+    },
+    {
+     "at": "2027-01-01T12:21:51Z",
+     "message": "Merge pull request #191 from korczis/fix/the-landing-has-no-empty-cards",
+     "url": "https://github.com/korczis/waveglass/commit/d028e53d1e3d54d760646485647417ac390ec4a2"
+    },
+    {
+     "at": "2027-01-01T11:40:43Z",
+     "message": "fix(test): the owner has one word in Czech, and the reader of the built site is named",
+     "url": "https://github.com/korczis/waveglass/commit/2839c6753ba30bcf9eac57b9db6eaf22d62d7076"
+    },
+    {
+     "at": "2027-01-01T11:03:54Z",
+     "message": "feat(guides): papers for the modes on a grid and for the modes on rings",
+     "url": "https://github.com/korczis/waveglass/commit/ef8e2dd2b69dcdbeb5cfcda9abfa9cd522dc9830"
+    },
+    {
+     "at": "2027-01-01T10:30:51Z",
+     "message": "test(site): the landing's long lists are held to their limits on a wide screen",
+     "url": "https://github.com/korczis/waveglass/commit/23242f9109e7a2a05d2d6c97dc5312843ce583f9"
+    },
+    {
+     "at": "2027-01-01T09:52:46Z",
+     "message": "feat(guides): papers for the modes of steps and for tables that turn",
+     "url": "https://github.com/korczis/waveglass/commit/1041f844d384942c978af2e543bc8d6ad06226d0"
+    },
+    {
+     "at": "2027-01-01T09:24:55Z",
+     "message": "feat(site): every module and every decision has its page, and what it says is compared with the record",
+     "url": "https://github.com/korczis/waveglass/commit/f5978ca8debf9745bff8d1d36bddf6925e7b31f7"
+    },
+    {
+     "at": "2027-01-01T08:52:36Z",
+     "message": "fix(site): no card of the landing stands empty beside a long one",
+     "url": "https://github.com/korczis/waveglass/commit/c62f981c8c4b4ad273ea11ee31110e5a4ea74d7c"
+    },
+    {
+     "at": "2027-01-01T08:16:25Z",
+     "message": "Merge pull request #188 from korczis/feature/family-papers",
+     "url": "https://github.com/korczis/waveglass/commit/d6724f18f764f3a6c4b92a306fcb50f5df01e90e"
+    },
+    {
+     "at": "2027-01-01T06:14:31Z",
+     "message": "test(site): the check against copies is run as the command its rule names",
+     "url": "https://github.com/korczis/waveglass/commit/74b25a5a0b9d7df52535e6d9b082394bd0919c83"
+    },
+    {
+     "at": "2027-01-01T06:12:38Z",
+     "message": "Merge pull request #189 from korczis/fix/a-press-is-always-released",
+     "url": "https://github.com/korczis/waveglass/commit/54d1eb0dbc9731f2ece8e37b084231ef4451fb91"
+    },
+    {
+     "at": "2027-01-01T03:31:47Z",
+     "message": "fix(test): the kinds an unknown one is answered with are read from the index, not typed",
+     "url": "https://github.com/korczis/waveglass/commit/0c76f6da015f69fe5f1531690a102066f34ca639"
+    },
+    {
+     "at": "2027-01-01T03:12:29Z",
+     "message": "fix(guides): the owner's 2,500 words stand beside the length of the page, and one per cent off may still be found",
+     "url": "https://github.com/korczis/waveglass/commit/aa2c6c9d077d0d4a19c004bc741edd9343753a51"
+    },
+    {
+     "at": "2027-01-01T03:04:49Z",
+     "message": "fix(e2e): a release that fails costs no later click, and a step that leaves the page unrested is red",
+     "url": "https://github.com/korczis/waveglass/commit/9790ed19600d12743947fb5c599a0699e83ceca9"
+    },
+    {
+     "at": "2027-01-01T02:03:08Z",
+     "message": "test(e2e): the line is moved by the step that needs it moved, and every step leaves the mouse released",
+     "url": "https://github.com/korczis/waveglass/commit/36e2af740f0a341a1872d12272c7b9cf4a0580c7"
+    },
+    {
+     "at": "2027-01-01T01:43:18Z",
+     "message": "merge: origin/main into feature/family-papers, and the second outside review answered",
+     "url": "https://github.com/korczis/waveglass/commit/7a68762915fc4916844ba596480b527c2a52831e"
+    },
+    {
+     "at": "2027-01-01T00:53:07Z",
+     "message": "Merge pull request #187 from korczis/feature/examples-on-the-site",
+     "url": "https://github.com/korczis/waveglass/commit/533e174057d2515bd707442d8fe8b01731b00172"
+    },
+    {
+     "at": "2027-01-01T00:31:30Z",
+     "message": "fix(guides): the papers on symbols say what the receiver does, and the lab takes the nearest place",
+     "url": "https://github.com/korczis/waveglass/commit/e95aaaa1d18468a8f736faf46582cb16de03c40e"
+    },
+    {
+     "at": "2026-12-31T23:37:41Z",
+     "message": "fix(proofs): the headers say what the code does, and a false table beside the true one is refused",
+     "url": "https://github.com/korczis/waveglass/commit/6ec553e712c51474a7ae7c89648fc20ad97c9dad"
+    },
+    {
+     "at": "2026-12-31T23:37:39Z",
+     "message": "merge: main (22a40dfb) into the papers of families",
+     "url": "https://github.com/korczis/waveglass/commit/89007aa6c468d673ffec4b9ef33c91e6b2a55787"
+    }
+   ],
+   "languages": [
+    {
+     "name": "JavaScript",
+     "share": 61.6
+    },
+    {
+     "name": "Rust",
+     "share": 23.6
+    },
+    {
+     "name": "Lean",
+     "share": 6.7
+    },
+    {
+     "name": "Rhai",
+     "share": 5.5
+    },
+    {
+     "name": "HTML",
+     "share": 1.9
+    },
+    {
+     "name": "CSS",
+     "share": 0.4
+    }
+   ],
+   "readme": "A software-defined radio in your browser: spectrum, waterfall, and a WFM, NFM, AM and SSB receiver with stereo and RDS, shared by every browser, script and agent on your network.",
+   "readme_shared": false,
+   "description_shared": false,
+   "topics": [
+    "echarts",
+    "fm-radio",
+    "hackrf",
+    "mcp",
+    "sdr",
+    "soapysdr",
+    "software-defined-radio",
+    "webaudio"
+   ],
+   "hosts": {
+    "github": "https://github.com/korczis/waveglass"
+   },
+   "site": "https://korczis.github.io/waveglass/",
+   "curated": true,
+   "stars": 0,
+   "supervised": true
+  },
+  {
    "name": "korczis.github.io",
    "period": 12,
    "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
    "category": "web",
    "language": "JavaScript",
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2027-01-01T20:25:51Z",
-   "last_commit": "2027-01-01T20:21:23Z",
+   "pushed_at": "2027-01-02T01:35:28Z",
+   "last_commit": "2027-01-02T01:32:47Z",
    "last_message": "chore(data): refresh the snapshot and the index",
    "commits": [
+    {
+     "at": "2027-01-02T01:32:47Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/ca940755242c29ab7c0137142a05ab3d38abfab1"
+    },
     {
      "at": "2027-01-01T20:21:23Z",
      "message": "chore(data): refresh the snapshot and the index",
@@ -380,11 +807,6 @@
      "at": "2026-12-30T03:47:34Z",
      "message": "feat(projects): finished and interesting projects first, the ones that divide readers last",
      "url": "https://github.com/korczis/korczis.github.io/commit/a5183fad0aa2072957523e19b04838002fc21f82"
-    },
-    {
-     "at": "2026-12-30T03:16:21Z",
-     "message": "feat(data): twelve dossiers read again at their measured heads, the node graphs and a post",
-     "url": "https://github.com/korczis/korczis.github.io/commit/37e2c9029a2e68b87473f2b9a6e13a4b5eaa6f6a"
     }
    ],
    "languages": [
@@ -441,222 +863,13 @@
    "supervised": true
   },
   {
-   "name": "waveglass",
-   "period": 12,
-   "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-   "category": "science",
-   "language": "JavaScript",
-   "created_at": "2026-12-13T20:59:22Z",
-   "pushed_at": "2027-01-02T01:05:03Z",
-   "last_commit": "2027-01-01T20:18:04Z",
-   "last_message": "Merge pull request #192 from korczis/feature/family-papers-constellations",
-   "commits": [
-    {
-     "at": "2027-01-01T20:18:04Z",
-     "message": "Merge pull request #192 from korczis/feature/family-papers-constellations",
-     "url": "https://github.com/korczis/waveglass/commit/0078e976e85687f364bde83f8e54569737bf6f11"
-    },
-    {
-     "at": "2027-01-01T18:13:32Z",
-     "message": "merge: main (#190, #191) into the papers for the last 11 digital modes",
-     "url": "https://github.com/korczis/waveglass/commit/323c1138d012ed681efe737a8350d3d565fac207"
-    },
-    {
-     "at": "2027-01-01T17:34:34Z",
-     "message": "Merge pull request #190 from korczis/feature/module-and-decision-pages",
-     "url": "https://github.com/korczis/waveglass/commit/1c3679ef530d1b86f9b1dff2ef72319dac795987"
-    },
-    {
-     "at": "2027-01-01T15:28:29Z",
-     "message": "fix(guides): the papers on grids and turns count what gathers, and say what tells a carrier from a turn",
-     "url": "https://github.com/korczis/waveglass/commit/7c9580fa0be8c012ba8ede3c3649f45e8e68d771"
-    },
-    {
-     "at": "2027-01-01T14:26:21Z",
-     "message": "fix(site): the index in the repository holds no number that moves with every edit",
-     "url": "https://github.com/korczis/waveglass/commit/52272e2dc8b14e9b5191ea6b5e8ee4fae2e5ea30"
-    },
-    {
-     "at": "2027-01-01T13:43:26Z",
-     "message": "merge: bring main into the papers on constellations",
-     "url": "https://github.com/korczis/waveglass/commit/7672085e80d160dab755e942fadeb4ee4fe9e85e"
-    },
-    {
-     "at": "2027-01-01T13:03:56Z",
-     "message": "fix(guides): the papers on steps, turns, grids and rings say what the receiver really did",
-     "url": "https://github.com/korczis/waveglass/commit/7ae0bb0823c1dd4d9280f4d38cce2b8b5edaac42"
-    },
-    {
-     "at": "2027-01-01T12:21:51Z",
-     "message": "Merge pull request #191 from korczis/fix/the-landing-has-no-empty-cards",
-     "url": "https://github.com/korczis/waveglass/commit/d028e53d1e3d54d760646485647417ac390ec4a2"
-    },
-    {
-     "at": "2027-01-01T11:40:43Z",
-     "message": "fix(test): the owner has one word in Czech, and the reader of the built site is named",
-     "url": "https://github.com/korczis/waveglass/commit/2839c6753ba30bcf9eac57b9db6eaf22d62d7076"
-    },
-    {
-     "at": "2027-01-01T11:03:54Z",
-     "message": "feat(guides): papers for the modes on a grid and for the modes on rings",
-     "url": "https://github.com/korczis/waveglass/commit/ef8e2dd2b69dcdbeb5cfcda9abfa9cd522dc9830"
-    },
-    {
-     "at": "2027-01-01T10:30:51Z",
-     "message": "test(site): the landing's long lists are held to their limits on a wide screen",
-     "url": "https://github.com/korczis/waveglass/commit/23242f9109e7a2a05d2d6c97dc5312843ce583f9"
-    },
-    {
-     "at": "2027-01-01T09:52:46Z",
-     "message": "feat(guides): papers for the modes of steps and for tables that turn",
-     "url": "https://github.com/korczis/waveglass/commit/1041f844d384942c978af2e543bc8d6ad06226d0"
-    },
-    {
-     "at": "2027-01-01T09:24:55Z",
-     "message": "feat(site): every module and every decision has its page, and what it says is compared with the record",
-     "url": "https://github.com/korczis/waveglass/commit/f5978ca8debf9745bff8d1d36bddf6925e7b31f7"
-    },
-    {
-     "at": "2027-01-01T08:52:36Z",
-     "message": "fix(site): no card of the landing stands empty beside a long one",
-     "url": "https://github.com/korczis/waveglass/commit/c62f981c8c4b4ad273ea11ee31110e5a4ea74d7c"
-    },
-    {
-     "at": "2027-01-01T08:16:25Z",
-     "message": "Merge pull request #188 from korczis/feature/family-papers",
-     "url": "https://github.com/korczis/waveglass/commit/d6724f18f764f3a6c4b92a306fcb50f5df01e90e"
-    },
-    {
-     "at": "2027-01-01T06:14:31Z",
-     "message": "test(site): the check against copies is run as the command its rule names",
-     "url": "https://github.com/korczis/waveglass/commit/74b25a5a0b9d7df52535e6d9b082394bd0919c83"
-    },
-    {
-     "at": "2027-01-01T06:12:38Z",
-     "message": "Merge pull request #189 from korczis/fix/a-press-is-always-released",
-     "url": "https://github.com/korczis/waveglass/commit/54d1eb0dbc9731f2ece8e37b084231ef4451fb91"
-    },
-    {
-     "at": "2027-01-01T03:31:47Z",
-     "message": "fix(test): the kinds an unknown one is answered with are read from the index, not typed",
-     "url": "https://github.com/korczis/waveglass/commit/0c76f6da015f69fe5f1531690a102066f34ca639"
-    },
-    {
-     "at": "2027-01-01T03:12:29Z",
-     "message": "fix(guides): the owner's 2,500 words stand beside the length of the page, and one per cent off may still be found",
-     "url": "https://github.com/korczis/waveglass/commit/aa2c6c9d077d0d4a19c004bc741edd9343753a51"
-    },
-    {
-     "at": "2027-01-01T03:04:49Z",
-     "message": "fix(e2e): a release that fails costs no later click, and a step that leaves the page unrested is red",
-     "url": "https://github.com/korczis/waveglass/commit/9790ed19600d12743947fb5c599a0699e83ceca9"
-    },
-    {
-     "at": "2027-01-01T02:03:08Z",
-     "message": "test(e2e): the line is moved by the step that needs it moved, and every step leaves the mouse released",
-     "url": "https://github.com/korczis/waveglass/commit/36e2af740f0a341a1872d12272c7b9cf4a0580c7"
-    },
-    {
-     "at": "2027-01-01T01:43:18Z",
-     "message": "merge: origin/main into feature/family-papers, and the second outside review answered",
-     "url": "https://github.com/korczis/waveglass/commit/7a68762915fc4916844ba596480b527c2a52831e"
-    },
-    {
-     "at": "2027-01-01T00:53:07Z",
-     "message": "Merge pull request #187 from korczis/feature/examples-on-the-site",
-     "url": "https://github.com/korczis/waveglass/commit/533e174057d2515bd707442d8fe8b01731b00172"
-    },
-    {
-     "at": "2027-01-01T00:31:30Z",
-     "message": "fix(guides): the papers on symbols say what the receiver does, and the lab takes the nearest place",
-     "url": "https://github.com/korczis/waveglass/commit/e95aaaa1d18468a8f736faf46582cb16de03c40e"
-    },
-    {
-     "at": "2026-12-31T23:37:41Z",
-     "message": "fix(proofs): the headers say what the code does, and a false table beside the true one is refused",
-     "url": "https://github.com/korczis/waveglass/commit/6ec553e712c51474a7ae7c89648fc20ad97c9dad"
-    },
-    {
-     "at": "2026-12-31T23:37:39Z",
-     "message": "merge: main (22a40dfb) into the papers of families",
-     "url": "https://github.com/korczis/waveglass/commit/89007aa6c468d673ffec4b9ef33c91e6b2a55787"
-    },
-    {
-     "at": "2026-12-31T23:31:53Z",
-     "message": "Merge remote-tracking branch 'origin/main' into feature/examples-on-the-site",
-     "url": "https://github.com/korczis/waveglass/commit/d21cfc7aabdc3f654fbf5cc3f4ea3071d5651473"
-    },
-    {
-     "at": "2026-12-31T23:29:57Z",
-     "message": "Merge pull request #186 from korczis/fix/the-axis-names-its-ends",
-     "url": "https://github.com/korczis/waveglass/commit/22a40dfbbf292ed2510afbed3755dbac26892fcb"
-    },
-    {
-     "at": "2026-12-31T23:18:12Z",
-     "message": "Merge remote-tracking branch 'origin/main' into feature/examples-on-the-site",
-     "url": "https://github.com/korczis/waveglass/commit/6ad1ca161919451b048d346783b0a6077b49c0de"
-    },
-    {
-     "at": "2026-12-31T23:13:37Z",
-     "message": "feat(guides): modes that share their mathematics share a paper, and each keeps a message and an exercise of its own",
-     "url": "https://github.com/korczis/waveglass/commit/1f435385704d32714b406c317a8c089e699a76cf"
-    }
-   ],
-   "languages": [
-    {
-     "name": "JavaScript",
-     "share": 61.6
-    },
-    {
-     "name": "Rust",
-     "share": 23.6
-    },
-    {
-     "name": "Lean",
-     "share": 6.7
-    },
-    {
-     "name": "Rhai",
-     "share": 5.5
-    },
-    {
-     "name": "HTML",
-     "share": 1.9
-    },
-    {
-     "name": "CSS",
-     "share": 0.4
-    }
-   ],
-   "readme": "A software-defined radio in your browser: spectrum, waterfall, and a WFM, NFM, AM and SSB receiver with stereo and RDS, shared by every browser, script and agent on your network.",
-   "readme_shared": false,
-   "description_shared": false,
-   "topics": [
-    "echarts",
-    "fm-radio",
-    "hackrf",
-    "mcp",
-    "sdr",
-    "soapysdr",
-    "software-defined-radio",
-    "webaudio"
-   ],
-   "hosts": {
-    "github": "https://github.com/korczis/waveglass"
-   },
-   "site": "https://korczis.github.io/waveglass/",
-   "curated": true,
-   "stars": 0,
-   "supervised": true
-  },
-  {
    "name": "prismatic-majordomus",
    "period": 12,
    "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
    "category": "ai",
    "language": "Rust",
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2027-01-02T00:55:05Z",
+   "pushed_at": "2027-01-02T06:59:25Z",
    "last_commit": "2027-01-01T17:54:58Z",
    "last_message": "test(site): disable paging in the deployment check for #3837",
    "commits": [
@@ -867,219 +1080,6 @@
    "site": "https://majordomus.dev",
    "curated": true,
    "stars": 1,
-   "supervised": true
-  },
-  {
-   "name": "algoglyph",
-   "period": 12,
-   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-   "category": "science",
-   "language": "TypeScript",
-   "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2027-01-02T01:20:04Z",
-   "last_commit": "2027-01-01T15:59:24Z",
-   "last_message": "Merge pull request #228 from korczis/feature/security-evidence-wing",
-   "commits": [
-    {
-     "at": "2027-01-01T15:59:24Z",
-     "message": "Merge pull request #228 from korczis/feature/security-evidence-wing",
-     "url": "https://github.com/korczis/algoglyph/commit/8b4c18f3952c22fc51ab373e1234f8da61abb13e"
-    },
-    {
-     "at": "2027-01-01T12:21:55Z",
-     "message": "Merge pull request #206 from korczis/derive/after-everything",
-     "url": "https://github.com/korczis/algoglyph/commit/19f837d867c2171236c1c242f7d9a7394511cd3b"
-    },
-    {
-     "at": "2027-01-01T06:38:54Z",
-     "message": "fix(page): a long source address wraps in an algorithm's notes",
-     "url": "https://github.com/korczis/algoglyph/commit/49cf7b5b0fce342e44b32c64a38e88e28b2eca3b"
-    },
-    {
-     "at": "2027-01-01T04:15:23Z",
-     "message": "chore(derive): the trunk-owned outputs follow main after #226",
-     "url": "https://github.com/korczis/algoglyph/commit/726be301d0acde64ae94e097caae21dec60f8502"
-    },
-    {
-     "at": "2027-01-01T04:13:29Z",
-     "message": "chore(catalogue): merge origin/main into the security and evidence wing",
-     "url": "https://github.com/korczis/algoglyph/commit/5808a2a90a5c42f76ca839e40740a6f433a34767"
-    },
-    {
-     "at": "2027-01-01T03:57:59Z",
-     "message": "Merge pull request #226 from korczis/integration/ready-packages",
-     "url": "https://github.com/korczis/algoglyph/commit/438de9ba4dabab8ee0630f06cd9cb06dc32de07c"
-    },
-    {
-     "at": "2026-12-31T22:31:15Z",
-     "message": "fix(coverage): every changed line runs in the browser gate",
-     "url": "https://github.com/korczis/algoglyph/commit/cee49640f44f7d8e3bb8c771fb3c385e9c9da270"
-    },
-    {
-     "at": "2026-12-31T18:33:39Z",
-     "message": "feat(catalogue): add a security and evidence wing with 180 planned algorithms",
-     "url": "https://github.com/korczis/algoglyph/commit/7003ea9e283434d1bce2d4f0ea1cd9f25a6ace1b"
-    },
-    {
-     "at": "2026-12-31T15:37:33Z",
-     "message": "fix(gate): every bilingual package is walked in a page of its own",
-     "url": "https://github.com/korczis/algoglyph/commit/7a823968324646802f170866cfab27ddc563c12c"
-    },
-    {
-     "at": "2026-12-31T14:52:58Z",
-     "message": "fix(i18n): rds-block-sync's pages name its new contract",
-     "url": "https://github.com/korczis/algoglyph/commit/cdc4067890429f523152eb8206c170e1046b5dd9"
-    },
-    {
-     "at": "2026-12-31T13:43:49Z",
-     "message": "test(contracts): the walk edit is judged on the example a reader sees",
-     "url": "https://github.com/korczis/algoglyph/commit/86b6a2e8dad9162c693899ea4db0a883cf4d8aad"
-    },
-    {
-     "at": "2026-12-31T13:01:50Z",
-     "message": "fix(contracts): every caption tells which step it shows",
-     "url": "https://github.com/korczis/algoglyph/commit/aab43c0c8f5f3012c3ae9433dea9fcf2ac1690b4"
-    },
-    {
-     "at": "2026-12-31T12:56:37Z",
-     "message": "fix(ide): a text field of the contract panel is taken as it is typed",
-     "url": "https://github.com/korczis/algoglyph/commit/d4b3a68e99c09ea057934650c697840801548090"
-    },
-    {
-     "at": "2026-12-31T12:21:19Z",
-     "message": "fix(ide): the contract panel draws a run with the request it came from",
-     "url": "https://github.com/korczis/algoglyph/commit/e30245f746800288315532d60d2faef2624f9cc7"
-    },
-    {
-     "at": "2026-12-31T03:09:24Z",
-     "message": "fix(runtime): a closure may read the constant it is called on",
-     "url": "https://github.com/korczis/algoglyph/commit/2faab8be1957774920bb4bec92e8efb9b08713f3"
-    },
-    {
-     "at": "2026-12-31T03:04:46Z",
-     "message": "test(inputs): the search for what a plate takes ends where it is answered",
-     "url": "https://github.com/korczis/algoglyph/commit/5a9a4318e6b6bb26758e75f02bcc6a2ab21eb642"
-    },
-    {
-     "at": "2026-12-30T21:01:13Z",
-     "message": "Merge the Mode S replies from main (#192)",
-     "url": "https://github.com/korczis/algoglyph/commit/b9098fac392b9f51581fe35886ec5de41510cc78"
-    },
-    {
-     "at": "2026-12-30T19:28:43Z",
-     "message": "Merge pull request #192 from korczis/feature/dsp-mode-s-replies",
-     "url": "https://github.com/korczis/algoglyph/commit/c6cf9e47bedefd716997eb44f926e6bd4fa50cc8"
-    },
-    {
-     "at": "2026-12-30T18:48:19Z",
-     "message": "fix(runtime): no way of writing a power leads back to the system's own",
-     "url": "https://github.com/korczis/algoglyph/commit/1dd49fb04af83e7fa3de9950be5d8caba9e9688b"
-    },
-    {
-     "at": "2026-12-30T18:19:26Z",
-     "message": "fix(runtime): a script's mathematics gives the same digits on every machine",
-     "url": "https://github.com/korczis/algoglyph/commit/9a6b4d1d21e8e27f91bf1de561c2f5b245a95af8"
-    },
-    {
-     "at": "2026-12-30T17:15:16Z",
-     "message": "fix(signals): three filters give the same digits on every machine",
-     "url": "https://github.com/korczis/algoglyph/commit/154b50402f3440b6599ddb51621ce211e7544f10"
-    },
-    {
-     "at": "2026-12-30T13:55:43Z",
-     "message": "Merge pull request #223 from korczis/docs/weapon-uses-components",
-     "url": "https://github.com/korczis/algoglyph/commit/5d77c0fbdfab10b8b5b168faf73197222cade38c"
-    },
-    {
-     "at": "2026-12-30T12:29:38Z",
-     "message": "Merge remote-tracking branch 'origin/main' into feature/dsp-mode-s-replies",
-     "url": "https://github.com/korczis/algoglyph/commit/30565c20e12f20935a8a79e88b821b264f5874c1"
-    },
-    {
-     "at": "2026-12-30T12:25:45Z",
-     "message": "test(graphs): the shared reference reads the Fibonacci sphere's points by place",
-     "url": "https://github.com/korczis/algoglyph/commit/cf5985e1b28a455397428447d3ac40a9d9f69108"
-    },
-    {
-     "at": "2026-12-30T11:57:26Z",
-     "message": "feat(dsp): a reply is taken only with sure bits, and noise is counted against a bound",
-     "url": "https://github.com/korczis/algoglyph/commit/aefd995d64acc4e81617333ae0849e46bb0803b4"
-    },
-    {
-     "at": "2026-12-30T11:54:41Z",
-     "message": "fix(mcp): the envelope detector's certificate predicts the recursion the script runs",
-     "url": "https://github.com/korczis/algoglyph/commit/a96f01317e0bf800fd3d6f7b98ddd2d1ac70b92e"
-    },
-    {
-     "at": "2026-12-30T11:18:12Z",
-     "message": "fix(signals): every line of five checks is run, and every lie changes the answer",
-     "url": "https://github.com/korczis/algoglyph/commit/fd2d860a5b636d41df8b03cbec9ad651cc091420"
-    },
-    {
-     "at": "2026-12-30T09:56:03Z",
-     "message": "fix(algorithms): the batch passes the folder gate and the Lean debt gate",
-     "url": "https://github.com/korczis/algoglyph/commit/5e8faf5b1963cdffd03869cc34a30fd9cd75e73c"
-    },
-    {
-     "at": "2026-12-30T09:01:03Z",
-     "message": "fix(contracts): three packages show their declared edit on the input it is judged by",
-     "url": "https://github.com/korczis/algoglyph/commit/7bb17eefc6ebdba7ae12fa7157c682d168929b63"
-    },
-    {
-     "at": "2026-12-30T08:39:27Z",
-     "message": "Merge the receivers that get over a bad sample (Refs #224)",
-     "url": "https://github.com/korczis/algoglyph/commit/5eb48dffbaa59ce02794626f4623b03646c4d705"
-    }
-   ],
-   "languages": [
-    {
-     "name": "TypeScript",
-     "share": 55.9
-    },
-    {
-     "name": "Rust",
-     "share": 14
-    },
-    {
-     "name": "JavaScript",
-     "share": 12.6
-    },
-    {
-     "name": "Lean",
-     "share": 11.6
-    },
-    {
-     "name": "Rhai",
-     "share": 4.6
-    },
-    {
-     "name": "HTML",
-     "share": 0.9
-    }
-   ],
-   "readme": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js simulations whose every number is measured from the running state.",
-   "readme_shared": false,
-   "description_shared": false,
-   "topics": [
-    "algorithms",
-    "alpinejs",
-    "creative-coding",
-    "data-visualization",
-    "flowbite",
-    "generative-art",
-    "majordomus",
-    "p5js",
-    "physics-simulation",
-    "tailwindcss",
-    "typescript",
-    "webgl"
-   ],
-   "hosts": {
-    "github": "https://github.com/korczis/algoglyph"
-   },
-   "site": "https://korczis.github.io/algoglyph/",
-   "curated": true,
-   "stars": 0,
    "supervised": true
   },
   {
@@ -19948,7 +19948,7 @@
    "period": null,
    "description": "Node.js Skull",
    "category": "learning",
-   "language": "Makefile",
+   "language": null,
    "created_at": "2014-07-22T04:14:32Z",
    "pushed_at": "2014-08-03T04:09:35Z",
    "last_commit": "2014-08-03T04:09:35Z",
@@ -21931,7 +21931,7 @@
    "period": null,
    "description": "Something just for fun. This is place where I play with new techs...",
    "category": "learning",
-   "language": "Ruby",
+   "language": null,
    "created_at": "2012-01-01T23:48:41Z",
    "pushed_at": "2012-01-02T01:11:36Z",
    "last_commit": "2012-01-02T01:13:21Z",
@@ -22004,14 +22004,39 @@
    "category": "security",
    "language": "Rust",
    "created_at": "2026-12-25T14:14:42Z",
-   "pushed_at": "2027-01-02T01:07:35Z",
-   "last_commit": "2027-01-01T21:42:57Z",
-   "last_message": "Merge pull request #117 from korczis/feature/images",
+   "pushed_at": "2027-01-02T07:48:30Z",
+   "last_commit": "2027-01-02T02:21:36Z",
+   "last_message": "Merge pull request #120 from korczis/feature/jq-runs-locally",
    "commits": [
+    {
+     "at": "2027-01-02T02:21:36Z",
+     "message": "Merge pull request #120 from korczis/feature/jq-runs-locally",
+     "url": "https://github.com/korczis/weaponized/commit/c79b4ba0def54aa677e29f3412d03b92a70ea841"
+    },
+    {
+     "at": "2027-01-02T01:03:49Z",
+     "message": "fix(arsenal): what the gates asked of jq (#107)",
+     "url": "https://github.com/korczis/weaponized/commit/d95bca0b939181a9f456bd4d96e6cde0a7c9ba99"
+    },
+    {
+     "at": "2027-01-01T23:21:49Z",
+     "message": "test(arsenal): an input that opens and cannot be read stops the program (#107)",
+     "url": "https://github.com/korczis/weaponized/commit/a9d193ba76247443c71ebe44dac62d66cf77f913"
+    },
+    {
+     "at": "2027-01-01T22:25:24Z",
+     "message": "merge: main with the images (#107)",
+     "url": "https://github.com/korczis/weaponized/commit/fccbff8594336583b27fdd0815ae60ec056071fc"
+    },
     {
      "at": "2027-01-01T21:42:57Z",
      "message": "Merge pull request #117 from korczis/feature/images",
      "url": "https://github.com/korczis/weaponized/commit/d36703900120cdfee7d33161edf824e1087fc864"
+    },
+    {
+     "at": "2027-01-01T21:21:53Z",
+     "message": "style(arsenal): the tests of a local program as rustfmt writes them (#107)",
+     "url": "https://github.com/korczis/weaponized/commit/84addc06ae34760fc8c1d59861f4f8c8633279ca"
     },
     {
      "at": "2027-01-01T20:34:59Z",
@@ -22024,6 +22049,16 @@
      "url": "https://github.com/korczis/weaponized/commit/4d8d6b2fbbd7ccc72492dbf748f6dd40c6aa09f4"
     },
     {
+     "at": "2027-01-01T19:53:08Z",
+     "message": "merge: main with the joined tools (#107)",
+     "url": "https://github.com/korczis/weaponized/commit/8b5240cb4dc74025d3c07d9f73beb00b7c1180a1"
+    },
+    {
+     "at": "2027-01-01T19:17:12Z",
+     "message": "revert: \"test(site): the registers are counted once the list is drawn\" (#107)",
+     "url": "https://github.com/korczis/weaponized/commit/1eaf3ebe6ed026c5b071e4944d9445fef6560b15"
+    },
+    {
      "at": "2027-01-01T19:01:24Z",
      "message": "merge: main with the registers of a service and the matrix that ends at its mark (#93)",
      "url": "https://github.com/korczis/weaponized/commit/44f94e52344c8e4bb79b6d41cf672727119d73e2"
@@ -22032,6 +22067,11 @@
      "at": "2027-01-01T19:00:38Z",
      "message": "Merge pull request #115 from korczis/feature/remote-tools-are-entries",
      "url": "https://github.com/korczis/weaponized/commit/2d822c555556e4b3801b5c0ebbc30a6d9db33705"
+    },
+    {
+     "at": "2027-01-01T18:40:41Z",
+     "message": "refactor(arsenal): no name reads like a host of somebody's own network (#107)",
+     "url": "https://github.com/korczis/weaponized/commit/3a01192efe2c67bee0ea537603a5ef37eba94c5f"
     },
     {
      "at": "2027-01-01T18:38:24Z",
@@ -22047,6 +22087,31 @@
      "at": "2027-01-01T18:21:50Z",
      "message": "Merge pull request #116 from korczis/feature/tools-have-typed-parameters",
      "url": "https://github.com/korczis/weaponized/commit/41ca566c545a847679bad6f113b371b93aaaac96"
+    },
+    {
+     "at": "2027-01-01T18:12:42Z",
+     "message": "test(site): the registers are counted once the list is drawn (#107)",
+     "url": "https://github.com/korczis/weaponized/commit/df0c31dcf60a5dde96329ddc528656018e99fbd6"
+    },
+    {
+     "at": "2027-01-01T18:12:30Z",
+     "message": "merge: the typed parameters with main (#107)",
+     "url": "https://github.com/korczis/weaponized/commit/5db3ff4879e0be6468cb7350f8053d106c6ca146"
+    },
+    {
+     "at": "2027-01-01T18:12:30Z",
+     "message": "merge: main with the review before marriage (#107)",
+     "url": "https://github.com/korczis/weaponized/commit/d2401029f655a46c9caa2b1c6b064fe7bc53cbaf"
+    },
+    {
+     "at": "2027-01-01T18:11:06Z",
+     "message": "test(audit): a writer waits on the log while it is moved away (#107)",
+     "url": "https://github.com/korczis/weaponized/commit/d5fd18e530729ae1fb645642af0b228db9d6b3c0"
+    },
+    {
+     "at": "2027-01-01T18:06:58Z",
+     "message": "feat(arsenal): jq runs as the first local program, from the command line only (#107)",
+     "url": "https://github.com/korczis/weaponized/commit/854cd5daa345190083e9a8df2106d5f6fda332f0"
     },
     {
      "at": "2027-01-01T17:57:51Z",
@@ -22079,6 +22144,11 @@
      "url": "https://github.com/korczis/weaponized/commit/fe03d839e7f7f933ffd56d3e598b62bece34bf31"
     },
     {
+     "at": "2027-01-01T15:42:04Z",
+     "message": "Merge remote-tracking branch 'origin/main' into feature/jq-runs-locally",
+     "url": "https://github.com/korczis/weaponized/commit/53cd661e66afea231c99e6fc10ae271814682686"
+    },
+    {
      "at": "2027-01-01T15:27:00Z",
      "message": "merge: main with every operation held, and what it asks of the two new ones (#93)",
      "url": "https://github.com/korczis/weaponized/commit/12968ed2783d08a2c9f6e8443e68c2a2d028c2ce"
@@ -22087,86 +22157,16 @@
      "at": "2027-01-01T15:22:24Z",
      "message": "fix(gates): the matrix of features ends where its mark ends",
      "url": "https://github.com/korczis/weaponized/commit/737cdedc23ac6fdef3547b003b1c0d204f4e9dbd"
-    },
-    {
-     "at": "2027-01-01T15:10:41Z",
-     "message": "test(arsenal): a plan leads to the reader of its tool (#107)",
-     "url": "https://github.com/korczis/weaponized/commit/a900104b97a21abf2a57da0ec1e66a5fa2547472"
-    },
-    {
-     "at": "2027-01-01T14:12:22Z",
-     "message": "merge: main with what holds every operation (#108)",
-     "url": "https://github.com/korczis/weaponized/commit/6608d61a8d044c9fd6d3c4a6d3b345c406bb1472"
-    },
-    {
-     "at": "2027-01-01T14:11:23Z",
-     "message": "test(cases): every line of taking over and copying runs in a test (#93)",
-     "url": "https://github.com/korczis/weaponized/commit/66f7bada71eae0037d303e4762a761542771b0bf"
-    },
-    {
-     "at": "2027-01-01T13:35:31Z",
-     "message": "Merge pull request #108 from korczis/feature/every-operation-held",
-     "url": "https://github.com/korczis/weaponized/commit/c584cfe8b39cfcc785931e033ba76fd6e703d92f"
-    },
-    {
-     "at": "2027-01-01T13:30:25Z",
-     "message": "merge: main with #109, and the decision on joined tools is ADR 0026 (#92)",
-     "url": "https://github.com/korczis/weaponized/commit/8c47c9acd8d0a1fd906348dcd03d44e1baadad93"
-    },
-    {
-     "at": "2027-01-01T13:26:51Z",
-     "message": "fix(site): a service with its registers is written without a failure that cannot happen",
-     "url": "https://github.com/korczis/weaponized/commit/36a053ddfe8048ca958a5071321b5a3be6691592"
-    },
-    {
-     "at": "2027-01-01T13:23:20Z",
-     "message": "merge: main with the registration of weapon for agents (#109)",
-     "url": "https://github.com/korczis/weaponized/commit/8cfc021f6bbd49de96701f0204835cc595e3aa01"
-    },
-    {
-     "at": "2027-01-01T13:05:14Z",
-     "message": "feat(arsenal): each tool has typed parameters and a reader of its own (#107)",
-     "url": "https://github.com/korczis/weaponized/commit/20406186c4b07130a8e1e5ae07e0b91bc5adedc5"
-    },
-    {
-     "at": "2027-01-01T12:39:12Z",
-     "message": "merge: every operation is held by its tests, its benchmark and its proofs (#105, #84)",
-     "url": "https://github.com/korczis/weaponized/commit/4c5fb6465c88d07d9a4fe9b2a55486693498b6de"
-    },
-    {
-     "at": "2027-01-01T12:23:54Z",
-     "message": "Merge remote-tracking branch 'origin/main' into feature/every-operation-held",
-     "url": "https://github.com/korczis/weaponized/commit/8be2a769a336837ecc32b588613a811d2fcac0be"
-    },
-    {
-     "at": "2027-01-01T12:21:57Z",
-     "message": "Merge pull request #109 from korczis/feature/agents-find-weapon",
-     "url": "https://github.com/korczis/weaponized/commit/02df3a5da83f1c3d24d117ad70d5b1b93090e6c5"
-    },
-    {
-     "at": "2027-01-01T11:35:46Z",
-     "message": "feat(cases): a review before marriage, with the registers it asks",
-     "url": "https://github.com/korczis/weaponized/commit/e40380dc23882d30b5d6aff4643a6f6eb7285377"
-    },
-    {
-     "at": "2027-01-01T11:32:54Z",
-     "message": "fix(federation): the guide to the first scan approves the scanner's tools, and the console reads on (#92)",
-     "url": "https://github.com/korczis/weaponized/commit/7e1c8ab2438a0a22515032fb4658a9b8222cdf30"
-    },
-    {
-     "at": "2027-01-01T11:22:08Z",
-     "message": "docs(experiments): a catalog holds six more lines",
-     "url": "https://github.com/korczis/weaponized/commit/7b4b5a8332a34637ed645b3dbe4165a10058f6ef"
     }
    ],
    "languages": [
     {
      "name": "Rust",
-     "share": 57.2
+     "share": 57.6
     },
     {
      "name": "JavaScript",
-     "share": 37.8
+     "share": 37.5
     },
     {
      "name": "Lean",

@@ -19,7 +19,7 @@ limits = "The syntax comes from Prolog and is unusual. Text is weakly supported,
 aliases = ["OTP", "ETS", "Erlang/OTP", "Erlang NIF", "DETS"]
 reference = { title = "erlang.org", url = "https://www.erlang.org/" }
 pages = ["projects/learning.md", "work/distance-calculator.md", "work/edna.md", "work/el-magico-cache.md", "work/hydra.md", "work/job-processor.md", "work/maze.md", "work/microcrawler-elixir.md", "work/rustler-mix.md", "work/rustler-test.md", "work/simple-geocoder.md", "work/skull-erlang.md"]
-related = ["repository", "commit", "elixir", "open-source", "shell", "makefile", "dockerfile", "gitlab-ci"]
+related = ["repository", "commit", "elixir", "open-source", "shell", "dockerfile", "gitlab-ci", "javascript"]
 og_title = "Erlang: what it is, and its use in 11 projects"
 og_description = "A language and runtime from telecoms, designed for systems that must keep running while parts of them fail. Appears beside Repository, Commit and Elixir."
 og_image = "og/glossary-erlang.png"

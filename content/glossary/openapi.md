@@ -18,8 +18,8 @@ how = "One YAML or JSON file lists addresses, methods, parameters and the shape 
 limits = "A description written by hand drifts away from the code, so it is better derived from it or tested against it. It says what a call looks like, not the order in which calls make sense. Streaming interfaces fit it poorly."
 aliases = ["Swagger"]
 reference = { title = "OpenAPI Specification", url = "https://spec.openapis.org/oas/latest.html" }
-pages = ["blog/every-flag-of-masscan-typed.md", "interfaces.md", "projects/security.md", "services/compliance-screening.md", "skills/geospatial-analysis.md", "skills/llm-agents.md", "skills/registry-intelligence.md", "work/crisis-map.md", "work/data-atlas.md", "work/masscan.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md", "work/waveglass.md", "work/weaponized.md", "work/znojemska-trzni-ochrana.md"]
-related = ["mcp", "github-pages", "html", "javascript", "alpine-js", "flowbite-pro", "github-actions", "playwright"]
+pages = ["blog/every-flag-of-masscan-typed.md", "interfaces.md", "projects/security.md", "services/compliance-screening.md", "skills/geospatial-analysis.md", "skills/registry-intelligence.md", "work/crisis-map.md", "work/data-atlas.md", "work/masscan.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md", "work/waveglass.md", "work/weaponized.md", "work/znojemska-trzni-ochrana.md"]
+related = ["mcp", "github-pages", "html", "javascript", "alpine-js", "flowbite-pro", "repository", "commit"]
 og_title = "OpenAPI: what it is, and its use in 9 projects"
 og_description = "A standard, language-neutral description of an HTTP interface: its paths, operations and data, readable by people and tools such as Swagger UI."
 og_image = "og/glossary-openapi.png"

@@ -13,7 +13,7 @@ skill = "llm-agents"
 og_title = "Agenti s LLM: dovednosti"
 og_image = "og/cs-skill-llm-agents.png"
 schema = "skill"
-terms = ["skill", "ai-agent", "alpine-js", "flowbite-pro", "github-actions", "javascript", "github-pages", "playwright", "html", "tailwind-css", "mcp", "openapi"]
+terms = ["skill", "ai-agent", "alpine-js", "flowbite-pro", "github-actions", "javascript", "github-pages", "playwright", "tailwind-css", "html", "mcp", "rust"]
 keywords = ["Agenti s LLM", "Podpora rozhodování a AI agenti pro analytiky", "Řízený vývoj softwaru s AI", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -31,7 +31,7 @@ Pojem, na kterém stojí: [AI agent](@/glossary/ai-agent.cs.md).
 
 Služby, které z ní čerpají: [Podpora rozhodování a AI agenti pro analytiky](@/services/decision-support-ai.cs.md) a [Řízený vývoj softwaru s AI](@/services/ai-engineering-governance.cs.md).
 
-Praktikovaná s: [Alpine.js](@/glossary/alpine-js.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [JavaScript](@/glossary/javascript.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md), [Playwright](@/glossary/playwright.cs.md), [HTML](@/glossary/html.cs.md) a [Tailwind CSS](@/glossary/tailwind-css.cs.md).
+Praktikovaná s: [Alpine.js](@/glossary/alpine-js.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [JavaScript](@/glossary/javascript.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md), [Playwright](@/glossary/playwright.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md) a [HTML](@/glossary/html.cs.md).
 
 Veřejná práce, jejíž vlastní slova ji dokládají: [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus), [masscan](https://github.com/korczis/masscan), [weaponized](https://github.com/korczis/weaponized) a [osint-case-ratcliffe-moscow-2026](https://github.com/korczis/osint-case-ratcliffe-moscow-2026).
 

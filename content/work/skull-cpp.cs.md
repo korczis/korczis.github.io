@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/skull-cpp) a [GitLab](https://gitlab.com/korczis/skull-cpp).
 
-Související práce v kategorii [Učení a experimenty](@/projects/learning.cs.md): [happ](@/work/happ.cs.md) (2021), [skull-emscripten](@/work/skull-emscripten.cs.md) (2014), [skull-nodejs](@/work/skull-nodejs.cs.md) (2014) a [grache-test](@/work/grache-test.cs.md) (2015).
+Související práce v kategorii [Učení a experimenty](@/projects/learning.cs.md): [happ](@/work/happ.cs.md) (2021), [skull-emscripten](@/work/skull-emscripten.cs.md) (2014), [grache-test](@/work/grache-test.cs.md) (2015) a [node-proxy-upload](@/work/node-proxy-upload.cs.md) (2016).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [skull](@/work/skull.cs.md), [skull-c](@/work/skull-c.cs.md) a [skull-rust](@/work/skull-rust.cs.md).
 

@@ -18,8 +18,8 @@ how = "Jeden soubor YAML nebo JSON vypíše adresy, metody, parametry a tvar ka�
 limits = "Ručně psaný popis se od kódu vzdálí, takže je lepší ho z kódu odvodit nebo proti němu testovat. Říká, jak volání vypadá, ne v jakém pořadí volání dávají smysl. Proudová rozhraní popisuje špatně."
 aliases = ["Swagger"]
 reference = { title = "OpenAPI Specification", url = "https://spec.openapis.org/oas/latest.html" }
-pages = ["blog/every-flag-of-masscan-typed.cs.md", "interfaces.cs.md", "projects/security.cs.md", "services/compliance-screening.cs.md", "skills/geospatial-analysis.cs.md", "skills/llm-agents.cs.md", "skills/registry-intelligence.cs.md", "work/crisis-map.cs.md", "work/data-atlas.cs.md", "work/masscan.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/sig.cs.md", "work/waveglass.cs.md", "work/weaponized.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
-related = ["mcp", "github-pages", "html", "javascript", "alpine-js", "flowbite-pro", "github-actions", "playwright"]
+pages = ["blog/every-flag-of-masscan-typed.cs.md", "interfaces.cs.md", "projects/security.cs.md", "services/compliance-screening.cs.md", "skills/geospatial-analysis.cs.md", "skills/registry-intelligence.cs.md", "work/crisis-map.cs.md", "work/data-atlas.cs.md", "work/masscan.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/sig.cs.md", "work/waveglass.cs.md", "work/weaponized.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
+related = ["mcp", "github-pages", "html", "javascript", "alpine-js", "flowbite-pro", "repository", "commit"]
 og_title = "OpenAPI: co to je a použití v 9 projektech"
 og_description = "Standardní, na jazyce nezávislý popis HTTP rozhraní: jeho cest, operací a dat, čitelný pro lidi i nástroje jako Swagger UI. Objevuje se vedle: MCP."
 og_image = "og/cs-glossary-openapi.png"

@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/skull-ruby) a [GitLab](https://gitlab.com/korczis/skull-ruby).
 
-Související práce v kategorii [Učení a experimenty](@/projects/learning.cs.md): [skull](@/work/skull.cs.md) (2014), [grache-test](@/work/grache-test.cs.md) (2015), [sandbox](@/work/sandbox.cs.md) (2012) a [skull-nodejs](@/work/skull-nodejs.cs.md) (2014).
+Související práce v kategorii [Učení a experimenty](@/projects/learning.cs.md): [skull](@/work/skull.cs.md) (2014), [grache-test](@/work/grache-test.cs.md) (2015), [skull-nodejs](@/work/skull-nodejs.cs.md) (2014) a [skull-haskell](@/work/skull-haskell.cs.md) (2014).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algorithms-ruby](@/work/algorithms-ruby.cs.md), [codecademy](@/work/codecademy.cs.md), [skull](@/work/skull.cs.md), [skull-c](@/work/skull-c.cs.md), [skull-cpp](@/work/skull-cpp.cs.md), [skull-haskell](@/work/skull-haskell.cs.md), [skull-java](@/work/skull-java.cs.md) a [skull-nodejs](@/work/skull-nodejs.cs.md).
 

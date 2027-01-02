@@ -1592,7 +1592,7 @@
    "terms": 0,
    "others": 0,
    "newest": {
-    "file": "work/grand-finale.md",
+    "file": "work/algoglyph.md",
     "day": "2027-01-02"
    },
    "with": [
@@ -1872,7 +1872,7 @@
    "others": 0,
    "newest": {
     "file": "work/waveglass.md",
-    "day": "2027-01-01"
+    "day": "2027-01-02"
    },
    "with": [
     {
@@ -1915,10 +1915,6 @@
    },
    "with": [
     {
-     "name": "Ruby",
-     "pages": 4
-    },
-    {
      "name": "Shell",
      "pages": 4
     },
@@ -1931,8 +1927,8 @@
      "pages": 3
     },
     {
-     "name": "Makefile",
-     "pages": 2
+     "name": "Ruby",
+     "pages": 3
     },
     {
      "name": "Rust",
@@ -1959,6 +1955,10 @@
      "pages": 1
     },
     {
+     "name": "Makefile",
+     "pages": 1
+    },
+    {
      "name": "Objective-C",
      "pages": 1
     }
@@ -1971,7 +1971,7 @@
     "shell",
     "elixir",
     "javascript",
-    "makefile"
+    "ruby"
    ]
   },
   "Libraries": {
@@ -2197,8 +2197,8 @@
    ]
   },
   "Makefile": {
-   "pages": 9,
-   "projects": 9,
+   "pages": 8,
+   "projects": 8,
    "posts": 0,
    "terms": 0,
    "others": 0,
@@ -2228,15 +2228,15 @@
      "pages": 2
     },
     {
-     "name": "Learning and experiments",
-     "pages": 2
-    },
-    {
      "name": "CMake",
      "pages": 1
     },
     {
      "name": "Dockerfile",
+     "pages": 1
+    },
+    {
+     "name": "Learning and experiments",
      "pages": 1
     },
     {
@@ -2426,7 +2426,7 @@
    "others": 1,
    "newest": {
     "file": "projects/web.md",
-    "day": "2027-01-01"
+    "day": "2027-01-02"
    },
    "with": [
     {
@@ -3086,8 +3086,8 @@
    ]
   },
   "Ruby": {
-   "pages": 23,
-   "projects": 23,
+   "pages": 22,
+   "projects": 22,
    "posts": 0,
    "terms": 0,
    "others": 0,
@@ -3109,11 +3109,11 @@
      "pages": 7
     },
     {
-     "name": "Learning and experiments",
-     "pages": 4
+     "name": "HTML",
+     "pages": 3
     },
     {
-     "name": "HTML",
+     "name": "Learning and experiments",
      "pages": 3
     },
     {
@@ -3159,7 +3159,7 @@
    "terms": 0,
    "others": 0,
    "newest": {
-    "file": "work/grand-finale.md",
+    "file": "work/algoglyph.md",
     "day": "2027-01-02"
    },
    "with": [
@@ -4144,7 +4144,7 @@
    "others": 0,
    "newest": {
     "file": "work/algoglyph.md",
-    "day": "2027-01-01"
+    "day": "2027-01-02"
    },
    "with": [
     {
@@ -4211,7 +4211,7 @@
    "others": 1,
    "newest": {
     "file": "projects/web.md",
-    "day": "2027-01-01"
+    "day": "2027-01-02"
    },
    "with": [
     {
@@ -4250,7 +4250,7 @@
    "others": 1,
    "newest": {
     "file": "projects/web.md",
-    "day": "2027-01-01"
+    "day": "2027-01-02"
    },
    "with": [
     {
@@ -4960,7 +4960,7 @@
    "others": 1,
    "newest": {
     "file": "projects/web.md",
-    "day": "2027-01-01"
+    "day": "2027-01-02"
    },
    "with": [
     {
@@ -4999,7 +4999,7 @@
    "others": 1,
    "newest": {
     "file": "projects/web.md",
-    "day": "2027-01-01"
+    "day": "2027-01-02"
    },
    "with": [
     {
@@ -6944,7 +6944,7 @@
    "terms": 0,
    "others": 0,
    "newest": {
-    "file": "work/grand-finale.cs.md",
+    "file": "work/algoglyph.cs.md",
     "day": "2027-01-02"
    },
    "with": [
@@ -7208,7 +7208,7 @@
    "others": 0,
    "newest": {
     "file": "work/waveglass.cs.md",
-    "day": "2027-01-01"
+    "day": "2027-01-02"
    },
    "with": [
     {
@@ -7371,8 +7371,8 @@
    ]
   },
   "Makefile": {
-   "pages": 9,
-   "projects": 9,
+   "pages": 8,
+   "projects": 8,
    "posts": 0,
    "terms": 0,
    "others": 0,
@@ -7402,10 +7402,6 @@
      "pages": 2
     },
     {
-     "name": "Učení a experimenty",
-     "pages": 2
-    },
-    {
      "name": "CMake",
      "pages": 1
     },
@@ -7415,6 +7411,10 @@
     },
     {
      "name": "Python",
+     "pages": 1
+    },
+    {
+     "name": "Učení a experimenty",
      "pages": 1
     }
    ],
@@ -7611,7 +7611,7 @@
    "others": 1,
    "newest": {
     "file": "projects/web.cs.md",
-    "day": "2027-01-01"
+    "day": "2027-01-02"
    },
    "with": [
     {
@@ -8422,8 +8422,8 @@
    ]
   },
   "Ruby": {
-   "pages": 23,
-   "projects": 23,
+   "pages": 22,
+   "projects": 22,
    "posts": 0,
    "terms": 0,
    "others": 0,
@@ -8445,11 +8445,11 @@
      "pages": 7
     },
     {
-     "name": "Učení a experimenty",
-     "pages": 4
+     "name": "HTML",
+     "pages": 3
     },
     {
-     "name": "HTML",
+     "name": "Učení a experimenty",
      "pages": 3
     },
     {
@@ -8495,7 +8495,7 @@
    "terms": 0,
    "others": 0,
    "newest": {
-    "file": "work/grand-finale.cs.md",
+    "file": "work/algoglyph.cs.md",
     "day": "2027-01-02"
    },
    "with": [
@@ -9356,7 +9356,7 @@
    "others": 0,
    "newest": {
     "file": "work/algoglyph.cs.md",
-    "day": "2027-01-01"
+    "day": "2027-01-02"
    },
    "with": [
     {
@@ -9423,7 +9423,7 @@
    "others": 1,
    "newest": {
     "file": "projects/web.cs.md",
-    "day": "2027-01-01"
+    "day": "2027-01-02"
    },
    "with": [
     {
@@ -9466,10 +9466,6 @@
    },
    "with": [
     {
-     "name": "Ruby",
-     "pages": 4
-    },
-    {
      "name": "Shell",
      "pages": 4
     },
@@ -9482,8 +9478,8 @@
      "pages": 3
     },
     {
-     "name": "Makefile",
-     "pages": 2
+     "name": "Ruby",
+     "pages": 3
     },
     {
      "name": "Rust",
@@ -9510,6 +9506,10 @@
      "pages": 1
     },
     {
+     "name": "Makefile",
+     "pages": 1
+    },
+    {
      "name": "Objective-C",
      "pages": 1
     }
@@ -9522,7 +9522,7 @@
     "shell",
     "elixir",
     "javascript",
-    "makefile"
+    "ruby"
    ]
   },
   "Věda a vizualizace": {
@@ -9604,7 +9604,7 @@
    "others": 1,
    "newest": {
     "file": "projects/web.cs.md",
-    "day": "2027-01-01"
+    "day": "2027-01-02"
    },
    "with": [
     {
@@ -10385,7 +10385,7 @@
    "others": 1,
    "newest": {
     "file": "projects/web.cs.md",
-    "day": "2027-01-01"
+    "day": "2027-01-02"
    },
    "with": [
     {
@@ -10424,7 +10424,7 @@
    "others": 1,
    "newest": {
     "file": "projects/web.cs.md",
-    "day": "2027-01-01"
+    "day": "2027-01-02"
    },
    "with": [
     {
