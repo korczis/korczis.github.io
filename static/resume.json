@@ -121,8 +121,8 @@
    "url": "https://korczis.github.io/glossary/javascript/",
    "keywords": [
     "waveglass",
-    "homenet-public",
-    "korczis.github.io"
+    "korczis.github.io",
+    "homenet-public"
    ]
   },
   {
@@ -210,8 +210,8 @@
    "name": "TypeScript",
    "url": "https://korczis.github.io/glossary/typescript/",
    "keywords": [
-    "prismatic-boxer",
     "algoglyph",
+    "prismatic-boxer",
     "dispatcher"
    ]
   },
@@ -772,6 +772,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2027-01-01T20:16:13Z"
+  "lastModified": "2027-01-02T01:29:35Z"
  }
 }

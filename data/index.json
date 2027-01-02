@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-index/v1",
- "generated_at": "2027-01-01T20:16:13Z",
+ "generated_at": "2027-01-02T01:29:35Z",
  "rule": "original = the owner wrote at least half of the listed commits; a fork is listed only when the catalogue names its upstream, judged by the commits it adds; other forks and mirrors are counted, not listed",
  "counts": {
   "github": 462,
@@ -18,7 +18,7 @@
  "dropped": [],
  "supervision": {
   "marker": ".ai/manifest.yaml",
-  "measured_at": "2027-01-01T20:16:13Z",
+  "measured_at": "2027-01-02T01:29:35Z",
   "kept": 0
  },
  "all_repos": [
@@ -60,7 +60,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2027-01-01T15:59:25Z",
+   "pushed_at": "2027-01-02T01:20:04Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -1342,7 +1342,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2027-01-01T19:36:39Z",
+   "pushed_at": "2027-01-02T00:55:14Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -1687,7 +1687,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2027-01-01T11:47:46Z",
+   "pushed_at": "2027-01-01T20:25:51Z",
    "archived": false,
    "share": 0.86,
    "hosts": {
@@ -2577,7 +2577,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2027-01-01T19:24:22Z",
+   "pushed_at": "2027-01-02T00:55:05Z",
    "archived": false,
    "share": 0.98,
    "hosts": {
@@ -3581,7 +3581,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-13T20:59:22Z",
-   "pushed_at": "2027-01-01T20:00:53Z",
+   "pushed_at": "2027-01-02T01:05:03Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -3608,7 +3608,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-25T14:14:42Z",
-   "pushed_at": "2027-01-01T19:56:32Z",
+   "pushed_at": "2027-01-02T01:07:35Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -4577,8 +4577,8 @@
   "science": 14,
   "security": 9,
   "ai": 6,
-  "systems": 18,
   "web": 16,
+  "systems": 18,
   "media": 8,
   "tools": 61,
   "data": 49,
@@ -4605,17 +4605,17 @@
    "top_language": "Rust",
    "since": "2025"
   },
-  "systems": {
-   "repos": 18,
-   "sites": 2,
-   "top_language": "Shell",
-   "since": "2013"
-  },
   "web": {
    "repos": 16,
    "sites": 2,
    "top_language": "JavaScript",
    "since": "2014"
+  },
+  "systems": {
+   "repos": 18,
+   "sites": 2,
+   "top_language": "Shell",
+   "since": "2013"
   },
   "media": {
    "repos": 8,
@@ -4851,9 +4851,9 @@
    "Dockerfile": 1
   },
   "2026": {
+   "TypeScript": 2,
    "JavaScript": 9,
    "Rust": 4,
-   "TypeScript": 2,
    "Python": 3,
    "HTML": 2,
    "Elixir": 3,
@@ -4871,12 +4871,12 @@
       "url": "https://github.com/korczis/waveglass"
      },
      {
-      "name": "homenet-public",
-      "url": "https://github.com/korczis/homenet-public"
-     },
-     {
       "name": "korczis.github.io",
       "url": "https://github.com/korczis/korczis.github.io"
+     },
+     {
+      "name": "homenet-public",
+      "url": "https://github.com/korczis/homenet-public"
      }
     ]
    },
@@ -5047,12 +5047,12 @@
     "repos": 4,
     "evidence": [
      {
-      "name": "prismatic-boxer",
-      "url": "https://github.com/korczis/prismatic-boxer"
-     },
-     {
       "name": "algoglyph",
       "url": "https://github.com/korczis/algoglyph"
+     },
+     {
+      "name": "prismatic-boxer",
+      "url": "https://github.com/korczis/prismatic-boxer"
      },
      {
       "name": "dispatcher",
@@ -5609,11 +5609,11 @@
  "recent": {
   "size": 100,
   "from": "2018-04-12T23:39:44Z",
-  "to": "2027-01-01T20:00:53Z",
+  "to": "2027-01-02T01:20:04Z",
   "mix": {
    "science": {
-    "JavaScript": 3,
     "TypeScript": 2,
+    "JavaScript": 3,
     "Elixir": 1
    },
    "security": {
@@ -5626,17 +5626,17 @@
     "Elixir": 1,
     "Unspecified": 2
    },
-   "systems": {
-    "JavaScript": 1,
-    "Dockerfile": 3,
-    "Shell": 5,
-    "Unspecified": 2
-   },
    "web": {
     "JavaScript": 3,
     "CSS": 3,
     "HTML": 2,
     "Elixir": 1
+   },
+   "systems": {
+    "JavaScript": 1,
+    "Dockerfile": 3,
+    "Shell": 5,
+    "Unspecified": 2
    },
    "media": {
     "JavaScript": 2,
@@ -5678,6 +5678,37 @@
  },
  "repos": [
   {
+   "name": "algoglyph",
+   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+   "language": "TypeScript",
+   "topics": [
+    "algorithms",
+    "alpinejs",
+    "creative-coding",
+    "data-visualization",
+    "flowbite",
+    "generative-art",
+    "majordomus",
+    "p5js",
+    "physics-simulation",
+    "tailwindcss",
+    "typescript",
+    "webgl"
+   ],
+   "stars": 0,
+   "created_at": "2026-11-11T18:09:38Z",
+   "pushed_at": "2027-01-02T01:20:04Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/algoglyph"
+   },
+   "site": "https://korczis.github.io/algoglyph/",
+   "supervised": true,
+   "category": "science",
+   "curated": true
+  },
+  {
    "name": "waveglass",
    "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
    "language": "JavaScript",
@@ -5693,7 +5724,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-13T20:59:22Z",
-   "pushed_at": "2027-01-01T20:00:53Z",
+   "pushed_at": "2027-01-02T01:05:03Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -5716,7 +5747,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2027-01-01T19:36:39Z",
+   "pushed_at": "2027-01-02T00:55:14Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -5754,7 +5785,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2027-01-01T19:24:22Z",
+   "pushed_at": "2027-01-02T00:55:05Z",
    "archived": false,
    "share": 0.98,
    "hosts": {
@@ -5764,6 +5795,39 @@
    "supervised": true,
    "category": "ai",
    "curated": true
+  },
+  {
+   "name": "korczis.github.io",
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "language": "JavaScript",
+   "topics": [
+    "accessibility",
+    "ai-agents",
+    "alpinejs",
+    "chartjs",
+    "cytoscape",
+    "echarts",
+    "flowbite",
+    "github-pages",
+    "majordomus",
+    "p5js",
+    "personal-website",
+    "portfolio",
+    "tailwindcss",
+    "zola"
+   ],
+   "stars": 0,
+   "created_at": "2024-12-24T16:48:15Z",
+   "pushed_at": "2027-01-01T20:25:51Z",
+   "archived": false,
+   "share": 0.86,
+   "hosts": {
+    "github": "https://github.com/korczis/korczis.github.io"
+   },
+   "site": null,
+   "supervised": true,
+   "category": "web",
+   "curated": false
   },
   {
    "name": "prismatic-boxer",
@@ -5791,37 +5855,6 @@
    "curated": true
   },
   {
-   "name": "algoglyph",
-   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-   "language": "TypeScript",
-   "topics": [
-    "algorithms",
-    "alpinejs",
-    "creative-coding",
-    "data-visualization",
-    "flowbite",
-    "generative-art",
-    "majordomus",
-    "p5js",
-    "physics-simulation",
-    "tailwindcss",
-    "typescript",
-    "webgl"
-   ],
-   "stars": 0,
-   "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2027-01-01T15:59:25Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/algoglyph"
-   },
-   "site": "https://korczis.github.io/algoglyph/",
-   "supervised": true,
-   "category": "science",
-   "curated": true
-  },
-  {
    "name": "homenet-public",
    "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
    "language": "JavaScript",
@@ -5838,39 +5871,6 @@
    "supervised": false,
    "category": "systems",
    "curated": true
-  },
-  {
-   "name": "korczis.github.io",
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "language": "JavaScript",
-   "topics": [
-    "accessibility",
-    "ai-agents",
-    "alpinejs",
-    "chartjs",
-    "cytoscape",
-    "echarts",
-    "flowbite",
-    "github-pages",
-    "majordomus",
-    "p5js",
-    "personal-website",
-    "portfolio",
-    "tailwindcss",
-    "zola"
-   ],
-   "stars": 0,
-   "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2027-01-01T11:47:46Z",
-   "archived": false,
-   "share": 0.86,
-   "hosts": {
-    "github": "https://github.com/korczis/korczis.github.io"
-   },
-   "site": null,
-   "supervised": true,
-   "category": "web",
-   "curated": false
   },
   {
    "name": "nette-benchmark",
@@ -9702,7 +9702,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-25T14:14:42Z",
-   "pushed_at": "2027-01-01T19:56:32Z",
+   "pushed_at": "2027-01-02T01:07:35Z",
    "archived": false,
    "share": 1,
    "hosts": {

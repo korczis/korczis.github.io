@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2027-01-01T20:10:19Z",
-  "index": "2027-01-01T20:16:13Z"
+  "snapshot": "2027-01-02T01:23:42Z",
+  "index": "2027-01-02T01:29:35Z"
  },
  "pages": [
   {
@@ -7288,11 +7288,11 @@
     "Tomáš Korčák: projekty",
     "korczis",
     "grand-finale",
+    "korczis.github.io",
     "waveglass",
+    "prismatic-majordomus",
     "algoglyph",
     "homenet-public",
-    "korczis.github.io",
-    "prismatic-majordomus",
     "nette-benchmark",
     "prismatic-boxer"
    ]
@@ -17098,11 +17098,11 @@
     "Tomas Korcak projects",
     "korczis",
     "grand-finale",
+    "korczis.github.io",
     "waveglass",
+    "prismatic-majordomus",
     "algoglyph",
     "homenet-public",
-    "korczis.github.io",
-    "prismatic-majordomus",
     "nette-benchmark",
     "prismatic-boxer"
    ]
@@ -21742,6 +21742,27 @@
  ],
  "repositories": [
   {
+   "name": "algoglyph",
+   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+   "language": "TypeScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/algoglyph/",
+   "pages": {
+    "en": "https://korczis.github.io/work/algoglyph/",
+    "cs": "https://korczis.github.io/cs/work/algoglyph/"
+   },
+   "github": "https://github.com/korczis/algoglyph",
+   "gitlab": null,
+   "site": "https://korczis.github.io/algoglyph/",
+   "created": "2026-11-11T18:09:38Z",
+   "active": "2027-01-02T01:20:04Z",
+   "last_commit": "2027-01-01T15:59:24Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
    "name": "waveglass",
    "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
    "language": "JavaScript",
@@ -21755,8 +21776,8 @@
    "gitlab": null,
    "site": "https://korczis.github.io/waveglass/",
    "created": "2026-12-13T20:59:22Z",
-   "active": "2027-01-01T20:00:53Z",
-   "last_commit": "2027-01-01T17:34:34Z",
+   "active": "2027-01-02T01:05:03Z",
+   "last_commit": "2027-01-01T20:18:04Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -21776,8 +21797,8 @@
    "gitlab": null,
    "site": "https://ifever.dev/en/",
    "created": "2026-12-17T21:40:03Z",
-   "active": "2027-01-01T19:36:39Z",
-   "last_commit": "2027-01-01T19:17:13Z",
+   "active": "2027-01-02T00:55:14Z",
+   "last_commit": "2027-01-02T00:20:24Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -21797,11 +21818,32 @@
    "gitlab": null,
    "site": "https://majordomus.dev",
    "created": "2026-09-03T20:24:57Z",
-   "active": "2027-01-01T19:24:22Z",
-   "last_commit": "2027-01-01T00:36:16Z",
+   "active": "2027-01-02T00:55:05Z",
+   "last_commit": "2027-01-01T17:54:58Z",
    "period": 12,
    "archive": false,
    "stars": 1,
+   "supervised": true
+  },
+  {
+   "name": "korczis.github.io",
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "language": "JavaScript",
+   "category": "web",
+   "page": "https://korczis.github.io/work/korczis-github-io/",
+   "pages": {
+    "en": "https://korczis.github.io/work/korczis-github-io/",
+    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
+   },
+   "github": "https://github.com/korczis/korczis.github.io",
+   "gitlab": null,
+   "site": null,
+   "created": "2024-12-24T16:48:15Z",
+   "active": "2027-01-01T20:25:51Z",
+   "last_commit": "2027-01-01T20:21:23Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
    "supervised": true
   },
   {
@@ -21826,27 +21868,6 @@
    "supervised": true
   },
   {
-   "name": "algoglyph",
-   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-   "language": "TypeScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/algoglyph/",
-   "pages": {
-    "en": "https://korczis.github.io/work/algoglyph/",
-    "cs": "https://korczis.github.io/cs/work/algoglyph/"
-   },
-   "github": "https://github.com/korczis/algoglyph",
-   "gitlab": null,
-   "site": "https://korczis.github.io/algoglyph/",
-   "created": "2026-11-11T18:09:38Z",
-   "active": "2027-01-01T15:59:25Z",
-   "last_commit": "2027-01-01T15:59:24Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
    "name": "homenet-public",
    "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
    "language": "JavaScript",
@@ -21866,27 +21887,6 @@
    "archive": false,
    "stars": 0,
    "supervised": false
-  },
-  {
-   "name": "korczis.github.io",
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "language": "JavaScript",
-   "category": "web",
-   "page": "https://korczis.github.io/work/korczis-github-io/",
-   "pages": {
-    "en": "https://korczis.github.io/work/korczis-github-io/",
-    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
-   },
-   "github": "https://github.com/korczis/korczis.github.io",
-   "gitlab": null,
-   "site": null,
-   "created": "2024-12-24T16:48:15Z",
-   "active": "2027-01-01T11:47:46Z",
-   "last_commit": "2027-01-01T11:44:38Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
   },
   {
    "name": "nette-benchmark",
@@ -26102,8 +26102,8 @@
    "gitlab": null,
    "site": "https://weaponized.dev/",
    "created": "2026-12-25T14:14:42Z",
-   "active": "2027-01-01T19:56:32Z",
-   "last_commit": "2027-01-01T19:00:38Z",
+   "active": "2027-01-02T01:07:35Z",
+   "last_commit": "2027-01-01T21:42:57Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -26248,8 +26248,8 @@
    },
    "path": "native/Cargo.toml",
    "line": 20,
-   "commit": "1c3679ef530d1b86f9b1dff2ef72319dac795987",
-   "proof": "https://github.com/korczis/waveglass/blob/1c3679ef530d1b86f9b1dff2ef72319dac795987/native/Cargo.toml#L20"
+   "commit": "0078e976e85687f364bde83f8e54569737bf6f11",
+   "proof": "https://github.com/korczis/waveglass/blob/0078e976e85687f364bde83f8e54569737bf6f11/native/Cargo.toml#L20"
   },
   {
    "id": "grand-finale-library-algoglyph",
@@ -26261,9 +26261,9 @@
     "cs": "Kroky simulovaného plánu řadí topologické třídění z AlgoGlyphu."
    },
    "path": "Cargo.toml",
-   "line": 24,
-   "commit": "0954099b0c2cd3f4ae710b08faa48463a7c0396f",
-   "proof": "https://github.com/korczis/grand-finale/blob/0954099b0c2cd3f4ae710b08faa48463a7c0396f/Cargo.toml#L24"
+   "line": 25,
+   "commit": "7c5d53e0b42e372f8a31b697b5b1fd3fdeba7561",
+   "proof": "https://github.com/korczis/grand-finale/blob/7c5d53e0b42e372f8a31b697b5b1fd3fdeba7561/Cargo.toml#L25"
   },
   {
    "id": "sig-service-algoglyph",

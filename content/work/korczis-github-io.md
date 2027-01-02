@@ -3,8 +3,8 @@
 title = "korczis.github.io"
 description = "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them."
 template = "work.html"
-weight = 5
-updated = "2027-01-01T11:44:38Z"
+weight = 2
+updated = "2027-01-01T20:21:23Z"
 
 [taxonomies]
 tags = ["Web", "JavaScript", "HTML", "Rust"]

@@ -3,7 +3,7 @@
 title = "algoglyph"
 description = "Algorithms and physics drawn as glyphs. Active in the last 12 months; science and visualisation."
 template = "work.html"
-weight = 3
+weight = 5
 updated = "2027-01-01T15:59:24Z"
 
 [taxonomies]

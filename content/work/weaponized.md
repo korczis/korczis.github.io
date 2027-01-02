@@ -4,7 +4,7 @@ title = "weapon"
 description = "A penetration testing tool in Rust whose scan command stays inside the agreed scope."
 template = "work.html"
 weight = 208
-updated = "2027-01-01T19:00:38Z"
+updated = "2027-01-01T21:42:57Z"
 
 [taxonomies]
 tags = ["Security and OSINT", "Rust", "JavaScript", "Lean"]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**weapon** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [Rust](@/glossary/rust.md) (56.3 %), with [JavaScript](@/glossary/javascript.md), [Lean](@/glossary/lean.md) and [HTML](@/glossary/html.md).
+**weapon** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [Rust](@/glossary/rust.md) (57.2 %), with [JavaScript](@/glossary/javascript.md), [Lean](@/glossary/lean.md) and [HTML](@/glossary/html.md).
 
-The [repository](@/glossary/repository.md) was created on 25 December 2026; its latest [commit](@/glossary/commit.md) is from 1 January 2027. It reads “<span data-verbatim>Merge pull request \#115 from korczis/feature/remote-tools-are-entries</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 25 December 2026; its latest [commit](@/glossary/commit.md) is from 1 January 2027. It reads “<span data-verbatim>Merge pull request \#117 from korczis/feature/images</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [Rhai](@/glossary/rhai.md), [Cytoscape.js](@/glossary/cytoscape-js.md), [Alpine.js](@/glossary/alpine-js.md) and [Flowbite Pro](@/glossary/flowbite-pro.md).
 

@@ -19,7 +19,7 @@ limits = "Scripts in the page do not run, so content they add is missing; look f
 aliases = []
 reference = { title = "Cheerio", url = "https://cheerio.js.org/" }
 pages = ["skills/data-integration.md", "skills/web-automation.md", "work/microcrawler-crawler-sreality-cz.md", "work/microcrawler-crawler-xkcd-com.md", "work/microcrawler-crawler-yelp-com.md", "work/microcrawler-js.md", "work/microcrawler-ng.md"]
-related = ["javascript", "nodejs", "commit", "gis", "open-source", "repository", "babel", "alpine-js"]
+related = ["javascript", "nodejs", "commit", "gis", "open-source", "repository", "babel", "shell"]
 og_title = "Cheerio: what it is, and its use in 5 projects"
 og_description = "A fast HTML parser for Node.js with a jQuery-like API, used to extract data from fetched pages. Appears beside JavaScript, Node.js and Commit."
 og_image = "og/glossary-cheerio.png"
